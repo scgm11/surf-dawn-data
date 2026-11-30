@@ -1,0 +1,54 @@
+name: Rayas del nivel del mar
+# Las rayas de mucha y poca agua de cada puerto (hi y lo en nivel/<puerto>.json, tools/nivel.py --rayas): la serie
+# del nivel de Open-Meteo desde 2023, unas 100 llamadas por puerto, desde la IP del runner. Cada corrida hace hasta
+# 8000 llamadas (unos 78 puertos, en casi dos horas por el tope de 5000 por hora) y la siguiente sigue con los que
+# faltan; las de un puerto se rehacen pasado un año, así que el resto de las noches termina en segundos.
+# En el grupo de armada.yml, que reescribe los mismos archivos con la referencia de cada día.
+on:
+  schedule:
+    - cron: "41 3 * * *"          # todos los días, 03:41 UTC (00:41 de Uruguay)
+  workflow_dispatch:
+    inputs:
+      ports:
+        description: "Solo estos puertos (separados por espacios; vacío: los que falten)"
+        type: string
+        required: false
+        default: ""
+      budget:
+        description: "Llamadas de Open-Meteo como máximo"
+        type: string
+        required: false
+        default: "8000"
+permissions:
+  contents: write
+concurrency:
+  group: armada
+  cancel-in-progress: false
+jobs:
+  lines:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Las rayas de los puertos que faltan
+        env:
+          PORTS: ${{ inputs.ports }}
+          BUDGET: ${{ inputs.budget || '8000' }}
+        run: python3 tools/nivel.py --rayas --budget "$BUDGET" $PORTS
+      - name: Publicar
+        # también si se cortó: cada puerto que terminó ya está escrito
+        if: always()
+        run: |
+          git config user.name "surf-dawn-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add nivel
+          if git diff --cached --quiet; then echo "sin cambios"; exit 0; fi
+          git commit -m "Nivel: rayas $(date -u +%Y-%m-%d) [skip ci]"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            sleep $((i * 20))
+          done
+          exit 1

@@ -194,7 +194,8 @@ menos de 60 horas).
 ### `nivel/<clave>.json` — lo normal del nivel de Open-Meteo en un puerto (apps)
 
 ```json
-{"port":"punta-del-este","lat":-34.9617,"lon":-54.9517,"ref":0.05,"days":92,"at":"2026-11-25"}
+{"port":"punta-del-este","lat":-34.9617,"lon":-54.9517,"ref":0.05,"days":92,"at":"2026-11-25",
+ "hi":0.3,"lo":-0.26,"hl_at":"2026-11-30","hl_days":1314}
 ```
 
 `ref` es la media, en metros, del `sea_level_height_msl` de Open-Meteo en el puerto en los últimos `days` días
@@ -203,6 +204,13 @@ menos de 60 horas).
 y la presión, y lo suman a la tabla del puerto (scgm11/surf-dawn#84). Solo hay archivo en los puertos donde se
 midió contra mareógrafos (los de Uruguay y los de Brasil, `PORTS` en `tools/nivel.py`): un puerto sin archivo
 (404) queda con la tabla sola.
+
+`hi` y `lo` (opcionales, en metros) son las rayas desde las que las apps dicen «mucha agua» y «poca agua» en ese
+puerto: el percentil 90 y el 10 del agua de más de cada día (la media de sus horas de 05 a 19, con `ref` de los
+92 días anteriores a cada día) en los `hl_days` días de la serie de Open-Meteo, desde 2023 (`tools/nivel.py
+--rayas`, Action `nivel.yml`; `hl_at`, cuándo se calcularon: se rehacen pasado un año). Las apps no avisan más
+cerca de la tabla que 0,20 m (`hi` de 0,20 o más, `lo` de −0,20 o menos), y sin `hi` ni `lo` avisan desde
+0,20 m. Un puerto con `hl_at` y sin `hi` ni `lo` no tuvo serie suficiente.
 
 ## Validación: `validation/`
 

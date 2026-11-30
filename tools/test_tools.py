@@ -17,6 +17,7 @@ sys.path.insert(0, os.path.dirname(HERE))
 sys.path.insert(0, HERE)
 import armada  # noqa: E402
 import marea_meteo  # noqa: E402
+import nivel  # noqa: E402
 import build_scale  # noqa: E402
 import check_seeds  # noqa: E402
 import check_spots  # noqa: E402
@@ -386,6 +387,63 @@ class MareaMeteo(unittest.TestCase):
         self.assertEqual(sorted(low), [self.T0 + k * h for k in range(12, 18)])  # solo con las 25 horas
         for v in low.values():
             self.assertAlmostEqual(v, 0.3, delta=0.03)
+
+
+class Nivel(unittest.TestCase):
+    """tools/nivel.py --rayas: el agua de más de cada día como la calculan las apps, y sus percentiles."""
+
+    T0 = 1672531200                                             # 1/1/2023 00:00 UTC
+
+    def series(self, days, step_day):
+        """0,1 m cada hora y 0,5 m desde el día step_day."""
+        times = [self.T0 + h * 3600 for h in range(days * 24)]
+        return times, [0.5 if h >= step_day * 24 else 0.1 for h in range(days * 24)]
+
+    def test_surpluses(self):
+        t, lv = self.series(100, 96)
+        d = nivel.surpluses(t, lv, 0)
+        # del día 92 (el primero con 92 días antes) al 98: el 99 tiene solo 7 horas con las 12 de después
+        self.assertEqual(len(d), 7)
+        for x in d[:3]:
+            self.assertAlmostEqual(x, 0, places=9)              # 92 a 94: todo a 0,1
+        self.assertAlmostEqual(d[5], 0.40, places=9)            # el 97: 0,5 menos la referencia, 0,1043 al cm
+        self.assertAlmostEqual(d[6], 0.39, places=9)            # el 98: 0,5 menos 0,1087, al cm 0,11
+
+    def test_a_hole_takes_its_hours_out(self):
+        t, lv = self.series(100, 96)
+        lv[92 * 24 + 12] = None                                 # el mediodía del 92: sus 25 horas no tienen todo
+        d = nivel.surpluses(t, lv, 0)
+        self.assertEqual(len(d), 6)                             # al 92 le quedan 15 - 25 < 12 horas
+
+    def test_the_ports_hours(self):
+        t, lv = self.series(100, 96)
+        # a +8 h el día 99 del puerto va de las 21 UTC del 98 a las 11 UTC del 99: tiene sus 15 horas
+        self.assertEqual(len(nivel.surpluses(t, lv, nivel.solar(120))), 8)
+        self.assertEqual(nivel.solar(-54.95), -4 * 3600)
+        self.assertEqual(nivel.solar(-1.48), 0)
+        self.assertEqual(nivel.surpluses([], [], 0), [])
+
+    def test_lines(self):
+        self.assertIsNone(nivel.lines([0.1] * (nivel.LINES_LEAST - 1)))
+        self.assertEqual(nivel.lines([i / 1000 for i in range(-500, 500)]), (0.4, -0.4))
+
+    def test_due_after_a_year(self):
+        today = datetime.date(2026, 11, 30)
+        self.assertTrue(nivel.due({"ref": 0.05}, today))
+        self.assertFalse(nivel.due({"hl_at": "2026-11-30"}, today))
+        self.assertFalse(nivel.due({"hl_at": "2025-12-01"}, today))
+        self.assertTrue(nivel.due({"hl_at": "2025-11-30"}, today))
+
+    def test_the_series_asked(self):
+        self.assertEqual(nivel.span(datetime.date(2026, 11, 30)), (datetime.date(2023, 1, 1), datetime.date(2026, 11, 29)))
+        self.assertEqual(nivel.span(datetime.date(2030, 1, 2))[0], datetime.date(2025, 1, 2))
+        self.assertAlmostEqual(nivel.weight(datetime.date(2026, 11, 30)), 1429 / 14)
+
+    def test_write_in_order(self):
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(nivel, "OUT", d):
+            nivel.write("x", {"hl_days": 9, "hi": 0.3, "port": "x", "ref": 0.05, "otra": 1})
+            with open(os.path.join(d, "x.json"), encoding="utf-8") as f:
+                self.assertEqual(f.read(), '{"port":"x","ref":0.05,"hi":0.3,"hl_days":9}\n')
 
 
 class Era5Normals(unittest.TestCase):
