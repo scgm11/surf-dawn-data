@@ -68,7 +68,8 @@ de las zonas.
 ### `spots/r/<REGIÓN>.json` — una región (esfera y apps)
 
 ```json
-{"id":"AR-MDP","v":"3f2a9c","c":"AR","n":["Mar del Plata–Necochea","Mar del Plata–Necochea"],
+{"id":"AR-MDP","v":"3f2a9c","c":"AR","tz":"America/Argentina/Buenos_Aires",
+ "n":["Mar del Plata–Necochea","Mar del Plata–Necochea"],
  "m":["ncep_gfswave025","gfs_seamless"],
  "p":[["mdp",-38.04,-57.53,80,0]],
  "s":[["BIOLOGÍA",-38.03,-57.53,105,1],
@@ -78,6 +79,12 @@ de las zonas.
 ```
 
 - `v`: versión (hash corto del contenido). Cambia si cambia cualquier cosa de la región.
+- `tz`: el huso horario de la región, con su nombre de la base IANA (`America/Montevideo`,
+  `Asia/Makassar`, `Europe/Lisbon`): el de la mayoría de sus picos (en un empate, el del primero), que
+  `tools/build_zones.py` saca de sus posiciones con `timezonefinder`, sin red. Con el nombre, y no un
+  desfase, sirve para cualquier fecha, con el horario de verano de ese lugar: los teléfonos muestran
+  las sesiones de un pico en su hora. Un pico en el mar cuenta el huso del mar (`Etc/GMT+3`). Los
+  relojes de Garmin no tienen la base de husos y no lo usan.
 - `np` (opcional): el nombre en portugués, si no es el mismo que en español (`n` es `[es, en]`: los
   relojes de antes de él toman dos nombres).
 - `m`: `[modelo de olas, modelo de viento]` de Open-Meteo para esa región.

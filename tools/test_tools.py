@@ -2,6 +2,7 @@
 python3 -m unittest discover -s tools -p "test_*.py" """
 import contextlib
 import datetime
+import glob
 import io
 import json
 import os
@@ -19,6 +20,7 @@ import armada  # noqa: E402
 import marea_meteo  # noqa: E402
 import nivel  # noqa: E402
 import build_scale  # noqa: E402
+import build_zones  # noqa: E402
 import check_seeds  # noqa: E402
 import check_spots  # noqa: E402
 import era5_normals as era5  # noqa: E402
@@ -568,6 +570,37 @@ class WindTest(unittest.TestCase):
         self.assertEqual(t[1, 0, 40], 520 % 127)
         self.assertEqual(wind.gfs_time(datetime.datetime(2026, 11, 12, 15)), ("2026111212", 3))
         self.assertEqual(wind.gfs_time(datetime.datetime(2026, 11, 13, 0)), ("2026111300", 0))
+
+
+class TimeZone(unittest.TestCase):
+    """tools/build_zones.py: a region's time zone ("tz"), the one most of its spots are in."""
+
+    def test_by_the_spots(self):
+        for spots, tz in (([(-34.8341, -55.3126)], "America/Montevideo"),     # UY-MAL, Playa Verde
+                          ([(-8.8157, 115.0883)], "Asia/Makassar"),           # ID-BAL-BUK, Uluwatu
+                          ([(39.4343, -9.2294)], "Europe/Lisbon"),            # PT-PEN, Foz do Arelho
+                          ([(37.8883, -25.8242)], "Atlantic/Azores"),         # PT-AZO, Mosteiros: an hour less
+                          ([(-37.8208, 174.8121)], "Pacific/Auckland"),       # NZ-RAG, Manu Bay
+                          ([(13.0726, 74.7756)], "Asia/Kolkata")):            # IN-W, Mulki: half hours
+            self.assertEqual(build_zones.region_tz(spots), (tz, {tz: 1}))
+
+    def test_most_spots_decide(self):
+        # AU-QLD-GC: Duranbah is across the border, in New South Wales (summer time there)
+        gc = [(-28.1627, 153.5491), (-28.1673, 153.553), (-28.1654, 153.5355)]
+        self.assertEqual(build_zones.region_tz(gc), ("Australia/Brisbane", {"Australia/Brisbane": 2, "Australia/Sydney": 1}))
+        # BR-NE-PE, one in each: the first one's (Praia do Francês, Alagoas, then Calhetas, Pernambuco)
+        self.assertEqual(build_zones.region_tz([(-9.7748, -35.8439), (-8.3448, -34.9441)])[0], "America/Maceio")
+
+    def test_at_sea_the_seas(self):
+        self.assertEqual(build_zones.region_tz([(-35.5, -54.0)]), ("Etc/GMT+4", {"Etc/GMT+4": 1}))
+
+    def test_every_published_region_has_one(self):
+        import zoneinfo
+        known = zoneinfo.available_timezones()
+        for path in sorted(glob.glob(os.path.join(build_zones.OUT, "r", "*.json"))):
+            with open(path, encoding="utf-8") as f:
+                z = json.load(f)
+            self.assertIn(z.get("tz"), known, z["id"])
 
 
 if __name__ == "__main__":

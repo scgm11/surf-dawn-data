@@ -10,8 +10,8 @@ how open it is to the sea in each direction ("x", tools/lib/shelter.py: land tha
 wind's chop or the swell), for every region, the frozen ones too; the region's wave scale ("w",
 seeds/scale.csv, written by tools/build_scale.py); a spot with no direction open
 to the sea (snapped to a river, a ria or a harbour) moves to the most open coast near its seed.
-Each region gets its Open-Meteo models (models.csv, else the default rule) and its tide
-ports (tide/regions.json, written by tools/tide/).
+Each region gets its Open-Meteo models (models.csv, else the default rule), its tide
+ports (tide/regions.json, written by tools/tide/) and its time zone ("tz", region_tz).
 
 The regions of Uruguay and Santa Catarina are frozen: their seeds carry the validated
 positions, facings and wave points of 2026-10 (UY-CAN: computed here on 2026-10-22, then
@@ -25,6 +25,8 @@ Usage: python3 tools/build_zones.py [--regions CODE ...] [--offline] [--strict] 
              coastline file only then)
 """
 import argparse
+import collections
+import functools
 import glob
 import hashlib
 import json
@@ -91,6 +93,23 @@ def cells(lat, lon, km):
                 b += CELL
         a += CELL
     return out
+
+
+@functools.lru_cache(maxsize=None)
+def _zone_finder():
+    from timezonefinder import TimezoneFinder    # imported here: only the regions' time zone needs it
+    return TimezoneFinder()
+
+
+def region_tz(points):
+    """(time zone, {time zone: spots}) of a region's spots [(lat, lon)]: the IANA name
+    ("America/Montevideo") most of them are in, the first one's among a tie, from timezonefinder's
+    copy of the zones' borders (no network); a spot at sea counts the sea's ("Etc/GMT+3"). The
+    phones show a session in its spot's time, with that place's summer time on any date."""
+    tf = _zone_finder()
+    count = collections.Counter(tf.timezone_at_land(lat=a, lng=b) or tf.timezone_at(lat=a, lng=b) for a, b in points)
+    count.pop(None, None)
+    return (count.most_common(1)[0][0] if count else None), dict(count)
 
 
 def coast_rows(code, rows):
@@ -201,6 +220,13 @@ def build_region(code, reg, country, models, ports, offline, rep):
                     s["wave"] = wp
         elif todo:
             rep["offline_waves"] += len(todo)
+    tz, tzs = region_tz([(round(s["lat"], 4), round(s["lon"], 4)) for s in spots])
+    if tz is None:
+        errs.append("%s: no time zone" % code)
+        return None
+    if len(tzs) > 1:
+        warns.append("%s: spots in %d time zones (%s): %s" % (
+            code, len(tzs), ", ".join("%s %d" % kv for kv in tzs.items()), tz))
     radius = int(math.ceil(max(geo.km((clat, clon), (s["lat"], s["lon"])) for s in spots))) + NEAR_KM
     srows = []
     for s in spots:
@@ -218,9 +244,10 @@ def build_region(code, reg, country, models, ports, offline, rep):
         body["w"] = SCALES[code]                   # where its waves' score tops out (tools/build_scale.py)
     if any(s["swell"] is not None for s in spots):
         body["sw"] = [s["swell"] for s in spots]   # the swell windows (seed swell=), apart from "s" as "x"
+    body["tz"] = tz                                # the region's time zone (region_tz): its sessions' hours
     v = version(body)
     out = {"id": code, "v": v}
-    out.update({k: body[k] for k in ("c", "n", "np", "m", "p", "s", "x", "w", "sw") if k in body})
+    out.update({k: body[k] for k in ("c", "tz", "n", "np", "m", "p", "s", "x", "w", "sw") if k in body})
     text = dump(out)
     size = len(text.encode("utf-8"))
     if size > MAX_BYTES:

@@ -128,5 +128,7 @@ pedido que ella haría, y lo publica en `normals/normals.json`, que el iPhone ba
 - Boyas y estaciones: NOAA NDBC, CDIP (SIO/UCSD), IMOS/AODN y Marine Institute (detalle y licencias
   en `validate/README.md`).
 - Tierra y mar para los puntos de olas: `global-land-mask`.
+- El huso horario de cada región: `timezonefinder`, con los límites de timezone-boundary-builder
+  (ODbL, de OpenStreetMap).
 
 Las apps son gratuitas y no comerciales.
