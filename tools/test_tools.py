@@ -544,6 +544,14 @@ class WindTest(unittest.TestCase):
         self.assertEqual(c[0, 0, 40, 0], 720 % 127)              # over the pole, the pole
         self.assertEqual(c[0, 1, 0, 40], 1440 % 127)             # the east edge is 180
 
+    def test_later(self):
+        # the second file goes on from the first's last hour, every 6, as far as the waves (ten days)
+        self.assertEqual(wind.LATER[0], wind.HOURS[-1])
+        self.assertGreaterEqual(wind.LATER[-1], 240)
+        self.assertEqual({b - a for a, b in zip(wind.LATER, wind.LATER[1:])}, {6})
+        size = len(wind.LATER) * 2 * wind.N * wind.N
+        self.assertEqual(wind.tile_offset(self.LEVELS, -34.92, -54.87, hours=wind.LATER), ((5 * 36 + 12) * size, size))
+
     def test_noon(self):
         self.assertEqual(wind.noon(-55), 15)                     # Uruguay: 15 UTC is 12:00 there
         self.assertEqual(wind.noon(0), 12)

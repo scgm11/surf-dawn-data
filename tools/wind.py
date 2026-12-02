@@ -10,6 +10,9 @@ everything is (docs/formatos.md, "Mapa del tiempo"):
 
 - the wind: the run, the hours (0 to 120 every 3), the scale and the two levels of tiles: 10 degrees
   with a point every 0.25 (the coasts) and 40 degrees with one every degree (the ocean);
+- the wind after that, "later": the same run from 120 to 252 hours every 6, in its own file
+  (viento-<RUN>-mas.bin), so that the map's wind lasts as long as its waves (about ten days) and an app
+  that only knows "wind" reads the same as before;
 - the waves: the layer of Copernicus Marine's WMTS that is current (its name carries the product's
   version, which changes about once a year) and its last hour, read from the product's GetCapabilities;
   the phone takes it from here, so that a new version needs nothing by hand.
@@ -47,6 +50,7 @@ KEEP_DAYS = 400
 MAGIC = b"SDV1"
 GFS = "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.%s/%s/atmos/gfs.t%sz.pgrb2.0p25.f%03d"
 HOURS = list(range(0, 121, 3))
+LATER = list(range(120, 253, 6))          # the second file: as far as the waves go
 K = 0.3                                   # m/s a unit: int8 holds ±38 m/s
 N = 41                                    # points a side of a tile
 LEVELS = [(10, 1), (40, 4)]               # degrees a tile, and a point every that many of 0.25 deg: 10 at 0.25, 40 at 1
@@ -77,7 +81,7 @@ def newest_cycle(now=None):
     t = now.replace(minute=0, second=0, microsecond=0, hour=now.hour // 6 * 6)
     for _ in range(8):
         run = t.strftime("%Y%m%d%H")
-        if exists(GFS % (run[:8], run[8:], run[8:], HOURS[-1]) + ".idx"):
+        if exists(GFS % (run[:8], run[8:], run[8:], LATER[-1]) + ".idx"):
             return run
         t -= datetime.timedelta(hours=6)
     raise SystemExit("no hay un ciclo de GFS completo en las últimas 48 h")
@@ -130,9 +134,9 @@ def tiles(u, v):
     return out
 
 
-def tile_offset(levels, lat, lon, level=0):
+def tile_offset(levels, lat, lon, level=0, hours=HOURS):
     """Where the tile that holds (lat, lon) begins in the file, and its size (the phone does the same)."""
-    size = len(HOURS) * 2 * N * N
+    size = len(hours) * 2 * N * N
     deg = levels[level]["deg"]
     r = min(int((lat + 90) // deg), levels[level]["rows"] - 1)
     c = min(int((lon + 180) // deg), levels[level]["cols"] - 1)
@@ -288,6 +292,33 @@ def published():
         return json.load(open(os.path.join(d, "mapa.json")))
 
 
+def write(run, t0, hours, path, name):
+    """The tiles of `hours` of cycle `run` in the file at path; its entry of mapa.json."""
+    print("GFS", run, "f%03d-f%03d" % (hours[0], hours[-1]))
+
+    def hour(fh):
+        uu, vv = fields(run, fh)
+        return quantize(world(uu)), quantize(world(vv))
+
+    with cf.ThreadPoolExecutor(8) as ex:
+        got = list(ex.map(hour, hours))
+    u = np.stack([g[0] for g in got])
+    v = np.stack([g[1] for g in got])
+    parts = tiles(u, v)
+    size = len(hours) * 2 * N * N
+    levels, offset = [], 0
+    for deg, step in LEVELS:
+        rows, cols = -(-180 // deg), 360 // deg
+        levels.append({"deg": deg, "rows": rows, "cols": cols, "offset": offset})
+        offset += rows * cols * size
+    with open(path, "wb") as f:
+        for p in parts:
+            f.write(p)
+    assert os.path.getsize(path) == offset
+    print(name, "%.1f MB" % (offset / 1e6), "·", sum(l["rows"] * l["cols"] for l in levels), "baldosas")
+    return {"file": name, "run": t0.strftime("%Y-%m-%dT%H:%M:%SZ"), "hours": hours, "k": K, "n": N, "size": size, "levels": levels}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--upload", action="store_true")
@@ -301,38 +332,17 @@ def main():
     print("olas:", waves["layer"], "hasta", waves["last"])
     index = dict(old) if old else {"v": 1}
     name = "viento-%s.bin" % run
+    later = "viento-%s-mas.bin" % run
     path = os.path.join(CACHE, name)
-    if old and old.get("wind", {}).get("file") == name:
+    if old and old.get("wind", {}).get("file") == name and old.get("later", {}).get("file") == later:
         print("el ciclo", run, "ya está publicado")
         path = None
     else:
-        print("GFS", run, "f%03d-f%03d" % (HOURS[0], HOURS[-1]))
-
-        def hour(fh):
-            uu, vv = fields(run, fh)
-            return quantize(world(uu)), quantize(world(vv))
-
-        with cf.ThreadPoolExecutor(8) as ex:
-            got = list(ex.map(hour, HOURS))
-        u = np.stack([g[0] for g in got])
-        v = np.stack([g[1] for g in got])
-        parts = tiles(u, v)
-        size = len(HOURS) * 2 * N * N
-        levels, offset = [], 0
-        for deg, step in LEVELS:
-            rows, cols = -(-180 // deg), 360 // deg
-            levels.append({"deg": deg, "rows": rows, "cols": cols, "offset": offset})
-            offset += rows * cols * size
-        with open(path, "wb") as f:
-            for p in parts:
-                f.write(p)
-        assert os.path.getsize(path) == offset
         t0 = datetime.datetime.strptime(run, "%Y%m%d%H").replace(tzinfo=datetime.timezone.utc)
-        index["wind"] = {"file": name, "run": t0.strftime("%Y-%m-%dT%H:%M:%SZ"), "hours": HOURS, "k": K, "n": N,
-                         "size": size, "levels": levels}
-        print(name, "%.1f MB" % (offset / 1e6), "·", sum(l["rows"] * l["cols"] for l in levels), "baldosas")
-        if a.upload:
-            gh("release", "upload", RELEASE, path, "--clobber")
+        for key, hours, fname in (("wind", HOURS, name), ("later", LATER, later)):
+            index[key] = write(run, t0, hours, os.path.join(CACHE, fname), fname)
+            if a.upload:
+                gh("release", "upload", RELEASE, os.path.join(CACHE, fname), "--clobber")
     index["waves"] = waves
     ipath = os.path.join(CACHE, "mapa.json")
 
@@ -357,13 +367,16 @@ def main():
         return
     if path is None:
         return
-    keep = {name, old["wind"]["file"] if old and "wind" in old else name, "mapa.json"}   # the cycle before, for an index read before
+    keep = {name, later, "mapa.json"}
+    for k in ("wind", "later"):                              # the cycle before, for an index read before
+        if old and k in old:
+            keep.add(old[k]["file"])
     for asset in assets(RELEASE):
         if asset["name"] not in keep:
             gh("release", "delete-asset", RELEASE, asset["name"], "-y")
             print("borrado", asset["name"])
     for f in os.listdir(CACHE):
-        if f.startswith("viento-") and f != name:
+        if f.startswith("viento-") and f not in (name, later):
             os.remove(os.path.join(CACHE, f))
 
 

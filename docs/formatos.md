@@ -383,7 +383,8 @@ hasta que se mueva el pico de referencia). Lo arma `tools/era5_normals.py` (Acti
 
 `wind`: el viento a 10 m de GFS (NOAA, dominio público), el mismo modelo que el viento de los picos. El
 ciclo `run`, las horas desde él (`hours`, cada 3 hasta 120) y el archivo del release que tiene las
-baldosas. `waves`: la capa del WMTS de Copernicus Marine con las olas (su nombre lleva la versión del
+baldosas. `later`: lo mismo del mismo ciclo de 120 a 252 horas cada 6, en `viento-<CICLO>-mas.bin`, para
+que el viento dure lo que duran las olas (unos diez días); una app que no lo conoce lee lo de siempre. `waves`: la capa del WMTS de Copernicus Marine con las olas (su nombre lleva la versión del
 producto, que cambia más o menos una vez por año: la app no la deja fija) y su última hora. Se pisa
 cada 6 horas (Action `viento.yml`, `tools/wind.py`).
 

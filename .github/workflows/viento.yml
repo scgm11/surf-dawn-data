@@ -1,7 +1,8 @@
 name: Viento del mapa del tiempo
 # El viento de GFS (NOAA) a 10 m para el mapa del tiempo de la app de iPhone, y la capa de olas de
 # Copernicus Marine vigente (tools/wind.py): toma el ciclo más nuevo completo en AWS, solo el viento de
-# cada hora (rangos del .idx, ~80 MB), y deja viento-<CICLO>.bin (baldosas, ~95 MB) y mapa.json en el
+# cada hora (rangos del .idx), y deja viento-<CICLO>.bin (hasta 120 h, ~95 MB), viento-<CICLO>-mas.bin (de 120
+# a 252 h cada 6, ~53 MB) y mapa.json en el
 # release "viento". No comitea nada, así que no usa la cola data-commit. Un ciclo ya publicado solo revisa
 # la capa de olas (su nombre lleva la versión, que Copernicus cambia más o menos una vez por año).
 # También deja el viento de cada día que pasó (una foto al mediodía de cada lugar, ~490 KB) en el release
