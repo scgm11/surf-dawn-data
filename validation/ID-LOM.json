@@ -1,7 +1,7 @@
 {
  "region": "ID-LOM",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
@@ -9,14 +9,14 @@
   "hs": 0.071,
   "hours": 744,
   "point": [
-   -8.8916,
-   116.1568
+   -8.8728,
+   116.1612
   ],
   "mean_hs": {
-   "ncep_gfswave016": 1.73,
-   "ncep_gfswave025": 1.7,
-   "meteofrance_wave": 1.65,
-   "ecmwf_wam": 1.91
+   "ncep_gfswave016": 1.41,
+   "ncep_gfswave025": 1.39,
+   "meteofrance_wave": 1.3,
+   "ecmwf_wam": 1.44
   },
   "cell": [
    -9.0,

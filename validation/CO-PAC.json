@@ -1,22 +1,22 @@
 {
  "region": "CO-PAC",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.148,
+  "hs": 0.125,
   "hours": 744,
   "point": [
    5.7141,
    -77.2657
   ],
   "mean_hs": {
-   "ncep_gfswave016": 0.7,
-   "ncep_gfswave025": 0.97,
-   "meteofrance_wave": 0.81,
-   "ecmwf_wam": 0.69
+   "ncep_gfswave016": 0.59,
+   "ncep_gfswave025": 0.8,
+   "meteofrance_wave": 0.72,
+   "ecmwf_wam": 0.68
   },
   "cell": [
    5.833334,

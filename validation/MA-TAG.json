@@ -1,23 +1,23 @@
 {
  "region": "MA-TAG",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.118,
+  "hs": 0.099,
   "hours": 744,
   "point": [
-   30.8444,
-   -9.8224
+   30.8446,
+   -9.823
   ],
   "mean_hs": {
-   "ncep_gfswave016": 1.15,
-   "ncep_gfswave025": 1.33,
-   "meteofrance_wave": 1.53,
-   "ecmwf_wam": 1.47,
-   "dwd_ewam": 1.55
+   "ncep_gfswave016": 1.44,
+   "ncep_gfswave025": 1.67,
+   "meteofrance_wave": 1.84,
+   "ecmwf_wam": 1.78,
+   "dwd_ewam": 1.81
   },
   "cell": [
    30.833336,

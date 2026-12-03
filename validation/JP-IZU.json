@@ -1,22 +1,22 @@
 {
  "region": "JP-IZU",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.189,
+  "hs": 0.205,
   "hours": 744,
   "point": [
-   34.6815,
-   138.9807
+   34.6878,
+   138.9734
   ],
   "mean_hs": {
-   "ncep_gfswave016": 1.09,
-   "ncep_gfswave025": 1.57,
-   "meteofrance_wave": 1.7,
-   "ecmwf_wam": 1.74
+   "ncep_gfswave016": 1.06,
+   "ncep_gfswave025": 1.76,
+   "meteofrance_wave": 1.62,
+   "ecmwf_wam": 1.63
   },
   "cell": [
    34.666668,

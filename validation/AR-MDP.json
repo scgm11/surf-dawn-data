@@ -1,21 +1,21 @@
 {
  "region": "AR-MDP",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave025",
  "fixed": true,
  "spread": {
-  "hs": 0.065,
+  "hs": 0.075,
   "hours": 744,
   "point": [
-   -38.5811,
-   -58.7017
+   -38.5774,
+   -58.6949
   ],
   "mean_hs": {
-   "ncep_gfswave025": 1.25,
-   "meteofrance_wave": 1.15,
-   "ecmwf_wam": 1.28
+   "ncep_gfswave025": 1.2,
+   "meteofrance_wave": 1.09,
+   "ecmwf_wam": 1.16
   },
   "cell": [
    -38.75,

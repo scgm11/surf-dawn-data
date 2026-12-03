@@ -1,21 +1,21 @@
 {
  "region": "MX-PAC",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.055,
+  "hs": 0.054,
   "hours": 744,
   "point": [
-   17.833,
-   -101.7697
+   17.8363,
+   -101.7706
   ],
   "mean_hs": {
-   "ncep_gfswave016": 1.68,
-   "meteofrance_wave": 1.79,
-   "ecmwf_wam": 1.63
+   "ncep_gfswave016": 1.05,
+   "meteofrance_wave": 1.14,
+   "ecmwf_wam": 1.13
   },
   "cell": [
    17.833336,

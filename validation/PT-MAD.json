@@ -1,33 +1,33 @@
 {
  "region": "PT-MAD",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "excluded": [
   {
    "id": "cmems:1301001",
    "km": 4.3,
-   "why": "otro mar o abrigada: ve 42 % de las direcciones abiertas de los picos"
+   "why": "otro mar o abrigada: ve 43 % de las direcciones abiertas de los picos"
   }
  ],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.094,
+  "hs": 0.181,
   "hours": 744,
   "point": [
-   32.642,
-   -16.9555
+   32.6667,
+   -17.1667
   ],
   "mean_hs": {
-   "ncep_gfswave016": 0.97,
-   "ncep_gfswave025": 0.97,
-   "meteofrance_wave": 1.03,
-   "ecmwf_wam": 0.85
+   "ncep_gfswave016": 1.52,
+   "ncep_gfswave025": 1.94,
+   "meteofrance_wave": 2.05,
+   "ecmwf_wam": 1.44
   },
   "cell": [
-   32.5,
-   -17.0
+   32.666668,
+   -17.166656
   ]
  },
  "confidence": "media",

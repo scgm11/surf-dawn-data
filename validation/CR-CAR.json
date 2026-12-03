@@ -1,22 +1,22 @@
 {
  "region": "CR-CAR",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.074,
+  "hs": 0.065,
   "hours": 744,
   "point": [
-   9.6596,
-   -82.7485
+   9.6603,
+   -82.7502
   ],
   "mean_hs": {
-   "ncep_gfswave016": 0.73,
-   "ncep_gfswave025": 0.72,
-   "meteofrance_wave": 0.81,
-   "ecmwf_wam": 0.76
+   "ncep_gfswave016": 0.95,
+   "ncep_gfswave025": 0.95,
+   "meteofrance_wave": 1.05,
+   "ecmwf_wam": 0.98
   },
   "cell": [
    9.666668,

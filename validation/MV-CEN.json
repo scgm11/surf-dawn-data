@@ -1,26 +1,26 @@
 {
  "region": "MV-CEN",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.151,
+  "hs": 0.128,
   "hours": 744,
   "point": [
-   2.9144,
-   73.5784
+   2.9271,
+   73.5862
   ],
   "mean_hs": {
-   "ncep_gfswave016": 0.87,
-   "ncep_gfswave025": 0.74,
-   "meteofrance_wave": 0.97,
-   "ecmwf_wam": 1.09
+   "ncep_gfswave016": 0.82,
+   "ncep_gfswave025": 0.67,
+   "meteofrance_wave": 0.78,
+   "ecmwf_wam": 0.9
   },
   "cell": [
-   2.833334,
-   73.5
+   3.0,
+   73.66667
   ]
  },
  "confidence": "media",

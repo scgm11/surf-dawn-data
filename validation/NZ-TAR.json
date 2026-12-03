@@ -1,21 +1,21 @@
 {
  "region": "NZ-TAR",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave025",
  "fixed": false,
  "spread": {
-  "hs": 0.04,
+  "hs": 0.042,
   "hours": 744,
   "point": [
    -39.037,
    174.1037
   ],
   "mean_hs": {
-   "ncep_gfswave025": 1.6,
-   "meteofrance_wave": 1.6,
-   "ecmwf_wam": 1.58
+   "ncep_gfswave025": 1.4,
+   "meteofrance_wave": 1.42,
+   "ecmwf_wam": 1.41
   },
   "cell": [
    -39.0,

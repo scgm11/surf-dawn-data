@@ -1,7 +1,7 @@
 {
  "region": "FR-HOS",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [
   "cmems:6200066",
   "cmems:6200079",
@@ -11,102 +11,102 @@
   {
    "id": "cmems:PasaiaII-coast-buoy",
    "km": 40.4,
-   "why": "otro mar o abrigada: ve 65 % de las direcciones abiertas de los picos"
+   "why": "otro mar o abrigada: ve 66 % de las direcciones abiertas de los picos"
   },
   {
    "id": "cmems:Pasaia-station",
    "km": 44.4,
-   "why": "otro mar o abrigada: ve 30 % de las direcciones abiertas de los picos"
+   "why": "otro mar o abrigada: ve 32 % de las direcciones abiertas de los picos"
   },
   {
    "id": "cmems:Bilbao-station",
    "km": 130.6,
-   "why": "otro mar o abrigada: ve 57 % de las direcciones abiertas de los picos"
+   "why": "otro mar o abrigada: ve 58 % de las direcciones abiertas de los picos"
   },
   {
    "id": "cmems:Bilbao-coast-buoy",
    "km": 134.1,
-   "why": "otro mar o abrigada: ve 57 % de las direcciones abiertas de los picos"
+   "why": "otro mar o abrigada: ve 58 % de las direcciones abiertas de los picos"
   }
  ],
  "wave": {
   "ecmwf_wam": {
-   "n": 1937,
-   "hs_bias": -0.003,
-   "hs_rmse": 0.275,
-   "hs_si": 0.15,
-   "tp_bias": -0.04,
-   "tp_mae": 0.85,
-   "dir_mae": 10.3,
-   "dir_bias": 5.4,
-   "tm_bias": 1.68,
-   "obs_hs": 1.83,
+   "n": 1871,
+   "hs_bias": 0.046,
+   "hs_rmse": 0.255,
+   "hs_si": 0.154,
+   "tp_bias": 0.1,
+   "tp_mae": 1.05,
+   "dir_mae": 9.6,
+   "dir_bias": 1.7,
+   "tm_bias": 1.11,
+   "obs_hs": 1.59,
    "tp_type": "peak",
    "eligible": true
   },
   "ncep_gfswave016": {
-   "n": 1937,
-   "hs_bias": -0.136,
+   "n": 1871,
+   "hs_bias": -0.089,
    "hs_rmse": 0.528,
-   "hs_si": 0.253,
-   "tp_bias": 0.02,
-   "tp_mae": 1.13,
-   "dir_mae": 9.2,
-   "dir_bias": -0.1,
-   "tm_bias": 3.27,
-   "obs_hs": 1.83,
+   "hs_si": 0.32,
+   "tp_bias": 0.07,
+   "tp_mae": 1.45,
+   "dir_mae": 12.4,
+   "dir_bias": 2.9,
+   "tm_bias": 2.34,
+   "obs_hs": 1.59,
    "tp_type": "primary",
    "eligible": true
   },
   "meteofrance_wave": {
-   "n": 1937,
-   "hs_bias": -0.033,
-   "hs_rmse": 0.341,
-   "hs_si": 0.183,
-   "tp_bias": -1.22,
-   "tp_mae": 1.52,
+   "n": 1871,
+   "hs_bias": -0.003,
+   "hs_rmse": 0.344,
+   "hs_si": 0.216,
+   "tp_bias": -1.1,
+   "tp_mae": 1.64,
    "dir_mae": 9.8,
-   "dir_bias": 5.0,
-   "tm_bias": 2.04,
-   "obs_hs": 1.83,
+   "dir_bias": 2.0,
+   "tm_bias": 1.34,
+   "obs_hs": 1.59,
    "tp_type": "mean",
    "eligible": false
   },
   "dwd_ewam": {
-   "n": 1937,
-   "hs_bias": 0.002,
-   "hs_rmse": 0.428,
-   "hs_si": 0.233,
-   "tp_bias": -1.42,
-   "tp_mae": 1.7,
-   "dir_mae": 9.7,
-   "dir_bias": 2.5,
-   "tm_bias": 1.83,
-   "obs_hs": 1.83,
+   "n": 1871,
+   "hs_bias": 0.043,
+   "hs_rmse": 0.346,
+   "hs_si": 0.213,
+   "tp_bias": -1.32,
+   "tp_mae": 1.78,
+   "dir_mae": 10.4,
+   "dir_bias": 2.0,
+   "tm_bias": 1.13,
+   "obs_hs": 1.59,
    "tp_type": "mean",
    "eligible": false
   }
  },
  "best": {
   "wave": "ecmwf_wam",
-  "wind": "meteofrance_seamless"
+  "wind": "icon_seamless"
  },
  "confidence": "alta",
  "vs": "ncep_gfswave016",
- "margin": 0.92,
+ "margin": 1.071,
  "per_buoy": {
   "cmems:6200066": {
-   "n": 532,
+   "n": 429,
    "best": "ecmwf_wam",
    "km": 11.6
   },
   "cmems:6200079": {
-   "n": 685,
+   "n": 715,
    "best": "ecmwf_wam",
    "km": 24.8
   },
   "cmems:Donostia-buoy": {
-   "n": 720,
+   "n": 727,
    "best": "ecmwf_wam",
    "km": 43.3
   }
@@ -114,18 +114,18 @@
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.08,
+  "hs": 0.091,
   "hours": 744,
   "point": [
-   43.6588,
-   -1.4461
+   43.65,
+   -1.4467
   ],
   "mean_hs": {
-   "ncep_gfswave016": 1.65,
-   "ncep_gfswave025": 1.7,
+   "ncep_gfswave016": 1.67,
+   "ncep_gfswave025": 1.74,
    "meteofrance_wave": 1.84,
-   "ecmwf_wam": 1.84,
-   "dwd_ewam": 1.82
+   "ecmwf_wam": 1.82,
+   "dwd_ewam": 1.79
   },
   "cell": [
    43.666668,
@@ -139,62 +139,62 @@
   ],
   "current": "gfs_seamless",
   "models": {
-   "meteofrance_seamless": {
-    "n": 1331,
-    "spd_bias": 0.173,
-    "spd_bias_ms": 0.69,
-    "spd_rmse": 1.611,
-    "dir_mae": 16.9,
-    "dir_bias": 1.2,
-    "dir_n": 774,
-    "obs_spd": 3.96
+   "icon_seamless": {
+    "n": 1432,
+    "spd_bias": 0.09,
+    "spd_bias_ms": 0.42,
+    "spd_rmse": 2.381,
+    "dir_mae": 23.0,
+    "dir_bias": -2.1,
+    "dir_n": 983,
+    "obs_spd": 4.61
    },
    "ecmwf_ifs": {
-    "n": 1331,
-    "spd_bias": 0.157,
-    "spd_bias_ms": 0.62,
-    "spd_rmse": 1.716,
-    "dir_mae": 19.8,
-    "dir_bias": 2.7,
-    "dir_n": 774,
-    "obs_spd": 3.96
+    "n": 1432,
+    "spd_bias": 0.24,
+    "spd_bias_ms": 1.11,
+    "spd_rmse": 2.444,
+    "dir_mae": 22.8,
+    "dir_bias": -0.1,
+    "dir_n": 983,
+    "obs_spd": 4.61
    },
    "gfs_seamless": {
-    "n": 1331,
-    "spd_bias": 0.117,
-    "spd_bias_ms": 0.46,
-    "spd_rmse": 1.797,
-    "dir_mae": 22.5,
-    "dir_bias": 4.6,
-    "dir_n": 774,
-    "obs_spd": 3.96
+    "n": 1432,
+    "spd_bias": 0.205,
+    "spd_bias_ms": 0.95,
+    "spd_rmse": 2.523,
+    "dir_mae": 24.9,
+    "dir_bias": 1.6,
+    "dir_n": 983,
+    "obs_spd": 4.61
    },
-   "icon_seamless": {
-    "n": 1331,
-    "spd_bias": -0.04,
-    "spd_bias_ms": -0.16,
-    "spd_rmse": 1.865,
-    "dir_mae": 18.2,
-    "dir_bias": -0.0,
-    "dir_n": 774,
-    "obs_spd": 3.96
+   "meteofrance_seamless": {
+    "n": 1432,
+    "spd_bias": 0.282,
+    "spd_bias_ms": 1.3,
+    "spd_rmse": 2.643,
+    "dir_mae": 19.7,
+    "dir_bias": -1.7,
+    "dir_n": 983,
+    "obs_spd": 4.61
    }
   },
-  "best": "meteofrance_seamless",
-  "confidence": "media",
+  "best": "icon_seamless",
+  "confidence": "baja",
   "vs": "gfs_seamless",
-  "margin": 0.115,
+  "margin": 0.06,
   "per_station": {
    "cmems:6200024": {
-    "n": 676,
+    "n": 709,
     "best": "icon_seamless",
     "km": 125.2,
     "kind": "buoy",
     "z": null
    },
    "cmems:Bilbao-station": {
-    "n": 655,
-    "best": "meteofrance_seamless",
+    "n": 723,
+    "best": "icon_seamless",
     "km": 130.6,
     "kind": "buoy",
     "z": null
@@ -204,7 +204,7 @@
    {
     "id": "cmems:Pasaia-station",
     "km": 44.4,
-    "why": "otro mar o abrigada: ve 30 % de las direcciones abiertas de los picos"
+    "why": "otro mar o abrigada: ve 32 % de las direcciones abiertas de los picos"
    }
   ]
  }

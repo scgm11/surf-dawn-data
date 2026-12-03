@@ -1,92 +1,92 @@
 {
  "region": "AU-NSW-SC",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [
+  "aodn:tathra",
   "aodn:bengello",
-  "cmems:55014",
-  "cmems:55022"
+  "cmems:55014"
  ],
  "wave": {
-  "ncep_gfswave025": {
-   "n": 1419,
-   "hs_bias": 0.043,
-   "hs_rmse": 0.303,
-   "hs_si": 0.238,
-   "tp_bias": -0.79,
-   "tp_mae": 1.36,
-   "dir_mae": 28.6,
-   "dir_bias": -3.5,
-   "tm_bias": 1.94,
-   "obs_hs": 1.26,
-   "tp_type": "primary",
-   "eligible": true
-  },
   "ecmwf_wam": {
-   "n": 1419,
-   "hs_bias": 0.1,
-   "hs_rmse": 0.405,
-   "hs_si": 0.307,
-   "tp_bias": -0.55,
-   "tp_mae": 1.28,
-   "dir_mae": 22.9,
-   "dir_bias": -1.9,
-   "tm_bias": 1.22,
-   "obs_hs": 1.26,
+   "n": 1956,
+   "hs_bias": 0.083,
+   "hs_rmse": 0.453,
+   "hs_si": 0.328,
+   "tp_bias": -0.65,
+   "tp_mae": 1.3,
+   "dir_mae": 22.1,
+   "dir_bias": 0.8,
+   "tm_bias": 1.13,
+   "obs_hs": 1.34,
    "tp_type": "peak",
    "eligible": true
   },
+  "ncep_gfswave025": {
+   "n": 1956,
+   "hs_bias": 0.118,
+   "hs_rmse": 0.48,
+   "hs_si": 0.338,
+   "tp_bias": -0.87,
+   "tp_mae": 1.45,
+   "dir_mae": 28.8,
+   "dir_bias": -0.1,
+   "tm_bias": 1.82,
+   "obs_hs": 1.34,
+   "tp_type": "primary",
+   "eligible": true
+  },
   "meteofrance_wave": {
-   "n": 1419,
-   "hs_bias": 0.111,
-   "hs_rmse": 0.38,
-   "hs_si": 0.282,
-   "tp_bias": -1.17,
-   "tp_mae": 1.62,
-   "dir_mae": 19.6,
-   "dir_bias": -0.8,
-   "tm_bias": 1.56,
-   "obs_hs": 1.26,
+   "n": 1956,
+   "hs_bias": 0.061,
+   "hs_rmse": 0.493,
+   "hs_si": 0.363,
+   "tp_bias": -1.35,
+   "tp_mae": 1.73,
+   "dir_mae": 21.2,
+   "dir_bias": 2.1,
+   "tm_bias": 1.34,
+   "obs_hs": 1.34,
    "tp_type": "mean",
    "eligible": false
   }
  },
  "best": {
-  "wave": "ncep_gfswave025"
+  "wave": "ecmwf_wam"
  },
- "confidence": "alta",
- "vs": "ecmwf_wam",
- "margin": 0.337,
+ "confidence": "media",
+ "vs": "ncep_gfswave025",
+ "margin": 0.06,
  "per_buoy": {
+  "aodn:tathra": {
+   "n": 719,
+   "best": "ecmwf_wam",
+   "km": 2.5
+  },
   "aodn:bengello": {
-   "n": 731,
+   "n": 726,
    "best": null,
-   "km": 3.4
+   "km": 2.7
   },
   "cmems:55014": {
-   "n": 393,
+   "n": 511,
    "best": "ecmwf_wam",
-   "km": 8.9
-  },
-  "cmems:55022": {
-   "n": 295,
-   "best": null,
-   "km": 12.3
+   "km": 9.8
   }
  },
  "current": "ncep_gfswave025",
  "fixed": false,
  "spread": {
-  "hs": 0.103,
+  "hs": 0.109,
   "hours": 744,
   "point": [
-   -35.3401,
-   150.478
+   -35.3392,
+   150.4746
   ],
   "mean_hs": {
-   "ncep_gfswave025": 1.34,
-   "meteofrance_wave": 1.09,
-   "ecmwf_wam": 1.36
+   "ncep_gfswave025": 1.52,
+   "meteofrance_wave": 1.23,
+   "ecmwf_wam": 1.55
   },
   "cell": [
    -35.5,

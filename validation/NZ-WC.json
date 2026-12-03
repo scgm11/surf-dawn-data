@@ -1,25 +1,25 @@
 {
  "region": "NZ-WC",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave025",
  "fixed": false,
  "spread": {
-  "hs": 0.069,
+  "hs": 0.078,
   "hours": 744,
   "point": [
-   -42.4489,
-   171.1914
+   -42.4387,
+   171.1955
   ],
   "mean_hs": {
-   "ncep_gfswave025": 1.71,
-   "meteofrance_wave": 1.76,
-   "ecmwf_wam": 1.9
+   "ncep_gfswave025": 1.52,
+   "meteofrance_wave": 1.64,
+   "ecmwf_wam": 1.78
   },
   "cell": [
-   -42.5,
-   171.0
+   -42.25,
+   171.25
   ]
  },
  "confidence": "media",

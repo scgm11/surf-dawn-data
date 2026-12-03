@@ -1,21 +1,21 @@
 {
  "region": "PE-SUR",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave025",
  "fixed": false,
  "spread": {
-  "hs": 0.033,
+  "hs": 0.066,
   "hours": 744,
   "point": [
    -17.25,
    -72.0
   ],
   "mean_hs": {
-   "ncep_gfswave025": 1.66,
-   "meteofrance_wave": 1.77,
-   "ecmwf_wam": 1.72
+   "ncep_gfswave025": 1.61,
+   "meteofrance_wave": 1.86,
+   "ecmwf_wam": 1.85
   },
   "cell": [
    -17.25,

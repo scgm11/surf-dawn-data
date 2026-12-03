@@ -1,28 +1,28 @@
 {
  "region": "FJ-MAM",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave025",
  "fixed": false,
  "spread": {
-  "hs": 0.374,
+  "hs": 0.103,
   "hours": 744,
   "point": [
-   -17.8595,
-   177.2014
+   -17.75,
+   177.0
   ],
   "mean_hs": {
-   "ncep_gfswave025": 0.47,
-   "meteofrance_wave": 1.31,
-   "ecmwf_wam": 1.17
+   "ncep_gfswave025": 1.08,
+   "meteofrance_wave": 1.36,
+   "ecmwf_wam": 1.28
   },
   "cell": [
    -17.75,
-   177.25
+   177.0
   ]
  },
- "confidence": "baja",
+ "confidence": "media",
  "wind": {
   "stations": [],
   "current": "gfs_seamless"

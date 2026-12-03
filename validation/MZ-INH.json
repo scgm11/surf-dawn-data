@@ -1,25 +1,25 @@
 {
  "region": "MZ-INH",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave025",
  "fixed": false,
  "spread": {
-  "hs": 0.18,
+  "hs": 0.058,
   "hours": 744,
   "point": [
-   -23.8584,
-   35.5517
+   -23.75,
+   35.75
   ],
   "mean_hs": {
-   "ncep_gfswave025": 0.96,
-   "meteofrance_wave": 1.07,
-   "ecmwf_wam": 1.43
+   "ncep_gfswave025": 1.56,
+   "meteofrance_wave": 1.49,
+   "ecmwf_wam": 1.66
   },
   "cell": [
    -23.75,
-   35.5
+   35.75
   ]
  },
  "confidence": "media",

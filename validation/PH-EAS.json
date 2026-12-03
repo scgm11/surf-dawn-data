@@ -1,21 +1,21 @@
 {
  "region": "PH-EAS",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.081,
+  "hs": 0.078,
   "hours": 744,
   "point": [
    11.6109,
    125.4391
   ],
   "mean_hs": {
-   "ncep_gfswave016": 1.18,
-   "meteofrance_wave": 1.31,
-   "ecmwf_wam": 1.3
+   "ncep_gfswave016": 1.44,
+   "meteofrance_wave": 1.68,
+   "ecmwf_wam": 1.7
   },
   "cell": [
    11.666668,

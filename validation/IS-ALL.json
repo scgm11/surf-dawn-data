@@ -1,18 +1,13 @@
 {
  "region": "IS-ALL",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [
   "cmems:Thorlakshafnardufl",
   "cmems:Grindavikurdufl",
-  "cmems:Surtseyjardufl"
+  "cmems:Gardskagadufl"
  ],
  "excluded": [
-  {
-   "id": "cmems:Gardskagadufl",
-   "km": 27.6,
-   "why": "otro mar o abrigada: ve 61 % de las direcciones abiertas de los picos"
-  },
   {
    "id": "cmems:Landeyjahafnardufl",
    "km": 53.2,
@@ -21,44 +16,44 @@
  ],
  "wave": {
   "ncep_gfswave025": {
-   "n": 1921,
-   "hs_bias": 0.007,
-   "hs_rmse": 0.526,
-   "hs_si": 0.172,
+   "n": 1703,
+   "hs_bias": 0.034,
+   "hs_rmse": 0.53,
+   "hs_si": 0.222,
    "tp_bias": null,
    "tp_mae": null,
    "dir_mae": null,
    "dir_bias": null,
-   "tm_bias": 3.63,
-   "obs_hs": 3.06,
+   "tm_bias": 3.75,
+   "obs_hs": 2.36,
    "tp_type": "primary",
    "eligible": true
   },
   "ecmwf_wam": {
-   "n": 1921,
-   "hs_bias": -0.085,
-   "hs_rmse": 0.612,
-   "hs_si": 0.181,
+   "n": 1703,
+   "hs_bias": -0.062,
+   "hs_rmse": 0.552,
+   "hs_si": 0.226,
    "tp_bias": null,
    "tp_mae": null,
    "dir_mae": null,
    "dir_bias": null,
-   "tm_bias": 1.76,
-   "obs_hs": 3.06,
+   "tm_bias": 1.84,
+   "obs_hs": 2.36,
    "tp_type": "peak",
    "eligible": true
   },
   "meteofrance_wave": {
-   "n": 1921,
-   "hs_bias": 0.057,
-   "hs_rmse": 0.457,
-   "hs_si": 0.138,
+   "n": 1703,
+   "hs_bias": 0.076,
+   "hs_rmse": 0.475,
+   "hs_si": 0.187,
    "tp_bias": null,
    "tp_mae": null,
    "dir_mae": null,
    "dir_bias": null,
-   "tm_bias": 2.11,
-   "obs_hs": 3.06,
+   "tm_bias": 2.16,
+   "obs_hs": 2.36,
    "tp_type": "mean",
    "eligible": false
   }
@@ -66,39 +61,39 @@
  "best": {
   "wave": "ncep_gfswave025"
  },
- "confidence": "alta",
+ "confidence": "baja",
  "vs": "ecmwf_wam",
- "margin": 0.163,
+ "margin": 0.042,
  "per_buoy": {
   "cmems:Thorlakshafnardufl": {
-   "n": 637,
+   "n": 573,
    "best": "ncep_gfswave025",
-   "km": 4.8
+   "km": 3.8
   },
   "cmems:Grindavikurdufl": {
-   "n": 614,
+   "n": 702,
    "best": "ecmwf_wam",
-   "km": 12.0
+   "km": 12.7
   },
-  "cmems:Surtseyjardufl": {
-   "n": 670,
+  "cmems:Gardskagadufl": {
+   "n": 428,
    "best": "ncep_gfswave025",
-   "km": 64.9
+   "km": 23.3
   }
  },
  "current": "ncep_gfswave025",
  "fixed": false,
  "spread": {
-  "hs": 0.129,
+  "hs": 0.134,
   "hours": 744,
   "point": [
-   63.8454,
-   -21.3703
+   63.8486,
+   -21.3614
   ],
   "mean_hs": {
-   "ncep_gfswave025": 2.84,
-   "meteofrance_wave": 2.95,
-   "ecmwf_wam": 2.25
+   "ncep_gfswave025": 2.51,
+   "meteofrance_wave": 2.68,
+   "ecmwf_wam": 2.03
   },
   "cell": [
    63.75,

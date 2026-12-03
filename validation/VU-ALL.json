@@ -1,25 +1,25 @@
 {
  "region": "VU-ALL",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave025",
  "fixed": false,
  "spread": {
-  "hs": 0.106,
+  "hs": 0.17,
   "hours": 744,
   "point": [
-   -19.75,
-   169.25
+   -19.5,
+   169.0
   ],
   "mean_hs": {
-   "ncep_gfswave025": 1.42,
-   "meteofrance_wave": 1.82,
-   "ecmwf_wam": 1.73
+   "ncep_gfswave025": 0.9,
+   "meteofrance_wave": 1.36,
+   "ecmwf_wam": 1.22
   },
   "cell": [
-   -19.75,
-   169.25
+   -19.5,
+   169.0
   ]
  },
  "confidence": "media",

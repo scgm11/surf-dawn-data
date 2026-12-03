@@ -1,21 +1,21 @@
 {
  "region": "MX-NAY",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.202,
+  "hs": 0.284,
   "hours": 744,
   "point": [
-   21.1681,
-   -105.2324
+   21.1631,
+   -105.2248
   ],
   "mean_hs": {
-   "ncep_gfswave016": 0.51,
+   "ncep_gfswave016": 0.38,
    "meteofrance_wave": 0.76,
-   "ecmwf_wam": 0.78
+   "ecmwf_wam": 0.75
   },
   "cell": [
    21.166668,

@@ -1,22 +1,22 @@
 {
  "region": "MX-OAX",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.058,
+  "hs": 0.074,
   "hours": 744,
   "point": [
    15.7259,
    -96.7512
   ],
   "mean_hs": {
-   "ncep_gfswave016": 1.45,
-   "ncep_gfswave025": 1.54,
-   "meteofrance_wave": 1.51,
-   "ecmwf_wam": 1.41
+   "ncep_gfswave016": 1.14,
+   "ncep_gfswave025": 1.25,
+   "meteofrance_wave": 1.3,
+   "ecmwf_wam": 1.15
   },
   "cell": [
    15.666668,

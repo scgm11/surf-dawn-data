@@ -1,21 +1,22 @@
 {
  "region": "LR-ALL",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.041,
+  "hs": 0.078,
   "hours": 744,
   "point": [
-   6.7577,
-   -11.375
+   6.7493,
+   -11.3827
   ],
   "mean_hs": {
-   "ncep_gfswave016": 0.86,
-   "meteofrance_wave": 0.86,
-   "ecmwf_wam": 0.84
+   "ncep_gfswave016": 0.79,
+   "ncep_gfswave025": 0.82,
+   "meteofrance_wave": 0.93,
+   "ecmwf_wam": 0.81
   },
   "cell": [
    6.666668,

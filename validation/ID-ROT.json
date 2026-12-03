@@ -1,22 +1,22 @@
 {
  "region": "ID-ROT",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.144,
+  "hs": 0.129,
   "hours": 744,
   "point": [
-   -10.8948,
-   122.8206
+   -10.8915,
+   122.8122
   ],
   "mean_hs": {
-   "ncep_gfswave016": 0.94,
-   "ncep_gfswave025": 0.97,
-   "meteofrance_wave": 1.25,
-   "ecmwf_wam": 0.92
+   "ncep_gfswave016": 0.83,
+   "ncep_gfswave025": 0.86,
+   "meteofrance_wave": 1.02,
+   "ecmwf_wam": 0.73
   },
   "cell": [
    -11.0,

@@ -1,25 +1,25 @@
 {
  "region": "FJ-SOU",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave025",
  "fixed": false,
  "spread": {
-  "hs": 0.091,
+  "hs": 0.05,
   "hours": 744,
   "point": [
-   -18.1721,
-   177.5028
+   -18.4763,
+   177.9256
   ],
   "mean_hs": {
-   "ncep_gfswave025": 1.25,
-   "meteofrance_wave": 1.53,
-   "ecmwf_wam": 1.36
+   "ncep_gfswave025": 1.26,
+   "meteofrance_wave": 1.37,
+   "ecmwf_wam": 1.37
   },
   "cell": [
-   -18.25,
-   177.5
+   -18.5,
+   178.0
   ]
  },
  "confidence": "media",

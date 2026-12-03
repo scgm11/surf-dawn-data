@@ -1,7 +1,7 @@
 {
  "region": "NZ-AKL",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave025",
  "fixed": false,
@@ -13,9 +13,9 @@
    174.5051
   ],
   "mean_hs": {
-   "ncep_gfswave025": 1.83,
-   "meteofrance_wave": 1.89,
-   "ecmwf_wam": 1.45
+   "ncep_gfswave025": 1.57,
+   "meteofrance_wave": 1.62,
+   "ecmwf_wam": 1.27
   },
   "cell": [
    -37.25,

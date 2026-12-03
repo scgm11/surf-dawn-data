@@ -1,21 +1,21 @@
 {
  "region": "ZA-WC-CPT",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave025",
  "fixed": false,
  "spread": {
-  "hs": 0.3,
+  "hs": 0.256,
   "hours": 744,
   "point": [
    -34.1088,
    18.4699
   ],
   "mean_hs": {
-   "ncep_gfswave025": 1.84,
-   "meteofrance_wave": 1.62,
-   "ecmwf_wam": 0.84
+   "ncep_gfswave025": 1.82,
+   "meteofrance_wave": 1.55,
+   "ecmwf_wam": 0.97
   },
   "cell": [
    -34.25,

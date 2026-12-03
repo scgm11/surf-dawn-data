@@ -1,25 +1,25 @@
 {
  "region": "BR-RJL",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave025",
  "fixed": false,
  "spread": {
-  "hs": 0.109,
+  "hs": 0.121,
   "hours": 744,
   "point": [
-   -22.9355,
-   -42.3589
+   -22.9349,
+   -42.4114
   ],
   "mean_hs": {
-   "ncep_gfswave025": 1.15,
-   "meteofrance_wave": 1.39,
-   "ecmwf_wam": 1.18
+   "ncep_gfswave025": 1.09,
+   "meteofrance_wave": 1.37,
+   "ecmwf_wam": 1.16
   },
   "cell": [
    -23.0,
-   -42.25
+   -42.5
   ]
  },
  "confidence": "media",

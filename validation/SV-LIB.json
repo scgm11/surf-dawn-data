@@ -1,21 +1,21 @@
 {
  "region": "SV-LIB",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.042,
+  "hs": 0.053,
   "hours": 744,
   "point": [
    13.4945,
    -89.4409
   ],
   "mean_hs": {
-   "ncep_gfswave016": 1.19,
-   "meteofrance_wave": 1.28,
-   "ecmwf_wam": 1.28
+   "ncep_gfswave016": 1.06,
+   "meteofrance_wave": 1.17,
+   "ecmwf_wam": 1.16
   },
   "cell": [
    13.333334,

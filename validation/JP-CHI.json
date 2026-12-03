@@ -1,22 +1,22 @@
 {
  "region": "JP-CHI",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.108,
+  "hs": 0.141,
   "hours": 744,
   "point": [
-   35.3541,
-   140.392
+   35.37,
+   140.3916
   ],
   "mean_hs": {
-   "ncep_gfswave016": 1.62,
-   "ncep_gfswave025": 1.8,
-   "meteofrance_wave": 1.44,
-   "ecmwf_wam": 1.43
+   "ncep_gfswave016": 1.43,
+   "ncep_gfswave025": 1.64,
+   "meteofrance_wave": 1.25,
+   "ecmwf_wam": 1.18
   },
   "cell": [
    35.333336,

@@ -1,22 +1,22 @@
 {
  "region": "MV-NMA",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.173,
+  "hs": 0.136,
   "hours": 744,
   "point": [
    4.3164,
    73.5918
   ],
   "mean_hs": {
-   "ncep_gfswave016": 0.89,
-   "ncep_gfswave025": 0.68,
-   "meteofrance_wave": 0.89,
-   "ecmwf_wam": 1.07
+   "ncep_gfswave016": 0.8,
+   "ncep_gfswave025": 0.62,
+   "meteofrance_wave": 0.83,
+   "ecmwf_wam": 0.86
   },
   "cell": [
    4.333334,

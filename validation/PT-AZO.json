@@ -1,90 +1,95 @@
 {
  "region": "PT-AZO",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [
   "cmems:6202400"
  ],
  "wave": {
-  "ecmwf_wam": {
-   "n": 697,
-   "hs_bias": 0.297,
-   "hs_rmse": 0.6,
-   "hs_si": 0.211,
-   "tp_bias": null,
-   "tp_mae": null,
-   "dir_mae": 88.5,
-   "dir_bias": 59.0,
-   "tm_bias": 2.29,
-   "obs_hs": 1.65,
-   "tp_type": "peak",
-   "eligible": true
-  },
   "ncep_gfswave025": {
-   "n": 697,
-   "hs_bias": 0.233,
-   "hs_rmse": 0.693,
-   "hs_si": 0.35,
+   "n": 78,
+   "hs_bias": 0.078,
+   "hs_rmse": 0.381,
+   "hs_si": 0.225,
    "tp_bias": null,
    "tp_mae": null,
-   "dir_mae": 91.2,
-   "dir_bias": 128.3,
-   "tm_bias": 3.44,
-   "obs_hs": 1.65,
+   "dir_mae": 93.7,
+   "dir_bias": -164.1,
+   "tm_bias": 3.35,
+   "obs_hs": 1.6,
    "tp_type": "primary",
    "eligible": true
   },
-  "ncep_gfswave016": {
-   "n": 697,
-   "hs_bias": 0.357,
-   "hs_rmse": 0.813,
-   "hs_si": 0.34,
+  "ecmwf_wam": {
+   "n": 78,
+   "hs_bias": 0.196,
+   "hs_rmse": 0.36,
+   "hs_si": 0.113,
    "tp_bias": null,
    "tp_mae": null,
-   "dir_mae": 91.3,
-   "dir_bias": 173.8,
-   "tm_bias": 3.54,
-   "obs_hs": 1.65,
+   "dir_mae": 86.2,
+   "dir_bias": 57.3,
+   "tm_bias": 2.23,
+   "obs_hs": 1.6,
+   "tp_type": "peak",
+   "eligible": true
+  },
+  "ncep_gfswave016": {
+   "n": 78,
+   "hs_bias": 0.182,
+   "hs_rmse": 0.441,
+   "hs_si": 0.208,
+   "tp_bias": null,
+   "tp_mae": null,
+   "dir_mae": 95.5,
+   "dir_bias": -137.3,
+   "tm_bias": 3.56,
+   "obs_hs": 1.6,
    "tp_type": "primary",
    "eligible": true
   },
   "meteofrance_wave": {
-   "n": 697,
-   "hs_bias": 0.303,
-   "hs_rmse": 0.679,
-   "hs_si": 0.279,
+   "n": 78,
+   "hs_bias": 0.203,
+   "hs_rmse": 0.394,
+   "hs_si": 0.141,
    "tp_bias": null,
    "tp_mae": null,
-   "dir_mae": 87.8,
-   "dir_bias": 42.4,
-   "tm_bias": 2.41,
-   "obs_hs": 1.65,
+   "dir_mae": 86.4,
+   "dir_bias": 47.4,
+   "tm_bias": 2.6,
+   "obs_hs": 1.6,
    "tp_type": "mean",
    "eligible": false
   }
  },
+ "best": {
+  "wave": "ncep_gfswave025"
+ },
  "confidence": "baja",
+ "vs": "ncep_gfswave016",
+ "margin": 0.157,
  "per_buoy": {
   "cmems:6202400": {
-   "n": 697,
-   "best": null,
-   "km": 82.0
+   "n": 78,
+   "best": "ncep_gfswave025",
+   "km": 81.6
   }
  },
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.104,
+  "hs": 0.121,
   "hours": 744,
   "point": [
-   38.7334,
-   -27.0484
+   38.7303,
+   -27.0592
   ],
   "mean_hs": {
-   "ncep_gfswave016": 1.51,
-   "ncep_gfswave025": 1.73,
-   "meteofrance_wave": 1.6,
-   "ecmwf_wam": 1.84
+   "ncep_gfswave016": 1.63,
+   "ncep_gfswave025": 1.96,
+   "meteofrance_wave": 1.77,
+   "ecmwf_wam": 2.03
   },
   "cell": [
    38.666668,

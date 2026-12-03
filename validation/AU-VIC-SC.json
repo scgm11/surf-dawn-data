@@ -1,7 +1,7 @@
 {
  "region": "AU-VIC-SC",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [
   "aodn:apollo-bay",
   "aodn:inverloch",
@@ -10,125 +10,125 @@
  "excluded": [
   {
    "id": "aodn:weeroona-bay",
-   "km": 9.3,
+   "km": 9.9,
    "why": "otro mar o abrigada: ve 0 % de las direcciones abiertas de los picos"
   },
   {
    "id": "aodn:indented-head",
-   "km": 22.3,
+   "km": 21.5,
    "why": "otro mar o abrigada: ve 0 % de las direcciones abiertas de los picos"
   },
   {
    "id": "aodn:rosebud",
-   "km": 23.1,
+   "km": 23.4,
    "why": "otro mar o abrigada: ve 0 % de las direcciones abiertas de los picos"
   },
   {
    "id": "aodn:central",
-   "km": 34.8,
+   "km": 34.1,
    "why": "otro mar o abrigada: ve 9 % de las direcciones abiertas de los picos"
   },
   {
    "id": "aodn:werribee",
-   "km": 38.4,
+   "km": 37.4,
    "why": "otro mar o abrigada: ve 0 % de las direcciones abiertas de los picos"
   },
   {
    "id": "aodn:mt-eliza",
-   "km": 41.8,
+   "km": 41.7,
    "why": "otro mar o abrigada: ve 0 % de las direcciones abiertas de los picos"
   },
   {
    "id": "aodn:sandringham",
-   "km": 49.3,
+   "km": 48.7,
    "why": "otro mar o abrigada: ve 0 % de las direcciones abiertas de los picos"
   },
   {
    "id": "aodn:port-fairy",
-   "km": 148.4,
-   "why": "otro mar o abrigada: ve 58 % de las direcciones abiertas de los picos"
+   "km": 149.0,
+   "why": "otro mar o abrigada: ve 62 % de las direcciones abiertas de los picos"
   }
  ],
  "wave": {
-  "ncep_gfswave025": {
-   "n": 2184,
-   "hs_bias": -0.072,
-   "hs_rmse": 0.302,
-   "hs_si": 0.146,
-   "tp_bias": 0.52,
-   "tp_mae": 1.18,
-   "dir_mae": 17.3,
-   "dir_bias": 9.0,
-   "tm_bias": 4.9,
-   "obs_hs": 1.85,
-   "tp_type": "primary",
-   "eligible": true
-  },
   "ecmwf_wam": {
-   "n": 2184,
-   "hs_bias": 0.148,
-   "hs_rmse": 0.349,
-   "hs_si": 0.117,
-   "tp_bias": 0.23,
-   "tp_mae": 1.05,
-   "dir_mae": 16.3,
-   "dir_bias": 13.2,
-   "tm_bias": 2.84,
+   "n": 1981,
+   "hs_bias": 0.103,
+   "hs_rmse": 0.272,
+   "hs_si": 0.106,
+   "tp_bias": 0.36,
+   "tp_mae": 0.93,
+   "dir_mae": 11.8,
+   "dir_bias": 7.0,
+   "tm_bias": 2.52,
    "obs_hs": 1.85,
    "tp_type": "peak",
    "eligible": true
   },
+  "ncep_gfswave025": {
+   "n": 1981,
+   "hs_bias": -0.105,
+   "hs_rmse": 0.331,
+   "hs_si": 0.146,
+   "tp_bias": 0.69,
+   "tp_mae": 1.14,
+   "dir_mae": 13.9,
+   "dir_bias": 5.7,
+   "tm_bias": 4.82,
+   "obs_hs": 1.85,
+   "tp_type": "primary",
+   "eligible": true
+  },
   "meteofrance_wave": {
-   "n": 2184,
-   "hs_bias": 0.142,
-   "hs_rmse": 0.48,
-   "hs_si": 0.217,
-   "tp_bias": -2.03,
-   "tp_mae": 2.27,
-   "dir_mae": 17.8,
-   "dir_bias": 12.7,
-   "tm_bias": 2.36,
+   "n": 1981,
+   "hs_bias": 0.088,
+   "hs_rmse": 0.372,
+   "hs_si": 0.181,
+   "tp_bias": -1.83,
+   "tp_mae": 2.06,
+   "dir_mae": 12.4,
+   "dir_bias": 6.0,
+   "tm_bias": 2.3,
    "obs_hs": 1.85,
    "tp_type": "mean",
    "eligible": false
   }
  },
  "best": {
-  "wave": "ncep_gfswave025"
+  "wave": "ecmwf_wam"
  },
- "confidence": "baja",
- "vs": "ecmwf_wam",
- "margin": 0.156,
+ "confidence": "alta",
+ "vs": "ncep_gfswave025",
+ "margin": 0.217,
  "per_buoy": {
   "aodn:apollo-bay": {
-   "n": 730,
+   "n": 528,
    "best": "ncep_gfswave025",
-   "km": 32.3
+   "km": 32.4
   },
   "aodn:inverloch": {
-   "n": 725,
-   "best": null,
-   "km": 113.8
+   "n": 726,
+   "best": "ecmwf_wam",
+   "km": 114.6
   },
   "aodn:bob": {
-   "n": 729,
+   "n": 727,
    "best": "ecmwf_wam",
-   "km": 145.5
+   "km": 146.0
   }
  },
  "current": "ncep_gfswave025",
  "fixed": false,
  "spread": {
-  "hs": 0.071,
+  "hs": 0.072,
   "hours": 744,
   "point": [
-   -38.3889,
-   144.2515
+   -38.392,
+   144.2536
   ],
   "mean_hs": {
    "ncep_gfswave025": 1.13,
-   "meteofrance_wave": 1.12,
-   "ecmwf_wam": 1.24
+   "meteofrance_wave": 1.16,
+   "ecmwf_wam": 1.28
   },
   "cell": [
    -38.5,

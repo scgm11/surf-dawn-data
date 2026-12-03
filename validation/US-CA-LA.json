@@ -1,7 +1,7 @@
 {
  "region": "US-CA-LA",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [
   "cdip:103",
   "cdip:028",
@@ -10,18 +10,18 @@
  "excluded": [
   {
    "id": "cdip:215",
-   "km": 7.4,
-   "why": "otro mar o abrigada: ve 57 % de las direcciones abiertas de los picos"
+   "km": 7.8,
+   "why": "otro mar o abrigada: ve 59 % de las direcciones abiertas de los picos"
   },
   {
    "id": "cdip:092",
-   "km": 10.8,
-   "why": "otro mar o abrigada: ve 53 % de las direcciones abiertas de los picos"
+   "km": 10.9,
+   "why": "otro mar o abrigada: ve 52 % de las direcciones abiertas de los picos"
   },
   {
    "id": "cdip:213",
-   "km": 17.2,
-   "why": "otro mar o abrigada: ve 53 % de las direcciones abiertas de los picos"
+   "km": 17.5,
+   "why": "otro mar o abrigada: ve 51 % de las direcciones abiertas de los picos"
   },
   {
    "id": "ndbc:46053",
@@ -36,44 +36,44 @@
  ],
  "wave": {
   "ecmwf_wam": {
-   "n": 2138,
-   "hs_bias": 0.088,
-   "hs_rmse": 0.155,
-   "hs_si": 0.125,
-   "tp_bias": 0.15,
-   "tp_mae": 1.39,
-   "dir_mae": 20.7,
-   "dir_bias": 17.2,
-   "tm_bias": 4.5,
-   "obs_hs": 1.02,
+   "n": 2019,
+   "hs_bias": 0.056,
+   "hs_rmse": 0.194,
+   "hs_si": 0.142,
+   "tp_bias": 0.43,
+   "tp_mae": 1.5,
+   "dir_mae": 18.9,
+   "dir_bias": 15.4,
+   "tm_bias": 3.65,
+   "obs_hs": 1.27,
    "tp_type": "peak",
    "eligible": true
   },
   "ncep_gfswave016": {
-   "n": 2138,
-   "hs_bias": -0.306,
-   "hs_rmse": 0.353,
-   "hs_si": 0.164,
-   "tp_bias": 0.84,
-   "tp_mae": 1.81,
-   "dir_mae": 15.1,
-   "dir_bias": -2.0,
-   "tm_bias": 8.01,
-   "obs_hs": 1.02,
+   "n": 2019,
+   "hs_bias": -0.401,
+   "hs_rmse": 0.57,
+   "hs_si": 0.202,
+   "tp_bias": 0.95,
+   "tp_mae": 1.77,
+   "dir_mae": 18.7,
+   "dir_bias": -4.5,
+   "tm_bias": 6.69,
+   "obs_hs": 1.27,
    "tp_type": "primary",
    "eligible": true
   },
   "meteofrance_wave": {
-   "n": 2138,
-   "hs_bias": 0.06,
-   "hs_rmse": 0.163,
-   "hs_si": 0.148,
-   "tp_bias": -2.79,
-   "tp_mae": 3.16,
-   "dir_mae": 21.9,
-   "dir_bias": 18.2,
-   "tm_bias": 4.38,
-   "obs_hs": 1.02,
+   "n": 2019,
+   "hs_bias": 0.134,
+   "hs_rmse": 0.295,
+   "hs_si": 0.191,
+   "tp_bias": -1.55,
+   "tp_mae": 2.14,
+   "dir_mae": 22.4,
+   "dir_bias": 18.9,
+   "tm_bias": 4.18,
+   "obs_hs": 1.27,
    "tp_type": "mean",
    "eligible": false
   }
@@ -84,38 +84,38 @@
  },
  "confidence": "alta",
  "vs": "ncep_gfswave016",
- "margin": 1.277,
+ "margin": 1.938,
  "per_buoy": {
   "cdip:103": {
-   "n": 717,
+   "n": 576,
    "best": "ecmwf_wam",
    "km": 1.7
   },
   "cdip:028": {
-   "n": 721,
+   "n": 727,
    "best": "ecmwf_wam",
-   "km": 19.8
+   "km": 19.4
   },
   "ndbc:46025": {
-   "n": 700,
-   "best": null,
+   "n": 716,
+   "best": "ecmwf_wam",
    "km": 33.7
   }
  },
  "current": "ecmwf_wam",
  "fixed": false,
  "spread": {
-  "hs": 0.212,
+  "hs": 0.261,
   "hours": 744,
   "point": [
-   33.9609,
-   -118.4593
+   33.9604,
+   -118.4549
   ],
   "mean_hs": {
-   "ncep_gfswave016": 0.56,
-   "ncep_gfswave025": 0.61,
-   "meteofrance_wave": 0.86,
-   "ecmwf_wam": 0.89
+   "ncep_gfswave016": 0.61,
+   "ncep_gfswave025": 0.74,
+   "meteofrance_wave": 1.1,
+   "ecmwf_wam": 1.08
   },
   "cell": [
    33.833336,
@@ -126,108 +126,73 @@
   "stations": [
    "ndbc:46025",
    "ndbc:46069",
-   "ndbc:LJPC1"
+   "ndbc:LJAC1"
   ],
   "current": "gfs_seamless",
   "models": {
    "gfs_seamless": {
-    "n": 2140,
-    "spd_bias": -0.027,
-    "spd_bias_ms": -0.13,
-    "spd_rmse": 1.279,
-    "dir_mae": 12.0,
-    "dir_bias": -2.2,
-    "dir_n": 1393,
-    "obs_spd": 4.61
+    "n": 2178,
+    "spd_bias": -0.013,
+    "spd_bias_ms": -0.07,
+    "spd_rmse": 1.438,
+    "dir_mae": 13.9,
+    "dir_bias": 0.9,
+    "dir_n": 1501,
+    "obs_spd": 5.04
    },
    "ecmwf_ifs": {
-    "n": 2140,
-    "spd_bias": -0.059,
-    "spd_bias_ms": -0.27,
-    "spd_rmse": 1.462,
-    "dir_mae": 15.9,
-    "dir_bias": -0.6,
-    "dir_n": 1393,
-    "obs_spd": 4.61
+    "n": 2178,
+    "spd_bias": -0.088,
+    "spd_bias_ms": -0.44,
+    "spd_rmse": 1.558,
+    "dir_mae": 13.5,
+    "dir_bias": 2.3,
+    "dir_n": 1501,
+    "obs_spd": 5.04
    },
    "cmc_gem_seamless": {
-    "n": 2140,
-    "spd_bias": -0.082,
-    "spd_bias_ms": -0.38,
-    "spd_rmse": 1.627,
-    "dir_mae": 19.7,
-    "dir_bias": 2.3,
-    "dir_n": 1393,
-    "obs_spd": 4.61
+    "n": 2178,
+    "spd_bias": -0.107,
+    "spd_bias_ms": -0.54,
+    "spd_rmse": 1.726,
+    "dir_mae": 15.2,
+    "dir_bias": 3.5,
+    "dir_n": 1501,
+    "obs_spd": 5.04
    }
   },
   "best": "gfs_seamless",
-  "confidence": "alta",
+  "confidence": "media",
   "vs": "ecmwf_ifs",
-  "margin": 0.143,
+  "margin": 0.083,
   "per_station": {
    "ndbc:46025": {
-    "n": 712,
+    "n": 725,
     "best": "gfs_seamless",
     "km": 33.7,
     "kind": "buoy",
     "z": 3.8
    },
    "ndbc:46069": {
-    "n": 714,
+    "n": 726,
     "best": "gfs_seamless",
     "km": 126.9,
     "kind": "buoy",
     "z": 4.1
    },
-   "ndbc:LJPC1": {
-    "n": 714,
-    "best": "ecmwf_ifs",
-    "km": 133.3,
+   "ndbc:LJAC1": {
+    "n": 727,
+    "best": "gfs_seamless",
+    "km": 133.7,
     "kind": "fixed",
-    "z": 20.2
+    "z": 17.5
    }
   },
   "excluded": [
    {
     "id": "ndbc:ICAC1",
-    "km": 0.1,
-    "why": "otro mar o abrigada: ve 61 % de las direcciones abiertas de los picos"
-   },
-   {
-    "id": "ndbc:AGXC1",
-    "km": 3.3,
-    "why": "otro mar o abrigada: ve 23 % de las direcciones abiertas de los picos"
-   },
-   {
-    "id": "ndbc:PFDC1",
-    "km": 4.7,
-    "why": "otro mar o abrigada: ve 23 % de las direcciones abiertas de los picos"
-   },
-   {
-    "id": "ndbc:PXAC1",
-    "km": 6.4,
-    "why": "otro mar o abrigada: ve 0 % de las direcciones abiertas de los picos"
-   },
-   {
-    "id": "ndbc:PFXC1",
-    "km": 7.4,
-    "why": "otro mar o abrigada: ve 23 % de las direcciones abiertas de los picos"
-   },
-   {
-    "id": "ndbc:BAXC1",
-    "km": 7.5,
-    "why": "otro mar o abrigada: ve 0 % de las direcciones abiertas de los picos"
-   },
-   {
-    "id": "ndbc:PSXC1",
-    "km": 8.4,
-    "why": "otro mar o abrigada: ve 0 % de las direcciones abiertas de los picos"
-   },
-   {
-    "id": "ndbc:PRJC1",
-    "km": 9.1,
-    "why": "otro mar o abrigada: ve 38 % de las direcciones abiertas de los picos"
+    "km": 0.3,
+    "why": "otro mar o abrigada: ve 63 % de las direcciones abiertas de los picos"
    },
    {
     "id": "ndbc:NTBC1",

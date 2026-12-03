@@ -1,7 +1,7 @@
 {
  "region": "GB-CON",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [
   "cmems:6201001",
   "cmems:6200107",
@@ -11,7 +11,7 @@
   {
    "id": "cmems:6201044",
    "km": 2.3,
-   "why": "otro mar o abrigada: ve 21 % de las direcciones abiertas de los picos"
+   "why": "otro mar o abrigada: ve 22 % de las direcciones abiertas de los picos"
   },
   {
    "id": "cmems:PortIsaacTG",
@@ -26,16 +26,16 @@
   {
    "id": "cmems:6201025",
    "km": 44.2,
-   "why": "otro mar o abrigada: ve 7 % de las direcciones abiertas de los picos"
+   "why": "otro mar o abrigada: ve 6 % de las direcciones abiertas de los picos"
   },
   {
    "id": "cmems:6201053",
-   "km": 48.2,
-   "why": "otro mar o abrigada: ve 67 % de las direcciones abiertas de los picos"
+   "km": 48.5,
+   "why": "otro mar o abrigada: ve 68 % de las direcciones abiertas de los picos"
   },
   {
    "id": "cmems:6200292",
-   "km": 78.5,
+   "km": 79.3,
    "why": "otro mar o abrigada: ve 45 % de las direcciones abiertas de los picos"
   },
   {
@@ -55,12 +55,12 @@
   },
   {
    "id": "cmems:6201004",
-   "km": 87.0,
-   "why": "otro mar o abrigada: ve 20 % de las direcciones abiertas de los picos"
+   "km": 87.5,
+   "why": "otro mar o abrigada: ve 18 % de las direcciones abiertas de los picos"
   },
   {
    "id": "cmems:6201026",
-   "km": 121.3,
+   "km": 121.8,
    "why": "otro mar o abrigada: ve 19 % de las direcciones abiertas de los picos"
   },
   {
@@ -75,84 +75,84 @@
   }
  ],
  "wave": {
-  "ecmwf_wam": {
-   "n": 2154,
-   "hs_bias": 0.097,
-   "hs_rmse": 0.435,
-   "hs_si": 0.205,
-   "tp_bias": -0.82,
-   "tp_mae": 1.33,
-   "dir_mae": 24.6,
-   "dir_bias": 0.8,
-   "tm_bias": 1.68,
-   "obs_hs": 1.92,
-   "tp_type": "peak",
-   "eligible": true
-  },
   "ncep_gfswave016": {
-   "n": 2154,
-   "hs_bias": 0.059,
-   "hs_rmse": 0.47,
-   "hs_si": 0.238,
-   "tp_bias": -0.49,
-   "tp_mae": 1.19,
-   "dir_mae": 13.6,
-   "dir_bias": -3.7,
-   "tm_bias": 4.1,
-   "obs_hs": 1.92,
+   "n": 2178,
+   "hs_bias": 0.125,
+   "hs_rmse": 0.37,
+   "hs_si": 0.195,
+   "tp_bias": -0.29,
+   "tp_mae": 1.2,
+   "dir_mae": 15.9,
+   "dir_bias": -7.0,
+   "tm_bias": 4.37,
+   "obs_hs": 1.6,
    "tp_type": "primary",
    "eligible": true
   },
+  "ecmwf_wam": {
+   "n": 2178,
+   "hs_bias": 0.152,
+   "hs_rmse": 0.348,
+   "hs_si": 0.156,
+   "tp_bias": -0.91,
+   "tp_mae": 1.43,
+   "dir_mae": 34.7,
+   "dir_bias": -7.3,
+   "tm_bias": 1.65,
+   "obs_hs": 1.6,
+   "tp_type": "peak",
+   "eligible": true
+  },
   "meteofrance_wave": {
-   "n": 2154,
-   "hs_bias": 0.05,
-   "hs_rmse": 0.485,
-   "hs_si": 0.248,
-   "tp_bias": -2.77,
-   "tp_mae": 2.92,
-   "dir_mae": 25.2,
-   "dir_bias": -0.6,
-   "tm_bias": 1.78,
-   "obs_hs": 1.92,
+   "n": 2178,
+   "hs_bias": 0.122,
+   "hs_rmse": 0.366,
+   "hs_si": 0.194,
+   "tp_bias": -2.82,
+   "tp_mae": 3.02,
+   "dir_mae": 35.3,
+   "dir_bias": -11.6,
+   "tm_bias": 1.9,
+   "obs_hs": 1.6,
    "tp_type": "mean",
    "eligible": false
   },
   "dwd_ewam": {
-   "n": 2154,
-   "hs_bias": -0.017,
-   "hs_rmse": 0.699,
-   "hs_si": 0.365,
-   "tp_bias": -2.33,
-   "tp_mae": 2.52,
-   "dir_mae": 15.9,
-   "dir_bias": 7.5,
-   "tm_bias": 2.06,
-   "obs_hs": 1.92,
+   "n": 2178,
+   "hs_bias": 0.013,
+   "hs_rmse": 0.468,
+   "hs_si": 0.293,
+   "tp_bias": -2.56,
+   "tp_mae": 2.74,
+   "dir_mae": 23.8,
+   "dir_bias": 4.7,
+   "tm_bias": 2.04,
+   "obs_hs": 1.6,
    "tp_type": "mean",
    "eligible": false
   }
  },
  "best": {
-  "wave": "ecmwf_wam"
+  "wave": "ncep_gfswave016"
  },
- "confidence": "media",
- "vs": "ncep_gfswave016",
- "margin": 0.08,
+ "confidence": "baja",
+ "vs": "ecmwf_wam",
+ "margin": -0.059,
  "per_buoy": {
   "cmems:6201001": {
-   "n": 719,
+   "n": 726,
    "best": "ecmwf_wam",
    "km": 1.3
   },
   "cmems:6200107": {
-   "n": 720,
-   "best": "ecmwf_wam",
-   "km": 27.8
+   "n": 726,
+   "best": "ncep_gfswave016",
+   "km": 28.8
   },
   "cmems:6201024": {
-   "n": 715,
-   "best": "ecmwf_wam",
-   "km": 30.7
+   "n": 726,
+   "best": null,
+   "km": 31.5
   }
  },
  "current": "ncep_gfswave016",
@@ -161,14 +161,15 @@
   "hs": 0.086,
   "hours": 744,
   "point": [
-   50.4169,
-   -5.0996
+   50.5,
+   -5.1667
   ],
   "mean_hs": {
-   "ncep_gfswave016": 1.91,
-   "meteofrance_wave": 1.97,
-   "ecmwf_wam": 1.73,
-   "dwd_ewam": 1.9
+   "ncep_gfswave016": 1.67,
+   "ncep_gfswave025": 1.75,
+   "meteofrance_wave": 1.95,
+   "ecmwf_wam": 1.7,
+   "dwd_ewam": 1.82
   },
   "cell": [
    50.5,

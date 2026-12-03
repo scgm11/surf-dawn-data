@@ -1,26 +1,26 @@
 {
  "region": "LK-S",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.05,
+  "hs": 0.055,
   "hours": 744,
   "point": [
-   5.9667,
-   80.3749
+   5.9714,
+   80.431
   ],
   "mean_hs": {
-   "ncep_gfswave016": 1.39,
-   "ncep_gfswave025": 1.39,
-   "meteofrance_wave": 1.49,
-   "ecmwf_wam": 1.44
+   "ncep_gfswave016": 1.1,
+   "ncep_gfswave025": 1.13,
+   "meteofrance_wave": 1.16,
+   "ecmwf_wam": 1.09
   },
   "cell": [
    5.833334,
-   80.33334
+   80.5
   ]
  },
  "confidence": "media",

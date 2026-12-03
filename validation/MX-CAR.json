@@ -1,22 +1,22 @@
 {
  "region": "MX-CAR",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.179,
+  "hs": 0.205,
   "hours": 744,
   "point": [
    20.6276,
    -87.069
   ],
   "mean_hs": {
-   "ncep_gfswave016": 0.55,
-   "ncep_gfswave025": 0.38,
-   "meteofrance_wave": 0.44,
-   "ecmwf_wam": 0.49
+   "ncep_gfswave016": 0.53,
+   "ncep_gfswave025": 0.32,
+   "meteofrance_wave": 0.41,
+   "ecmwf_wam": 0.48
   },
   "cell": [
    20.666668,

@@ -1,22 +1,29 @@
 {
  "region": "IE-NW",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
+ "excluded": [
+  {
+   "id": "cmems:IL2-Finnis",
+   "km": 111.0,
+   "why": "otro mar o abrigada: ve 11 % de las direcciones abiertas de los picos"
+  }
+ ],
  "current": "ncep_gfswave025",
  "fixed": false,
  "spread": {
-  "hs": 0.081,
+  "hs": 0.098,
   "hours": 744,
   "point": [
    54.5,
    -9.0
   ],
   "mean_hs": {
-   "ncep_gfswave025": 2.4,
-   "meteofrance_wave": 2.82,
-   "ecmwf_wam": 2.82,
-   "dwd_ewam": 2.71
+   "ncep_gfswave025": 1.63,
+   "meteofrance_wave": 1.97,
+   "ecmwf_wam": 1.97,
+   "dwd_ewam": 1.89
   },
   "cell": [
    54.5,
@@ -26,6 +33,13 @@
  "confidence": "media",
  "wind": {
   "stations": [],
-  "current": "gfs_seamless"
+  "current": "gfs_seamless",
+  "excluded": [
+   {
+    "id": "cmems:IL2-Finnis",
+    "km": 111.0,
+    "why": "otro mar o abrigada: ve 11 % de las direcciones abiertas de los picos"
+   }
+  ]
  }
 }

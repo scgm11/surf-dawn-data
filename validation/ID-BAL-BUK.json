@@ -1,22 +1,22 @@
 {
  "region": "ID-BAL-BUK",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.115,
+  "hs": 0.123,
   "hours": 744,
   "point": [
-   -8.8479,
-   115.1546
+   -8.8502,
+   115.1712
   ],
   "mean_hs": {
-   "ncep_gfswave016": 1.69,
-   "ncep_gfswave025": 1.5,
-   "meteofrance_wave": 2.0,
-   "ecmwf_wam": 1.87
+   "ncep_gfswave016": 1.25,
+   "ncep_gfswave025": 1.12,
+   "meteofrance_wave": 1.53,
+   "ecmwf_wam": 1.43
   },
   "cell": [
    -8.833333,

@@ -1,425 +1,454 @@
-[    0s] 213 regions, window 2026-10-08 .. 2026-11-07
-[    2s] cdip: 196989 rows, 82 stations
-[    2s] cdip: 81 stations with >= 72 hourly Hs, 0 with >= 72 hourly wind (2s)
-[    5s] aodn: columns TIME WMDS WPDI WPDS WPFM WPPE WSSH SSWMD LATITUDE filename LONGITUDE timeSeries water_depth WAVE_quality_control WHTH WMXH WPMH wmo_id site_name timestamp polygon; wind none
-[   20s] aodn: 90170 rows since 2026-10-01
-[   20s]   aodn TIME timestamp[ns] 
-[   20s]   aodn WSSH double 
-[   20s]   aodn WPPE double 
-[   20s]   aodn WPDI double 
-[   20s]   aodn WPFM double 
-[   20s]   aodn aodn:black-point: 1344 records, 595 hours, 10-08 00 .. 11-07 10
-[   20s]   aodn aodn:cable-beach: 1059 records, 530 hours, 10-08 00 .. 10-30 03
-[   20s]   aodn aodn:crowdy: 98 records, 50 hours, 10-08 00 .. 10-10 01
-[   20s]   aodn aodn:semaphore: 386 records, 194 hours, 10-08 00 .. 10-16 01
-[   20s]   aodn aodn:weeroona-bay: 201 records, 201 hours, 10-30 02 .. 11-07 10
-[   20s]   aodn aodn:west-beach: 351 records, 351 hours, 10-08 01 .. 10-22 15
-[   20s] aodn: 46 stations with >= 72 hourly Hs, 0 with >= 72 hourly wind (18s)
-[   20s] mi IWaveBNetwork30Min: columns {'hs': ('SignificantWaveHeight', 0.01), 'tp': 'PeakPeriod', 'tm': 'EnergyPeriod', 'dir': ('PeakDirection', 180.0)}; wind None
-[   20s]   last records: AMETS Berth A Wave Buoy 2026-05-27T21:30, AMETS Berth B Wave Buoy 2026-05-27T20:00, AMETS Berth C Wave Buoy 2015-04-17T16:00, Bantry Bay 2024-09-24T10:00, Brandon Bay 2025-01-24T02:30, Clew Bay 2024-03-11T13:16, Finnis Waver 2023-01-10T13:30, Lehanagh Pool 2025-10-12T16:00, Mace Head 2024-09-17T08:41, SmartBay Wave Buoy 2025-02-08T06:30, Westwave Wave Buoy 2019-03-27T13:00
-[   23s]   mi IWaveBNetwork30Min: no data in the window
-[   23s] mi IWBNetwork: columns {'hs': ('WaveHeight', 1.0), 'tp': 'Tp', 'tm': 'WavePeriod', 'dir': ('MeanWaveDirection', 0.0)}; wind {'spd': ('WindSpeed', 0.514444), 'dir': 'WindDirection', 'z': None, 'units': 'knots'}
-[   23s]   last records: Belmullet-AMETS 2011-08-10T16:00, FS1 2008-02-17T02:00, M1 2007-07-09T12:00, M2 2026-11-07T00:00, M3 2026-11-07T00:00, M4 2026-03-29T04:00, M4-Archive 2007-05-01T11:00, M5 2026-11-07T00:00, M6 2026-11-07T00:00
-[   23s] mi IWBNetwork: 2888 rows, 4 stations
-[   23s] mi: 4 stations with >= 72 hourly Hs, 4 with >= 72 hourly wind (3s)
-[   23s] ndbc: 1357 active stations, 482 with recent files near the regions (333 not buoys)
-[   69s] ndbc: 126 stations with >= 72 hourly Hs, 291 with >= 72 hourly wind (45s)
-[   73s] cmems: 260 wave platforms near the regions, 7179 daily files
-[  188s] cmems: 243 stations with >= 72 hourly Hs, 59 with >= 72 hourly wind (119s)
-[  188s]   same buoy: ndbc:41112 = cdip:132 (kept cdip:132)
-[  188s]   same buoy: ndbc:44087 = cdip:240 (kept cdip:240)
-[  188s]   same buoy: ndbc:44095 = cdip:192 (kept cdip:192)
-[  188s]   same buoy: ndbc:44099 = cdip:147 (kept cdip:147)
-[  188s]   same buoy: ndbc:46211 = cdip:036 (kept cdip:036)
-[  188s]   same buoy: ndbc:46214 = cdip:029 (kept cdip:029)
-[  188s]   same buoy: ndbc:46215 = cdip:076 (kept cdip:076)
-[  188s]   same buoy: ndbc:46219 = cdip:067 (kept cdip:067)
-[  188s]   same buoy: ndbc:46221 = cdip:028 (kept cdip:028)
-[  188s]   same buoy: ndbc:46222 = cdip:092 (kept cdip:092)
-[  188s]   same buoy: ndbc:46224 = cdip:045 (kept cdip:045)
-[  188s]   same buoy: ndbc:46225 = cdip:100 (kept cdip:100)
-[  188s]   same buoy: ndbc:46229 = cdip:139 (kept cdip:139)
-[  188s]   same buoy: ndbc:46232 = cdip:191 (kept cdip:191)
-[  188s]   same buoy: ndbc:46248 = cdip:179 (kept cdip:179)
-[  188s]   same buoy: ndbc:46253 = cdip:213 (kept cdip:213)
-[  188s]   same buoy: ndbc:46256 = cdip:215 (kept cdip:215)
-[  188s]   same buoy: ndbc:46258 = cdip:220 (kept cdip:220)
-[  188s]   same buoy: ndbc:46285 = cdip:284 (kept cdip:284)
-[  188s]   same buoy: ndbc:46286 = cdip:285 (kept cdip:285)
-[  188s]   same buoy: ndbc:51201 = cdip:106 (kept cdip:106)
-[  188s]   same buoy: ndbc:51202 = cdip:098 (kept cdip:098)
-[  188s]   same buoy: ndbc:51206 = cdip:188 (kept cdip:188)
-[  188s]   same buoy: ndbc:41113 = cdip:143 (kept cdip:143)
-[  188s]   same buoy: ndbc:41114 = cdip:134 (kept cdip:134)
-[  188s]   same buoy: ndbc:41117 = cdip:194 (kept cdip:194)
-[  188s]   same buoy: ndbc:41120 = cdip:250 (kept cdip:250)
-[  188s]   same buoy: ndbc:46244 = cdip:168 (kept cdip:168)
-[  188s]   same buoy: ndbc:46266 = cdip:153 (kept cdip:153)
-[  188s]   same buoy: ndbc:51209 = cdip:189 (kept cdip:189)
-[  188s]   same buoy: ndbc:42092 = cdip:252 (kept cdip:252)
-[  188s]   same buoy: ndbc:44085 = cdip:260 (kept cdip:260)
-[  188s]   same buoy: ndbc:44097 = cdip:154 (kept cdip:154)
-[  188s]   same buoy: ndbc:44098 = cdip:160 (kept cdip:160)
-[  188s]   same buoy: ndbc:46237 = cdip:142 (kept cdip:142)
-[  188s]   same buoy: ndbc:46254 = cdip:201 (kept cdip:201)
-[  188s]   same buoy: ndbc:46274 = cdip:262 (kept cdip:262)
-[  188s]   same buoy: ndbc:51212 = cdip:238 (kept cdip:238)
-[  188s]   same buoy: ndbc:41110 = cdip:150 (kept cdip:150)
-[  188s]   same buoy: ndbc:41122 = cdip:265 (kept cdip:265)
-[  188s]   same buoy: ndbc:42354 = cdip:279 (kept cdip:279)
-[  188s]   same buoy: ndbc:44086 = cdip:243 (kept cdip:243)
-[  188s]   same buoy: ndbc:44088 = cdip:171 (kept cdip:171)
-[  188s]   same buoy: ndbc:44091 = cdip:209 (kept cdip:209)
-[  188s]   same buoy: ndbc:44100 = cdip:430 (kept cdip:430)
-[  188s]   same buoy: ndbc:46213 = cdip:094 (kept cdip:094)
-[  188s]   same buoy: ndbc:46236 = cdip:156 (kept cdip:156)
-[  188s]   same buoy: ndbc:46278 = cdip:270 (kept cdip:270)
-[  188s]   same buoy: ndbc:51211 = cdip:233 (kept cdip:233)
-[  188s]   same buoy: ndbc:41121 = cdip:249 (kept cdip:249)
-[  188s]   same buoy: ndbc:46218 = cdip:071 (kept cdip:071)
-[  188s]   same buoy: ndbc:46243 = cdip:162 (kept cdip:162)
-[  188s]   same buoy: ndbc:46267 = cdip:248 (kept cdip:248)
-[  188s]   same buoy: ndbc:46277 = cdip:271 (kept cdip:271)
-[  188s]   same buoy: ndbc:44056 = cdip:433 (kept cdip:433)
-[  188s]   same buoy: ndbc:LJPC1 = cdip:201 (kept cdip:201)
-[  188s]   same buoy: ndbc:51214 = cdip:273 (kept cdip:273)
-[  188s]   same buoy: ndbc:44014 = cdip:171 (kept cdip:171)
-[  188s]   same buoy: ndbc:46268 = cdip:103 (kept cdip:103)
-[  188s]   same buoy: ndbc:44090 = cdip:221 (kept cdip:221)
-[  188s]   same buoy: ndbc:41159 = cdip:217 (kept cdip:217)
-[  188s]   same buoy: ndbc:46275 = cdip:264 (kept cdip:264)
-[  188s]   same buoy: ndbc:44084 = cdip:263 (kept cdip:263)
-[  188s]   same buoy: ndbc:46259 = cdip:222 (kept cdip:222)
-[  188s]   same buoy: ndbc:41115 = cdip:181 (kept cdip:181)
-[  188s]   same buoy: ndbc:46251 = cdip:203 (kept cdip:203)
-[  188s]   same buoy: ndbc:42034 = ndbc:42033 (kept ndbc:42033)
-[  188s]   same buoy: cmems:Europlatform3 = cmems:Europlatform2 (kept cmems:Europlatform2)
-[  188s]   same buoy: cmems:IJmuidenMunitiestort2 = cmems:IJmuidenMunitiestort (kept cmems:IJmuidenMunitiestort)
-[  188s]   same buoy: cmems:K13a3 = cmems:K13a (kept cmems:K13a)
-[  188s]   same buoy: cmems:LichteilandGoeree2 = cmems:LichteilandGoeree1 (kept cmems:LichteilandGoeree1)
-[  188s]   same buoy: cmems:Schouwenbank2 = cmems:Schouwenbank (kept cmems:Schouwenbank)
-[  188s]   same buoy: cmems:MaeslantkeringZeezijdeZuidMeetpaal = cmems:MaeslantkeringZeezijdeNoordMeetpaal (kept cmems:MaeslantkeringZeezijdeNoordMeetpaal)
-[  188s]   same buoy: cmems:K13a2 = cmems:K13a (kept cmems:K13a)
-[  188s]   same buoy: cmems:44258 = cmems:4400258 (kept cmems:4400258)
-[  188s]   same buoy: cmems:46207 = cmems:4600207 (kept cmems:4600207)
-[  188s]   same buoy: cmems:46304 = cmems:4600304 (kept cmems:4600304)
-[  188s]   same buoy: cmems:46131 = cmems:4600131 (kept cmems:4600131)
-[  188s] 422 wave stations after removing 78 duplicates
-[  188s]   same wind station: ndbc:CPNW1 = ndbc:CPMW1 (kept ndbc:CPMW1)
-[  188s]   same wind station: ndbc:FSKM2 = ndbc:44080 (kept ndbc:44080)
-[  188s]   same wind station: ndbc:LJAC1 = ndbc:LJPC1 (kept ndbc:LJPC1)
-[  188s]   same wind station: ndbc:UPBC1 = ndbc:MZXC1 (kept ndbc:MZXC1)
-[  188s]   same wind station: ndbc:PTCR1 = ndbc:NAXR1 (kept ndbc:NAXR1)
-[  188s]   same wind station: ndbc:DPHA1 = ndbc:DILA1 (kept ndbc:DILA1)
-[  188s]   same wind station: ndbc:42033 = ndbc:42034 (kept ndbc:42034)
-[  188s]   same wind station: cmems:44258 = cmems:4400258 (kept cmems:4400258)
-[  188s]   same wind station: cmems:46207 = cmems:4600207 (kept cmems:4600207)
-[  188s]   same wind station: cmems:46304 = cmems:4600304 (kept cmems:4600304)
-[  188s]   same wind station: cmems:46131 = cmems:4600131 (kept cmems:4600131)
-[  188s] 343 wind stations after removing 11 duplicates (124 buoys, 219 ashore)
-[  192s] 213 buoy-region pairs left out: facing another sea or sheltered
-[  192s] 200 buoys within 150 km of 78 regions
-[  192s] spread: 2 regions without their own model at 4 spots: BR-BA NL-ALL
-[  192s] 374 wind station-region pairs left out: facing another sea or sheltered
-[  192s] 107 wind stations within 150 km of 48 regions
-[  192s] ndbc: anemometer height of 59 of 64 stations
-[  192s] open-meteo: 0 requests, 0 locations, 0 weighted calls (free limit 10000/day); cache {'downloads': 0, 'hits': 1091, 'bytes': 0}
-[  193s] UY-CAN      (no buoys; spread 0.139)               best -                 n      rmse       bias        media
-[  193s] UY-MAL      (no buoys; spread 0.123)               best -                 n      rmse       bias        media
-[  193s] UY-ROC      (no buoys; spread 0.116)               best -                 n      rmse       bias        media
-[  193s] AR-MDP      (no buoys; spread 0.065)               best -                 n      rmse       bias        media
-[  193s] AR-BAN      (no buoys; spread 0.102)               best -                 n      rmse       bias        media
-[  193s] AR-SUR      (no buoys; spread 0.068)               best -                 n      rmse       bias        media
-[  193s] BR-RS       (no buoys; spread 0.069)               best -                 n      rmse       bias        media
-[  193s] BR-RS-SUL   (no buoys; spread 0.084)               best -                 n      rmse       bias        media
-[  193s] BR-SC-FLN   (no buoys; spread 0.054)               best -                 n      rmse       bias        media
-[  193s] BR-SC-SUL   (no buoys; spread 0.063)               best -                 n      rmse       bias        media
-[  193s] BR-SC-NOR   (no buoys; spread 0.222)               best -                 n      rmse       bias        media
-[  193s] BR-SP       (no buoys; spread 0.167)               best -                 n      rmse       bias        media
-[  193s] BR-RJ       (no buoys; spread 0.21)                best -                 n      rmse       bias        media
-[  193s] BR-RJL      (no buoys; spread 0.109)               best -                 n      rmse       bias        media
-[  193s] BR-ES       (no buoys; spread 0.076)               best -                 n      rmse       bias        media
-[  193s] BR-BA       (no buoys; spread 0.083)               best -                 n      rmse       bias        media
-[  193s] BR-NE-CE    (no buoys; spread 0.094)               best -                 n      rmse       bias        media
-[  193s] BR-NE-RN    (no buoys; spread 0.105)               best -                 n      rmse       bias        media
-[  193s] BR-NE-PE    (no buoys; spread 0.053)               best -                 n      rmse       bias        media
-[  193s] BR-NOR      (no buoys; spread 0.1)                 best -                 n      rmse       bias        media
-[  193s] CL-NOR      (no buoys; spread 0.113)               best -                 n      rmse       bias        media
-[  193s] CL-CEN      (no buoys; spread 0.072)               best -                 n      rmse       bias        media
-[  193s] CL-PIC      (no buoys; spread 0.062)               best -                 n      rmse       bias        media
-[  193s] CL-MAU      (no buoys; spread 0.1)                 best -                 n      rmse       bias        media
-[  193s] CL-SUR      (no buoys; spread 0.076)               best -                 n      rmse       bias        media
-[  193s] PE-NOR      (no buoys; spread 0.174)               best -                 n      rmse       bias        media
-[  193s] PE-LLB      (no buoys; spread 0.075)               best -                 n      rmse       bias        media
-[  193s] PE-LIM      (no buoys; spread 0.061)               best -                 n      rmse       bias        media
-[  193s] PE-SUR      (no buoys; spread 0.033)               best -                 n      rmse       bias        media
-[  193s] EC-COS      (no buoys; spread 0.37)                best -                 n      rmse       bias        baja
-[  193s] EC-GAL      (no buoys; spread 0.113)               best -                 n      rmse       bias        media
-[  193s] CO-PAC      (no buoys; spread 0.148)               best -                 n      rmse       bias        media
-[  193s] CO-CAR      (no buoys; spread 0.132)               best -                 n      rmse       bias        media
-[  193s] VE-ALL      (no buoys; spread 0.455)               best -                 n      rmse       bias        baja
-[  193s] PA-PAC      (no buoys; spread 0.173)               best -                 n      rmse       bias        media
-[  193s] PA-BDT      (no buoys; spread 0.154)               best -                 n      rmse       bias        media
-[  193s] CR-GUA      (no buoys; spread 0.066)               best -                 n      rmse       bias        media
-[  193s] CR-NIC      (no buoys; spread 0.109)               best -                 n      rmse       bias        media
-[  193s] CR-PAC      (no buoys; spread 0.124)               best -                 n      rmse       bias        media
-[  193s] CR-OSA      (no buoys; spread 0.228)               best -                 n      rmse       bias        media
-[  193s] CR-CAR      (no buoys; spread 0.074)               best -                 n      rmse       bias        media
-[  193s] NI-RIV      (no buoys; spread 0.066)               best -                 n      rmse       bias        media
-[  193s] NI-NW       (no buoys; spread 0.175)               best -                 n      rmse       bias        media
-[  193s] SV-LIB      (no buoys; spread 0.042)               best -                 n      rmse       bias        media
-[  193s] SV-ORI      (no buoys; spread 0.109)               best -                 n      rmse       bias        media
-[  193s] GT-PAC      (no buoys; spread 0.06)                best -                 n      rmse       bias        media
-[  193s] MX-OAX      (no buoys; spread 0.058)               best -                 n      rmse       bias        media
-[  193s] MX-PAC      (no buoys; spread 0.055)               best -                 n      rmse       bias        media
-[  193s] MX-NAY      (no buoys; spread 0.202)               best -                 n      rmse       bias        media
-[  193s] MX-BCS      (no buoys; spread 0.078)               best -                 n      rmse       bias        media
-[  193s] MX-BCS-N    (no buoys; spread 0.12)                best -                 n      rmse       bias        media
-[  193s] MX-BCN      cdip:191,cdip:201,cdip:220             best ncep_gfswave016   n 2163 rmse 0.296 bias -0.118 baja
-[  193s]             wind ndbc:LJPC1,ndbc:46086             best gfs_seamless      n 1433 rmse 1.365 bias -0.016 (gfs_seamless rmse 1.365 bias -0.016) baja
-[  193s] MX-CAR      (no buoys; spread 0.179)               best -                 n      rmse       bias        media
-[  193s] PR-NW       cdip:181,cdip:249,ndbc:41053           best ecmwf_wam         n 2022 rmse 0.165 bias 0.029  baja
-[  193s]             wind ndbc:41053                        best cmc_gem_seamless  n  721 rmse 1.677 bias 0.071  (cmc_gem_seamless rmse 1.677 bias 0.071) media
-[  193s] PR-N        ndbc:41053,cdip:249,cdip:181           best ecmwf_wam         n 2022 rmse 0.165 bias 0.029  baja
-[  193s]             wind ndbc:41053                        best cmc_gem_seamless  n  721 rmse 1.677 bias 0.071  (cmc_gem_seamless rmse 1.677 bias 0.071) media
-[  194s] BB-ALL      (no buoys; spread 0.096)               best -                 n      rmse       bias        media
-[  194s] DO-ALL      (no buoys; spread 0.089)               best -                 n      rmse       bias        media
-[  194s] GP-ALL      cmems:4100134                          best ecmwf_wam         n  206 rmse 0.085 bias -0.009 baja
-[  194s] MQ-ALL      cmems:4100098,cmems:4100099            best ncep_gfswave025   n 1354 rmse 0.175 bias -0.097 baja
-[  194s] BS-ALL      (no buoys; spread 0.223)               best -                 n      rmse       bias        media
-[  194s] TT-ALL      (no buoys; spread 0.154)               best -                 n      rmse       bias        media
-[  194s] US-CA-SD    cdip:262,cdip:153,cdip:201             best ncep_gfswave016   n 2160 rmse 0.215 bias -0.026 baja
-[  194s]             wind ndbc:LJPC1,ndbc:46086             best gfs_seamless      n 1433 rmse 1.365 bias -0.016 (gfs_seamless rmse 1.365 bias -0.016) baja
-[  194s] US-CA-OC    cdip:284,cdip:271,cdip:264             best ecmwf_wam         n 2120 rmse 0.157 bias 0.039  alta
-[  194s]             wind ndbc:46025,ndbc:46086             best gfs_seamless      n 1431 rmse 1.211 bias -0.127 (gfs_seamless rmse 1.211 bias -0.127) alta
-[  194s] US-CA-LA    cdip:103,cdip:028,ndbc:46025           best ecmwf_wam         n 2138 rmse 0.155 bias 0.088  alta
-[  194s]             wind ndbc:46025,ndbc:46069,ndbc:LJPC1  best gfs_seamless      n 2140 rmse 1.279 bias -0.027 (gfs_seamless rmse 1.279 bias -0.027) alta
-[  194s] US-CA-SB    cdip:071,ndbc:46025,cdip:028           best ecmwf_wam         n 2133 rmse 0.206 bias 0.073  alta
-[  194s]             wind ndbc:46025,ndbc:46011,ndbc:46069  best gfs_seamless      n 2140 rmse 1.169 bias -0.084 (gfs_seamless rmse 1.169 bias -0.084) alta
-[  194s] US-CA-CEN   cdip:076,cdip:157,cmems:46011          best ecmwf_wam         n 1820 rmse 0.346 bias 0.016  alta
-[  194s]             wind cmems:46011,ndbc:46011,ndbc:46092 best gfs_seamless      n 2100 rmse 1.319 bias -0.043 (gfs_seamless rmse 1.319 bias -0.043) alta
-[  194s] US-CA-SC    cdip:156,cdip:157,ndbc:46042           best ecmwf_wam         n 1830 rmse 0.332 bias -0.03  alta
-[  194s]             wind ndbc:46092,ndbc:46042,cmems:46012 best gfs_seamless      n 2099 rmse 1.362 bias -0.079 (gfs_seamless rmse 1.362 bias -0.079) media
-[  194s] US-CA-SF    cdip:142,ndbc:46026,cmems:46012        best ncep_gfswave025   n 2132 rmse 0.38  bias -0.021 baja
-[  194s]             wind ndbc:46026,cmems:46012,ndbc:46013 best gfs_seamless      n 2133 rmse 1.189 bias -0.071 (gfs_seamless rmse 1.189 bias -0.071) media
-[  194s] US-CA-NOR   cdip:168,ndbc:46014,ndbc:46022         best ecmwf_wam         n 2120 rmse 0.233 bias -0.022 alta
-[  194s]             wind ndbc:46014,ndbc:46022,cmems:46022 best gfs_seamless      n 2125 rmse 1.107 bias -0.045 (gfs_seamless rmse 1.107 bias -0.045) alta
-[  194s] US-PNW      cdip:270,cdip:036,cdip:162             best ecmwf_wam         n 2159 rmse 0.282 bias 0.003  alta
-[  194s]             wind ndbc:NWPO3,ndbc:46097,ndbc:46087  best gfs_seamless      n 2113 rmse 1.286 bias -0.085 (gfs_seamless rmse 1.286 bias -0.085) alta
-[  194s] US-GULF     ndbc:42033,cdip:252,ndbc:42035         best ecmwf_wam         n 1496 rmse 0.154 bias -0.078 alta
-[  194s]             wind ndbc:ANPT2,ndbc:42034,ndbc:42043  best gfs_seamless      n 1390 rmse 1.225 bias -0.055 (gfs_seamless rmse 1.225 bias -0.055) alta
-[  194s] US-FL       cdip:265,cdip:143,cdip:134             best -                 n      rmse       bias        baja
-[  194s]             wind ndbc:SIPF1,ndbc:LKWF1,ndbc:41068  best gfs_seamless      n 2099 rmse 1.851 bias 0.001  (gfs_seamless rmse 1.851 bias 0.001) media
-[  194s] US-FL-PAN   ndbc:42357,ndbc:42012,cdip:256         best ncep_gfswave016   n 1936 rmse 0.215 bias -0.092 baja
-[  194s]             wind ndbc:PCBF1,ndbc:42012,ndbc:BURL1  best gfs_seamless      n 2145 rmse 1.336 bias -0.048 (gfs_seamless rmse 1.336 bias -0.048) alta
-[  194s] US-SE       cdip:433,cdip:150,ndbc:SSBN7           best ncep_gfswave016   n 2018 rmse 0.185 bias -0.06  alta
-[  194s]             wind ndbc:MBNN7,ndbc:DUKN7,ndbc:41038  best ecmwf_ifs         n 2121 rmse 1.607 bias 0.054  (ecmwf_ifs rmse 1.607 bias 0.054) baja
-[  194s] US-SC-GA    ndbc:41067,ndbc:41065,ndbc:41076       best ecmwf_wam         n 1946 rmse 0.239 bias -0.011 baja
-[  194s]             wind ndbc:41033,ndbc:41029,ndbc:41066  best cmc_gem_seamless  n 2146 rmse 1.722 bias -0.106 (ecmwf_ifs rmse 1.793 bias -0.109) baja
-[  194s] US-MID      cdip:263,cdip:147,cdip:430             best ncep_gfswave025   n 2085 rmse 0.233 bias -0.073 baja
-[  194s]             wind ndbc:44009,ndbc:DUKN7,ndbc:41082  best cmc_gem_seamless  n 2147 rmse 1.224 bias -0.022 (gfs_seamless rmse 1.348 bias -0.065) alta
-[  195s] US-NE       ndbc:44007,ndbc:44029,ndbc:44030       best ecmwf_wam         n 1608 rmse 0.201 bias -0.038 alta
-[  195s]             wind ndbc:44007,ndbc:44029,ndbc:IOSN3  best gfs_seamless      n 1664 rmse 1.584 bias -0.108 (gfs_seamless rmse 1.584 bias -0.108) baja
-[  195s] US-HI-OAN   cdip:106                               best ecmwf_wam         n  721 rmse 0.215 bias 0.065  alta
-[  195s]             wind ndbc:51WH0                        best cmc_gem_seamless  n  565 rmse 1.429 bias -0.008 (gfs_seamless rmse 1.49 bias 0.003) baja
-[  195s] US-HI-OAS   cdip:238,cdip:233                      best ecmwf_wam         n 1439 rmse 0.252 bias -0.014 alta
-[  195s]             wind ndbc:51WH0                        best cmc_gem_seamless  n  565 rmse 1.429 bias -0.008 (gfs_seamless rmse 1.49 bias 0.003) baja
-[  195s] US-HI-MAU   cdip:187,cdip:233,cdip:188             best ecmwf_wam         n 1581 rmse 0.188 bias 0.032  alta
-[  195s]             wind ndbc:51WH0                        best cmc_gem_seamless  n  565 rmse 1.429 bias -0.008 (gfs_seamless rmse 1.49 bias 0.003) baja
-[  195s] US-HI-KAU   (no buoys; spread 0.067)               best -                 n      rmse       bias        media
-[  195s] US-HI-BIG   cdip:187                               best ecmwf_wam         n  140 rmse 0.154 bias 0.03   baja
-[  195s] CA-BC-VI    ndbc:46087,cmems:4600207               best ecmwf_wam         n 1253 rmse 0.305 bias -0.003 baja
-[  195s]             wind cmems:46206,ndbc:46087,ndbc:LAPW1 best gfs_seamless      n 2122 rmse 1.588 bias 0.028  (gfs_seamless rmse 1.588 bias 0.028) alta
-[  195s] CA-NS       cmems:4400258                          best ncep_gfswave016   n  713 rmse 0.2   bias 0.048  alta
-[  195s]             wind cmems:4400258                     best gfs_seamless      n  713 rmse 1.221 bias 0.039  (gfs_seamless rmse 1.221 bias 0.039) alta
-[  195s] AU-QLD-SC   cmems:55045,cmems:55030,cmems:55027    best ecmwf_wam         n 1646 rmse 0.176 bias 0.123  alta
-[  195s] AU-QLD-GC   cmems:55050,cmems:55036,cmems:55037    best ncep_gfswave025   n 1671 rmse 0.245 bias 0.103  alta
-[  195s] AU-NSW-NR   cmems:55037,cmems:55017,cmems:55057    best ecmwf_wam         n 1524 rmse 0.24  bias 0.07   alta
-[  195s] AU-NSW-MN   cmems:55018,cmems:55019,aodn:wooli     best ecmwf_wam         n 1549 rmse 0.275 bias 0.102  alta
-[  195s] AU-NSW-NC   aodn:collaroy-narrabeen,cmems:55024,cmems:55022 best ecmwf_wam         n 1487 rmse 0.465 bias 0.074  baja
-[  195s] AU-NSW-SYD  aodn:collaroy-narrabeen,cmems:55024,cmems:55022 best ecmwf_wam         n 1487 rmse 0.465 bias 0.074  baja
-[  195s] AU-NSW-SC   aodn:bengello,cmems:55014,cmems:55022  best ncep_gfswave025   n 1419 rmse 0.303 bias 0.043  alta
-[  195s] AU-VIC-SC   aodn:apollo-bay,aodn:inverloch,aodn:bob best ncep_gfswave025   n 2184 rmse 0.302 bias -0.072 baja
-[  195s] AU-VIC-PI   aodn:inverloch,aodn:apollo-bay,aodn:wilsons-prom best ncep_gfswave025   n 2184 rmse 0.296 bias -0.106 alta
-[  195s] AU-VIC-W    aodn:port-fairy,aodn:cape-bridgewater,aodn:apollo-bay best ecmwf_wam         n 2185 rmse 0.327 bias 0.13   alta
-[  195s] AU-TAS      aodn:storm-bay                         best ecmwf_wam         n  697 rmse 0.223 bias -0.097 alta
-[  195s] AU-SA       cmems:55040                            best ecmwf_wam         n  217 rmse 0.227 bias 0.013  baja
-[  195s] AU-SA-EYR   aodn:ceduna                            best ecmwf_wam         n  731 rmse 0.19  bias -0.077 alta
-[  195s] AU-WA-MR    aodn:bunbury                           best ncep_gfswave025   n  728 rmse 0.158 bias -0.01  alta
-[  195s] AU-WA-PER   aodn:hillarys,aodn:jurien-bay-inshore,aodn:jurien-bay-offshore best ncep_gfswave025   n 2188 rmse 0.32  bias -0.065 alta
-[  195s] AU-WA-NW    aodn:dongara-inshore,aodn:dongara-offshore best -                 n      rmse       bias        baja
-[  195s] AU-WA-GAS   aodn:coral-bay-0-2                     best ecmwf_wam         n  731 rmse 0.228 bias 0.005  alta
-[  195s] NZ-NTL      (no buoys; spread 0.063)               best -                 n      rmse       bias        media
-[  195s] NZ-AKL      (no buoys; spread 0.119)               best -                 n      rmse       bias        media
-[  195s] NZ-RAG      (no buoys; spread 0.08)                best -                 n      rmse       bias        media
-[  195s] NZ-TAR      (no buoys; spread 0.04)                best -                 n      rmse       bias        media
-[  195s] NZ-BOP      (no buoys; spread 0.206)               best -                 n      rmse       bias        media
-[  195s] NZ-GIS      (no buoys; spread 0.14)                best -                 n      rmse       bias        media
-[  195s] NZ-WEL      (no buoys; spread 0.113)               best -                 n      rmse       bias        media
-[  195s] NZ-KAI      (no buoys; spread 0.074)               best -                 n      rmse       bias        media
-[  195s] NZ-OTA      (no buoys; spread 0.061)               best -                 n      rmse       bias        media
-[  195s] NZ-WC       (no buoys; spread 0.069)               best -                 n      rmse       bias        media
-[  195s] FJ-MAM      (no buoys; spread 0.374)               best -                 n      rmse       bias        baja
-[  195s] FJ-SOU      (no buoys; spread 0.091)               best -                 n      rmse       bias        media
-[  195s] PF-TAH      (no buoys; spread 0.211)               best -                 n      rmse       bias        media
-[  195s] PF-ISL      (no buoys; spread 0.286)               best -                 n      rmse       bias        media
-[  195s]   WS-ALL: no buoy left of ['cdip:273', 'cdip:189']; coverage None
-[  195s] WS-ALL      (no buoys; spread 0.094)               best -                 n      rmse       bias        media
-[  195s] TO-ALL      (no buoys; spread 0.215)               best -                 n      rmse       bias        media
-[  196s] VU-ALL      (no buoys; spread 0.106)               best -                 n      rmse       bias        media
-[  196s] PG-ALL      (no buoys; spread 0.089)               best -                 n      rmse       bias        media
-[  196s] ID-BAL-BUK  (no buoys; spread 0.115)               best -                 n      rmse       bias        media
-[  196s] ID-BAL-W    (no buoys; spread 0.071)               best -                 n      rmse       bias        media
-[  196s] ID-BAL-E    (no buoys; spread 0.124)               best -                 n      rmse       bias        media
-[  196s] ID-JAV-E    (no buoys; spread 0.073)               best -                 n      rmse       bias        media
-[  196s] ID-JAV-W    (no buoys; spread 0.299)               best -                 n      rmse       bias        media
-[  196s] ID-LOM      (no buoys; spread 0.071)               best -                 n      rmse       bias        media
-[  196s] ID-SBW      (no buoys; spread 0.119)               best -                 n      rmse       bias        media
-[  196s] ID-SMB      (no buoys; spread 0.048)               best -                 n      rmse       bias        media
-[  196s] ID-ROT      (no buoys; spread 0.144)               best -                 n      rmse       bias        media
-[  196s] ID-MEN      (no buoys; spread 0.101)               best -                 n      rmse       bias        media
-[  196s] ID-NIA      (no buoys; spread 0.111)               best -                 n      rmse       bias        media
-[  196s] ID-KRU      (no buoys; spread 0.052)               best -                 n      rmse       bias        media
-[  196s] PH-SIA      (no buoys; spread 0.18)                best -                 n      rmse       bias        media
-[  196s] PH-LUZ      (no buoys; spread 0.074)               best -                 n      rmse       bias        media
-[  196s] PH-EAS      (no buoys; spread 0.081)               best -                 n      rmse       bias        media
-[  196s] LK-E        (no buoys; spread 0.132)               best -                 n      rmse       bias        media
-[  196s] LK-S        (no buoys; spread 0.05)                best -                 n      rmse       bias        media
-[  196s] MV-NMA      (no buoys; spread 0.173)               best -                 n      rmse       bias        media
-[  196s] MV-SMA      (no buoys; spread 0.091)               best -                 n      rmse       bias        media
-[  196s] MV-SOU      (no buoys; spread 0.147)               best -                 n      rmse       bias        media
-[  196s] MV-CEN      (no buoys; spread 0.151)               best -                 n      rmse       bias        media
-[  196s] JP-CHI      (no buoys; spread 0.108)               best -                 n      rmse       bias        media
-[  196s] JP-SHO      (no buoys; spread 0.114)               best -                 n      rmse       bias        media
-[  196s] JP-IZU      (no buoys; spread 0.189)               best -                 n      rmse       bias        media
-[  196s] JP-IBA      (no buoys; spread 0.071)               best -                 n      rmse       bias        media
-[  196s] JP-SHK      (no buoys; spread 0.087)               best -                 n      rmse       bias        media
-[  196s] JP-KYU      (no buoys; spread 0.109)               best -                 n      rmse       bias        media
-[  196s] TW-E        (no buoys; spread 0.159)               best -                 n      rmse       bias        media
-[  196s] TW-NE       (no buoys; spread 0.068)               best -                 n      rmse       bias        media
-[  196s] IN-W        (no buoys; spread 0.116)               best -                 n      rmse       bias        media
-[  196s] IN-E        (no buoys; spread 0.118)               best -                 n      rmse       bias        media
-[  196s] VN-ALL      (no buoys; spread 0.19)                best -                 n      rmse       bias        media
-[  196s] KR-ALL      cmems:2200310,cmems:2200107,cmems:2200187 best ecmwf_wam         n 2033 rmse 0.229 bias -0.035 alta
-[  196s]             wind cmems:2200310,cmems:2200107,cmems:2200187 best jma_seamless      n 2038 rmse 1.844 bias 0.042  (gfs_seamless rmse 2.017 bias 0.012) media
-[  196s] CN-HAI      (no buoys; spread 0.191)               best -                 n      rmse       bias        media
-[  196s] ZA-WC-CPT   (no buoys; spread 0.3)                 best -                 n      rmse       bias        media
-[  196s] ZA-WC-WCO   (no buoys; spread 0.046)               best -                 n      rmse       bias        media
-[  196s] ZA-WC-GR    (no buoys; spread 0.056)               best -                 n      rmse       bias        media
-[  196s] ZA-EC-JB    (no buoys; spread 0.061)               best -                 n      rmse       bias        media
-[  196s] ZA-EC-PE    (no buoys; spread 0.074)               best -                 n      rmse       bias        media
-[  196s] ZA-EC-WLD   (no buoys; spread 0.053)               best -                 n      rmse       bias        media
-[  196s] ZA-KZN-DBN  (no buoys; spread 0.061)               best -                 n      rmse       bias        media
-[  196s] ZA-KZN-N    (no buoys; spread 0.08)                best -                 n      rmse       bias        media
-[  196s] ZA-KZN-S    (no buoys; spread 0.063)               best -                 n      rmse       bias        media
-[  196s] NA-ERO      (no buoys; spread 0.048)               best -                 n      rmse       bias        media
-[  196s] MA-TAG      (no buoys; spread 0.118)               best -                 n      rmse       bias        media
-[  196s] MA-N        (no buoys; spread 0.082)               best -                 n      rmse       bias        media
-[  196s] MA-S        (no buoys; spread 0.099)               best -                 n      rmse       bias        media
-[  196s] SN-ALL      (no buoys; spread 0.072)               best -                 n      rmse       bias        media
-[  196s] LR-ALL      (no buoys; spread 0.041)               best -                 n      rmse       bias        media
-[  196s] GH-ALL      (no buoys; spread 0.1)                 best -                 n      rmse       bias        media
-[  196s] MZ-S        (no buoys; spread 0.083)               best -                 n      rmse       bias        media
-[  196s] MZ-INH      (no buoys; spread 0.18)                best -                 n      rmse       bias        media
-[  196s] MG-ALL      (no buoys; spread 0.048)               best -                 n      rmse       bias        media
-[  196s] RE-ALL      (no buoys; spread 0.126)               best -                 n      rmse       bias        media
-[  197s] MU-ALL      (no buoys; spread 0.128)               best -                 n      rmse       bias        media
-[  197s] CV-ALL      (no buoys; spread 0.132)               best -                 n      rmse       bias        media
-[  197s] FR-PBA      cmems:6200079,cmems:6200066,cmems:PasaiaII-coast-buoy best ecmwf_wam         n 1937 rmse 0.256 bias -0.016 alta
-[  197s]             wind cmems:Bilbao-station,cmems:6200024 best meteofrance_seamless n 1331 rmse 1.611 bias 0.173  (gfs_seamless rmse 1.797 bias 0.117) media
-[  197s] FR-HOS      cmems:6200066,cmems:6200079,cmems:Donostia-buoy best ecmwf_wam         n 1937 rmse 0.275 bias -0.003 alta
-[  197s]             wind cmems:6200024,cmems:Bilbao-station best meteofrance_seamless n 1331 rmse 1.611 bias 0.173  (gfs_seamless rmse 1.797 bias 0.117) media
-[  197s] FR-GIR      cmems:6200064,cmems:6200066,cmems:6200024 best ecmwf_wam         n 1938 rmse 0.253 bias 0.037  alta
-[  197s]             wind cmems:6200024,cmems:Bilbao-station best meteofrance_seamless n 1331 rmse 1.611 bias 0.173  (gfs_seamless rmse 1.797 bias 0.117) media
-[  197s] FR-VEN      cmems:6200067,cmems:6200251,cmems:6200078 best ncep_gfswave025   n 1731 rmse 0.24  bias -0.018 alta
-[  197s] FR-BRE      cmems:6200069,cmems:6200074,cmems:6200078 best ncep_gfswave016   n 1788 rmse 0.374 bias -0.028 baja
-[  197s] ES-PV       cmems:Bilbao-coast-buoy,cmems:Bilbao-station,cmems:PasaiaII-coast-buoy best ecmwf_wam         n 2094 rmse 0.376 bias -0.086 alta
-[  197s]             wind cmems:Bilbao-station,cmems:6200024 best meteofrance_seamless n 1331 rmse 1.611 bias 0.173  (gfs_seamless rmse 1.797 bias 0.117) alta
-[  197s] ES-CAN      cmems:Bilbao-coast-buoy,cmems:Bilbao-station,cmems:6200024 best ecmwf_wam         n 2094 rmse 0.375 bias -0.071 alta
-[  197s]             wind cmems:Bilbao-station,cmems:6200024 best meteofrance_seamless n 1331 rmse 1.611 bias 0.173  (gfs_seamless rmse 1.797 bias 0.117) alta
-[  197s] ES-AST      cmems:Gijon-coast-buoy,cmems:6200025,cmems:6200082 best ecmwf_wam         n 2129 rmse 0.282 bias -0.037 alta
-[  197s]             wind cmems:6200025,cmems:6200082,cmems:6201070 best meteofrance_seamless n 2142 rmse 1.72  bias 0.074  (gfs_seamless rmse 2.059 bias 0.267) alta
-[  197s] ES-GAL      cmems:6201070,cmems:6200083,cmems:6200084 best ecmwf_wam         n 2160 rmse 0.316 bias -0.051 alta
-[  197s]             wind cmems:6201070,cmems:6200083,cmems:6200084 best ecmwf_ifs         n 2124 rmse 1.627 bias 0.13   (gfs_seamless rmse 2.117 bias 0.252) alta
-[  197s] ES-AND      cmems:6200085                          best ecmwf_wam         n  720 rmse 0.141 bias -0.12  alta
-[  197s]             wind cmems:6200085                     best meteofrance_seamless n  690 rmse 1.52  bias 0.192  (gfs_seamless rmse 2.03 bias 0.36) alta
-[  197s] ES-CN-E     (no buoys; spread 0.319)               best -                 n      rmse       bias        baja
-[  197s] ES-CN-W     cmems:1300130                          best ecmwf_wam         n  720 rmse 0.126 bias 0.035  alta
-[  197s]             wind cmems:1300130                     best meteofrance_seamless n  720 rmse 1.425 bias 0.071  (gfs_seamless rmse 1.788 bias 0.15) alta
-[  197s] PT-NOR      cmems:Leixoes-coast-buoy,cmems:6200084 best ecmwf_wam         n 1400 rmse 0.238 bias -0.025 alta
-[  197s]             wind cmems:6200084                     best ecmwf_ifs         n  704 rmse 1.435 bias 0.144  (gfs_seamless rmse 1.641 bias 0.147) alta
-[  197s] PT-CEN      cmems:6200199,cmems:Leixoes-coast-buoy,cmems:6200084 best ecmwf_wam         n 2087 rmse 0.237 bias -0.028 alta
-[  197s]             wind cmems:6200199,cmems:6200084       best ecmwf_ifs         n 1391 rmse 1.372 bias 0.116  (gfs_seamless rmse 1.708 bias 0.174) alta
-[  197s] PT-PEN      cmems:6200199,cmems:Sines-coast-buoy   best ecmwf_wam         n 1365 rmse 0.224 bias -0.057 alta
-[  197s]             wind cmems:6200199                     best ecmwf_ifs         n  687 rmse 1.303 bias 0.075  (gfs_seamless rmse 1.775 bias 0.214) alta
-[  197s] PT-ERI      cmems:6200199,cmems:Sines-coast-buoy   best ecmwf_wam         n 1365 rmse 0.224 bias -0.057 alta
-[  197s]             wind cmems:6200199                     best ecmwf_ifs         n  687 rmse 1.303 bias 0.075  (gfs_seamless rmse 1.775 bias 0.214) alta
-[  197s] PT-LIS      cmems:Sines-coast-buoy,cmems:6200199   best ecmwf_wam         n 1365 rmse 0.224 bias -0.057 alta
-[  197s]             wind cmems:6200199                     best ecmwf_ifs         n  687 rmse 1.303 bias 0.075  (gfs_seamless rmse 1.775 bias 0.214) alta
-[  197s] PT-ALG      cmems:Sines-coast-buoy,cmems:Faro-coast-buoy best ecmwf_wam         n  993 rmse 0.192 bias -0.093 alta
-[  197s] PT-AZO      cmems:6202400                          best -                 n      rmse       bias        baja
-[  197s] PT-MAD      (no buoys; spread 0.094)               best -                 n      rmse       bias        media
-[  197s] GB-CON      cmems:6201001,cmems:6200107,cmems:6201024 best ecmwf_wam         n 2154 rmse 0.435 bias 0.097  media
-[  197s] GB-DEV      cmems:6201562,cmems:6200103,cmems:6201001 best ecmwf_wam         n 2157 rmse 0.363 bias -0.003 alta
-[  197s]             wind cmems:6200103                     best meteofrance_seamless n  720 rmse 0.988 bias -0.004 (gfs_seamless rmse 1.298 bias -0.019) alta
-[  197s] GB-SOU      cmems:6201008,cmems:6200290,cmems:6201009 best ecmwf_wam         n 2150 rmse 0.336 bias 0.108  media
-[  197s]             wind cmems:6200103,cmems:6200305       best meteofrance_seamless n 1440 rmse 1.405 bias -0.026 (gfs_seamless rmse 1.454 bias -0.041) baja
-[  198s] GB-WAL      cmems:6201562,mi:m5,cmems:6201006      best ecmwf_wam         n 2159 rmse 0.273 bias -0.046 alta
-[  198s]             wind mi:m5                             best ukmo_seamless     n  721 rmse 1.435 bias 0.082  (gfs_seamless rmse 2.146 bias 0.165) alta
-[  198s] GB-SCO      cmems:6200045,cmems:6204816,cmems:6200047 best ecmwf_wam         n 2163 rmse 0.242 bias -0.005 alta
-[  198s] GB-NE       cmems:6201047,cmems:6201046,cmems:6201045 best ecmwf_wam         n 2037 rmse 0.249 bias 0.007  alta
-[  198s]             wind cmems:6200165,cmems:6200149       best ukmo_seamless     n 1432 rmse 1.708 bias 0.046  (gfs_seamless rmse 2.092 bias 0.119) alta
-[  198s] GB-NIR      mi:m2,cmems:6200047                    best ecmwf_wam         n 1442 rmse 0.431 bias -0.069 alta
-[  198s]             wind mi:m2                             best icon_seamless     n  721 rmse 1.048 bias 0.0    (gfs_seamless rmse 1.264 bias 0.038) alta
-[  198s] IE-NW       (no buoys; spread 0.081)               best -                 n      rmse       bias        media
-[  198s] IE-SW       mi:m3                                  best ecmwf_wam         n  721 rmse 0.304 bias -0.021 media
-[  198s]             wind mi:m3                             best icon_seamless     n  721 rmse 1.142 bias 0.021  (gfs_seamless rmse 1.373 bias 0.034) media
-[  198s] IE-SE       mi:m3,cmems:IL4-Splaugh,mi:m5          best ecmwf_wam         n 2161 rmse 0.324 bias -0.076 alta
-[  198s]             wind mi:m3,cmems:IL4-Splaugh,mi:m5     best ukmo_seamless     n 2161 rmse 1.413 bias -0.008 (gfs_seamless rmse 1.81 bias 0.083) alta
-[  198s] NO-S        (no buoys; spread 0.194)               best -                 n      rmse       bias        media
-[  198s] NO-N        (no buoys; spread 0.055)               best -                 n      rmse       bias        media
-[  198s] DK-ALL      cmems:Fjaltring,cmems:Nymindegab,cmems:Fanoebugt best ecmwf_wam         n 2137 rmse 0.219 bias 0.027  alta
-[  198s] NL-ALL      cmems:DomburgerRassen,cmems:WielingenNoord,cmems:Deurlo best ecmwf_wam         n 1539 rmse 0.164 bias 0.009  alta
-[  198s]             wind cmems:6200170,cmems:6200145       best gfs_seamless      n 1393 rmse 1.413 bias -0.032 (gfs_seamless rmse 1.413 bias -0.032) media
-[  198s] DE-ALL      cmems:6202602,cmems:6201067,cmems:Fanoebugt best ecmwf_wam         n 2119 rmse 0.278 bias 0.125  alta
-[  198s] IT-ALL      cmems:6100219,cmems:6100216,cmems:6100214 best ecmwf_wam         n 1816 rmse 0.188 bias -0.049 alta
-[  198s]             wind cmems:6100219,cmems:6100216,cmems:6100214 best meteofrance_seamless n 1815 rmse 1.755 bias -0.057 (gfs_seamless rmse 2.235 bias -0.122) alta
-[  198s] IT-SAR      (no buoys; spread 0.14)                best -                 n      rmse       bias        media
-[  198s] IS-ALL      cmems:Thorlakshafnardufl,cmems:Grindavikurdufl,cmems:Surtseyjardufl best ncep_gfswave025   n 1921 rmse 0.526 bias 0.007  alta
-[  198s] check aodn  ncep_gfswave025   {'n': 16002, 'tp_bias': -0.21, 'tm_bias': 4.31, 'dir_mae': 22.36, 'dir_bias': 5.58}
-[  198s] check aodn  meteofrance_wave  {'n': 16002, 'tp_bias': -2.23, 'tm_bias': 2.28, 'dir_mae': 20.16, 'dir_bias': 2.71}
-[  198s] check aodn  ecmwf_wam         {'n': 16002, 'tp_bias': -0.06, 'tm_bias': 2.59, 'dir_mae': 20.77, 'dir_bias': 4.92}
-[  198s] check cdip  ncep_gfswave016   {'n': 28615, 'tp_bias': 0.38, 'tm_bias': 4.99, 'dir_mae': 21.88, 'dir_bias': -8.32}
-[  198s] check cdip  meteofrance_wave  {'n': 26007, 'tp_bias': -1.77, 'tm_bias': 3.0, 'dir_mae': 20.69, 'dir_bias': 0.09}
-[  198s] check cdip  ecmwf_wam         {'n': 28615, 'tp_bias': -0.05, 'tm_bias': 2.69, 'dir_mae': 18.79, 'dir_bias': 2.18}
-[  198s] check cdip  ncep_gfswave025   {'n': 18432, 'tp_bias': 0.1, 'tm_bias': 3.9, 'dir_mae': 18.85, 'dir_bias': -0.74}
-[  198s] check cmems ncep_gfswave016   {'n': 46909, 'tp_bias': 0.17, 'tm_bias': 3.79, 'dir_mae': 19.34, 'dir_bias': 1.76}
-[  198s] check cmems ncep_gfswave025   {'n': 53875, 'tp_bias': -0.15, 'tm_bias': 3.31, 'dir_mae': 21.45, 'dir_bias': 0.66}
-[  198s] check cmems meteofrance_wave  {'n': 66085, 'tp_bias': -1.39, 'tm_bias': 2.16, 'dir_mae': 21.14, 'dir_bias': 0.25}
-[  198s] check cmems ecmwf_wam         {'n': 66085, 'tp_bias': -0.5, 'tm_bias': 1.79, 'dir_mae': 20.69, 'dir_bias': 0.01}
-[  198s] check cmems dwd_ewam          {'n': 47534, 'tp_bias': -1.61, 'tm_bias': 2.16, 'dir_mae': 17.02, 'dir_bias': -0.6}
-[  198s] check mi    ncep_gfswave016   {'n': 2163, 'tp_bias': 0.16, 'tm_bias': 3.9, 'dir_mae': 31.7, 'dir_bias': -1.77}
-[  198s] check mi    ncep_gfswave025   {'n': 3605, 'tp_bias': -0.18, 'tm_bias': 3.18, 'dir_mae': 34.22, 'dir_bias': -4.72}
-[  198s] check mi    meteofrance_wave  {'n': 3605, 'tp_bias': -1.62, 'tm_bias': 1.73, 'dir_mae': 19.14, 'dir_bias': -7.02}
-[  198s] check mi    ecmwf_wam         {'n': 3605, 'tp_bias': -0.66, 'tm_bias': 1.37, 'dir_mae': 17.6, 'dir_bias': -5.26}
-[  198s] check mi    dwd_ewam          {'n': 1442, 'tp_bias': -1.14, 'tm_bias': 1.05, 'dir_mae': 29.15, 'dir_bias': -9.0}
-[  198s] check ndbc  ncep_gfswave016   {'n': 12479, 'tp_bias': 0.17, 'tm_bias': 4.39, 'dir_mae': 19.59, 'dir_bias': -6.47}
-[  198s] check ndbc  ncep_gfswave025   {'n': 11779, 'tp_bias': 0.09, 'tm_bias': 4.03, 'dir_mae': 19.37, 'dir_bias': -7.81}
-[  198s] check ndbc  ecmwf_wam         {'n': 12479, 'tp_bias': -0.44, 'tm_bias': 2.07, 'dir_mae': 23.21, 'dir_bias': -4.68}
-[  198s] check ndbc  meteofrance_wave  {'n': 11043, 'tp_bias': -1.47, 'tm_bias': 2.44, 'dir_mae': 25.55, 'dir_bias': -5.67}
-[  198s] wind check cmems gfs_seamless         {'n': 30280, 'obs_spd': 5.91, 'bias_ms': 0.45, 'rmse': 1.78, 'dir_mae': 20.81, 'dir_bias': 9.02}
-[  198s] wind check cmems ecmwf_ifs            {'n': 30280, 'obs_spd': 5.91, 'bias_ms': 0.29, 'rmse': 1.65, 'dir_mae': 20.39, 'dir_bias': 7.58}
-[  198s] wind check cmems cmc_gem_seamless     {'n': 4236, 'obs_spd': 5.67, 'bias_ms': 0.25, 'rmse': 1.44, 'dir_mae': 17.8, 'dir_bias': 6.43}
-[  198s] wind check cmems jma_seamless         {'n': 2038, 'obs_spd': 7.1, 'bias_ms': 0.3, 'rmse': 1.84, 'dir_mae': 18.62, 'dir_bias': 0.87}
-[  198s] wind check cmems meteofrance_seamless {'n': 24006, 'obs_spd': 5.85, 'bias_ms': 0.43, 'rmse': 1.72, 'dir_mae': 20.13, 'dir_bias': 8.58}
-[  198s] wind check cmems icon_seamless        {'n': 23286, 'obs_spd': 5.86, 'bias_ms': -0.0, 'rmse': 1.75, 'dir_mae': 20.82, 'dir_bias': 8.21}
-[  198s] wind check cmems ukmo_seamless        {'n': 4311, 'obs_spd': 9.66, 'bias_ms': -0.45, 'rmse': 1.63, 'dir_mae': 8.45, 'dir_bias': 2.8}
-[  198s] wind check mi    gfs_seamless         {'n': 3605, 'obs_spd': 9.22, 'bias_ms': 0.77, 'rmse': 1.71, 'dir_mae': 9.3, 'dir_bias': 2.41}
-[  198s] wind check mi    ecmwf_ifs            {'n': 3605, 'obs_spd': 9.22, 'bias_ms': 0.48, 'rmse': 1.42, 'dir_mae': 8.66, 'dir_bias': 0.84}
-[  198s] wind check mi    meteofrance_seamless {'n': 3605, 'obs_spd': 9.22, 'bias_ms': 1.04, 'rmse': 1.97, 'dir_mae': 9.99, 'dir_bias': 2.13}
-[  198s] wind check mi    ukmo_seamless        {'n': 3605, 'obs_spd': 9.22, 'bias_ms': 0.04, 'rmse': 1.29, 'dir_mae': 8.92, 'dir_bias': 1.81}
-[  198s] wind check mi    icon_seamless        {'n': 3605, 'obs_spd': 9.22, 'bias_ms': 0.65, 'rmse': 1.54, 'dir_mae': 9.09, 'dir_bias': 1.05}
-[  198s] wind check ndbc  gfs_seamless         {'n': 34595, 'obs_spd': 5.85, 'bias_ms': -0.25, 'rmse': 1.5, 'dir_mae': 12.89, 'dir_bias': -0.17}
-[  198s] wind check ndbc  ecmwf_ifs            {'n': 34595, 'obs_spd': 5.85, 'bias_ms': -0.29, 'rmse': 1.73, 'dir_mae': 15.28, 'dir_bias': 1.12}
-[  198s] wind check ndbc  cmc_gem_seamless     {'n': 34595, 'obs_spd': 5.85, 'bias_ms': -0.32, 'rmse': 1.7, 'dir_mae': 16.24, 'dir_bias': 2.58}
-[  198s] done: 213 regions, 77 with buoys, 48 with wind stations, 40 suggestions
+[    0s] 217 regions, window 2026-11-03 .. 2026-12-03
+[    5s] cdip: 133722 rows, 77 stations
+[    5s] cdip: 76 stations with >= 72 hourly Hs, 0 with >= 72 hourly wind (5s)
+[    8s] aodn: columns TIME WMDS WPDI WPDS WPFM WPPE WSSH SSWMD LATITUDE filename LONGITUDE timeSeries water_depth WAVE_quality_control WHTH WMXH WPMH wmo_id site_name timestamp polygon; wind none
+[   27s] aodn: 78527 rows since 2026-11-01
+[   27s]   aodn TIME timestamp[ns] 
+[   27s]   aodn WSSH double 
+[   27s]   aodn WPPE double 
+[   27s]   aodn WPDI double 
+[   27s]   aodn WPFM double 
+[   27s]   aodn aodn:apollo-bay: 529 records, 528 hours, 11-03 01 .. 11-25 03
+[   27s]   aodn aodn:augusta-offshore: 440 records, 435 hours, 11-05 05 .. 12-03 06
+[   27s]   aodn aodn:black-point: 547 records, 255 hours, 11-03 00 .. 11-16 00
+[   27s]   aodn aodn:cable-beach: 307 records, 302 hours, 11-20 16 .. 12-03 06
+[   27s]   aodn aodn:dongara-inshore: 208 records, 105 hours, 11-03 00 .. 11-07 08
+[   27s]   aodn aodn:dongara-offshore: 104 records, 104 hours, 11-03 01 .. 11-07 08
+[   27s]   aodn aodn:fenton-patches: 171 records, 171 hours, 11-26 04 .. 12-03 06
+[   27s]   aodn aodn:goodrich-bank: 171 records, 171 hours, 11-26 04 .. 12-03 06
+[   27s]   aodn aodn:jurien-f-a-d-2-9: 143 records, 75 hours, 11-30 04 .. 12-03 06
+[   27s]   aodn aodn:karumba: 340 records, 340 hours, 11-19 02 .. 12-03 06
+[   27s]   aodn aodn:king-george-sound: 466 records, 440 hours, 11-11 04 .. 12-03 06
+[   27s]   aodn aodn:spilsby-south: 528 records, 265 hours, 11-03 00 .. 11-14 00
+[   27s] aodn: 52 stations with >= 72 hourly Hs, 0 with >= 72 hourly wind (22s)
+[   28s] mi IWaveBNetwork30Min: columns {'hs': ('SignificantWaveHeight', 0.01), 'tp': 'PeakPeriod', 'tm': 'EnergyPeriod', 'dir': ('PeakDirection', 180.0)}; wind None
+[   32s]   last records: AMETS Berth A Wave Buoy 2026-05-27T21:30, AMETS Berth B Wave Buoy 2026-05-27T20:00, AMETS Berth C Wave Buoy 2015-04-17T16:00, Bantry Bay 2024-09-24T10:00, Brandon Bay 2025-01-24T02:30, Clew Bay 2024-03-11T13:16, Finnis Waver 2023-01-10T13:30, Lehanagh Pool 2025-10-12T16:00, Mace Head 2024-09-17T08:41, SmartBay Wave Buoy 2025-02-08T06:30, Westwave Wave Buoy 2019-03-27T13:00
+[   35s]   mi IWaveBNetwork30Min: no data in the window
+[   36s] mi IWBNetwork: columns {'hs': ('WaveHeight', 1.0), 'tp': 'Tp', 'tm': 'WavePeriod', 'dir': ('MeanWaveDirection', 0.0)}; wind {'spd': ('WindSpeed', 0.514444), 'dir': 'WindDirection', 'z': None, 'units': 'knots'}
+[   38s]   last records: Belmullet-AMETS 2011-08-10T16:00, FS1 2008-02-17T02:00, M1 2007-07-09T12:00, M2 2026-12-03T06:00, M3 2026-12-03T06:00, M4 2026-03-29T04:00, M4-Archive 2007-05-01T11:00, M5 2026-12-03T06:00, M6 2026-12-03T06:00
+[   39s] mi IWBNetwork: 2888 rows, 4 stations
+[   39s] mi: 4 stations with >= 72 hourly Hs, 4 with >= 72 hourly wind (12s)
+[   40s] ndbc: 1357 active stations, 469 with recent files near the regions (326 not buoys)
+[  281s] ndbc: 122 stations with >= 72 hourly Hs, 285 with >= 72 hourly wind (242s)
+INFO - 2026-12-03T06:52:29Z - Selected dataset version: "202311"
+INFO - 2026-12-03T06:52:29Z - Selected dataset part: "latest"
+INFO - 2026-12-03T06:52:29Z - Total size of the download: 40.82 MB.
+[  300s]   cmems: 1 files downloaded
+[  303s] cmems: 269 wave platforms near the regions, 7496 daily files
+INFO - 2026-12-03T06:52:49Z - Selected dataset version: "202311"
+INFO - 2026-12-03T06:52:49Z - Selected dataset part: "latest"
+INFO - 2026-12-03T08:01:21Z - Total size of the download: 583.65 MB.
+[ 6905s]   cmems: 7496 files downloaded
+[ 7000s] cmems: 251 stations with >= 72 hourly Hs, 62 with >= 72 hourly wind (6718s)
+[ 7000s]   same buoy: ndbc:41110 = cdip:150 (kept cdip:150)
+[ 7000s]   same buoy: ndbc:41112 = cdip:132 (kept cdip:132)
+[ 7000s]   same buoy: ndbc:41114 = cdip:134 (kept cdip:134)
+[ 7000s]   same buoy: ndbc:41115 = cdip:181 (kept cdip:181)
+[ 7000s]   same buoy: ndbc:41117 = cdip:194 (kept cdip:194)
+[ 7000s]   same buoy: ndbc:41120 = cdip:250 (kept cdip:250)
+[ 7000s]   same buoy: ndbc:41121 = cdip:249 (kept cdip:249)
+[ 7000s]   same buoy: ndbc:41159 = cdip:217 (kept cdip:217)
+[ 7000s]   same buoy: ndbc:42354 = cdip:279 (kept cdip:279)
+[ 7000s]   same buoy: ndbc:44085 = cdip:260 (kept cdip:260)
+[ 7000s]   same buoy: ndbc:44086 = cdip:243 (kept cdip:243)
+[ 7000s]   same buoy: ndbc:44087 = cdip:240 (kept cdip:240)
+[ 7000s]   same buoy: ndbc:44088 = cdip:171 (kept cdip:171)
+[ 7000s]   same buoy: ndbc:44091 = cdip:209 (kept cdip:209)
+[ 7000s]   same buoy: ndbc:44095 = cdip:192 (kept cdip:192)
+[ 7000s]   same buoy: ndbc:44097 = cdip:154 (kept cdip:154)
+[ 7000s]   same buoy: ndbc:44098 = cdip:160 (kept cdip:160)
+[ 7000s]   same buoy: ndbc:44099 = cdip:147 (kept cdip:147)
+[ 7000s]   same buoy: ndbc:44100 = cdip:430 (kept cdip:430)
+[ 7000s]   same buoy: ndbc:46211 = cdip:036 (kept cdip:036)
+[ 7000s]   same buoy: ndbc:46214 = cdip:029 (kept cdip:029)
+[ 7000s]   same buoy: ndbc:46215 = cdip:076 (kept cdip:076)
+[ 7000s]   same buoy: ndbc:46218 = cdip:071 (kept cdip:071)
+[ 7000s]   same buoy: ndbc:46219 = cdip:067 (kept cdip:067)
+[ 7000s]   same buoy: ndbc:46221 = cdip:028 (kept cdip:028)
+[ 7000s]   same buoy: ndbc:46222 = cdip:092 (kept cdip:092)
+[ 7000s]   same buoy: ndbc:46224 = cdip:045 (kept cdip:045)
+[ 7000s]   same buoy: ndbc:46225 = cdip:100 (kept cdip:100)
+[ 7000s]   same buoy: ndbc:46229 = cdip:139 (kept cdip:139)
+[ 7000s]   same buoy: ndbc:46236 = cdip:156 (kept cdip:156)
+[ 7000s]   same buoy: ndbc:46237 = cdip:142 (kept cdip:142)
+[ 7000s]   same buoy: ndbc:46243 = cdip:162 (kept cdip:162)
+[ 7000s]   same buoy: ndbc:46244 = cdip:168 (kept cdip:168)
+[ 7000s]   same buoy: ndbc:46248 = cdip:179 (kept cdip:179)
+[ 7000s]   same buoy: ndbc:46251 = cdip:203 (kept cdip:203)
+[ 7000s]   same buoy: ndbc:46253 = cdip:213 (kept cdip:213)
+[ 7000s]   same buoy: ndbc:46254 = cdip:201 (kept cdip:201)
+[ 7000s]   same buoy: ndbc:46258 = cdip:220 (kept cdip:220)
+[ 7000s]   same buoy: ndbc:46266 = cdip:153 (kept cdip:153)
+[ 7000s]   same buoy: ndbc:46267 = cdip:248 (kept cdip:248)
+[ 7000s]   same buoy: ndbc:46277 = cdip:271 (kept cdip:271)
+[ 7000s]   same buoy: ndbc:46285 = cdip:284 (kept cdip:284)
+[ 7000s]   same buoy: ndbc:46286 = cdip:285 (kept cdip:285)
+[ 7000s]   same buoy: ndbc:51201 = cdip:106 (kept cdip:106)
+[ 7000s]   same buoy: ndbc:51202 = cdip:098 (kept cdip:098)
+[ 7000s]   same buoy: ndbc:51206 = cdip:188 (kept cdip:188)
+[ 7000s]   same buoy: ndbc:51209 = cdip:189 (kept cdip:189)
+[ 7000s]   same buoy: ndbc:51211 = cdip:233 (kept cdip:233)
+[ 7000s]   same buoy: ndbc:41122 = cdip:265 (kept cdip:265)
+[ 7000s]   same buoy: ndbc:46232 = cdip:191 (kept cdip:191)
+[ 7000s]   same buoy: ndbc:41113 = cdip:143 (kept cdip:143)
+[ 7000s]   same buoy: ndbc:44056 = cdip:433 (kept cdip:433)
+[ 7000s]   same buoy: ndbc:46274 = cdip:262 (kept cdip:262)
+[ 7000s]   same buoy: ndbc:LJPC1 = cdip:201 (kept cdip:201)
+[ 7000s]   same buoy: ndbc:44014 = cdip:171 (kept cdip:171)
+[ 7000s]   same buoy: ndbc:51214 = cdip:273 (kept cdip:273)
+[ 7000s]   same buoy: ndbc:46256 = cdip:215 (kept cdip:215)
+[ 7000s]   same buoy: ndbc:46275 = cdip:264 (kept cdip:264)
+[ 7000s]   same buoy: ndbc:44090 = cdip:221 (kept cdip:221)
+[ 7000s]   same buoy: ndbc:41108 = cdip:200 (kept cdip:200)
+[ 7000s]   same buoy: ndbc:42034 = ndbc:42033 (kept ndbc:42033)
+[ 7000s]   same buoy: ndbc:44084 = cdip:263 (kept cdip:263)
+[ 7000s]   same buoy: ndbc:46268 = cdip:103 (kept cdip:103)
+[ 7000s]   same buoy: cmems:Europlatform3 = cmems:Europlatform2 (kept cmems:Europlatform2)
+[ 7000s]   same buoy: cmems:IJmuidenMunitiestort2 = cmems:IJmuidenMunitiestort (kept cmems:IJmuidenMunitiestort)
+[ 7000s]   same buoy: cmems:K13a2 = cmems:K13a (kept cmems:K13a)
+[ 7000s]   same buoy: cmems:K13a3 = cmems:K13a (kept cmems:K13a)
+[ 7000s]   same buoy: cmems:LichteilandGoeree2 = cmems:LichteilandGoeree1 (kept cmems:LichteilandGoeree1)
+[ 7000s]   same buoy: cmems:Schouwenbank2 = cmems:Schouwenbank (kept cmems:Schouwenbank)
+[ 7000s]   same buoy: cmems:MaeslantkeringZeezijdeZuidMeetpaal = cmems:MaeslantkeringZeezijdeNoordMeetpaal (kept cmems:MaeslantkeringZeezijdeNoordMeetpaal)
+[ 7000s]   same buoy: cmems:46207 = cmems:4600207 (kept cmems:4600207)
+[ 7000s]   same buoy: cmems:44258 = cmems:4400258 (kept cmems:4400258)
+[ 7000s]   same buoy: cmems:46304 = cmems:4600304 (kept cmems:4600304)
+[ 7000s]   same buoy: cmems:46131 = cmems:4600131 (kept cmems:4600131)
+[ 7000s] 431 wave stations after removing 74 duplicates
+[ 7000s]   same wind station: ndbc:CPNW1 = ndbc:CPMW1 (kept ndbc:CPMW1)
+[ 7000s]   same wind station: ndbc:UPBC1 = ndbc:MZXC1 (kept ndbc:MZXC1)
+[ 7000s]   same wind station: ndbc:PTCR1 = ndbc:NAXR1 (kept ndbc:NAXR1)
+[ 7000s]   same wind station: ndbc:44080 = ndbc:FSKM2 (kept ndbc:FSKM2)
+[ 7000s]   same wind station: ndbc:LJPC1 = ndbc:LJAC1 (kept ndbc:LJAC1)
+[ 7000s]   same wind station: ndbc:DPHA1 = ndbc:DILA1 (kept ndbc:DILA1)
+[ 7000s]   same wind station: ndbc:42034 = ndbc:42033 (kept ndbc:42033)
+[ 7000s]   same wind station: cmems:44258 = cmems:4400258 (kept cmems:4400258)
+[ 7000s]   same wind station: cmems:46304 = cmems:4600304 (kept cmems:4600304)
+[ 7000s]   same wind station: cmems:46207 = cmems:4600207 (kept cmems:4600207)
+[ 7000s]   same wind station: cmems:46131 = cmems:4600131 (kept cmems:4600131)
+[ 7000s] 340 wind stations after removing 11 duplicates (127 buoys, 213 ashore)
+[ 7003s] 217 buoy-region pairs left out: facing another sea or sheltered
+[ 7003s] 212 buoys within 150 km of 82 regions
+[ 7003s] open-meteo: 212 buoy points to fetch (0 cached)
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
+[ 7270s] open-meteo: 217 spread points to fetch (0 cached)
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
+[ 7697s] open-meteo: 4 spread points to fetch (0 cached)
+[ 7698s] open-meteo: 3 spread points to fetch (0 cached)
+[ 7700s] open-meteo: 2 spread points to fetch (0 cached)
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
+[ 7836s] spread: 2 regions without their own model at 4 spots: BR-BA NL-ALL
+[ 7836s] 375 wind station-region pairs left out: facing another sea or sheltered
+[ 7836s] 111 wind stations within 150 km of 50 regions
+[ 7869s] ndbc: anemometer height of 63 of 68 stations
+[ 7871s] open-meteo: 111 wind points to fetch (0 cached)
+[ 8005s] open-meteo forecast: 23 requests, 119 locations, 170 weighted calls
+[ 8005s] open-meteo marine: 53 requests, 438 locations, 983 weighted calls
+[ 8005s] open-meteo: 76 requests, 557 locations, 1153 weighted calls (free limit 10000/day); cache {'downloads': 546, 'hits': 0, 'bytes': 301717532}
+[ 8005s] UY-CAN      (no buoys; spread 0.191)               best -                 n      rmse       bias        media
+[ 8005s] UY-MAL      (no buoys; spread 0.243)               best -                 n      rmse       bias        media
+[ 8005s] UY-ROC      (no buoys; spread 0.123)               best -                 n      rmse       bias        media
+[ 8005s] AR-MDP      (no buoys; spread 0.075)               best -                 n      rmse       bias        media
+[ 8005s] AR-BAN      (no buoys; spread 0.112)               best -                 n      rmse       bias        media
+[ 8005s] AR-SUR      (no buoys; spread 0.084)               best -                 n      rmse       bias        media
+[ 8005s] BR-RS       (no buoys; spread 0.071)               best -                 n      rmse       bias        media
+[ 8005s] BR-RS-SUL   (no buoys; spread 0.092)               best -                 n      rmse       bias        media
+[ 8005s] BR-SC-FLN   (no buoys; spread 0.05)                best -                 n      rmse       bias        media
+[ 8005s] BR-SC-SUL   (no buoys; spread 0.06)                best -                 n      rmse       bias        media
+[ 8005s] BR-SC-NOR   (no buoys; spread 0.212)               best -                 n      rmse       bias        media
+[ 8005s] BR-SP       (no buoys; spread 0.165)               best -                 n      rmse       bias        media
+[ 8005s] BR-RJ       (no buoys; spread 0.217)               best -                 n      rmse       bias        media
+[ 8005s] BR-RJL      (no buoys; spread 0.121)               best -                 n      rmse       bias        media
+[ 8005s] BR-ES       (no buoys; spread 0.077)               best -                 n      rmse       bias        media
+[ 8005s] BR-BA       (no buoys; spread 0.081)               best -                 n      rmse       bias        media
+[ 8005s] BR-NE-CE    (no buoys; spread 0.091)               best -                 n      rmse       bias        media
+[ 8005s] BR-NE-RN    (no buoys; spread 0.104)               best -                 n      rmse       bias        media
+[ 8005s] BR-NE-PE    (no buoys; spread 0.054)               best -                 n      rmse       bias        media
+[ 8005s] BR-NOR      (no buoys; spread 0.096)               best -                 n      rmse       bias        media
+[ 8005s] CL-NOR      (no buoys; spread 0.099)               best -                 n      rmse       bias        media
+[ 8005s] CL-CEN      (no buoys; spread 0.084)               best -                 n      rmse       bias        media
+[ 8005s] CL-PIC      (no buoys; spread 0.061)               best -                 n      rmse       bias        media
+[ 8005s] CL-MAU      (no buoys; spread 0.074)               best -                 n      rmse       bias        media
+[ 8005s] CL-SUR      (no buoys; spread 0.099)               best -                 n      rmse       bias        media
+[ 8005s] PE-NOR      (no buoys; spread 0.143)               best -                 n      rmse       bias        media
+[ 8005s] PE-LLB      (no buoys; spread 0.088)               best -                 n      rmse       bias        media
+[ 8005s] PE-LIM      (no buoys; spread 0.072)               best -                 n      rmse       bias        media
+[ 8005s] PE-SUR      (no buoys; spread 0.066)               best -                 n      rmse       bias        media
+[ 8005s] EC-COS      (no buoys; spread 0.283)               best -                 n      rmse       bias        media
+[ 8005s] EC-GAL      (no buoys; spread 0.126)               best -                 n      rmse       bias        media
+[ 8005s] CO-PAC      (no buoys; spread 0.125)               best -                 n      rmse       bias        media
+[ 8005s] CO-CAR      (no buoys; spread 0.129)               best -                 n      rmse       bias        media
+[ 8006s] VE-ALL      (no buoys; spread 0.076)               best -                 n      rmse       bias        media
+[ 8006s] VE-MAR      (no buoys; spread 0.167)               best -                 n      rmse       bias        media
+[ 8006s] PA-PAC      (no buoys; spread 0.088)               best -                 n      rmse       bias        media
+[ 8006s] PA-BDT      (no buoys; spread 0.172)               best -                 n      rmse       bias        media
+[ 8006s] CR-GUA      (no buoys; spread 0.072)               best -                 n      rmse       bias        media
+[ 8006s] CR-NIC      (no buoys; spread 0.143)               best -                 n      rmse       bias        media
+[ 8006s] CR-PAC      (no buoys; spread 0.143)               best -                 n      rmse       bias        media
+[ 8006s] CR-OSA      (no buoys; spread 0.105)               best -                 n      rmse       bias        media
+[ 8006s] CR-CAR      (no buoys; spread 0.065)               best -                 n      rmse       bias        media
+[ 8006s] NI-RIV      (no buoys; spread 0.067)               best -                 n      rmse       bias        media
+[ 8006s] NI-NW       (no buoys; spread 0.124)               best -                 n      rmse       bias        media
+[ 8006s] SV-LIB      (no buoys; spread 0.053)               best -                 n      rmse       bias        media
+[ 8006s] SV-ORI      (no buoys; spread 0.127)               best -                 n      rmse       bias        media
+[ 8006s] GT-PAC      (no buoys; spread 0.076)               best -                 n      rmse       bias        media
+[ 8006s] MX-OAX      (no buoys; spread 0.074)               best -                 n      rmse       bias        media
+[ 8006s] MX-PAC      (no buoys; spread 0.054)               best -                 n      rmse       bias        media
+[ 8006s] MX-NAY      (no buoys; spread 0.284)               best -                 n      rmse       bias        media
+[ 8006s] MX-BCS      (no buoys; spread 0.161)               best -                 n      rmse       bias        media
+[ 8006s] MX-BCS-N    (no buoys; spread 0.203)               best -                 n      rmse       bias        media
+[ 8006s] MX-BCN      cdip:191,cdip:201,cdip:220             best ecmwf_wam         n 2181 rmse 0.366 bias 0.123  alta
+[ 8006s]             wind ndbc:LJAC1,ndbc:46086             best gfs_seamless      n 1454 rmse 1.468 bias -0.004 (gfs_seamless rmse 1.468 bias -0.004) baja
+[ 8006s] MX-CAR      (no buoys; spread 0.205)               best -                 n      rmse       bias        media
+[ 8006s] PR-NW       cdip:181,cdip:249,ndbc:41053           best ecmwf_wam         n 2178 rmse 0.183 bias 0.025  alta
+[ 8006s]             wind ndbc:41053                        best cmc_gem_seamless  n  727 rmse 1.806 bias 0.059  (cmc_gem_seamless rmse 1.806 bias 0.059) baja
+[ 8006s] PR-N        ndbc:41053,cdip:249,cdip:181           best ecmwf_wam         n 2178 rmse 0.183 bias 0.025  alta
+[ 8006s]             wind ndbc:41053                        best cmc_gem_seamless  n  727 rmse 1.806 bias 0.059  (cmc_gem_seamless rmse 1.806 bias 0.059) baja
+[ 8006s] BB-ALL      (no buoys; spread 0.121)               best -                 n      rmse       bias        media
+[ 8006s] DO-ALL      (no buoys; spread 0.087)               best -                 n      rmse       bias        media
+[ 8006s] GP-ALL      cmems:4100134                          best ecmwf_wam         n  198 rmse 0.113 bias 0.002  baja
+[ 8006s] MQ-ALL      cmems:4100098,cmems:4100099            best ncep_gfswave016   n 1415 rmse 0.208 bias -0.118 baja
+[ 8006s] BS-ALL      (no buoys; spread 0.067)               best -                 n      rmse       bias        media
+[ 8006s] TT-ALL      (no buoys; spread 0.191)               best -                 n      rmse       bias        media
+[ 8006s] US-CA-SD    cdip:153,cdip:262,cdip:201             best -                 n      rmse       bias        baja
+[ 8006s]             wind ndbc:LJAC1,ndbc:46086             best gfs_seamless      n 1454 rmse 1.468 bias -0.004 (gfs_seamless rmse 1.468 bias -0.004) baja
+[ 8006s] US-CA-OC    cdip:284,cdip:271,cdip:264             best -                 n      rmse       bias        baja
+[ 8006s]             wind ndbc:46025,ndbc:46086             best gfs_seamless      n 1452 rmse 1.248 bias -0.078 (gfs_seamless rmse 1.248 bias -0.078) alta
+[ 8006s] US-CA-LA    cdip:103,cdip:028,ndbc:46025           best ecmwf_wam         n 2019 rmse 0.194 bias 0.056  alta
+[ 8006s]             wind ndbc:46025,ndbc:46069,ndbc:LJAC1  best gfs_seamless      n 2178 rmse 1.438 bias -0.013 (gfs_seamless rmse 1.438 bias -0.013) media
+[ 8006s] US-CA-SB    cdip:071,ndbc:46025,cdip:028           best ecmwf_wam         n 2170 rmse 0.283 bias 0.037  alta
+[ 8006s]             wind ndbc:46025,ndbc:46011,ndbc:46069  best gfs_seamless      n 2130 rmse 1.305 bias -0.067 (gfs_seamless rmse 1.305 bias -0.067) alta
+[ 8007s] US-CA-CEN   cdip:076,cmems:46011,ndbc:46011        best ncep_gfswave016   n 1559 rmse 0.309 bias 0.012  alta
+[ 8007s]             wind cmems:46011,ndbc:46011,ndbc:46092 best gfs_seamless      n 1795 rmse 1.567 bias -0.043 (gfs_seamless rmse 1.567 bias -0.043) alta
+[ 8007s] US-CA-SC    cdip:156,ndbc:46042,cmems:46012        best ecmwf_wam         n 2117 rmse 0.649 bias 0.089  baja
+[ 8007s]             wind ndbc:46092,ndbc:46042,cmems:46012 best gfs_seamless      n 2085 rmse 1.648 bias -0.044 (gfs_seamless rmse 1.648 bias -0.044) media
+[ 8007s] US-CA-SF    cdip:142,ndbc:46026,cmems:46012        best ecmwf_wam         n 2121 rmse 0.583 bias 0.1    baja
+[ 8007s]             wind ndbc:46026,cmems:46012,ndbc:46013 best gfs_seamless      n 2124 rmse 1.483 bias -0.057 (gfs_seamless rmse 1.483 bias -0.057) baja
+[ 8007s] US-CA-NOR   ndbc:46014,cdip:168,ndbc:46022         best ecmwf_wam         n 2159 rmse 0.486 bias -0.051 alta
+[ 8007s]             wind ndbc:46014,ndbc:46022,ndbc:46027  best gfs_seamless      n 2173 rmse 1.62  bias -0.083 (gfs_seamless rmse 1.62 bias -0.083) alta
+[ 8007s] US-PNW      cdip:270,cdip:162,cdip:036             best ecmwf_wam         n 1675 rmse 0.443 bias 0.018  media
+[ 8007s]             wind ndbc:NWPO3,ndbc:46087,ndbc:46097  best gfs_seamless      n 1828 rmse 1.812 bias -0.043 (gfs_seamless rmse 1.812 bias -0.043) baja
+[ 8007s] US-GULF     ndbc:42033,cdip:252,ndbc:42035         best ecmwf_wam         n 1520 rmse 0.223 bias -0.097 alta
+[ 8007s]             wind ndbc:ANPT2,ndbc:42033,ndbc:42043  best gfs_seamless      n 2045 rmse 1.684 bias -0.039 (gfs_seamless rmse 1.684 bias -0.039) baja
+[ 8007s] US-FL       cdip:265,cdip:143,cdip:134             best ncep_gfswave025   n 2181 rmse 0.211 bias 0.101  baja
+[ 8007s]             wind ndbc:SIPF1,ndbc:LKWF1,ndbc:41068  best gfs_seamless      n 2167 rmse 1.798 bias 0.059  (gfs_seamless rmse 1.798 bias 0.059) media
+[ 8007s] US-FL-PAN   ndbc:42357,ndbc:42012,cdip:279         best ecmwf_wam         n 2162 rmse 0.156 bias -0.023 alta
+[ 8007s]             wind ndbc:PCBF1,ndbc:42012,ndbc:BURL1  best gfs_seamless      n 2179 rmse 1.397 bias -0.067 (gfs_seamless rmse 1.397 bias -0.067) alta
+[ 8007s] US-SE       cdip:433,cdip:150,cdip:430             best ncep_gfswave025   n 2181 rmse 0.314 bias -0.056 baja
+[ 8007s]             wind ndbc:DUKN7,ndbc:41038,ndbc:41025  best cmc_gem_seamless  n 1971 rmse 1.886 bias -0.089 (ecmwf_ifs rmse 1.891 bias -0.034) baja
+[ 8007s] US-SC-GA    ndbc:41067,ndbc:41065,ndbc:41076       best ncep_gfswave016   n 1945 rmse 0.202 bias -0.08  baja
+[ 8007s]             wind ndbc:41033,ndbc:41029,ndbc:41066  best gfs_seamless      n 2147 rmse 1.957 bias -0.135 (ecmwf_ifs rmse 2.063 bias -0.148) media
+[ 8007s] US-MID      cdip:263,cdip:147,cdip:430             best ncep_gfswave025   n 2081 rmse 0.264 bias -0.044 baja
+[ 8007s]             wind ndbc:44009,ndbc:DUKN7,ndbc:44079  best cmc_gem_seamless  n 2172 rmse 1.357 bias 0.011  (gfs_seamless rmse 1.517 bias -0.023) baja
+[ 8007s] US-NE       ndbc:44007,ndbc:44029,ndbc:44030       best ecmwf_wam         n 1702 rmse 0.202 bias 0.049  baja
+[ 8007s]             wind ndbc:IOSN3,ndbc:44007,ndbc:44029  best gfs_seamless      n 2167 rmse 1.525 bias -0.059 (gfs_seamless rmse 1.525 bias -0.059) media
+[ 8007s] US-NY-NJ    ndbc:44065,cdip:209,ndbc:44025         best ecmwf_wam         n 2146 rmse 0.197 bias 0.005  alta
+[ 8007s]             wind ndbc:44065,ndbc:44009,ndbc:BUZM3  best gfs_seamless      n 2175 rmse 1.326 bias -0.051 (gfs_seamless rmse 1.326 bias -0.051) baja
+[ 8007s] US-HI-OAN   cdip:106                               best ecmwf_wam         n  727 rmse 0.205 bias 0.028  alta
+[ 8007s]             wind ndbc:51WH0                        best gfs_seamless      n  701 rmse 1.111 bias 0.009  (gfs_seamless rmse 1.111 bias 0.009) media
+[ 8007s] US-HI-OAS   cdip:238,cdip:233                      best ecmwf_wam         n  946 rmse 0.256 bias -0.004 baja
+[ 8007s]             wind ndbc:51WH0                        best gfs_seamless      n  701 rmse 1.111 bias 0.009  (gfs_seamless rmse 1.111 bias 0.009) media
+[ 8007s] US-HI-MAU   cdip:098,cdip:188                      best ecmwf_wam         n 1454 rmse 0.331 bias -0.088 media
+[ 8007s]             wind ndbc:51WH0                        best gfs_seamless      n  701 rmse 1.111 bias 0.009  (gfs_seamless rmse 1.111 bias 0.009) media
+[ 8007s] US-HI-MAS   cdip:233                               best ecmwf_wam         n  727 rmse 0.228 bias 0.083  media
+[ 8007s]             wind ndbc:51WH0                        best gfs_seamless      n  701 rmse 1.111 bias 0.009  (gfs_seamless rmse 1.111 bias 0.009) media
+[ 8007s] US-HI-KAU   cdip:238                               best ncep_gfswave025   n  219 rmse 0.309 bias 0.132  baja
+[ 8007s] US-HI-BIG   (no buoys; spread 0.055)               best -                 n      rmse       bias        media
+[ 8007s] CA-BC-VI    ndbc:46087,cmems:4600207               best ecmwf_wam         n 1435 rmse 0.466 bias 0.016  alta
+[ 8007s]             wind cmems:46206,ndbc:46087,ndbc:46119 best gfs_seamless      n 1996 rmse 2.071 bias -0.043 (gfs_seamless rmse 2.071 bias -0.043) baja
+[ 8007s] CA-NS       cmems:4400258                          best ecmwf_wam         n  719 rmse 0.221 bias 0.099  media
+[ 8007s]             wind cmems:4400258                     best gfs_seamless      n  719 rmse 1.289 bias 0.048  (gfs_seamless rmse 1.289 bias 0.048) alta
+[ 8007s] AU-QLD-SC   cmems:55045,cmems:55030,cmems:55027    best -                 n      rmse       bias        baja
+[ 8007s] AU-QLD-GC   cmems:55050,cmems:55036,cmems:55037    best ncep_gfswave025   n 1785 rmse 0.302 bias 0.107  alta
+[ 8008s] AU-NSW-NR   cmems:55037,cmems:55017,cmems:55057    best ecmwf_wam         n 1633 rmse 0.253 bias 0.09   alta
+[ 8008s] AU-NSW-MN   cmems:55018,cmems:55019,aodn:wooli     best ecmwf_wam         n 1642 rmse 0.283 bias 0.096  baja
+[ 8008s] AU-NSW-NC   aodn:collaroy-narrabeen,cmems:55024,cmems:55022 best ecmwf_wam         n 1731 rmse 0.489 bias 0.065  alta
+[ 8008s] AU-NSW-SYD  aodn:collaroy-narrabeen,cmems:55024,cmems:55022 best ecmwf_wam         n 1731 rmse 0.489 bias 0.065  alta
+[ 8008s] AU-NSW-SC   aodn:tathra,aodn:bengello,cmems:55014  best ecmwf_wam         n 1956 rmse 0.453 bias 0.083  media
+[ 8008s] AU-VIC-SC   aodn:apollo-bay,aodn:inverloch,aodn:bob best ecmwf_wam         n 1981 rmse 0.272 bias 0.103  alta
+[ 8008s] AU-VIC-PI   aodn:inverloch,aodn:apollo-bay,aodn:wilsons-prom best ecmwf_wam         n 1978 rmse 0.282 bias 0.137  alta
+[ 8008s] AU-VIC-W    aodn:port-fairy,aodn:cape-bridgewater,aodn:apollo-bay best ecmwf_wam         n 1980 rmse 0.283 bias 0.104  alta
+[ 8008s] AU-TAS      cmems:55026                            best ecmwf_wam         n  485 rmse 0.268 bias -0.009 alta
+[ 8008s] AU-SA       aodn:victor-harbouroffshore,cmems:55040 best ecmwf_wam         n 1329 rmse 0.267 bias -0.08  baja
+[ 8008s] AU-SA-ADL   aodn:brighton,aodn:north-kangaroo-island best ncep_gfswave025   n 1413 rmse 0.245 bias -0.092 baja
+[ 8008s] AU-SA-EYR   aodn:ceduna                            best ecmwf_wam         n  726 rmse 0.207 bias -0.111 alta
+[ 8008s] AU-WA-MR    aodn:bunbury,aodn:augusta-offshore     best ncep_gfswave025   n 1155 rmse 0.631 bias 0.117  baja
+[ 8008s] AU-WA-PER   cmems:Cottesloe,aodn:hillarys,aodn:woodmans-point-f-a-d-0-5 best ecmwf_wam         n 1310 rmse 0.185 bias 0.059  alta
+[ 8008s] AU-WA-NW    aodn:dongara-inshore,aodn:dongara-offshore best -                 n      rmse       bias        baja
+[ 8008s] AU-WA-GAS   aodn:coral-bay-0-2                     best ecmwf_wam         n  727 rmse 0.222 bias -0.049 alta
+[ 8008s] NZ-NTL      (no buoys; spread 0.067)               best -                 n      rmse       bias        media
+[ 8008s] NZ-AKL      (no buoys; spread 0.119)               best -                 n      rmse       bias        media
+[ 8008s] NZ-RAG      (no buoys; spread 0.08)                best -                 n      rmse       bias        media
+[ 8008s] NZ-TAR      (no buoys; spread 0.042)               best -                 n      rmse       bias        media
+[ 8008s] NZ-BOP      (no buoys; spread 0.086)               best -                 n      rmse       bias        media
+[ 8008s] NZ-GIS      (no buoys; spread 0.135)               best -                 n      rmse       bias        media
+[ 8008s] NZ-WEL      (no buoys; spread 0.132)               best -                 n      rmse       bias        media
+[ 8008s] NZ-KAI      (no buoys; spread 0.094)               best -                 n      rmse       bias        media
+[ 8008s] NZ-OTA      (no buoys; spread 0.118)               best -                 n      rmse       bias        media
+[ 8008s] NZ-WC       (no buoys; spread 0.078)               best -                 n      rmse       bias        media
+[ 8008s] FJ-MAM      (no buoys; spread 0.103)               best -                 n      rmse       bias        media
+[ 8008s] FJ-SOU      (no buoys; spread 0.05)                best -                 n      rmse       bias        media
+[ 8008s] PF-TAH      (no buoys; spread 0.178)               best -                 n      rmse       bias        media
+[ 8008s] PF-ISL      (no buoys; spread 0.216)               best -                 n      rmse       bias        media
+[ 8008s]   WS-ALL: no buoy left of ['cdip:273', 'cdip:189']; coverage None
+[ 8008s] WS-ALL      (no buoys; spread 0.092)               best -                 n      rmse       bias        media
+[ 8008s] TO-ALL      (no buoys; spread 0.158)               best -                 n      rmse       bias        media
+[ 8008s] VU-ALL      (no buoys; spread 0.17)                best -                 n      rmse       bias        media
+[ 8008s] PG-ALL      (no buoys; spread 0.078)               best -                 n      rmse       bias        media
+[ 8008s] ID-BAL-BUK  (no buoys; spread 0.123)               best -                 n      rmse       bias        media
+[ 8008s] ID-BAL-W    (no buoys; spread 0.075)               best -                 n      rmse       bias        media
+[ 8008s] ID-BAL-E    (no buoys; spread 0.121)               best -                 n      rmse       bias        media
+[ 8008s] ID-JAV-E    (no buoys; spread 0.089)               best -                 n      rmse       bias        media
+[ 8008s] ID-JAV-W    (no buoys; spread 0.225)               best -                 n      rmse       bias        media
+[ 8008s] ID-LOM      (no buoys; spread 0.071)               best -                 n      rmse       bias        media
+[ 8008s] ID-SBW      (no buoys; spread 0.113)               best -                 n      rmse       bias        media
+[ 8008s] ID-SMB      (no buoys; spread 0.04)                best -                 n      rmse       bias        media
+[ 8008s] ID-ROT      (no buoys; spread 0.129)               best -                 n      rmse       bias        media
+[ 8008s] ID-MEN      (no buoys; spread 0.122)               best -                 n      rmse       bias        media
+[ 8008s] ID-NIA      (no buoys; spread 0.102)               best -                 n      rmse       bias        media
+[ 8008s] ID-KRU      (no buoys; spread 0.055)               best -                 n      rmse       bias        media
+[ 8008s] PH-SIA      (no buoys; spread 0.139)               best -                 n      rmse       bias        media
+[ 8008s] PH-LUZ      (no buoys; spread 0.136)               best -                 n      rmse       bias        media
+[ 8008s] PH-EAS      (no buoys; spread 0.078)               best -                 n      rmse       bias        media
+[ 8008s] LK-E        (no buoys; spread 0.139)               best -                 n      rmse       bias        media
+[ 8008s] LK-S        (no buoys; spread 0.055)               best -                 n      rmse       bias        media
+[ 8008s] MV-NMA      (no buoys; spread 0.136)               best -                 n      rmse       bias        media
+[ 8008s] MV-SMA      (no buoys; spread 0.082)               best -                 n      rmse       bias        media
+[ 8008s] MV-SOU      (no buoys; spread 0.147)               best -                 n      rmse       bias        media
+[ 8008s] MV-CEN      (no buoys; spread 0.128)               best -                 n      rmse       bias        media
+[ 8008s] JP-CHI      (no buoys; spread 0.141)               best -                 n      rmse       bias        media
+[ 8008s] JP-SHO      (no buoys; spread 0.138)               best -                 n      rmse       bias        media
+[ 8009s] JP-IZU      (no buoys; spread 0.205)               best -                 n      rmse       bias        media
+[ 8009s] JP-IBA      (no buoys; spread 0.099)               best -                 n      rmse       bias        media
+[ 8009s] JP-SHK      (no buoys; spread 0.118)               best -                 n      rmse       bias        media
+[ 8009s] JP-KYU      (no buoys; spread 0.155)               best -                 n      rmse       bias        media
+[ 8009s] TW-E        (no buoys; spread 0.198)               best -                 n      rmse       bias        media
+[ 8009s] TW-NE       (no buoys; spread 0.062)               best -                 n      rmse       bias        media
+[ 8009s] IN-W        (no buoys; spread 0.131)               best -                 n      rmse       bias        media
+[ 8009s] IN-E        (no buoys; spread 0.112)               best -                 n      rmse       bias        media
+[ 8009s] VN-ALL      (no buoys; spread 0.178)               best -                 n      rmse       bias        media
+[ 8009s] KR-ALL      cmems:2200310,cmems:2200107,cmems:2200187 best ecmwf_wam         n 2088 rmse 0.216 bias -0.015 alta
+[ 8009s]             wind cmems:2200310,cmems:2200107,cmems:2200187 best jma_seamless      n 2091 rmse 2.087 bias 0.042  (gfs_seamless rmse 2.112 bias -0.005) baja
+[ 8009s] CN-HAI      (no buoys; spread 0.194)               best -                 n      rmse       bias        media
+[ 8009s] ZA-WC-CPT   (no buoys; spread 0.256)               best -                 n      rmse       bias        media
+[ 8009s] ZA-WC-WCO   (no buoys; spread 0.043)               best -                 n      rmse       bias        media
+[ 8009s] ZA-WC-GR    (no buoys; spread 0.039)               best -                 n      rmse       bias        media
+[ 8009s] ZA-EC-JB    (no buoys; spread 0.07)                best -                 n      rmse       bias        media
+[ 8009s] ZA-EC-PE    (no buoys; spread 0.112)               best -                 n      rmse       bias        media
+[ 8009s] ZA-EC-WLD   (no buoys; spread 0.049)               best -                 n      rmse       bias        media
+[ 8009s] ZA-KZN-DBN  (no buoys; spread 0.069)               best -                 n      rmse       bias        media
+[ 8009s] ZA-KZN-N    (no buoys; spread 0.071)               best -                 n      rmse       bias        media
+[ 8009s] ZA-KZN-S    (no buoys; spread 0.054)               best -                 n      rmse       bias        media
+[ 8009s] NA-ERO      (no buoys; spread 0.047)               best -                 n      rmse       bias        media
+[ 8009s] MA-TAG      (no buoys; spread 0.099)               best -                 n      rmse       bias        media
+[ 8009s] MA-N        (no buoys; spread 0.091)               best -                 n      rmse       bias        media
+[ 8009s] MA-S        (no buoys; spread 0.092)               best -                 n      rmse       bias        media
+[ 8009s] SN-ALL      (no buoys; spread 0.072)               best -                 n      rmse       bias        media
+[ 8009s] LR-ALL      (no buoys; spread 0.078)               best -                 n      rmse       bias        media
+[ 8009s] GH-ALL      (no buoys; spread 0.093)               best -                 n      rmse       bias        media
+[ 8009s] MZ-S        (no buoys; spread 0.085)               best -                 n      rmse       bias        media
+[ 8009s] MZ-INH      (no buoys; spread 0.058)               best -                 n      rmse       bias        media
+[ 8009s] MG-ALL      (no buoys; spread 0.046)               best -                 n      rmse       bias        media
+[ 8009s] RE-ALL      cmems:1400014                          best ecmwf_wam         n  242 rmse 0.202 bias 0.097  media
+[ 8009s] MU-ALL      (no buoys; spread 0.117)               best -                 n      rmse       bias        media
+[ 8009s] CV-ALL      (no buoys; spread 0.164)               best -                 n      rmse       bias        media
+[ 8009s] FR-PBA      cmems:6200079,cmems:6200066,cmems:PasaiaII-coast-buoy best ecmwf_wam         n 1870 rmse 0.235 bias 0.053  alta
+[ 8009s]             wind cmems:Bilbao-station,cmems:6200024 best icon_seamless     n 1432 rmse 2.381 bias 0.09   (gfs_seamless rmse 2.523 bias 0.205) baja
+[ 8009s] FR-HOS      cmems:6200066,cmems:6200079,cmems:Donostia-buoy best ecmwf_wam         n 1871 rmse 0.255 bias 0.046  alta
+[ 8009s]             wind cmems:6200024,cmems:Bilbao-station best icon_seamless     n 1432 rmse 2.381 bias 0.09   (gfs_seamless rmse 2.523 bias 0.205) baja
+[ 8009s] FR-GIR      cmems:6200064,cmems:6200066,cmems:6200024 best ecmwf_wam         n 1863 rmse 0.272 bias 0.033  alta
+[ 8009s]             wind cmems:6200024,cmems:Bilbao-station best icon_seamless     n 1432 rmse 2.381 bias 0.09   (gfs_seamless rmse 2.523 bias 0.205) baja
+[ 8009s] FR-VEN      cmems:6200067,cmems:6200251,cmems:6200078 best ncep_gfswave025   n 1795 rmse 0.32  bias 0.014  alta
+[ 8009s] FR-BRE      cmems:6200069,cmems:6200074,cmems:6200078 best ncep_gfswave016   n 1869 rmse 0.409 bias -0.022 baja
+[ 8009s] ES-PV       cmems:Bilbao-station,cmems:Bilbao-coast-buoy,cmems:PasaiaII-coast-buoy best ecmwf_wam         n 2173 rmse 0.363 bias -0.049 alta
+[ 8009s]             wind cmems:Bilbao-station,cmems:6200024,cmems:6201030 best icon_seamless     n 1790 rmse 2.335 bias 0.115  (gfs_seamless rmse 2.494 bias 0.208) media
+[ 8009s] ES-CAN      cmems:Bilbao-coast-buoy,cmems:Bilbao-station,cmems:6201030 best ecmwf_wam         n 1819 rmse 0.391 bias -0.065 alta
+[ 8009s]             wind cmems:Bilbao-station,cmems:6201030,cmems:6200024 best icon_seamless     n 1790 rmse 2.335 bias 0.115  (gfs_seamless rmse 2.494 bias 0.208) media
+[ 8009s] ES-AST      cmems:Gijon-coast-buoy,cmems:6200025,cmems:6200082 best ecmwf_wam         n 2121 rmse 0.278 bias -0.028 alta
+[ 8009s]             wind cmems:6200025,cmems:6200082,cmems:6201030 best -                 n 1771 rmse 2.483 bias 0.264  (gfs_seamless rmse 2.483 bias 0.264) baja
+[ 8009s] ES-GAL      cmems:6201070,cmems:6200083,cmems:6200084 best ecmwf_wam         n 1841 rmse 0.346 bias -0.055 alta
+[ 8009s]             wind cmems:6201070,cmems:6200083,cmems:6200084 best ecmwf_ifs         n 1824 rmse 2.073 bias 0.122  (gfs_seamless rmse 2.421 bias 0.208) alta
+[ 8010s] ES-AND      cmems:6200085,cmems:Faro-coast-buoy    best ecmwf_wam         n 1440 rmse 0.229 bias -0.071 alta
+[ 8010s]             wind cmems:6200085                     best ecmwf_ifs         n  699 rmse 1.401 bias 0.164  (gfs_seamless rmse 1.79 bias 0.207) alta
+[ 8010s] ES-CN-E     (no buoys; spread 0.297)               best -                 n      rmse       bias        media
+[ 8010s] ES-CN-W     cmems:1300130                          best ecmwf_wam         n  719 rmse 0.161 bias 0.017  alta
+[ 8010s]             wind cmems:1300130                     best meteofrance_seamless n  719 rmse 1.477 bias 0.066  (gfs_seamless rmse 1.691 bias 0.171) alta
+[ 8010s] PT-NOR      cmems:Leixoes-coast-buoy,cmems:6200084 best ecmwf_wam         n 1071 rmse 0.247 bias -0.015 alta
+[ 8010s]             wind cmems:6200084                     best meteofrance_seamless n  390 rmse 2.406 bias 0.185  (gfs_seamless rmse 2.586 bias 0.237) media
+[ 8010s] PT-CEN      cmems:6200199,cmems:Leixoes-coast-buoy,cmems:6200084 best ecmwf_wam         n 1798 rmse 0.257 bias -0.022 alta
+[ 8010s]             wind cmems:6200199,cmems:6200084       best ecmwf_ifs         n 1117 rmse 1.725 bias 0.1    (gfs_seamless rmse 2.144 bias 0.142) alta
+[ 8010s] PT-PEN      cmems:6200199,cmems:Sines-coast-buoy   best ecmwf_wam         n 1451 rmse 0.289 bias -0.05  alta
+[ 8010s]             wind cmems:6200199                     best ecmwf_ifs         n  727 rmse 1.34  bias 0.01   (gfs_seamless rmse 1.864 bias 0.079) alta
+[ 8010s] PT-ERI      cmems:6200199,cmems:Sines-coast-buoy   best ecmwf_wam         n 1451 rmse 0.289 bias -0.05  alta
+[ 8010s]             wind cmems:6200199                     best ecmwf_ifs         n  727 rmse 1.34  bias 0.01   (gfs_seamless rmse 1.864 bias 0.079) alta
+[ 8010s] PT-LIS      cmems:Sines-coast-buoy,cmems:6200199   best ecmwf_wam         n 1451 rmse 0.289 bias -0.05  alta
+[ 8010s]             wind cmems:6200199                     best ecmwf_ifs         n  727 rmse 1.34  bias 0.01   (gfs_seamless rmse 1.864 bias 0.079) alta
+[ 8010s] PT-ALG      cmems:Sines-coast-buoy,cmems:Faro-coast-buoy best ecmwf_wam         n 1448 rmse 0.273 bias -0.061 alta
+[ 8010s] PT-AZO      cmems:6202400                          best ncep_gfswave025   n   78 rmse 0.381 bias 0.078  baja
+[ 8010s] PT-MAD      (no buoys; spread 0.181)               best -                 n      rmse       bias        media
+[ 8010s] GB-CON      cmems:6201001,cmems:6200107,cmems:6201024 best ncep_gfswave016   n 2178 rmse 0.37  bias 0.125  baja
+[ 8010s] GB-DEV      cmems:6201562,cmems:6200103,cmems:6201001 best ecmwf_wam         n 1845 rmse 0.258 bias 0.045  alta
+[ 8010s]             wind cmems:6200103                     best ukmo_seamless     n  726 rmse 1.235 bias -0.072 (gfs_seamless rmse 1.343 bias -0.019) media
+[ 8010s] GB-SOU      cmems:6201008,cmems:6200290,cmems:6201010 best ecmwf_wam         n 2174 rmse 0.297 bias 0.086  alta
+[ 8010s]             wind cmems:6200103,cmems:6200305       best gfs_seamless      n 1452 rmse 1.458 bias -0.036 (gfs_seamless rmse 1.458 bias -0.036) baja
+[ 8010s] GB-WAL      cmems:6201562,mi:m5,cmems:6201006      best ecmwf_wam         n 1839 rmse 0.237 bias -0.012 alta
+[ 8010s]             wind mi:m5                             best ukmo_seamless     n  721 rmse 1.443 bias 0.071  (gfs_seamless rmse 2.124 bias 0.156) alta
+[ 8010s] GB-SCO      cmems:6204829,cmems:6200045,cmems:6204816 best ecmwf_wam         n 1658 rmse 0.188 bias -0.048 alta
+[ 8010s] GB-NE       cmems:6201047,cmems:6201046,cmems:6201045 best ecmwf_wam         n 2167 rmse 0.258 bias -0.037 baja
+[ 8010s]             wind cmems:6200165,cmems:6200149       best ukmo_seamless     n 1447 rmse 1.398 bias 0.062  (gfs_seamless rmse 1.663 bias 0.13) alta
+[ 8010s] GB-NIR      mi:m2,cmems:6200047                    best ecmwf_wam         n 1447 rmse 0.205 bias -0.017 alta
+[ 8010s]             wind mi:m2                             best icon_seamless     n  720 rmse 1.226 bias -0.03  (gfs_seamless rmse 1.286 bias 0.014) baja
+[ 8010s] IE-NW       (no buoys; spread 0.098)               best -                 n      rmse       bias        media
+[ 8010s] IE-SW       mi:m3                                  best ecmwf_wam         n  721 rmse 0.297 bias -0.021 media
+[ 8010s]             wind mi:m3                             best icon_seamless     n  721 rmse 1.138 bias 0.005  (gfs_seamless rmse 1.388 bias 0.023) media
+[ 8010s] IE-SE       cmems:IL4-Splaugh,mi:m5,mi:m3          best ecmwf_wam         n 2161 rmse 0.334 bias -0.082 alta
+[ 8010s]             wind cmems:IL4-Splaugh,mi:m5,mi:m3     best ukmo_seamless     n 2161 rmse 1.422 bias -0.022 (gfs_seamless rmse 1.705 bias 0.066) alta
+[ 8010s] NO-S        (no buoys; spread 0.073)               best -                 n      rmse       bias        media
+[ 8010s] NO-N        (no buoys; spread 0.054)               best -                 n      rmse       bias        media
+[ 8010s] DK-ALL      cmems:Fjaltring,cmems:Nymindegab,cmems:Fanoebugt best ncep_gfswave025   n 2157 rmse 0.188 bias -0.054 baja
+[ 8010s] NL-ALL      cmems:DomburgerRassen,cmems:WielingenNoord,cmems:Deurlo best ecmwf_wam         n 2181 rmse 0.141 bias 0.08   alta
+[ 8010s]             wind cmems:6200170,cmems:6200145       best gfs_seamless      n 1423 rmse 1.372 bias -0.023 (gfs_seamless rmse 1.372 bias -0.023) baja
+[ 8010s] DE-ALL      cmems:6202602,cmems:6201067,cmems:Fanoebugt best ncep_gfswave025   n 2175 rmse 0.218 bias 0.065  alta
+[ 8010s] IT-ALL      cmems:6100219,cmems:6100216,cmems:6100214 best ecmwf_wam         n 2062 rmse 0.242 bias -0.042 alta
+[ 8010s]             wind cmems:6100219,cmems:6100216,cmems:6100214 best ecmwf_ifs         n 2062 rmse 1.916 bias 0.024  (gfs_seamless rmse 2.373 bias -0.004) alta
+[ 8010s] IT-SAR      (no buoys; spread 0.132)               best -                 n      rmse       bias        media
+[ 8010s] IS-ALL      cmems:Thorlakshafnardufl,cmems:Grindavikurdufl,cmems:Gardskagadufl best ncep_gfswave025   n 1703 rmse 0.53  bias 0.034  baja
+[ 8010s] check aodn  ncep_gfswave025   {'n': 15733, 'tp_bias': -0.4, 'tm_bias': 3.72, 'dir_mae': 22.0, 'dir_bias': 1.63}
+[ 8010s] check aodn  meteofrance_wave  {'n': 15733, 'tp_bias': -1.93, 'tm_bias': 2.2, 'dir_mae': 17.62, 'dir_bias': 0.69}
+[ 8010s] check aodn  ecmwf_wam         {'n': 15733, 'tp_bias': 0.16, 'tm_bias': 2.36, 'dir_mae': 17.91, 'dir_bias': 1.83}
+[ 8010s] check cdip  ncep_gfswave016   {'n': 28840, 'tp_bias': 0.31, 'tm_bias': 4.24, 'dir_mae': 23.58, 'dir_bias': -10.2}
+[ 8010s] check cdip  meteofrance_wave  {'n': 25934, 'tp_bias': -1.38, 'tm_bias': 2.7, 'dir_mae': 20.17, 'dir_bias': 1.74}
+[ 8010s] check cdip  ecmwf_wam         {'n': 28840, 'tp_bias': 0.15, 'tm_bias': 2.37, 'dir_mae': 18.75, 'dir_bias': 2.12}
+[ 8010s] check cdip  ncep_gfswave025   {'n': 18832, 'tp_bias': 0.13, 'tm_bias': 3.51, 'dir_mae': 23.51, 'dir_bias': -3.99}
+[ 8010s] check cmems ncep_gfswave016   {'n': 47307, 'tp_bias': 0.26, 'tm_bias': 3.47, 'dir_mae': 17.85, 'dir_bias': 0.84}
+[ 8010s] check cmems ncep_gfswave025   {'n': 55866, 'tp_bias': -0.04, 'tm_bias': 3.19, 'dir_mae': 19.63, 'dir_bias': -0.53}
+[ 8010s] check cmems meteofrance_wave  {'n': 67995, 'tp_bias': -1.25, 'tm_bias': 1.97, 'dir_mae': 19.89, 'dir_bias': -2.38}
+[ 8010s] check cmems ecmwf_wam         {'n': 67995, 'tp_bias': -0.31, 'tm_bias': 1.63, 'dir_mae': 18.91, 'dir_bias': -2.74}
+[ 8010s] check cmems dwd_ewam          {'n': 47774, 'tp_bias': -1.52, 'tm_bias': 1.65, 'dir_mae': 18.57, 'dir_bias': -3.36}
+[ 8010s] check mi    ncep_gfswave016   {'n': 2163, 'tp_bias': 0.25, 'tm_bias': 4.04, 'dir_mae': 42.1, 'dir_bias': 15.83}
+[ 8010s] check mi    ncep_gfswave025   {'n': 3604, 'tp_bias': 0.06, 'tm_bias': 3.42, 'dir_mae': 37.98, 'dir_bias': 13.62}
+[ 8010s] check mi    meteofrance_wave  {'n': 3604, 'tp_bias': -1.37, 'tm_bias': 2.0, 'dir_mae': 19.36, 'dir_bias': 7.22}
+[ 8010s] check mi    ecmwf_wam         {'n': 3604, 'tp_bias': -0.43, 'tm_bias': 1.54, 'dir_mae': 15.78, 'dir_bias': 4.36}
+[ 8010s] check mi    dwd_ewam          {'n': 1441, 'tp_bias': -1.15, 'tm_bias': 1.41, 'dir_mae': 18.5, 'dir_bias': 5.15}
+[ 8010s] check ndbc  ncep_gfswave016   {'n': 14805, 'tp_bias': 0.11, 'tm_bias': 3.79, 'dir_mae': 18.47, 'dir_bias': -0.5}
+[ 8010s] check ndbc  ncep_gfswave025   {'n': 14089, 'tp_bias': 0.06, 'tm_bias': 3.55, 'dir_mae': 18.67, 'dir_bias': -0.54}
+[ 8010s] check ndbc  ecmwf_wam         {'n': 14805, 'tp_bias': -0.1, 'tm_bias': 2.04, 'dir_mae': 18.72, 'dir_bias': -1.92}
+[ 8010s] check ndbc  meteofrance_wave  {'n': 13355, 'tp_bias': -1.02, 'tm_bias': 2.54, 'dir_mae': 21.16, 'dir_bias': -3.44}
+[ 8010s] wind check cmems gfs_seamless         {'n': 29579, 'obs_spd': 6.49, 'bias_ms': 0.64, 'rmse': 2.1, 'dir_mae': 22.44, 'dir_bias': -0.51}
+[ 8010s] wind check cmems ecmwf_ifs            {'n': 29579, 'obs_spd': 6.49, 'bias_ms': 0.46, 'rmse': 1.96, 'dir_mae': 21.01, 'dir_bias': -1.26}
+[ 8010s] wind check cmems cmc_gem_seamless     {'n': 3082, 'obs_spd': 6.8, 'bias_ms': 0.32, 'rmse': 1.54, 'dir_mae': 20.2, 'dir_bias': 6.38}
+[ 8010s] wind check cmems jma_seamless         {'n': 2091, 'obs_spd': 7.91, 'bias_ms': 0.33, 'rmse': 2.09, 'dir_mae': 19.37, 'dir_bias': 0.67}
+[ 8010s] wind check cmems meteofrance_seamless {'n': 24406, 'obs_spd': 6.33, 'bias_ms': 0.8, 'rmse': 2.2, 'dir_mae': 20.56, 'dir_bias': -3.88}
+[ 8010s] wind check cmems icon_seamless        {'n': 23687, 'obs_spd': 6.35, 'bias_ms': 0.24, 'rmse': 2.0, 'dir_mae': 21.17, 'dir_bias': -3.87}
+[ 8010s] wind check cmems ukmo_seamless        {'n': 4344, 'obs_spd': 8.5, 'bias_ms': -0.34, 'rmse': 1.43, 'dir_mae': 13.59, 'dir_bias': 3.31}
+[ 8010s] wind check mi    gfs_seamless         {'n': 3604, 'obs_spd': 8.71, 'bias_ms': 0.6, 'rmse': 1.7, 'dir_mae': 12.66, 'dir_bias': 4.6}
+[ 8010s] wind check mi    ecmwf_ifs            {'n': 3604, 'obs_spd': 8.71, 'bias_ms': 0.24, 'rmse': 1.45, 'dir_mae': 10.59, 'dir_bias': 4.16}
+[ 8010s] wind check mi    meteofrance_seamless {'n': 3604, 'obs_spd': 8.71, 'bias_ms': 0.67, 'rmse': 1.86, 'dir_mae': 14.45, 'dir_bias': 5.71}
+[ 8010s] wind check mi    ukmo_seamless        {'n': 3604, 'obs_spd': 8.71, 'bias_ms': -0.11, 'rmse': 1.39, 'dir_mae': 11.7, 'dir_bias': 4.52}
+[ 8010s] wind check mi    icon_seamless        {'n': 3604, 'obs_spd': 8.71, 'bias_ms': 0.4, 'rmse': 1.44, 'dir_mae': 11.54, 'dir_bias': 3.08}
+[ 8010s] wind check ndbc  gfs_seamless         {'n': 39587, 'obs_spd': 6.74, 'bias_ms': -0.32, 'rmse': 1.6, 'dir_mae': 13.35, 'dir_bias': 1.8}
+[ 8010s] wind check ndbc  ecmwf_ifs            {'n': 39587, 'obs_spd': 6.74, 'bias_ms': -0.38, 'rmse': 1.76, 'dir_mae': 14.57, 'dir_bias': 2.83}
+[ 8010s] wind check ndbc  cmc_gem_seamless     {'n': 39587, 'obs_spd': 6.74, 'bias_ms': -0.39, 'rmse': 1.73, 'dir_mae': 15.31, 'dir_bias': 3.15}
+[ 8010s] done: 217 regions, 81 with buoys, 50 with wind stations, 44 suggestions

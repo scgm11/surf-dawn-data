@@ -1,21 +1,21 @@
 {
  "region": "PF-ISL",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave025",
  "fixed": false,
  "spread": {
-  "hs": 0.286,
+  "hs": 0.216,
   "hours": 744,
   "point": [
-   -16.7627,
-   -151.4224
+   -16.7472,
+   -151.4191
   ],
   "mean_hs": {
-   "ncep_gfswave025": 1.9,
-   "meteofrance_wave": 2.09,
-   "ecmwf_wam": 0.99
+   "ncep_gfswave025": 1.84,
+   "meteofrance_wave": 1.68,
+   "ecmwf_wam": 1.08
   },
   "cell": [
    -16.75,

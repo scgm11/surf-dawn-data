@@ -1,22 +1,22 @@
 {
  "region": "CR-PAC",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.124,
+  "hs": 0.143,
   "hours": 744,
   "point": [
    9.4837,
    -84.2901
   ],
   "mean_hs": {
-   "ncep_gfswave016": 1.12,
-   "ncep_gfswave025": 1.01,
-   "meteofrance_wave": 1.37,
-   "ecmwf_wam": 1.28
+   "ncep_gfswave016": 1.0,
+   "ncep_gfswave025": 0.89,
+   "meteofrance_wave": 1.28,
+   "ecmwf_wam": 1.16
   },
   "cell": [
    9.333334,

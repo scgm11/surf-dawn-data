@@ -1,7 +1,7 @@
 {
  "region": "MQ-ALL",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [
   "cmems:4100098",
   "cmems:4100099"
@@ -9,100 +9,100 @@
  "excluded": [
   {
    "id": "cmems:4100097",
-   "km": 28.7,
-   "why": "otro mar o abrigada: ve 9 % de las direcciones abiertas de los picos"
+   "km": 32.6,
+   "why": "otro mar o abrigada: ve 17 % de las direcciones abiertas de los picos"
   }
  ],
  "wave": {
-  "ncep_gfswave025": {
-   "n": 1354,
-   "hs_bias": -0.097,
-   "hs_rmse": 0.175,
-   "hs_si": 0.123,
+  "ncep_gfswave016": {
+   "n": 1415,
+   "hs_bias": -0.118,
+   "hs_rmse": 0.208,
+   "hs_si": 0.109,
    "tp_bias": null,
    "tp_mae": null,
-   "dir_mae": null,
-   "dir_bias": null,
+   "dir_mae": 9.7,
+   "dir_bias": 4.9,
    "tm_bias": null,
-   "obs_hs": 1.11,
+   "obs_hs": 1.29,
+   "tp_type": "primary",
+   "eligible": true
+  },
+  "ncep_gfswave025": {
+   "n": 1415,
+   "hs_bias": -0.044,
+   "hs_rmse": 0.198,
+   "hs_si": 0.147,
+   "tp_bias": null,
+   "tp_mae": null,
+   "dir_mae": 11.4,
+   "dir_bias": 10.2,
+   "tm_bias": null,
+   "obs_hs": 1.29,
    "tp_type": "primary",
    "eligible": true
   },
   "ecmwf_wam": {
-   "n": 1354,
-   "hs_bias": -0.088,
-   "hs_rmse": 0.205,
-   "hs_si": 0.162,
+   "n": 1415,
+   "hs_bias": -0.083,
+   "hs_rmse": 0.219,
+   "hs_si": 0.148,
    "tp_bias": null,
    "tp_mae": null,
-   "dir_mae": null,
-   "dir_bias": null,
+   "dir_mae": 6.0,
+   "dir_bias": -0.1,
    "tm_bias": null,
-   "obs_hs": 1.11,
+   "obs_hs": 1.29,
    "tp_type": "peak",
    "eligible": true
   },
-  "ncep_gfswave016": {
-   "n": 1354,
-   "hs_bias": -0.155,
-   "hs_rmse": 0.206,
-   "hs_si": 0.101,
-   "tp_bias": null,
-   "tp_mae": null,
-   "dir_mae": null,
-   "dir_bias": null,
-   "tm_bias": null,
-   "obs_hs": 1.11,
-   "tp_type": "primary",
-   "eligible": true
-  },
   "meteofrance_wave": {
-   "n": 1354,
-   "hs_bias": -0.076,
-   "hs_rmse": 0.149,
-   "hs_si": 0.111,
+   "n": 1415,
+   "hs_bias": -0.063,
+   "hs_rmse": 0.168,
+   "hs_si": 0.114,
    "tp_bias": null,
    "tp_mae": null,
-   "dir_mae": null,
-   "dir_bias": null,
+   "dir_mae": 6.3,
+   "dir_bias": 3.3,
    "tm_bias": null,
-   "obs_hs": 1.11,
+   "obs_hs": 1.29,
    "tp_type": "mean",
    "eligible": false
   }
  },
  "best": {
-  "wave": "ncep_gfswave025"
+  "wave": "ncep_gfswave016"
  },
  "confidence": "baja",
- "vs": "ncep_gfswave016",
- "margin": 0.177,
+ "vs": "ncep_gfswave025",
+ "margin": -0.048,
  "per_buoy": {
   "cmems:4100098": {
-   "n": 677,
+   "n": 708,
    "best": "ncep_gfswave025",
    "km": 1.4
   },
   "cmems:4100099": {
-   "n": 677,
+   "n": 707,
    "best": "ecmwf_wam",
-   "km": 42.9
+   "km": 66.1
   }
  },
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.039,
+  "hs": 0.046,
   "hours": 744,
   "point": [
-   14.7672,
-   -60.902
+   14.77,
+   -60.8993
   ],
   "mean_hs": {
-   "ncep_gfswave016": 1.17,
-   "ncep_gfswave025": 1.16,
-   "meteofrance_wave": 1.1,
-   "ecmwf_wam": 1.17
+   "ncep_gfswave016": 1.41,
+   "ncep_gfswave025": 1.41,
+   "meteofrance_wave": 1.28,
+   "ecmwf_wam": 1.38
   },
   "cell": [
    14.833334,

@@ -1,22 +1,22 @@
 {
  "region": "CR-NIC",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.109,
+  "hs": 0.143,
   "hours": 744,
   "point": [
    9.862,
    -85.4442
   ],
   "mean_hs": {
-   "ncep_gfswave016": 1.05,
-   "ncep_gfswave025": 1.09,
-   "meteofrance_wave": 1.26,
-   "ecmwf_wam": 1.36
+   "ncep_gfswave016": 0.87,
+   "ncep_gfswave025": 0.92,
+   "meteofrance_wave": 1.17,
+   "ecmwf_wam": 1.2
   },
   "cell": [
    9.833334,

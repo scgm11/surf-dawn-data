@@ -1,21 +1,21 @@
 {
  "region": "UY-ROC",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave025",
  "fixed": true,
  "spread": {
-  "hs": 0.116,
+  "hs": 0.123,
   "hours": 744,
   "point": [
-   -34.27,
-   -53.7737
+   -34.2763,
+   -53.7778
   ],
   "mean_hs": {
-   "ncep_gfswave025": 1.52,
-   "meteofrance_wave": 1.17,
-   "ecmwf_wam": 1.48
+   "ncep_gfswave025": 1.22,
+   "meteofrance_wave": 0.93,
+   "ecmwf_wam": 1.2
   },
   "cell": [
    -34.5,

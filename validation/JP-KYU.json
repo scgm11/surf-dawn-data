@@ -1,22 +1,22 @@
 {
  "region": "JP-KYU",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.109,
+  "hs": 0.155,
   "hours": 744,
   "point": [
-   31.8033,
-   131.4735
+   31.8282,
+   131.4533
   ],
   "mean_hs": {
-   "ncep_gfswave016": 1.33,
-   "ncep_gfswave025": 1.46,
-   "meteofrance_wave": 1.74,
-   "ecmwf_wam": 1.52
+   "ncep_gfswave016": 0.84,
+   "ncep_gfswave025": 0.92,
+   "meteofrance_wave": 1.18,
+   "ecmwf_wam": 0.96
   },
   "cell": [
    31.833336,

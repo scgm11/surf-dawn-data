@@ -1,22 +1,22 @@
 {
  "region": "EC-GAL",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.113,
+  "hs": 0.126,
   "hours": 744,
   "point": [
-   -0.901,
-   -89.6214
+   -0.8896,
+   -89.6138
   ],
   "mean_hs": {
-   "ncep_gfswave016": 1.16,
-   "ncep_gfswave025": 1.33,
-   "meteofrance_wave": 1.53,
-   "ecmwf_wam": 1.49
+   "ncep_gfswave016": 1.05,
+   "ncep_gfswave025": 1.18,
+   "meteofrance_wave": 1.39,
+   "ecmwf_wam": 1.42
   },
   "cell": [
    -0.833333,

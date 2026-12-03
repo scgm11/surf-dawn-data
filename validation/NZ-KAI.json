@@ -1,21 +1,21 @@
 {
  "region": "NZ-KAI",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave025",
  "fixed": false,
  "spread": {
-  "hs": 0.074,
+  "hs": 0.094,
   "hours": 744,
   "point": [
-   -43.0456,
-   173.0842
+   -43.0503,
+   173.0741
   ],
   "mean_hs": {
-   "ncep_gfswave025": 0.99,
-   "meteofrance_wave": 0.99,
-   "ecmwf_wam": 0.98
+   "ncep_gfswave025": 0.91,
+   "meteofrance_wave": 0.87,
+   "ecmwf_wam": 0.8
   },
   "cell": [
    -43.0,

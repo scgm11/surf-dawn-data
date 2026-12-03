@@ -1,22 +1,22 @@
 {
  "region": "MX-BCS",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.078,
+  "hs": 0.161,
   "hours": 744,
   "point": [
    23.3292,
    -110.1758
   ],
   "mean_hs": {
-   "ncep_gfswave016": 1.32,
-   "ncep_gfswave025": 1.33,
-   "meteofrance_wave": 1.56,
-   "ecmwf_wam": 1.41
+   "ncep_gfswave016": 1.16,
+   "ncep_gfswave025": 1.19,
+   "meteofrance_wave": 1.7,
+   "ecmwf_wam": 1.49
   },
   "cell": [
    23.333336,

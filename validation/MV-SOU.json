@@ -1,7 +1,7 @@
 {
  "region": "MV-SOU",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
@@ -9,14 +9,14 @@
   "hs": 0.147,
   "hours": 744,
   "point": [
-   0.2137,
-   73.1412
+   0.2123,
+   73.1416
   ],
   "mean_hs": {
-   "ncep_gfswave016": 0.99,
-   "ncep_gfswave025": 0.85,
-   "meteofrance_wave": 1.25,
-   "ecmwf_wam": 1.13
+   "ncep_gfswave016": 0.92,
+   "ncep_gfswave025": 0.78,
+   "meteofrance_wave": 1.16,
+   "ecmwf_wam": 1.05
   },
   "cell": [
    0.16666698,

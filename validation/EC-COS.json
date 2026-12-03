@@ -1,29 +1,29 @@
 {
  "region": "EC-COS",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.37,
+  "hs": 0.283,
   "hours": 744,
   "point": [
    -0.9397,
    -80.7328
   ],
   "mean_hs": {
-   "ncep_gfswave016": 0.67,
-   "ncep_gfswave025": 0.91,
-   "meteofrance_wave": 1.23,
-   "ecmwf_wam": 0.43
+   "ncep_gfswave016": 0.66,
+   "ncep_gfswave025": 0.86,
+   "meteofrance_wave": 1.14,
+   "ecmwf_wam": 0.56
   },
   "cell": [
    -0.833333,
    -80.666664
   ]
  },
- "confidence": "baja",
+ "confidence": "media",
  "wind": {
   "stations": [],
   "current": "gfs_seamless"

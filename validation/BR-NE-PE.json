@@ -1,22 +1,22 @@
 {
  "region": "BR-NE-PE",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.053,
+  "hs": 0.054,
   "hours": 744,
   "point": [
-   -9.7688,
-   -35.8381
+   -9.7748,
+   -35.8439
   ],
   "mean_hs": {
-   "ncep_gfswave016": 0.97,
-   "ncep_gfswave025": 1.03,
-   "meteofrance_wave": 1.06,
-   "ecmwf_wam": 0.99
+   "ncep_gfswave016": 0.91,
+   "ncep_gfswave025": 0.97,
+   "meteofrance_wave": 1.04,
+   "ecmwf_wam": 0.97
   },
   "cell": [
    -9.833333,

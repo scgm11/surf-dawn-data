@@ -1,21 +1,21 @@
 {
  "region": "BR-SC-FLN",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave025",
  "fixed": true,
  "spread": {
-  "hs": 0.054,
+  "hs": 0.05,
   "hours": 744,
   "point": [
    -27.75,
    -48.25
   ],
   "mean_hs": {
-   "ncep_gfswave025": 1.47,
-   "meteofrance_wave": 1.49,
-   "ecmwf_wam": 1.61
+   "ncep_gfswave025": 1.45,
+   "meteofrance_wave": 1.44,
+   "ecmwf_wam": 1.55
   },
   "cell": [
    -27.75,

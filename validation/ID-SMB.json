@@ -1,21 +1,21 @@
 {
  "region": "ID-SMB",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.048,
+  "hs": 0.04,
   "hours": 744,
   "point": [
-   -9.7464,
-   119.305
+   -9.8333,
+   119.3333
   ],
   "mean_hs": {
-   "ncep_gfswave016": 1.42,
-   "meteofrance_wave": 1.38,
-   "ecmwf_wam": 1.51
+   "ncep_gfswave016": 1.26,
+   "meteofrance_wave": 1.3,
+   "ecmwf_wam": 1.33
   },
   "cell": [
    -9.833333,

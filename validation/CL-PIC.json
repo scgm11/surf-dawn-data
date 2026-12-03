@@ -1,21 +1,21 @@
 {
  "region": "CL-PIC",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave025",
  "fixed": false,
  "spread": {
-  "hs": 0.062,
+  "hs": 0.061,
   "hours": 744,
   "point": [
    -34.5,
    -72.25
   ],
   "mean_hs": {
-   "ncep_gfswave025": 1.82,
-   "meteofrance_wave": 2.01,
-   "ecmwf_wam": 2.07
+   "ncep_gfswave025": 2.11,
+   "meteofrance_wave": 2.36,
+   "ecmwf_wam": 2.4
   },
   "cell": [
    -34.5,

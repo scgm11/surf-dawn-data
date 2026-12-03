@@ -1,21 +1,21 @@
 {
  "region": "ID-SBW",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.119,
+  "hs": 0.113,
   "hours": 744,
   "point": [
-   -8.8606,
-   116.7627
+   -8.8556,
+   116.7592
   ],
   "mean_hs": {
-   "ncep_gfswave016": 1.21,
-   "meteofrance_wave": 1.48,
-   "ecmwf_wam": 1.18
+   "ncep_gfswave016": 0.99,
+   "meteofrance_wave": 1.2,
+   "ecmwf_wam": 0.94
   },
   "cell": [
    -8.833333,

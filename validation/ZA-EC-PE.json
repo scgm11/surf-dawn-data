@@ -1,21 +1,21 @@
 {
  "region": "ZA-EC-PE",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave025",
  "fixed": false,
  "spread": {
-  "hs": 0.074,
+  "hs": 0.112,
   "hours": 744,
   "point": [
-   -33.5946,
-   26.9183
+   -33.6102,
+   26.8907
   ],
   "mean_hs": {
-   "ncep_gfswave025": 2.15,
-   "meteofrance_wave": 1.84,
-   "ecmwf_wam": 1.97
+   "ncep_gfswave025": 2.25,
+   "meteofrance_wave": 1.77,
+   "ecmwf_wam": 1.91
   },
   "cell": [
    -33.75,

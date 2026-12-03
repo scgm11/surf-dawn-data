@@ -1,21 +1,21 @@
 {
  "region": "NZ-OTA",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave025",
  "fixed": false,
  "spread": {
-  "hs": 0.061,
+  "hs": 0.118,
   "hours": 744,
   "point": [
-   -46.3613,
-   169.7862
+   -46.3869,
+   169.7835
   ],
   "mean_hs": {
-   "ncep_gfswave025": 1.38,
-   "meteofrance_wave": 1.47,
-   "ecmwf_wam": 1.42
+   "ncep_gfswave025": 1.23,
+   "meteofrance_wave": 1.38,
+   "ecmwf_wam": 1.6
   },
   "cell": [
    -46.5,

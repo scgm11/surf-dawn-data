@@ -1,21 +1,21 @@
 {
  "region": "MZ-S",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave025",
  "fixed": false,
  "spread": {
-  "hs": 0.083,
+  "hs": 0.085,
   "hours": 744,
   "point": [
-   -26.8463,
-   32.8959
+   -26.7956,
+   32.893
   ],
   "mean_hs": {
-   "ncep_gfswave025": 1.49,
-   "meteofrance_wave": 1.3,
-   "ecmwf_wam": 1.25
+   "ncep_gfswave025": 1.67,
+   "meteofrance_wave": 1.52,
+   "ecmwf_wam": 1.44
   },
   "cell": [
    -26.75,

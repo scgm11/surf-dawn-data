@@ -1,22 +1,22 @@
 {
  "region": "SV-ORI",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.109,
+  "hs": 0.127,
   "hours": 744,
   "point": [
    13.1681,
    -88.119
   ],
   "mean_hs": {
-   "ncep_gfswave016": 1.1,
-   "ncep_gfswave025": 1.06,
-   "meteofrance_wave": 1.03,
-   "ecmwf_wam": 1.33
+   "ncep_gfswave016": 0.95,
+   "ncep_gfswave025": 0.9,
+   "meteofrance_wave": 0.9,
+   "ecmwf_wam": 1.18
   },
   "cell": [
    13.0,

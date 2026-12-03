@@ -1,22 +1,22 @@
 {
  "region": "NI-RIV",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.066,
+  "hs": 0.067,
   "hours": 744,
   "point": [
-   11.2955,
-   -85.9127
+   11.2927,
+   -85.9097
   ],
   "mean_hs": {
-   "ncep_gfswave016": 1.01,
-   "ncep_gfswave025": 1.04,
-   "meteofrance_wave": 1.14,
-   "ecmwf_wam": 1.11
+   "ncep_gfswave016": 0.89,
+   "ncep_gfswave025": 0.92,
+   "meteofrance_wave": 1.0,
+   "ecmwf_wam": 0.93
   },
   "cell": [
    11.333334,

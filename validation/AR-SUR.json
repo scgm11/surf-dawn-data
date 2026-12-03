@@ -1,21 +1,21 @@
 {
  "region": "AR-SUR",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave025",
  "fixed": true,
  "spread": {
-  "hs": 0.068,
+  "hs": 0.084,
   "hours": 744,
   "point": [
    -43.3165,
    -65.0421
   ],
   "mean_hs": {
-   "ncep_gfswave025": 1.02,
-   "meteofrance_wave": 0.95,
-   "ecmwf_wam": 0.94
+   "ncep_gfswave025": 1.09,
+   "meteofrance_wave": 1.0,
+   "ecmwf_wam": 0.98
   },
   "cell": [
    -43.5,

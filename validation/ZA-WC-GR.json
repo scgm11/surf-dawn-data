@@ -1,21 +1,21 @@
 {
  "region": "ZA-WC-GR",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave025",
  "fixed": false,
  "spread": {
-  "hs": 0.056,
+  "hs": 0.039,
   "hours": 744,
   "point": [
    -34.25,
    22.75
   ],
   "mean_hs": {
-   "ncep_gfswave025": 1.94,
-   "meteofrance_wave": 2.14,
-   "ecmwf_wam": 2.12
+   "ncep_gfswave025": 2.02,
+   "meteofrance_wave": 2.07,
+   "ecmwf_wam": 2.09
   },
   "cell": [
    -34.25,

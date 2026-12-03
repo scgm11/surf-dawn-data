@@ -1,50 +1,50 @@
 {
  "region": "AU-SA-EYR",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [
   "aodn:ceduna"
  ],
  "wave": {
   "ecmwf_wam": {
-   "n": 731,
-   "hs_bias": -0.077,
-   "hs_rmse": 0.19,
-   "hs_si": 0.103,
-   "tp_bias": 0.23,
-   "tp_mae": 0.86,
-   "dir_mae": 7.4,
-   "dir_bias": -0.8,
-   "tm_bias": 3.49,
-   "obs_hs": 1.47,
+   "n": 726,
+   "hs_bias": -0.111,
+   "hs_rmse": 0.207,
+   "hs_si": 0.107,
+   "tp_bias": 0.37,
+   "tp_mae": 0.88,
+   "dir_mae": 8.7,
+   "dir_bias": -4.5,
+   "tm_bias": 2.84,
+   "obs_hs": 1.34,
    "tp_type": "peak",
    "eligible": true
   },
   "ncep_gfswave025": {
-   "n": 731,
-   "hs_bias": -0.814,
-   "hs_rmse": 1.277,
-   "hs_si": 0.299,
-   "tp_bias": -9.78,
-   "tp_mae": 9.95,
-   "dir_mae": 65.7,
-   "dir_bias": -46.8,
-   "tm_bias": -4.13,
-   "obs_hs": 1.47,
+   "n": 726,
+   "hs_bias": -0.795,
+   "hs_rmse": 1.133,
+   "hs_si": 0.284,
+   "tp_bias": -9.4,
+   "tp_mae": 9.52,
+   "dir_mae": 61.3,
+   "dir_bias": -47.1,
+   "tm_bias": -4.54,
+   "obs_hs": 1.34,
    "tp_type": "primary",
    "eligible": true
   },
   "meteofrance_wave": {
-   "n": 731,
-   "hs_bias": 0.189,
-   "hs_rmse": 0.324,
-   "hs_si": 0.112,
-   "tp_bias": -2.92,
-   "tp_mae": 2.96,
-   "dir_mae": 10.5,
-   "dir_bias": -7.4,
-   "tm_bias": 2.74,
-   "obs_hs": 1.47,
+   "n": 726,
+   "hs_bias": 0.207,
+   "hs_rmse": 0.321,
+   "hs_si": 0.12,
+   "tp_bias": -2.47,
+   "tp_mae": 2.58,
+   "dir_mae": 14.4,
+   "dir_bias": -12.4,
+   "tm_bias": 2.39,
+   "obs_hs": 1.34,
    "tp_type": "mean",
    "eligible": false
   }
@@ -54,27 +54,27 @@
  },
  "confidence": "alta",
  "vs": "ncep_gfswave025",
- "margin": 5.721,
+ "margin": 4.473,
  "per_buoy": {
   "aodn:ceduna": {
-   "n": 731,
+   "n": 726,
    "best": "ecmwf_wam",
-   "km": 68.3
+   "km": 69.2
   }
  },
  "current": "ncep_gfswave025",
  "fixed": false,
  "spread": {
-  "hs": 0.201,
+  "hs": 0.194,
   "hours": 744,
   "point": [
    -32.0842,
    132.9822
   ],
   "mean_hs": {
-   "ncep_gfswave025": 1.3,
-   "meteofrance_wave": 2.15,
-   "ecmwf_wam": 1.99
+   "ncep_gfswave025": 1.18,
+   "meteofrance_wave": 1.91,
+   "ecmwf_wam": 1.72
   },
   "cell": [
    -32.25,

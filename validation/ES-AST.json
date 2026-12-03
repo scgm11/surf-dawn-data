@@ -1,7 +1,7 @@
 {
  "region": "ES-AST",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [
   "cmems:Gijon-coast-buoy",
   "cmems:6200025",
@@ -10,121 +10,120 @@
  "excluded": [
   {
    "id": "cmems:LangosteiraTG",
-   "km": 128.9,
-   "why": "sesgo de Hs +529%, +643%, +478%, +461%, +650% en todos los modelos"
+   "km": 125.9,
+   "why": "sesgo de Hs +538%, +643%, +434%, +410%, +626% en todos los modelos"
   }
  ],
  "wave": {
   "ecmwf_wam": {
-   "n": 2129,
-   "hs_bias": -0.037,
-   "hs_rmse": 0.282,
-   "hs_si": 0.113,
-   "tp_bias": -0.07,
-   "tp_mae": 0.73,
-   "dir_mae": 13.4,
-   "dir_bias": -4.4,
-   "tm_bias": 2.55,
-   "obs_hs": 2.37,
+   "n": 2121,
+   "hs_bias": -0.028,
+   "hs_rmse": 0.278,
+   "hs_si": 0.119,
+   "tp_bias": 0.0,
+   "tp_mae": 0.79,
+   "dir_mae": 15.7,
+   "dir_bias": -7.3,
+   "tm_bias": 2.4,
+   "obs_hs": 2.28,
    "tp_type": "peak",
    "eligible": true
   },
   "ncep_gfswave016": {
-   "n": 2129,
-   "hs_bias": -0.158,
-   "hs_rmse": 0.553,
-   "hs_si": 0.172,
-   "tp_bias": 0.2,
-   "tp_mae": 1.16,
-   "dir_mae": 12.3,
-   "dir_bias": -6.1,
-   "tm_bias": 4.29,
-   "obs_hs": 2.37,
+   "n": 2121,
+   "hs_bias": -0.125,
+   "hs_rmse": 0.524,
+   "hs_si": 0.193,
+   "tp_bias": 0.13,
+   "tp_mae": 1.04,
+   "dir_mae": 14.0,
+   "dir_bias": -5.6,
+   "tm_bias": 4.08,
+   "obs_hs": 2.28,
    "tp_type": "primary",
    "eligible": true
   },
   "ncep_gfswave025": {
-   "n": 2129,
-   "hs_bias": -0.154,
-   "hs_rmse": 0.558,
-   "hs_si": 0.179,
-   "tp_bias": 0.19,
-   "tp_mae": 1.15,
-   "dir_mae": 15.3,
-   "dir_bias": -6.9,
-   "tm_bias": 4.28,
-   "obs_hs": 2.37,
+   "n": 2121,
+   "hs_bias": -0.132,
+   "hs_rmse": 0.542,
+   "hs_si": 0.198,
+   "tp_bias": 0.15,
+   "tp_mae": 1.04,
+   "dir_mae": 17.7,
+   "dir_bias": -6.4,
+   "tm_bias": 4.1,
+   "obs_hs": 2.28,
    "tp_type": "primary",
    "eligible": true
   },
   "meteofrance_wave": {
-   "n": 2129,
-   "hs_bias": -0.037,
-   "hs_rmse": 0.301,
-   "hs_si": 0.122,
-   "tp_bias": -1.27,
+   "n": 2121,
+   "hs_bias": -0.018,
+   "hs_rmse": 0.292,
+   "hs_si": 0.127,
+   "tp_bias": -1.26,
    "tp_mae": 1.54,
-   "dir_mae": 15.2,
-   "dir_bias": -7.1,
-   "tm_bias": 2.83,
-   "obs_hs": 2.37,
+   "dir_mae": 18.2,
+   "dir_bias": -11.8,
+   "tm_bias": 2.69,
+   "obs_hs": 2.28,
    "tp_type": "mean",
    "eligible": false
   },
   "dwd_ewam": {
-   "n": 2129,
-   "hs_bias": -0.084,
-   "hs_rmse": 0.473,
-   "hs_si": 0.181,
-   "tp_bias": -1.42,
-   "tp_mae": 1.73,
-   "dir_mae": 11.9,
-   "dir_bias": -2.5,
-   "tm_bias": 2.68,
-   "obs_hs": 2.37,
+   "n": 2121,
+   "hs_bias": -0.089,
+   "hs_rmse": 0.424,
+   "hs_si": 0.164,
+   "tp_bias": -1.61,
+   "tp_mae": 1.79,
+   "dir_mae": 13.5,
+   "dir_bias": -3.2,
+   "tm_bias": 2.34,
+   "obs_hs": 2.28,
    "tp_type": "mean",
    "eligible": false
   }
  },
  "best": {
-  "wave": "ecmwf_wam",
-  "wind": "meteofrance_seamless"
+  "wave": "ecmwf_wam"
  },
  "confidence": "alta",
  "vs": "ncep_gfswave016",
- "margin": 0.961,
+ "margin": 0.885,
  "per_buoy": {
   "cmems:Gijon-coast-buoy": {
-   "n": 689,
+   "n": 684,
    "best": "ecmwf_wam",
-   "km": 7.8
+   "km": 8.2
   },
   "cmems:6200025": {
-   "n": 720,
+   "n": 718,
    "best": "ecmwf_wam",
-   "km": 22.4
+   "km": 22.3
   },
   "cmems:6200082": {
-   "n": 720,
+   "n": 719,
    "best": "ecmwf_wam",
-   "km": 84.5
+   "km": 83.5
   }
  },
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.084,
+  "hs": 0.099,
   "hours": 744,
   "point": [
-   43.5811,
-   -5.9509
+   43.5775,
+   -5.9617
   ],
   "mean_hs": {
-   "ncep_gfswave016": 1.7,
-   "ncep_gfswave025": 1.84,
-   "meteofrance_wave": 1.92,
-   "ecmwf_wam": 1.98,
-   "dwd_ewam": 1.86
+   "ncep_gfswave016": 1.62,
+   "ncep_gfswave025": 1.77,
+   "meteofrance_wave": 1.77,
+   "ecmwf_wam": 1.82,
+   "dwd_ewam": 1.71
   },
   "cell": [
    43.666668,
@@ -135,74 +134,71 @@
   "stations": [
    "cmems:6200025",
    "cmems:6200082",
-   "cmems:6201070"
+   "cmems:6201030"
   ],
   "current": "gfs_seamless",
   "models": {
-   "meteofrance_seamless": {
-    "n": 2142,
-    "spd_bias": 0.074,
-    "spd_bias_ms": 0.38,
-    "spd_rmse": 1.72,
-    "dir_mae": 50.3,
-    "dir_bias": 37.8,
-    "dir_n": 1393,
-    "obs_spd": 5.07
-   },
    "icon_seamless": {
-    "n": 2142,
-    "spd_bias": 0.157,
-    "spd_bias_ms": 0.79,
-    "spd_rmse": 1.767,
-    "dir_mae": 55.2,
-    "dir_bias": 40.6,
-    "dir_n": 1393,
-    "obs_spd": 5.07
+    "n": 1771,
+    "spd_bias": 0.215,
+    "spd_bias_ms": 1.27,
+    "spd_rmse": 2.093,
+    "dir_mae": 44.9,
+    "dir_bias": 34.4,
+    "dir_n": 916,
+    "obs_spd": 5.93
    },
    "ecmwf_ifs": {
-    "n": 2142,
-    "spd_bias": 0.195,
-    "spd_bias_ms": 0.99,
-    "spd_rmse": 1.874,
-    "dir_mae": 55.2,
-    "dir_bias": 42.3,
-    "dir_n": 1393,
-    "obs_spd": 5.07
+    "n": 1771,
+    "spd_bias": 0.251,
+    "spd_bias_ms": 1.49,
+    "spd_rmse": 2.172,
+    "dir_mae": 44.6,
+    "dir_bias": 34.4,
+    "dir_n": 916,
+    "obs_spd": 5.93
+   },
+   "meteofrance_seamless": {
+    "n": 1771,
+    "spd_bias": 0.212,
+    "spd_bias_ms": 1.26,
+    "spd_rmse": 2.225,
+    "dir_mae": 39.0,
+    "dir_bias": 32.4,
+    "dir_n": 916,
+    "obs_spd": 5.93
    },
    "gfs_seamless": {
-    "n": 2142,
-    "spd_bias": 0.267,
-    "spd_bias_ms": 1.35,
-    "spd_rmse": 2.059,
-    "dir_mae": 55.7,
-    "dir_bias": 43.6,
-    "dir_n": 1393,
-    "obs_spd": 5.07
+    "n": 1771,
+    "spd_bias": 0.264,
+    "spd_bias_ms": 1.57,
+    "spd_rmse": 2.483,
+    "dir_mae": 46.1,
+    "dir_bias": 36.7,
+    "dir_n": 916,
+    "obs_spd": 5.93
    }
   },
-  "best": "meteofrance_seamless",
-  "confidence": "alta",
-  "vs": "gfs_seamless",
-  "margin": 0.197,
+  "confidence": "baja",
   "per_station": {
    "cmems:6200025": {
-    "n": 708,
+    "n": 703,
     "best": "meteofrance_seamless",
-    "km": 22.4,
+    "km": 22.3,
     "kind": "buoy",
     "z": null
    },
    "cmems:6200082": {
-    "n": 714,
-    "best": "meteofrance_seamless",
-    "km": 84.5,
+    "n": 710,
+    "best": null,
+    "km": 83.5,
     "kind": "buoy",
     "z": null
    },
-   "cmems:6201070": {
-    "n": 720,
-    "best": "icon_seamless",
-    "km": 131.5,
+   "cmems:6201030": {
+    "n": 358,
+    "best": "ecmwf_ifs",
+    "km": 99.5,
     "kind": "buoy",
     "z": null
    }

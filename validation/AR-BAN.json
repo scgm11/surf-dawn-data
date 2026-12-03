@@ -1,21 +1,21 @@
 {
  "region": "AR-BAN",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave025",
  "fixed": true,
  "spread": {
-  "hs": 0.102,
+  "hs": 0.112,
   "hours": 744,
   "point": [
-   -36.7883,
-   -56.6764
+   -36.7203,
+   -56.6735
   ],
   "mean_hs": {
-   "ncep_gfswave025": 1.29,
-   "meteofrance_wave": 1.33,
-   "ecmwf_wam": 1.07
+   "ncep_gfswave025": 0.99,
+   "meteofrance_wave": 0.93,
+   "ecmwf_wam": 0.78
   },
   "cell": [
    -36.75,

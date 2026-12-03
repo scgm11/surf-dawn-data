@@ -1,22 +1,22 @@
 {
  "region": "ID-JAV-E",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.073,
+  "hs": 0.089,
   "hours": 744,
   "point": [
    -8.6061,
    114.0244
   ],
   "mean_hs": {
-   "ncep_gfswave016": 1.6,
-   "ncep_gfswave025": 1.72,
-   "meteofrance_wave": 1.71,
-   "ecmwf_wam": 1.87
+   "ncep_gfswave016": 1.24,
+   "ncep_gfswave025": 1.32,
+   "meteofrance_wave": 1.44,
+   "ecmwf_wam": 1.55
   },
   "cell": [
    -8.666666,

@@ -1,21 +1,21 @@
 {
  "region": "ZA-KZN-DBN",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave025",
  "fixed": false,
  "spread": {
-  "hs": 0.061,
+  "hs": 0.069,
   "hours": 744,
   "point": [
-   -29.8531,
-   31.0402
+   -29.8461,
+   31.0381
   ],
   "mean_hs": {
-   "ncep_gfswave025": 1.59,
-   "meteofrance_wave": 1.61,
-   "ecmwf_wam": 1.48
+   "ncep_gfswave025": 1.69,
+   "meteofrance_wave": 1.68,
+   "ecmwf_wam": 1.52
   },
   "cell": [
    -30.0,

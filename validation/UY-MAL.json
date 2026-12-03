@@ -1,25 +1,25 @@
 {
  "region": "UY-MAL",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave025",
  "fixed": true,
  "spread": {
-  "hs": 0.123,
+  "hs": 0.243,
   "hours": 744,
   "point": [
-   -34.9072,
-   -54.8199
+   -34.9126,
+   -55.015
   ],
   "mean_hs": {
-   "ncep_gfswave025": 1.36,
-   "meteofrance_wave": 1.11,
-   "ecmwf_wam": 1.46
+   "ncep_gfswave025": 0.92,
+   "meteofrance_wave": 0.8,
+   "ecmwf_wam": 0.54
   },
   "cell": [
    -35.0,
-   -54.75
+   -55.0
   ]
  },
  "confidence": "media",

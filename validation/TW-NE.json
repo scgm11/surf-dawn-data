@@ -1,22 +1,22 @@
 {
  "region": "TW-NE",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.068,
+  "hs": 0.062,
   "hours": 744,
   "point": [
-   24.9522,
-   121.9169
+   25.0218,
+   121.9447
   ],
   "mean_hs": {
-   "ncep_gfswave016": 1.85,
-   "ncep_gfswave025": 1.85,
-   "meteofrance_wave": 1.73,
-   "ecmwf_wam": 1.75
+   "ncep_gfswave016": 1.48,
+   "ncep_gfswave025": 1.48,
+   "meteofrance_wave": 1.36,
+   "ecmwf_wam": 1.44
   },
   "cell": [
    25.0,

@@ -1,22 +1,22 @@
 {
  "region": "IN-W",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.116,
+  "hs": 0.131,
   "hours": 744,
   "point": [
    8.7328,
    76.7054
   ],
   "mean_hs": {
-   "ncep_gfswave016": 0.79,
-   "ncep_gfswave025": 0.83,
-   "meteofrance_wave": 1.02,
-   "ecmwf_wam": 0.95
+   "ncep_gfswave016": 0.53,
+   "ncep_gfswave025": 0.58,
+   "meteofrance_wave": 0.74,
+   "ecmwf_wam": 0.65
   },
   "cell": [
    8.666668,

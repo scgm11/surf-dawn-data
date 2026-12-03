@@ -1,23 +1,23 @@
 {
  "region": "IT-SAR",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.14,
+  "hs": 0.132,
   "hours": 744,
   "point": [
    39.5485,
    8.4525
   ],
   "mean_hs": {
-   "ncep_gfswave016": 0.85,
-   "ncep_gfswave025": 0.94,
-   "meteofrance_wave": 1.04,
-   "ecmwf_wam": 1.06,
-   "dwd_ewam": 0.91
+   "ncep_gfswave016": 1.15,
+   "ncep_gfswave025": 1.23,
+   "meteofrance_wave": 1.29,
+   "ecmwf_wam": 1.31,
+   "dwd_ewam": 1.11
   },
   "cell": [
    39.5,

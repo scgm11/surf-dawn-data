@@ -1,22 +1,22 @@
 {
  "region": "JP-IBA",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.071,
+  "hs": 0.099,
   "hours": 744,
   "point": [
-   36.3125,
-   140.5887
+   36.2992,
+   140.5679
   ],
   "mean_hs": {
-   "ncep_gfswave016": 1.33,
-   "ncep_gfswave025": 1.45,
-   "meteofrance_wave": 1.39,
-   "ecmwf_wam": 1.36
+   "ncep_gfswave016": 1.07,
+   "ncep_gfswave025": 1.2,
+   "meteofrance_wave": 1.15,
+   "ecmwf_wam": 1.09
   },
   "cell": [
    36.333336,

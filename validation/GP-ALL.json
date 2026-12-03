@@ -1,64 +1,64 @@
 {
  "region": "GP-ALL",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [
   "cmems:4100134"
  ],
  "wave": {
   "ecmwf_wam": {
-   "n": 206,
-   "hs_bias": -0.009,
-   "hs_rmse": 0.085,
-   "hs_si": 0.063,
+   "n": 198,
+   "hs_bias": 0.002,
+   "hs_rmse": 0.113,
+   "hs_si": 0.091,
    "tp_bias": null,
    "tp_mae": null,
-   "dir_mae": null,
-   "dir_bias": null,
+   "dir_mae": 13.8,
+   "dir_bias": -13.8,
    "tm_bias": null,
-   "obs_hs": 1.33,
+   "obs_hs": 1.25,
    "tp_type": "peak",
    "eligible": true
   },
   "ncep_gfswave016": {
-   "n": 206,
-   "hs_bias": -0.228,
-   "hs_rmse": 0.319,
-   "hs_si": 0.073,
+   "n": 198,
+   "hs_bias": -0.236,
+   "hs_rmse": 0.324,
+   "hs_si": 0.106,
    "tp_bias": null,
    "tp_mae": null,
-   "dir_mae": null,
-   "dir_bias": null,
+   "dir_mae": 13.6,
+   "dir_bias": -13.6,
    "tm_bias": null,
-   "obs_hs": 1.33,
+   "obs_hs": 1.25,
    "tp_type": "primary",
    "eligible": true
   },
   "ncep_gfswave025": {
-   "n": 206,
-   "hs_bias": -0.229,
-   "hs_rmse": 0.32,
-   "hs_si": 0.073,
+   "n": 198,
+   "hs_bias": -0.236,
+   "hs_rmse": 0.324,
+   "hs_si": 0.106,
    "tp_bias": null,
    "tp_mae": null,
-   "dir_mae": null,
-   "dir_bias": null,
+   "dir_mae": 13.6,
+   "dir_bias": -13.6,
    "tm_bias": null,
-   "obs_hs": 1.33,
+   "obs_hs": 1.25,
    "tp_type": "primary",
    "eligible": true
   },
   "meteofrance_wave": {
-   "n": 206,
-   "hs_bias": -0.258,
-   "hs_rmse": 0.365,
-   "hs_si": 0.093,
+   "n": 198,
+   "hs_bias": -0.205,
+   "hs_rmse": 0.336,
+   "hs_si": 0.173,
    "tp_bias": null,
    "tp_mae": null,
-   "dir_mae": null,
-   "dir_bias": null,
+   "dir_mae": 24.6,
+   "dir_bias": -24.6,
    "tm_bias": null,
-   "obs_hs": 1.33,
+   "obs_hs": 1.25,
    "tp_type": "mean",
    "eligible": false
   }
@@ -68,10 +68,10 @@
  },
  "confidence": "baja",
  "vs": "ncep_gfswave016",
- "margin": 2.753,
+ "margin": 1.867,
  "per_buoy": {
   "cmems:4100134": {
-   "n": 206,
+   "n": 198,
    "best": "ecmwf_wam",
    "km": 17.2
   }
@@ -79,17 +79,17 @@
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.132,
+  "hs": 0.117,
   "hours": 744,
   "point": [
    16.3334,
    -61.3389
   ],
   "mean_hs": {
-   "ncep_gfswave016": 1.12,
-   "ncep_gfswave025": 0.89,
-   "meteofrance_wave": 0.9,
-   "ecmwf_wam": 1.16
+   "ncep_gfswave016": 1.34,
+   "ncep_gfswave025": 1.1,
+   "meteofrance_wave": 1.07,
+   "ecmwf_wam": 1.33
   },
   "cell": [
    16.5,

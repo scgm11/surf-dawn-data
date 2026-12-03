@@ -1,22 +1,22 @@
 {
  "region": "PH-SIA",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.18,
+  "hs": 0.139,
   "hours": 744,
   "point": [
-   9.8136,
-   126.1633
+   9.8441,
+   126.1569
   ],
   "mean_hs": {
-   "ncep_gfswave016": 1.21,
-   "ncep_gfswave025": 1.16,
-   "meteofrance_wave": 0.73,
-   "ecmwf_wam": 1.13
+   "ncep_gfswave016": 1.49,
+   "ncep_gfswave025": 1.44,
+   "meteofrance_wave": 1.06,
+   "ecmwf_wam": 1.52
   },
   "cell": [
    9.833334,

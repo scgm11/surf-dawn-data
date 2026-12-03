@@ -1,21 +1,21 @@
 {
  "region": "UY-CAN",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave025",
  "fixed": true,
  "spread": {
-  "hs": 0.139,
+  "hs": 0.191,
   "hours": 744,
   "point": [
    -34.7806,
    -55.7568
   ],
   "mean_hs": {
-   "ncep_gfswave025": 0.93,
-   "meteofrance_wave": 0.76,
-   "ecmwf_wam": 0.73
+   "ncep_gfswave025": 0.72,
+   "meteofrance_wave": 0.54,
+   "ecmwf_wam": 0.52
   },
   "cell": [
    -35.0,

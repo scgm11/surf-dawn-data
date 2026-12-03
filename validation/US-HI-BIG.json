@@ -1,115 +1,43 @@
 {
  "region": "US-HI-BIG",
- "from": "2026-10-08",
- "to": "2026-11-07",
- "buoys": [
-  "cdip:187"
- ],
+ "from": "2026-11-03",
+ "to": "2026-12-03",
+ "buoys": [],
  "excluded": [
   {
    "id": "cdip:188",
-   "km": 7.2,
-   "why": "otro mar o abrigada: ve 43 % de las direcciones abiertas de los picos"
+   "km": 6.5,
+   "why": "otro mar o abrigada: ve 41 % de las direcciones abiertas de los picos"
   }
  ],
- "wave": {
-  "ecmwf_wam": {
-   "n": 140,
-   "hs_bias": 0.03,
-   "hs_rmse": 0.154,
-   "hs_si": 0.09,
-   "tp_bias": 0.39,
-   "tp_mae": 1.14,
-   "dir_mae": 39.8,
-   "dir_bias": 29.0,
-   "tm_bias": 2.27,
-   "obs_hs": 1.63,
-   "tp_type": "peak",
-   "eligible": true
-  },
-  "ncep_gfswave016": {
-   "n": 140,
-   "hs_bias": -0.348,
-   "hs_rmse": 0.596,
-   "hs_si": 0.112,
-   "tp_bias": -0.24,
-   "tp_mae": 1.2,
-   "dir_mae": 26.8,
-   "dir_bias": 17.8,
-   "tm_bias": 4.05,
-   "obs_hs": 1.63,
-   "tp_type": "primary",
-   "eligible": true
-  },
-  "ncep_gfswave025": {
-   "n": 140,
-   "hs_bias": -0.348,
-   "hs_rmse": 0.596,
-   "hs_si": 0.112,
-   "tp_bias": -0.24,
-   "tp_mae": 1.2,
-   "dir_mae": 26.8,
-   "dir_bias": 17.8,
-   "tm_bias": 4.05,
-   "obs_hs": 1.63,
-   "tp_type": "primary",
-   "eligible": true
-  },
-  "meteofrance_wave": {
-   "n": 140,
-   "hs_bias": -0.273,
-   "hs_rmse": 0.475,
-   "hs_si": 0.1,
-   "tp_bias": -2.16,
-   "tp_mae": 2.49,
-   "dir_mae": 41.1,
-   "dir_bias": 27.2,
-   "tm_bias": 2.12,
-   "obs_hs": 1.63,
-   "tp_type": "mean",
-   "eligible": false
-  }
- },
- "best": {
-  "wave": "ecmwf_wam"
- },
- "confidence": "baja",
- "vs": "ncep_gfswave016",
- "margin": 2.87,
- "per_buoy": {
-  "cdip:187": {
-   "n": 140,
-   "best": "ecmwf_wam",
-   "km": 115.7
-  }
- },
  "current": "ecmwf_wam",
  "fixed": false,
  "spread": {
-  "hs": 0.059,
+  "hs": 0.055,
   "hours": 744,
   "point": [
    19.9933,
    -155.2398
   ],
   "mean_hs": {
-   "ncep_gfswave016": 1.55,
-   "ncep_gfswave025": 1.55,
-   "meteofrance_wave": 1.76,
-   "ecmwf_wam": 1.64
+   "ncep_gfswave016": 2.13,
+   "ncep_gfswave025": 2.13,
+   "meteofrance_wave": 2.41,
+   "ecmwf_wam": 2.27
   },
   "cell": [
    20.0,
    -155.16667
   ]
  },
+ "confidence": "media",
  "wind": {
   "stations": [],
   "current": "gfs_seamless",
   "excluded": [
    {
     "id": "ndbc:ILOH1",
-    "km": 4.3,
+    "km": 4.5,
     "why": "otro mar o abrigada: ve 12 % de las direcciones abiertas de los picos"
    },
    {

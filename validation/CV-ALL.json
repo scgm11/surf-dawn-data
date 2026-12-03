@@ -1,26 +1,26 @@
 {
  "region": "CV-ALL",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.132,
+  "hs": 0.164,
   "hours": 744,
   "point": [
-   16.1125,
-   -22.9169
+   16.5972,
+   -22.907
   ],
   "mean_hs": {
-   "ncep_gfswave016": 1.03,
-   "ncep_gfswave025": 0.95,
-   "meteofrance_wave": 1.19,
-   "ecmwf_wam": 0.87
+   "ncep_gfswave016": 1.4,
+   "ncep_gfswave025": 1.19,
+   "meteofrance_wave": 1.15,
+   "ecmwf_wam": 0.88
   },
   "cell": [
-   16.166668,
-   -23.0
+   16.666668,
+   -22.833328
   ]
  },
  "confidence": "media",

@@ -1,25 +1,26 @@
 {
  "region": "PA-PAC",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.173,
+  "hs": 0.088,
   "hours": 744,
   "point": [
-   7.3092,
-   -80.3849
+   7.4312,
+   -80.197
   ],
   "mean_hs": {
-   "ncep_gfswave016": 0.81,
-   "meteofrance_wave": 1.24,
-   "ecmwf_wam": 1.11
+   "ncep_gfswave016": 0.9,
+   "ncep_gfswave025": 0.95,
+   "meteofrance_wave": 0.99,
+   "ecmwf_wam": 0.82
   },
   "cell": [
    7.333334,
-   -80.33333
+   -80.166664
   ]
  },
  "confidence": "media",

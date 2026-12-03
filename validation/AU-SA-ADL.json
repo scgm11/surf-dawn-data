@@ -1,0 +1,110 @@
+{
+ "region": "AU-SA-ADL",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
+ "buoys": [
+  "aodn:brighton",
+  "aodn:north-kangaroo-island"
+ ],
+ "excluded": [
+  {
+   "id": "cmems:BlackPoint",
+   "km": 22.3,
+   "why": "otro mar o abrigada: ve 0 % de las direcciones abiertas de los picos"
+  },
+  {
+   "id": "aodn:victor-harbouroffshore",
+   "km": 35.0,
+   "why": "otro mar o abrigada: ve 10 % de las direcciones abiertas de los picos"
+  },
+  {
+   "id": "aodn:black-point",
+   "km": 117.5,
+   "why": "otro mar o abrigada: ve 0 % de las direcciones abiertas de los picos"
+  }
+ ],
+ "wave": {
+  "ncep_gfswave025": {
+   "n": 1413,
+   "hs_bias": -0.092,
+   "hs_rmse": 0.245,
+   "hs_si": 0.248,
+   "tp_bias": -0.23,
+   "tp_mae": 2.18,
+   "dir_mae": 29.2,
+   "dir_bias": -17.8,
+   "tm_bias": 3.75,
+   "obs_hs": 0.93,
+   "tp_type": "primary",
+   "eligible": true
+  },
+  "ecmwf_wam": {
+   "n": 1413,
+   "hs_bias": 0.174,
+   "hs_rmse": 0.233,
+   "hs_si": 0.182,
+   "tp_bias": 2.37,
+   "tp_mae": 2.95,
+   "dir_mae": 19.1,
+   "dir_bias": -7.0,
+   "tm_bias": 3.7,
+   "obs_hs": 0.93,
+   "tp_type": "peak",
+   "eligible": true
+  },
+  "meteofrance_wave": {
+   "n": 1413,
+   "hs_bias": 0.035,
+   "hs_rmse": 0.166,
+   "hs_si": 0.176,
+   "tp_bias": -0.26,
+   "tp_mae": 2.59,
+   "dir_mae": 17.6,
+   "dir_bias": -2.1,
+   "tm_bias": 3.71,
+   "obs_hs": 0.93,
+   "tp_type": "mean",
+   "eligible": false
+  }
+ },
+ "best": {
+  "wave": "ncep_gfswave025"
+ },
+ "confidence": "baja",
+ "vs": "ecmwf_wam",
+ "margin": -0.049,
+ "per_buoy": {
+  "aodn:brighton": {
+   "n": 722,
+   "best": "ncep_gfswave025",
+   "km": 13.7
+  },
+  "aodn:north-kangaroo-island": {
+   "n": 691,
+   "best": "ncep_gfswave025",
+   "km": 139.9
+  }
+ },
+ "current": "ecmwf_wam",
+ "fixed": false,
+ "spread": {
+  "hs": 0.047,
+  "hours": 744,
+  "point": [
+   -35.262,
+   138.4597
+  ],
+  "mean_hs": {
+   "meteofrance_wave": 0.67,
+   "ecmwf_wam": 0.66
+  },
+  "cell": [
+   -35.25,
+   138.5
+  ]
+ },
+ "wind": {
+  "stations": [],
+  "current": "gfs_seamless"
+ }
+}

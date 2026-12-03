@@ -1,21 +1,21 @@
 {
  "region": "CO-CAR",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.132,
+  "hs": 0.129,
   "hours": 744,
   "point": [
    11.2709,
    -73.8409
   ],
   "mean_hs": {
-   "ncep_gfswave016": 0.85,
-   "meteofrance_wave": 1.0,
-   "ecmwf_wam": 0.78
+   "ncep_gfswave016": 1.08,
+   "meteofrance_wave": 1.28,
+   "ecmwf_wam": 0.99
   },
   "cell": [
    11.333334,

@@ -1,22 +1,22 @@
 {
  "region": "BR-NOR",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.1,
+  "hs": 0.096,
   "hours": 744,
   "point": [
-   -3.842,
-   -32.42
+   -3.8446,
+   -32.428
   ],
   "mean_hs": {
-   "ncep_gfswave016": 1.29,
+   "ncep_gfswave016": 1.28,
    "ncep_gfswave025": 1.37,
-   "meteofrance_wave": 1.54,
-   "ecmwf_wam": 1.18
+   "meteofrance_wave": 1.55,
+   "ecmwf_wam": 1.21
   },
   "cell": [
    -3.833333,

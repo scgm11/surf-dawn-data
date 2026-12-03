@@ -1,12 +1,12 @@
 {
  "region": "BR-RS",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave025",
  "fixed": true,
  "spread": {
-  "hs": 0.069,
+  "hs": 0.071,
   "hours": 744,
   "point": [
    -30.25,
@@ -14,8 +14,8 @@
   ],
   "mean_hs": {
    "ncep_gfswave025": 1.56,
-   "meteofrance_wave": 1.47,
-   "ecmwf_wam": 1.7
+   "meteofrance_wave": 1.43,
+   "ecmwf_wam": 1.65
   },
   "cell": [
    -30.25,

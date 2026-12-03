@@ -1,7 +1,7 @@
 {
  "region": "NZ-RAG",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave025",
  "fixed": false,
@@ -13,9 +13,9 @@
    174.7999
   ],
   "mean_hs": {
-   "ncep_gfswave025": 1.6,
-   "meteofrance_wave": 1.74,
-   "ecmwf_wam": 1.92
+   "ncep_gfswave025": 1.37,
+   "meteofrance_wave": 1.52,
+   "ecmwf_wam": 1.65
   },
   "cell": [
    -37.75,

@@ -1,22 +1,22 @@
 {
  "region": "JP-SHK",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.087,
+  "hs": 0.118,
   "hours": 744,
   "point": [
-   33.5794,
-   134.36
+   33.5949,
+   134.3622
   ],
   "mean_hs": {
-   "ncep_gfswave016": 1.35,
-   "ncep_gfswave025": 1.49,
-   "meteofrance_wave": 1.57,
-   "ecmwf_wam": 1.42
+   "ncep_gfswave016": 0.9,
+   "ncep_gfswave025": 1.09,
+   "meteofrance_wave": 0.94,
+   "ecmwf_wam": 0.95
   },
   "cell": [
    33.5,

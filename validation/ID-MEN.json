@@ -1,22 +1,22 @@
 {
  "region": "ID-MEN",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave016",
  "fixed": false,
  "spread": {
-  "hs": 0.101,
+  "hs": 0.122,
   "hours": 744,
   "point": [
-   -2.4028,
-   99.8555
+   -2.3845,
+   99.8379
   ],
   "mean_hs": {
-   "ncep_gfswave016": 1.26,
-   "ncep_gfswave025": 1.55,
-   "meteofrance_wave": 1.56,
-   "ecmwf_wam": 1.62
+   "ncep_gfswave016": 1.0,
+   "ncep_gfswave025": 1.25,
+   "meteofrance_wave": 1.29,
+   "ecmwf_wam": 1.02
   },
   "cell": [
    -2.333333,

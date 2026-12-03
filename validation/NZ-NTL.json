@@ -1,21 +1,21 @@
 {
  "region": "NZ-NTL",
- "from": "2026-10-08",
- "to": "2026-11-07",
+ "from": "2026-11-03",
+ "to": "2026-12-03",
  "buoys": [],
  "current": "ncep_gfswave025",
  "fixed": false,
  "spread": {
-  "hs": 0.063,
+  "hs": 0.067,
   "hours": 744,
   "point": [
-   -35.9605,
-   173.7492
+   -35.9508,
+   173.7409
   ],
   "mean_hs": {
-   "ncep_gfswave025": 2.16,
-   "meteofrance_wave": 2.04,
-   "ecmwf_wam": 1.94
+   "ncep_gfswave025": 1.84,
+   "meteofrance_wave": 1.74,
+   "ecmwf_wam": 1.67
   },
   "cell": [
    -36.0,
