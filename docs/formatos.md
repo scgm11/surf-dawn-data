@@ -475,6 +475,6 @@ la grilla), `o` (lo que se le suma a GLORYS para llevarlo a GLO12, en unidades p
 g/kg, como en el del día); `q`, por boca (`"lat,lon"` de `bocas.json`), su caudal normal de cada mes en m³/s;
 `src`. Lo normal se rehace entero cuando cambia una versión de Copernicus (su nombre la lleva, `_202406`, y
 cada corrida busca la más nueva en su catálogo STAC) o cuando GLORYS tiene un año entero más (la ventana
-corre un año); si no, solo se calculan los picos nuevos. `caudal.json`: por boca, `q0` y el caudal de cada
+corre un año); si no, solo se calculan los picos nuevos, al día siguiente de agregarlos. `caudal.json`: por boca, `q0` y el caudal de cada
 día en m³/s desde el 1/1/2016; cada corrida baja el de las bocas que falten con lo que sobra de 7.000
 llamadas de Open-Meteo (unas 285 por boca).

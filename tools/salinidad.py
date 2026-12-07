@@ -26,8 +26,8 @@ Nothing is committed (no queue of data-commit): everything is in two releases.
   estado.json, what the others are made from (each spot's cell, the shift, what is normal, the mouths' normal flow,
   the versions); caudal.json, each mouth's flow by the day from 2016.
 
---normal (with --historia, every month) redoes estado.json when it lacks a spot, when GLORYS has a new whole year or
-when a version changed, and only then. --caudal N fills the mouths' flow of before with what is left of N calls of
+--normal (every day: it reads only Copernicus' catalog when nothing changed) adds to estado.json the spots it lacks
+and redoes it when GLORYS has a new whole year or a version changed. --caudal N fills the mouths' flow of before with what is left of N calls of
 Open-Meteo's free API (10,000 a day) in the run, the day's flow counted, as era5.yml does: some 285 a mouth, 259
 mouths, about eleven days the first time. The Action is viento.yml's second job, every day at 05:07 UTC.
 

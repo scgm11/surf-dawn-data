@@ -10,8 +10,8 @@ name: Viento del mapa del tiempo y salinidad del mar
 # (hasta 3; a mano se puede pedir el año entero, del archivo de NOAA en AWS) y borra los de más de 400 días.
 # La salinidad del mar de cada pico para los teléfonos (tools/salinidad.py, docs/formatos.md "La salinidad del mar")
 # va en otro trabajo, una vez por día en la corrida de las 05:07, después del día nuevo de GLO12 de Copernicus (hacia
-# las 03:40 UTC): el archivo del día de cada zona en el release "salinidad" y, el día 5 de cada mes, lo normal y cada
-# pico por día desde 2010 en "salinidad-historia". Con lo que sobra de 7.000 llamadas de Open-Meteo, desde la IP del
+# las 03:40 UTC): el archivo del día de cada zona en el release "salinidad", lo normal de los picos que falten y, el
+# día 5 de cada mes, cada pico por día desde 2010 en "salinidad-historia". Con lo que sobra de 7.000 llamadas de Open-Meteo, desde la IP del
 # runner, baja el caudal de antes de las bocas que falten (unos once días la primera vez; después, nada).
 on:
   schedule:
@@ -25,7 +25,7 @@ on:
         required: false
         default: "3"
       salinidad:
-        description: "La salinidad del mar: nada, la del día (y el caudal de antes) o también lo normal y la historia (lo del día 5)"
+        description: "La salinidad del mar: nada, la del día (y el caudal de antes) o también la historia (lo del día 5)"
         type: choice
         options: ["nada", "dia", "mes"]
         default: "nada"
@@ -67,6 +67,6 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           QUE: ${{ inputs.salinidad || 'dia' }}
         run: |
-          args=(--dia --caudal 7000 --upload)
-          if [ "$QUE" = mes ] || [ "$(date -u +%d)" = 05 ]; then args=(--normal --historia "${args[@]}"); fi
+          args=(--normal --dia --caudal 7000 --upload)
+          if [ "$QUE" = mes ] || [ "$(date -u +%d)" = 05 ]; then args+=(--historia); fi
           python3 tools/salinidad.py "${args[@]}"
