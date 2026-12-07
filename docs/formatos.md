@@ -410,3 +410,71 @@ ese orden, 2 × `n` × `n` bytes cada una (`u` y después `v`, como en `viento-<
 hora). Van las baldosas de 10° que tienen algún pico (`spots/r/`) y todas las de 40°: unos 490 KB por día.
 Quedan los últimos 400 días; `mapa.json` dice cuáles hay en `history` (`first`, `last`, `count`). Cada corrida
 de `viento.yml` agrega los que falten hasta ayer (ayer recién cuando NOAA publicó las 00 UTC de hoy).
+
+
+## La salinidad del mar: `salinidad/` y los releases `salinidad` y `salinidad-historia`
+
+Lo salada que está el agua en cada pico, para los teléfonos: la de Copernicus Marine GLO12
+(`GLOBAL_ANALYSISFORECAST_PHY_001_024`, por hora, 1/12°, la superficie) en la celda de mar del pico, y GLORYS
+(`GLOBAL_MULTIYEAR_PHY_001_030`, el reanálisis) para lo normal y para antes de junio de 2022. Las lee
+`tools/salinidad.py` de los almacenes ARCO de Copernicus (sin cuenta), una vez por día para todos los picos, en el
+segundo trabajo de `viento.yml`: los teléfonos no le piden nada a Copernicus ni a GloFAS, solo estos archivos.
+Todas las salinidades van en décimas de g/kg, enteros (la de Copernicus, en unidades prácticas, por
+35,16504 / 35), o `null` donde no hay dato. Los relojes no las leen.
+
+### `salinidad/bocas.json` — el agua dulce cerca de cada pico
+
+```json
+{"v":1,"z":{"UY-MAL":{"TÍO TOM":["boca",0.2,16.6,-34.87708,-55.07708,"Arroyo del Potrero"], ...}, ...}}
+```
+
+Por zona, los picos que tienen un río o una laguna cerca: la clase (`boca`, a 1,5 km o menos de una
+desembocadura de 3 m³/s o más; `cerca`, a 5 km o menos de una de 10 o más; `grande`, a 15 km o menos de una
+de 300 o más), los km, su caudal medio en m³/s, dónde pedirle a GloFAS el caudal del día (latitud y longitud,
+`null` si no hay de dónde) y su nombre (`null` si no tiene). Fuera de Uruguay es la desembocadura de
+HydroRIVERS que más pesa (su caudal sobre la distancia al cuadrado); en Uruguay, cada pico a mano, con los
+arroyos, las lagunas y el canal Andreoni. Lo arma `tools/agua_dulce.py`, a mano.
+
+### Release `salinidad` — `<ZONA>.json`, el día (teléfonos)
+
+```json
+{"v":1,"dia":"2026-12-07","t0":1795737600,"d0":1793145600,
+ "src":{"glo12":"202406","glorys":"202311","ventana":[1996,2025]},
+ "c":[{"h":[251,250,...],"d":[248,...],"n":[[262,241,252,272,281], ...]}, ...],
+ "s":{"TÍO TOM":{"c":0,"b":["boca",0.2,"Arroyo del Potrero"],"q":[12,11,...]},"LA BOCA":{"c":1}, ...}}
+```
+
+`c`, las celdas de mar de la zona (los picos que caen en la misma comparten la suya): `h`, la de cada hora
+desde `t0` (las 00 UTC de `dia` menos 240 horas) hasta 240 horas después de las 00 de `dia`, 480 valores (las
+últimas, `null` mientras GLO12 no llegue); `d`, la media de cada día de los 30 antes de `t0`, desde `d0`; `n`,
+lo normal de cada mes de enero a diciembre: [media, percentil 10, 25, 75 y 90] de las medias de ese mes en
+GLORYS en los 30 años de `ventana`, llevadas a GLO12 por lo que GLO12 da de más o de menos en los meses que
+tienen los dos. `s`, por pico: `c`, su celda; `b`, si tiene agua dulce cerca, [clase, km, nombre] de
+`bocas.json`; `q`, si su boca tiene caudal, el de GloFAS (Open-Meteo Flood, `river_discharge`) de cada día
+desde `d0`, 50 días, en décimas de veces lo normal de ese mes (su media de 2016 a 2025). `src`, las versiones
+de Copernicus de las que sale y los años de lo normal. Unos 20 KB por zona; se pisa cada día hacia las 05:20 UTC
+y el teléfono lo baja una vez por día.
+
+### Release `salinidad-historia` — cada día que pasó
+
+`<ZONA>.json`, para las sesiones de antes de lo que cubre el del día (el teléfono lo baja solo entonces,
+unos 240 KB):
+
+```json
+{"v":1,"d0":1262304000,"src":{"glo12":"202406","glorys":"202311"},
+ "c":[[252,249,...], ...],"s":{"TÍO TOM":{"c":0,"q0":1451606400,"q":[9,10,...]},"LA BOCA":{"c":1}, ...}}
+```
+
+Por celda, la media de cada día desde `d0` (1/1/2010) hasta el fin del mes pasado: GLORYS llevado a GLO12
+(como lo normal) hasta el 31/5/2022 y GLO12 desde el 1/6/2022. Por pico, su celda y, si su boca tiene
+caudal, el de cada día desde `q0` (1/1/2016) como en el del día. Se pone al día el día 5 de cada mes: agrega
+el mes que pasó, o se rehace entero si cambió una versión o un pico.
+
+`estado.json`, de lo que salen los otros: `s`, por pico (`ZONA/PICO`), su celda `c` ([latitud, longitud] de
+la grilla), `o` (lo que se le suma a GLORYS para llevarlo a GLO12, en unidades prácticas) y `n` (lo normal en
+g/kg, como en el del día); `q`, por boca (`"lat,lon"` de `bocas.json`), su caudal normal de cada mes en m³/s;
+`src`. Lo normal se rehace entero cuando cambia una versión de Copernicus (su nombre la lleva, `_202406`, y
+cada corrida busca la más nueva en su catálogo STAC) o cuando GLORYS tiene un año entero más (la ventana
+corre un año); si no, solo se calculan los picos nuevos. `caudal.json`: por boca, `q0` y el caudal de cada
+día en m³/s desde el 1/1/2016; cada corrida baja el de las bocas que falten con lo que sobra de 7.000
+llamadas de Open-Meteo (unas 285 por boca).

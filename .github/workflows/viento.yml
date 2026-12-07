@@ -1,4 +1,4 @@
-name: Viento del mapa del tiempo
+name: Viento del mapa del tiempo y salinidad del mar
 # El viento de GFS (NOAA) a 10 m para el mapa del tiempo de la app de iPhone, y la capa de olas de
 # Copernicus Marine vigente (tools/wind.py): toma el ciclo más nuevo completo en AWS, solo el viento de
 # cada hora (rangos del .idx), y deja viento-<CICLO>.bin (hasta 120 h, ~95 MB), viento-<CICLO>-mas.bin (de 120
@@ -8,9 +8,15 @@ name: Viento del mapa del tiempo
 # También deja el viento de cada día que pasó (una foto al mediodía de cada lugar, ~490 KB) en el release
 # "viento-historia", para el "Hace un año" del mapa: cada corrida agrega los días que falten hasta ayer
 # (hasta 3; a mano se puede pedir el año entero, del archivo de NOAA en AWS) y borra los de más de 400 días.
+# La salinidad del mar de cada pico para los teléfonos (tools/salinidad.py, docs/formatos.md "La salinidad del mar")
+# va en otro trabajo, una vez por día en la corrida de las 05:07, después del día nuevo de GLO12 de Copernicus (hacia
+# las 03:40 UTC): el archivo del día de cada zona en el release "salinidad" y, el día 5 de cada mes, lo normal y cada
+# pico por día desde 2010 en "salinidad-historia". Con lo que sobra de 7.000 llamadas de Open-Meteo, desde la IP del
+# runner, baja el caudal de antes de las bocas que falten (unos once días la primera vez; después, nada).
 on:
   schedule:
-    - cron: "7 5,11,17,23 * * *"     # 5 h después de cada ciclo de GFS (00, 06, 12 y 18 UTC)
+    - cron: "7 5 * * *"              # 5 h después de cada ciclo de GFS (00, 06, 12 y 18 UTC); la de las 05, con la salinidad
+    - cron: "7 11,17,23 * * *"
   workflow_dispatch:
     inputs:
       history:
@@ -18,15 +24,20 @@ on:
         type: string
         required: false
         default: "3"
+      salinidad:
+        description: "La salinidad del mar: nada, la del día (y el caudal de antes) o también lo normal y la historia (lo del día 5)"
+        type: choice
+        options: ["nada", "dia", "mes"]
+        default: "nada"
 permissions:
   contents: write
-concurrency:
-  group: viento
-  cancel-in-progress: false
 jobs:
   wind:
     runs-on: ubuntu-latest
     timeout-minutes: 120
+    concurrency:
+      group: viento
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -38,3 +49,24 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           HISTORY: ${{ inputs.history || '3' }}
         run: python3 tools/wind.py --upload --history "$HISTORY"
+  salinity:
+    if: github.event.schedule == '7 5 * * *' || (github.event_name == 'workflow_dispatch' && inputs.salinidad != 'nada')
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    concurrency:
+      group: salinidad
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy==2.3.4 numcodecs==0.17.1
+      - name: Salinidad
+        env:
+          GH_TOKEN: ${{ github.token }}
+          QUE: ${{ inputs.salinidad || 'dia' }}
+        run: |
+          args=(--dia --caudal 7000 --upload)
+          if [ "$QUE" = mes ] || [ "$(date -u +%d)" = 05 ]; then args=(--normal --historia "${args[@]}"); fi
+          python3 tools/salinidad.py "${args[@]}"

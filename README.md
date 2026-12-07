@@ -19,6 +19,7 @@ verificación de Search Console: no borrarlo.
 | `validation/` | Los modelos de olas y viento de Open-Meteo contra boyas y estaciones, por región; los controles de cada pico (`spots.md`); y los mareógrafos de la Armada de Uruguay guardados día a día (`armada/`, nivel cada 5 min en UTC: la página muestra solo 48 h) | `validate/` (Action `validation.yml`), `tools/check_spots.py` (Action `checks.yml`), `tools/lookup.py` (Action `lookup.yml`), `tools/armada.py` (Action `armada.yml`) |
 | `models.csv` | Los modelos elegidos por región (el resto usa la regla por defecto) | a mano, desde `validation/models-suggested.csv` |
 | `normals/` | Lo normal de cada región para Cómo viene en el iPhone: cuántos días de cada mes dan olas (`normals.json`) | la app, con las respuestas de ERA5 que baja `tools/era5_normals.py` (Action `era5.yml`, release `era5`) |
+| `salinidad/` | El agua dulce cerca de cada pico (`bocas.json`) para la salinidad del mar de los teléfonos, que va en los releases `salinidad` (el día de cada zona) y `salinidad-historia` (cada día desde 2010) | `tools/agua_dulce.py` (a mano); los releases, `tools/salinidad.py` (Action `viento.yml`) |
 | `seeds/` | Las tablas de las que sale todo: continentes, países, regiones y picos | a mano ([`seeds/README.md`](seeds/README.md)) |
 | `manual/` | El manual de las apps en PDF, el link público de la tienda Connect IQ: en español ([`manual/Surf-Dawn-manual.pdf`](https://scgm11.github.io/surf-dawn-data/manual/Surf-Dawn-manual.pdf)) y en inglés ([`manual/Surf-Dawn-manual-en.pdf`](https://scgm11.github.io/surf-dawn-data/manual/Surf-Dawn-manual-en.pdf)) | copiado de `docs/Surf-Dawn-manual.pdf` del repo de las apps en cada versión de la tienda |
 
@@ -122,6 +123,7 @@ pedido que ella haría, y lo publica en `normals/normals.json`, que el iPhone ba
 - Olas, viento, nivel del mar y puntos de olas: **Open-Meteo** (CC BY 4.0; uso no comercial
   gratis), con los modelos de NOAA, ECMWF, Météo-France, DWD, ECCC, JMA, UK Met Office y BoM.
 - Lo normal: el reanálisis **ERA5** y **ERA5-Ocean** de Copernicus (ECMWF), vía Open-Meteo.
+- La salinidad del mar: generado con información del **E.U. Copernicus Marine Service** (GLO12 y GLORYS); el caudal de los ríos, **GloFAS** (Copernicus Emergency Management Service, CC BY 4.0) vía Open-Meteo; las desembocaduras, **HydroRIVERS** (HydroSHEDS, Lehner y Grill 2013).
 - Mareas: SOHMA (Uruguay), DHN vía Epagri/CIRAM (Brasil), NOAA CO-OPS (dominio público), JMA
   (Public Data License 1.0), Marine Institute (CC BY 4.0), LINZ (CC BY 4.0, Crown copyright) y
   TICON-3 (CC BY 4.0, Hart-Davis et al. 2022) y el modelo GOT5.6 (NASA GSFC, dominio público), con pyTMD.
