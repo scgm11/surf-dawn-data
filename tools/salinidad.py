@@ -7,7 +7,7 @@ so a phone makes one request a zone a day, and one more, once, for the sessions 
 - The salinity is Copernicus Marine's GLO12 (GLOBAL_ANALYSISFORECAST_PHY_001_024: hourly, 1/12 degree, the surface,
   from 1/6/2022 to some ten days ahead, a new day every day at ~03:40 UTC) at the spot's sea cell, read from the ARCO
   stores (zarr, no account; numcodecs for the blosc) in blocks of 16 x 16 cells and 134 days: some 400 blocks for all the
-  spot, ~2 minutes. GLORYS (GLOBAL_MULTIYEAR_PHY_001_030, the reanalysis, from 1993) for before. The days round
+  spots, ~2 minutes. GLORYS (GLOBAL_MULTIYEAR_PHY_001_030, the reanalysis, from 1993) for before. The days round
   today go by the hour, which moves with the tide at the mouths.
 - What is normal is GLORYS' monthly means of 30 years (the last 30 it has whole, 1996-2025 in 2026) in the same cell,
   moved onto GLO12 by what GLO12 gives more or less than GLORYS over the months both have (the two models differ most
