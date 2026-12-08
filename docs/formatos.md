@@ -428,12 +428,14 @@ Todas las salinidades van en décimas de g/kg, enteros (la de Copernicus, en uni
 {"v":1,"z":{"UY-MAL":{"TÍO TOM":["boca",0.2,16.6,-34.87708,-55.07708,"Arroyo del Potrero"], ...}, ...}}
 ```
 
-Por zona, los picos que tienen un río o una laguna cerca: la clase (`boca`, a 1,5 km o menos de una
-desembocadura de 3 m³/s o más; `cerca`, a 5 km o menos de una de 10 o más; `grande`, a 15 km o menos de una
-de 300 o más), los km, su caudal medio en m³/s, dónde pedirle a GloFAS el caudal del día (latitud y longitud,
-`null` si no hay de dónde) y su nombre (`null` si no tiene). Fuera de Uruguay es la desembocadura de
-HydroRIVERS que más pesa (su caudal sobre la distancia al cuadrado); en Uruguay, cada pico a mano, con los
-arroyos, las lagunas y el canal Andreoni. Lo arma `tools/agua_dulce.py`, a mano.
+Por zona, los picos a los que llega un río o una laguna: la clase (`boca`, a 1,5 km o menos de una
+desembocadura de 3 m³/s o más; `cerca`, más lejos pero a su alcance), los km, su caudal medio en m³/s, dónde
+pedirle a GloFAS el caudal del día (latitud y longitud, `null` si no hay de dónde) y su nombre (`null` si no
+tiene). El alcance de una desembocadura es medio km por la raíz de su caudal medio, entre 1 y 15 km (el arroyo
+Maldonado, 29 m³/s, 2,7 km; una laguna sin caudal, 1,5). Fuera de Uruguay es, de las que llegan, la que más
+pesa (su caudal sobre la distancia al cuadrado); en Uruguay, cada pico a mano, con los arroyos, las lagunas y
+el canal Andreoni. Lo arma `tools/agua_dulce.py`, a mano (`--clases` vuelve a sacar las clases del mismo
+archivo, sin HydroRIVERS).
 
 ### Release `salinidad` — `<ZONA>.json`, el día (teléfonos)
 
