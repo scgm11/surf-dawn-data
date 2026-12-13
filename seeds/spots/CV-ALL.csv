@@ -1,4 +1,9 @@
 name,lat,lon,type,conf,src,flags,note
 PONTA PRETA,16.6066,-22.9300,P,V,local,nosnap swell=345 checked,Sal; satélite 2026-11
 SANTA MARIA,16.5972,-22.9070,B,V,local,nosnap checked,Sal; satélite 2026-11
+PONTA DO SINÓ,16.5851,-22.9210,R,V,web:wikipedia,,Sal; punta del faro
+PONTA LEME,16.5921,-22.8870,P,V,web:wikipedia,,Sal; Ponta do Leme Velho
+MONTE LEÃO,16.6900,-22.9780,R,K,web:wikipedia,,Sal; costa oeste; posición aproximada
+ALIBABA,16.7258,-22.9867,R,K,web:ikointl,,Sal; costa oeste; posición aproximada
+PALMEIRA,16.7580,-22.9820,R,K,web:wikipedia,,Sal; posición del pueblo
 PRAIA DE CHAVES,16.1143,-22.9197,B,V,web:wikipedia,,Boa Vista
