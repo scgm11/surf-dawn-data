@@ -1,77 +1,125 @@
+  osmdata: downloading https://osmdata.openstreetmap.de/download/coastlines-split-4326.zip
+  osmdata: 884752 coastline pieces
 UY-CAN      16 spots  1026 bytes  vaa60ce
 UY-MAL      31 spots  1896 bytes  v922052
 UY-ROC      28 spots  1586 bytes  vf5cf40
 AR-MDP      22 spots  1303 bytes  v9914be
 AR-BAN      16 spots  1169 bytes  vd466e7
 AR-SUR       6 spots   587 bytes  v082a28
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 BR-RS       18 spots  1213 bytes  v2616bd
 BR-RS-SUL    2 spots   359 bytes  vc55832
 BR-SC-FLN   14 spots  1039 bytes  ve9aa53
 BR-SC-SUL    6 spots   551 bytes  v18bda9
-BR-SC-NOR   20 spots  1331 bytes  v46397d
+BR-SC-NOR   20 spots  1331 bytes  ve46017
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 BR-SP       30 spots  1629 bytes  v92870c
 BR-RJ       17 spots   967 bytes  vcf9b02
 BR-RJL      20 spots  1251 bytes  vbf3a72
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 BR-ES       18 spots  1153 bytes  vd3fd83
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
+  open-meteo: ncep_gfswave016 at -16.4950,-39.0685: No data is available for this location
+  open-meteo: ncep_gfswave016 at -16.5916,-39.0881: No data is available for this location
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
+  open-meteo: ncep_gfswave016 at -15.1667,-38.8333: No data is available for this location
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
+  open-meteo: ncep_gfswave016 at -15.1667,-38.6667: No data is available for this location
+  open-meteo: ncep_gfswave016 at -15.3333,-38.8333: No data is available for this location
+  open-meteo: ncep_gfswave016 at -16.6667,-39.0000: No data is available for this location
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
+  open-meteo: ncep_gfswave016 at -16.5000,-38.8333: No data is available for this location
+  open-meteo: ncep_gfswave016 at -16.3333,-38.8333: No data is available for this location
+  open-meteo: ncep_gfswave016 at -16.6667,-38.8333: No data is available for this location
+  open-meteo: ncep_gfswave016 at -16.8333,-39.0000: No data is available for this location
+  open-meteo: ncep_gfswave016 at -16.5000,-38.6667: No data is available for this location
+  open-meteo: ncep_gfswave016 at -16.1667,-38.8333: No data is available for this location
+  open-meteo: ncep_gfswave016 at -16.8333,-38.8333: No data is available for this location
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
+  open-meteo: ncep_gfswave016 at -16.6667,-38.6667: No data is available for this location
 BR-BA       20 spots  1171 bytes  v504839
 BR-NE-CE    12 spots   874 bytes  ve6409c
 BR-NE-RN    12 spots   986 bytes  v7e1ec6
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 BR-NE-PE    10 spots   794 bytes  va06d55
 BR-NOR       5 spots   459 bytes  vf5f174
 CL-NOR      11 spots   841 bytes  v72e892
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 CL-CEN      20 spots  1451 bytes  v1a0ab5
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 CL-PIC      10 spots   846 bytes  vbd77d9
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 CL-MAU      14 spots  1059 bytes  veee41c
 CL-SUR      10 spots   785 bytes  vb4123b
 PE-NOR      10 spots   835 bytes  v4753fa
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 PE-LLB       8 spots   751 bytes  v36a399
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 PE-LIM      15 spots  1200 bytes  va97b59
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 PE-SUR       5 spots   498 bytes  vbfa649
 EC-COS      13 spots   974 bytes  v6be511
 EC-GAL       5 spots   505 bytes  v7b5f13
 CO-PAC       5 spots   476 bytes  ve55bd7
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 CO-CAR       5 spots   551 bytes  v5f7019
 VE-ALL       1 spots   261 bytes  v3bed75
 VE-MAR       1 spots   297 bytes  vc1ff67
 PA-PAC       7 spots   679 bytes  v9c2889
 PA-BDT       4 spots   392 bytes  v336715
 CR-GUA      12 spots   920 bytes  v87e900
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 CR-NIC      10 spots   694 bytes  v4c8e98
 CR-PAC      10 spots   728 bytes  v974a4e
 CR-OSA       3 spots   426 bytes  vdb512b
 CR-CAR       5 spots   516 bytes  vc6ea5c
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 NI-RIV       8 spots   586 bytes  v3be060
 NI-NW        4 spots   465 bytes  v36bf6b
 SV-LIB       8 spots   604 bytes  vc3baac
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 SV-ORI       4 spots   464 bytes  v9fccef
 GT-PAC       4 spots   472 bytes  v53d1cb
 MX-OAX      13 spots   950 bytes  v9f2e8a
 MX-PAC      12 spots   927 bytes  v099cfe
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 MX-NAY      10 spots   874 bytes  vf93dc9
 MX-BCS       5 spots   520 bytes  vd764f5
 MX-BCS-N     2 spots   377 bytes  v0471ec
 MX-BCN       4 spots   446 bytes  v1b0e26
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 MX-CAR       3 spots   377 bytes  v9bcdb0
 PR-NW       14 spots  1042 bytes  v7514c8
 PR-N         8 spots   760 bytes  v03569b
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 BB-ALL       8 spots   611 bytes  ve726ea
 DO-ALL       2 spots   314 bytes  vb39663
 GP-ALL       3 spots   344 bytes  vd1db71
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 MQ-ALL       2 spots   296 bytes  v82088f
 BS-ALL       1 spots   259 bytes  v39d7ce
 TT-ALL       4 spots   495 bytes  vc19d53
-US-CA-SD    38 spots  2159 bytes  v38bc8c
+US-CA-SD    38 spots  2159 bytes  vd460e5
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 US-CA-OC    31 spots  1822 bytes  v63776b
 US-CA-LA    23 spots  1543 bytes  vd21f80
 US-CA-SB    27 spots  1795 bytes  v0ccffe
 US-CA-CEN   16 spots  1225 bytes  vbb0349
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 US-CA-SC    30 spots  1930 bytes  vcbf23c
-US-CA-SF    30 spots  2065 bytes  v013435
+US-CA-SF    30 spots  2065 bytes  va60fd3
 US-CA-NOR   25 spots  1602 bytes  v40697f
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 US-PNW      34 spots  2047 bytes  v4ce52b
 US-GULF     15 spots  1133 bytes  v35d82d
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 US-FL       46 spots  2436 bytes  v9895c4
 US-FL-PAN    6 spots   737 bytes  vc2f0d5
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 US-SE       23 spots  1493 bytes  v300a70
 US-SC-GA    10 spots   826 bytes  v900330
 US-MID      11 spots   882 bytes  v8564ca
@@ -79,65 +127,94 @@ US-NE       31 spots  1893 bytes  v0fbf17
 US-NY-NJ    30 spots  1937 bytes  v41dfc7
 US-HI-OAN   21 spots  1233 bytes  v84c145
 US-HI-OAS   23 spots  1549 bytes  v03a5cd
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 US-HI-MAU   14 spots   992 bytes  v02d192
 US-HI-MAS    9 spots   788 bytes  v38a8ce
 US-HI-KAU   21 spots  1295 bytes  vd2d3f5
 US-HI-BIG   15 spots  1092 bytes  vf11732
 CA-BC-VI    14 spots  1046 bytes  v0a118c
 CA-NS       11 spots   825 bytes  vb8d330
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 AU-QLD-SC   27 spots  1658 bytes  vb8d972
 AU-QLD-GC   24 spots  1559 bytes  v2a40a4
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 AU-NSW-NR   26 spots  1734 bytes  vca5ef7
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 AU-NSW-MN   34 spots  2134 bytes  v484850
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 AU-NSW-NC   30 spots  1791 bytes  v52e906
-AU-NSW-SYD  37 spots  1894 bytes  v47eaac
+AU-NSW-SYD  37 spots  1896 bytes  vd2b4e1
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 AU-NSW-SC   32 spots  1745 bytes  vfcfdd7
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 AU-VIC-SC   21 spots  1370 bytes  v6b2b1a
 AU-VIC-PI   18 spots  1291 bytes  vbcf280
 AU-VIC-W     9 spots   752 bytes  v02c18d
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 AU-TAS      13 spots   973 bytes  vd93ff3
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 AU-SA        9 spots   740 bytes  v31c6a7
 AU-SA-ADL    5 spots   521 bytes  v89cec1
 AU-SA-EYR    3 spots   372 bytes  vec1f33
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 AU-WA-MR    32 spots  2387 bytes  v43944a
 AU-WA-PER   17 spots  1229 bytes  v086d12
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 AU-WA-NW     6 spots   642 bytes  v8f8c99
 AU-WA-GAS    3 spots   396 bytes  ve2fd99
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 NZ-NTL      14 spots  1007 bytes  va36663
 NZ-AKL       9 spots   681 bytes  vc0cc3c
 NZ-RAG       5 spots   461 bytes  vcdefcf
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 NZ-TAR       7 spots   573 bytes  vc53103
 NZ-BOP      11 spots   918 bytes  v334986
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 NZ-GIS      13 spots   934 bytes  v43fbfb
-NZ-WEL      13 spots   962 bytes  v77ba0c
+NZ-WEL      13 spots   962 bytes  vf25ba4
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 NZ-KAI       9 spots   824 bytes  v2ed296
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 NZ-OTA      13 spots  1003 bytes  v8633ee
 NZ-WC        4 spots   433 bytes  v6112df
 FJ-MAM       6 spots   559 bytes  v65ba18
 FJ-SOU       2 spots   387 bytes  v42de54
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 PF-TAH       8 spots   687 bytes  va99629
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 PF-ISL       2 spots   355 bytes  va09cce
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 WS-ALL       6 spots   595 bytes  v27c188
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 TO-ALL       6 spots   525 bytes  v123be9
 VU-ALL       5 spots   496 bytes  v962c7c
 PG-ALL       2 spots   374 bytes  v5ff6fe
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 ID-BAL-BUK  14 spots   926 bytes  vdc155f
 ID-BAL-W    18 spots  1153 bytes  vad12ba
-ID-BAL-E    11 spots   826 bytes  v8c4c6e
+ID-BAL-E    11 spots   826 bytes  v2c8282
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 ID-JAV-E     8 spots   654 bytes  vb9ba0f
-ID-JAV-W     7 spots   618 bytes  vde134b
+ID-JAV-W     7 spots   618 bytes  v7d6b48
 ID-LOM      13 spots   921 bytes  v91ee10
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 ID-SBW       9 spots   696 bytes  v79531a
 ID-SMB       2 spots   299 bytes  v7f6d9c
 ID-ROT       4 spots   371 bytes  v0db1c2
 ID-MEN      10 spots   762 bytes  v96b1d3
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 ID-NIA       3 spots   400 bytes  v1d64ba
 ID-KRU       3 spots   389 bytes  vadb2fb
 PH-SIA       9 spots   651 bytes  v3c99e4
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 PH-LUZ       4 spots   465 bytes  v9e39d2
 PH-EAS       3 spots   439 bytes  v2f07c3
 LK-E         7 spots   529 bytes  vfa4811
 LK-S        11 spots   757 bytes  v0c1e60
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 MV-NMA       6 spots   464 bytes  v18ae3b
 MV-SMA       1 spots   265 bytes  v0b8f91
 MV-SOU       2 spots   324 bytes  v18e3a4
@@ -145,54 +222,71 @@ MV-CEN       2 spots   336 bytes  v6e87ff
 JP-CHI       7 spots   505 bytes  v94f15f
 JP-SHO       9 spots   620 bytes  v484575
 JP-IZU       4 spots   384 bytes  v374490
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 JP-IBA       5 spots   502 bytes  v15a7cb
 JP-SHK       3 spots   329 bytes  vf48d96
 JP-KYU       2 spots   352 bytes  v83f6c8
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 TW-E         4 spots   463 bytes  v7db3cb
 TW-NE        5 spots   507 bytes  vcd8d8f
 IN-W         3 spots   375 bytes  v3260ef
 IN-E         3 spots   398 bytes  vb58cae
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 VN-ALL       5 spots   493 bytes  v0f389f
 KR-ALL       6 spots   544 bytes  v8bf08b
 CN-HAI       2 spots   312 bytes  v148923
-ZA-WC-CPT   20 spots  1319 bytes  vbc3aa3
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
+ZA-WC-CPT   20 spots  1319 bytes  v83f9ea
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 ZA-WC-WCO    6 spots   681 bytes  ve85b31
-ZA-WC-GR    12 spots   962 bytes  vc455a0
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
+ZA-WC-GR    12 spots   962 bytes  vfa870f
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 ZA-EC-JB    10 spots   861 bytes  va7dde6
 ZA-EC-PE    19 spots  1204 bytes  v1fff7e
 ZA-EC-WLD    5 spots   497 bytes  va008e3
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 ZA-KZN-DBN   8 spots   552 bytes  vb318a3
 ZA-KZN-N     6 spots   566 bytes  vb66362
 ZA-KZN-S     9 spots   670 bytes  vc079ac
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 NA-ERO       3 spots   441 bytes  v690d3b
 MA-TAG      16 spots  1077 bytes  vc3fc86
 MA-N         6 spots   585 bytes  vc2dcf9
 MA-S         6 spots   546 bytes  v0cdfda
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 SN-ALL       7 spots   506 bytes  v6c4512
 LR-ALL       3 spots   382 bytes  v11e738
 GH-ALL       3 spots   351 bytes  v142d22
 MZ-S         3 spots   343 bytes  v99b452
 MZ-INH       3 spots   419 bytes  vc5f549
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 MG-ALL       2 spots   293 bytes  vba5acd
 RE-ALL       9 spots   696 bytes  v464904
 MU-ALL       2 spots   326 bytes  v4f25a4
-CV-ALL       3 spots   372 bytes  v84a5af
-FR-PBA      23 spots  1448 bytes  vb84087
+CV-ALL       8 spots   628 bytes  v164606
+FR-PBA      23 spots  1448 bytes  v4a3456
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 FR-HOS      16 spots  1028 bytes  v212d5d
 FR-GIR      18 spots  1233 bytes  v33fecd
 FR-VEN      13 spots   931 bytes  v10f3d4
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 FR-BRE      15 spots  1029 bytes  va33292
 ES-PV       25 spots  1363 bytes  v6de9f2
 ES-CAN      15 spots   952 bytes  vb1c14a
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 ES-AST      14 spots   911 bytes  v5c50ac
 ES-GAL      18 spots  1087 bytes  v0d8ae7
-ES-AND      15 spots   948 bytes  v317498
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
+ES-AND      15 spots   948 bytes  vd85bdb
 ES-CN-E     11 spots   932 bytes  v6baec7
 ES-CN-W     17 spots  1158 bytes  vf651dd
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 PT-NOR      19 spots  1116 bytes  v984750
 PT-CEN      20 spots  1252 bytes  vf5a4f1
 PT-PEN      12 spots   823 bytes  v408436
 PT-ERI       9 spots   622 bytes  v982ca1
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 PT-LIS      15 spots   908 bytes  v8c594a
 PT-ALG      18 spots  1121 bytes  v6d519b
 PT-AZO       8 spots   698 bytes  vd859c7
@@ -200,18 +294,69 @@ PT-MAD       8 spots   672 bytes  vd85d94
 GB-CON      28 spots  1717 bytes  vf97e73
 GB-DEV       9 spots   629 bytes  vceecd7
 GB-SOU       3 spots   435 bytes  vdf5838
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
+  open-meteo: ncep_gfswave016 at 53.2233,-4.5182: No data is available for this location
+  open-meteo: ncep_gfswave016 at 52.8357,-4.7229: No data is available for this location
+  open-meteo: ncep_gfswave016 at 52.8084,-4.5497: No data is available for this location
+  open-meteo: ncep_gfswave016 at 52.7949,-4.5021: No data is available for this location
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
+  open-meteo: ncep_gfswave016 at 53.1667,-4.6667: No data is available for this location
+  open-meteo: ncep_gfswave016 at 53.1667,-4.8333: No data is available for this location
+  open-meteo: ncep_gfswave016 at 53.0000,-4.6667: No data is available for this location
+  open-meteo: ncep_gfswave016 at 53.0000,-4.8333: No data is available for this location
+  open-meteo: ncep_gfswave016 at 53.1667,-5.0000: No data is available for this location
+  open-meteo: ncep_gfswave016 at 53.0000,-5.0000: No data is available for this location
+  open-meteo: ncep_gfswave016 at 53.1667,-5.1667: No data is available for this location
+  open-meteo: ncep_gfswave016 at 52.8333,-4.8333: No data is available for this location
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
+  open-meteo: ncep_gfswave016 at 53.3333,-4.8333: No data is available for this location
+  open-meteo: ncep_gfswave016 at 53.5000,-4.5000: No data is available for this location
+  open-meteo: ncep_gfswave016 at 53.5000,-4.6667: No data is available for this location
+  open-meteo: ncep_gfswave016 at 52.8333,-5.0000: No data is available for this location
+  open-meteo: ncep_gfswave016 at 52.8333,-5.1667: No data is available for this location
+  open-meteo: ncep_gfswave016 at 53.0000,-5.1667: No data is available for this location
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
+  open-meteo: ncep_gfswave016 at 52.6667,-5.1667: No data is available for this location
+  open-meteo: ncep_gfswave016 at 52.6667,-4.6667: No data is available for this location
+  open-meteo: ncep_gfswave016 at 52.6667,-4.8333: No data is available for this location
+  open-meteo: ncep_gfswave016 at 52.6667,-4.5000: No data is available for this location
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
+  open-meteo: ncep_gfswave016 at 52.6667,-5.0000: No data is available for this location
+  open-meteo: ncep_gfswave016 at 52.6667,-4.3333: No data is available for this location
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 GB-WAL      21 spots  1329 bytes  v9a73db
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 GB-SCO      22 spots  1374 bytes  v31184b
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 GB-NE       25 spots  1356 bytes  v86cfa6
-GB-NIR       9 spots   742 bytes  v72d1ac
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
+GB-NIR       9 spots   742 bytes  v583b60
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 IE-NW       10 spots   893 bytes  v4e7846
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 IE-SW       13 spots   959 bytes  v1c70ec
 IE-SE       10 spots   751 bytes  v28349e
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 NO-S         3 spots   435 bytes  v6d032a
 NO-N         3 spots   366 bytes  v39af88
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 DK-ALL       5 spots   459 bytes  vb33218
+  open-meteo: ncep_gfswave016 at 52.6191,4.6186: No data is available for this location
+  open-meteo: ncep_gfswave016 at 52.6628,4.6262: No data is available for this location
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
+  open-meteo: ncep_gfswave016 at 52.6667,4.5000: No data is available for this location
+  open-meteo: ncep_gfswave016 at 52.6667,4.3333: No data is available for this location
+  open-meteo: ncep_gfswave016 at 52.6667,4.1667: No data is available for this location
+  open-meteo: ncep_gfswave016 at 52.8333,4.5000: No data is available for this location
+  open-meteo: ncep_gfswave016 at 52.8333,4.3333: No data is available for this location
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 NL-ALL      11 spots   837 bytes  v771898
 DE-ALL       5 spots   455 bytes  v667e3c
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 IT-ALL       7 spots   641 bytes  v8bc45f
 IT-SAR       4 spots   406 bytes  vc69777
 IS-ALL       3 spots   388 bytes  v85e1a7
@@ -227,7 +372,7 @@ warning: MX-NAY: spots in 2 time zones (America/Mazatlan 4, America/Bahia_Bander
 warning: US-CA-CEN/SANDSPIT: no direction open to the sea, moved 671 m from the seed (facing 270 -> 270)
 warning: US-CA-SF/LIMANTOUR: no direction open to the sea, moved 1380 m from the seed (facing 200 -> 195)
 warning: US-PNW/SEAL ROCK: no direction open to the sea, moved 285 m from the seed (facing 267 -> 268)
-warning: US-FL/FERNANDINA: no direction open to the sea, moved 876 m from the seed (facing 310 -> 97)
+warning: US-FL/FERNANDINA: no direction open to the sea, moved 876 m from the seed (facing 60 -> 97)
 warning: US-FL/BOYNTON INLET: no direction open to the sea, moved 329 m from the seed (facing 29 -> 69)
 warning: US-SE/FORT MACON: no direction open to the sea, moved 528 m from the seed (facing 31 -> 184)
 warning: US-SE/SURF CITY PIER: no direction open to the sea, moved 612 m from the seed (facing 300 -> 144)
@@ -259,4 +404,4 @@ warning: PT-AZO/PRAIA DA VITÓRIA: no direction open to the sea from facing 140:
 warning: GB-WAL: ncep_gfswave016 has no waves near 5 spots: ncep_gfswave025
 warning: IE-SW/VENTRY: no direction open to the sea from facing 198: check the facing (no shelter)
 warning: NL-ALL: ncep_gfswave016 has no waves near 9 spots: ncep_gfswave025
-217 regions, 2527 spots, 0 errors, 44 warnings
+217 regions, 2532 spots, 0 errors, 44 warnings

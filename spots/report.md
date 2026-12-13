@@ -1,6 +1,6 @@
 # Picos: reporte del último build
 
-217 regiones, 2527 picos. Errores: 0. Avisos: 44.
+217 regiones, 2532 picos. Errores: 0. Avisos: 44.
 
 ## Avisos
 
@@ -16,7 +16,7 @@
 - US-CA-CEN/SANDSPIT: no direction open to the sea, moved 671 m from the seed (facing 270 -> 270)
 - US-CA-SF/LIMANTOUR: no direction open to the sea, moved 1380 m from the seed (facing 200 -> 195)
 - US-PNW/SEAL ROCK: no direction open to the sea, moved 285 m from the seed (facing 267 -> 268)
-- US-FL/FERNANDINA: no direction open to the sea, moved 876 m from the seed (facing 310 -> 97)
+- US-FL/FERNANDINA: no direction open to the sea, moved 876 m from the seed (facing 60 -> 97)
 - US-FL/BOYNTON INLET: no direction open to the sea, moved 329 m from the seed (facing 29 -> 69)
 - US-SE/FORT MACON: no direction open to the sea, moved 528 m from the seed (facing 31 -> 184)
 - US-SE/SURF CITY PIER: no direction open to the sea, moved 612 m from the seed (facing 300 -> 144)
@@ -106,7 +106,7 @@
 | MX-BCS | 5 | 520 | ncep_gfswave016 | gfs_seamless | 2 | 98 m | 0 |
 | MX-BCS-N | 2 | 377 | ncep_gfswave016 | gfs_seamless | 2 | 252 m | 0 |
 | MX-BCN | 4 | 446 | ecmwf_wam | gfs_seamless | 2 | 120 m | 0 |
-| MX-CAR | 3 | 377 | ncep_gfswave016 | gfs_seamless | 2 | 361 m | 0 |
+| MX-CAR | 3 | 377 | ncep_gfswave016 | gfs_seamless | 2 | 360 m | 0 |
 | PR-NW | 14 | 1042 | ncep_gfswave016 | cmc_gem_seamless | 3 | 196 m | 1 |
 | PR-N | 8 | 760 | ncep_gfswave016 | cmc_gem_seamless | 3 | 186 m | 3 |
 | BB-ALL | 8 | 611 | ncep_gfswave016 | gfs_seamless | 1 | 38 m | 0 |
@@ -115,7 +115,7 @@
 | MQ-ALL | 2 | 296 | ncep_gfswave016 | gfs_seamless | 1 | 850 m | 0 |
 | BS-ALL | 1 | 259 | ncep_gfswave016 | gfs_seamless | 1 | — | 1 |
 | TT-ALL | 4 | 495 | ncep_gfswave016 | gfs_seamless | 2 | 1023 m | 0 |
-| US-CA-SD | 38 | 2159 | ncep_gfswave016 | gfs_seamless | 3 | 180 m | 0 |
+| US-CA-SD | 38 | 2159 | ncep_gfswave016 | gfs_seamless | 3 | 181 m | 0 |
 | US-CA-OC | 31 | 1822 | ecmwf_wam | gfs_seamless | 3 | 203 m | 1 |
 | US-CA-LA | 23 | 1543 | ecmwf_wam | gfs_seamless | 3 | 157 m | 1 |
 | US-CA-SB | 27 | 1795 | ecmwf_wam | gfs_seamless | 3 | 231 m | 3 |
@@ -145,7 +145,7 @@
 | AU-NSW-NR | 26 | 1734 | ncep_gfswave025 | gfs_seamless | 3 | 318 m | 5 |
 | AU-NSW-MN | 34 | 2134 | ncep_gfswave025 | gfs_seamless | 3 | 409 m | 8 |
 | AU-NSW-NC | 30 | 1791 | ncep_gfswave025 | gfs_seamless | 3 | 473 m | 4 |
-| AU-NSW-SYD | 37 | 1894 | ncep_gfswave025 | gfs_seamless | 3 | 233 m | 1 |
+| AU-NSW-SYD | 37 | 1896 | ncep_gfswave025 | gfs_seamless | 3 | 236 m | 1 |
 | AU-NSW-SC | 32 | 1745 | ncep_gfswave025 | gfs_seamless | 3 | 260 m | 0 |
 | AU-VIC-SC | 21 | 1370 | ncep_gfswave025 | gfs_seamless | 1 | 692 m | 5 |
 | AU-VIC-PI | 18 | 1291 | ncep_gfswave025 | gfs_seamless | 3 | 409 m | 3 |
@@ -212,7 +212,7 @@
 | CN-HAI | 2 | 312 | ncep_gfswave016 | gfs_seamless | 2 | 48 m | 0 |
 | ZA-WC-CPT | 20 | 1319 | ncep_gfswave025 | gfs_seamless | 1 | 244 m | 3 |
 | ZA-WC-WCO | 6 | 681 | ncep_gfswave025 | gfs_seamless | 3 | 241 m | 3 |
-| ZA-WC-GR | 12 | 962 | ncep_gfswave025 | gfs_seamless | 3 | 520 m | 5 |
+| ZA-WC-GR | 12 | 962 | ncep_gfswave025 | gfs_seamless | 3 | 513 m | 5 |
 | ZA-EC-JB | 10 | 861 | ncep_gfswave025 | gfs_seamless | 1 | 26 m | 8 |
 | ZA-EC-PE | 19 | 1204 | ncep_gfswave025 | gfs_seamless | 3 | 555 m | 0 |
 | ZA-EC-WLD | 5 | 497 | ncep_gfswave025 | gfs_seamless | 3 | 57 m | 0 |
@@ -231,7 +231,7 @@
 | MG-ALL | 2 | 293 | ncep_gfswave025 | gfs_seamless | 1 | 92 m | 0 |
 | RE-ALL | 9 | 696 | ncep_gfswave025 | gfs_seamless | 1 | 364 m | 0 |
 | MU-ALL | 2 | 326 | ncep_gfswave025 | gfs_seamless | 1 | — | 0 |
-| CV-ALL | 3 | 372 | ncep_gfswave016 | gfs_seamless | 1 | 357 m | 0 |
+| CV-ALL | 8 | 628 | ncep_gfswave016 | gfs_seamless | 1 | 212 m | 0 |
 | FR-PBA | 23 | 1448 | ncep_gfswave016 | gfs_seamless | 2 | 213 m | 0 |
 | FR-HOS | 16 | 1028 | ncep_gfswave016 | gfs_seamless | 2 | 208 m | 0 |
 | FR-GIR | 18 | 1233 | ncep_gfswave016 | gfs_seamless | 3 | 280 m | 5 |
@@ -319,7 +319,7 @@
 | EC-GAL | TONGO REEF | V | 76 m | 289° | — |
 | EC-GAL | LA LOBERÍA | V | 192 m | 230° | — |
 | CO-PAC | EL VALLE | V | 26 m | 230° | — |
-| CO-CAR | PUERTO COLOMBIA | V | 12 m | 305° | 11.17, -75.00 |
+| CO-CAR | PUERTO COLOMBIA | V | 10 m | 305° | 11.17, -75.00 |
 | PA-PAC | SANTA CATALINA | V | 254 m | 206° | 7.50, -81.33 |
 | PA-PAC | PLAYA VENAO | V | 164 m | 184° | — |
 | CR-GUA | WITCH'S ROCK | V | 199 m | 228° | — |
@@ -364,7 +364,7 @@
 | DO-ALL | ENCUENTRO | V | 51 m | 18° | — |
 | US-CA-SD | OCEANSIDE PIER | V | 28 m | 233° | — |
 | US-CA-SD | SWAMI'S | K | 187 m | 232° | — |
-| US-CA-SD | BLACK'S | K | 99 m | 268° | — |
+| US-CA-SD | BLACK'S | K | 106 m | 267° | — |
 | US-CA-SD | WINDANSEA | K | 45 m | 252° | — |
 | US-CA-OC | HUNTINGTON PIER | K | 32 m | 218° | — |
 | US-CA-OC | THE WEDGE | K | 82 m | 191° | — |
@@ -438,7 +438,7 @@
 | AU-NSW-MN | CRESCENT HEAD | V | 3 m | 51° | — |
 | AU-NSW-NC | BAR BEACH | K | 120 m | 147° | — |
 | AU-NSW-NC | MEREWETHER | V | 38 m | 122° | — |
-| AU-NSW-SYD | NORTH NARRABEEN | K | 141 m | 121° | — |
+| AU-NSW-SYD | NORTH NARRABEEN | K | 172 m | 120° | — |
 | AU-NSW-SYD | MANLY | K | 549 m | 93° | -33.75, 151.50 |
 | AU-NSW-SYD | BONDI | K | 54 m | 186° | — |
 | AU-NSW-SYD | MAROUBRA | K | 195 m | 84° | — |
@@ -511,7 +511,7 @@
 | ID-BAL-W | ECHO BEACH | K | 193 m | 225° | — |
 | ID-BAL-W | MEDEWI | V | 12 m | 244° | — |
 | ID-BAL-E | KERAMAS | K | 42 m | 144° | — |
-| ID-BAL-E | SANUR REEF | V | 261 m | 87° | -8.83, 115.33 |
+| ID-BAL-E | SANUR REEF | V | 252 m | 84° | -8.83, 115.33 |
 | ID-BAL-E | SHIPWRECKS | V | — | 255° | — |
 | ID-JAV-E | MONEY TREES | V | — | 230° | — |
 | ID-JAV-W | BATU KARAS | V | — | 240° | — |
@@ -581,7 +581,7 @@
 | MA-TAG | ANCHOR POINT | V | 7 m | 203° | — |
 | MA-TAG | HASH POINT | V | 22 m | 202° | — |
 | MA-TAG | PANORAMAS | V | 58 m | 202° | — |
-| MA-TAG | IMSOUANE | V | 22 m | 193° | — |
+| MA-TAG | IMSOUANE | V | 25 m | 193° | — |
 | MA-N | MEHDIA | V | 27 m | 301° | — |
 | MA-N | SAFI LE JARDIN | V | 86 m | 196° | — |
 | FR-PBA | BELHARRA | V | — | 315° | — |
