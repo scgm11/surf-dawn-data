@@ -4,73 +4,73 @@
  "regions": {
   "AR-BAN": {
    "model": "ncep_gfswave025",
-   "median_m": 0.94,
-   "median_share": 0.89
+   "median_m": 1.17,
+   "median_share": 0.91
   },
   "AR-MDP": {
    "model": "ncep_gfswave025",
-   "median_m": 1.11,
-   "median_share": 0.9
+   "median_m": 1.26,
+   "median_share": 0.81
   },
   "AR-SUR": {
    "model": "ncep_gfswave025",
-   "median_m": 0.83,
-   "median_share": 0.82
+   "median_m": 0.85,
+   "median_share": 0.88
   },
   "AU-NSW-MN": {
    "model": "ncep_gfswave025",
-   "median_m": 1.5,
-   "median_share": 0.67
+   "median_m": 1.45,
+   "median_share": 0.46
   },
   "AU-NSW-NC": {
    "model": "ncep_gfswave025",
-   "median_m": 1.4,
-   "median_share": 0.54
+   "median_m": 1.38,
+   "median_share": 0.81
   },
   "AU-NSW-NR": {
    "model": "ncep_gfswave025",
-   "median_m": 1.54,
-   "median_share": 0.76
+   "median_m": 1.52,
+   "median_share": 0.48
   },
   "AU-NSW-SC": {
    "model": "ncep_gfswave025",
-   "median_m": 1.5,
-   "median_share": 0.69
+   "median_m": 1.57,
+   "median_share": 0.33
   },
   "AU-NSW-SYD": {
    "model": "ncep_gfswave025",
-   "median_m": 1.59,
-   "median_share": 0.58
+   "median_m": 1.56,
+   "median_share": 0.3
   },
   "AU-QLD-GC": {
    "model": "ncep_gfswave025",
-   "median_m": 1.15,
-   "median_share": 0.98
+   "median_m": 1.01,
+   "median_share": 0.88
   },
   "AU-QLD-SC": {
    "model": "ncep_gfswave025",
-   "median_m": 1.2,
-   "median_share": 1.0
+   "median_m": 1.11,
+   "median_share": 0.91
   },
   "AU-SA-ADL": {
    "model": "ecmwf_wam",
-   "median_m": 0.75,
-   "median_share": 0.95
+   "median_m": 0.53,
+   "median_share": 0.75
   },
   "AU-SA-EYR": {
    "model": "ncep_gfswave025",
-   "median_m": 1.23,
+   "median_m": 1.16,
    "median_share": 0.98
   },
   "AU-SA": {
    "model": "ecmwf_wam",
-   "median_m": 1.7,
-   "median_share": 0.96
+   "median_m": 1.46,
+   "median_share": 1.0
   },
   "AU-TAS": {
    "model": "ncep_gfswave025",
-   "median_m": 1.48,
-   "median_share": 0.46
+   "median_m": 1.42,
+   "median_share": 0.2
   },
   "AU-VIC-PI": {
    "model": "ncep_gfswave025",
@@ -79,323 +79,323 @@
   },
   "AU-VIC-SC": {
    "model": "ncep_gfswave025",
-   "median_m": 1.23,
-   "median_share": 0.93
+   "median_m": 1.55,
+   "median_share": 0.86
   },
   "AU-VIC-W": {
    "model": "ncep_gfswave025",
-   "median_m": 2.53,
-   "median_share": 0.05
+   "median_m": 2.55,
+   "median_share": 0.32
   },
   "AU-WA-GAS": {
    "model": "ncep_gfswave025",
-   "median_m": 1.29,
+   "median_m": 1.16,
    "median_share": 1.0
   },
   "AU-WA-MR": {
    "model": "ncep_gfswave025",
-   "median_m": 2.5,
+   "median_m": 1.95,
    "median_share": 1.0
   },
   "AU-WA-NW": {
    "model": "ncep_gfswave025",
-   "median_m": 1.8,
+   "median_m": 1.46,
    "median_share": 1.0
   },
   "AU-WA-PER": {
    "model": "ncep_gfswave025",
-   "median_m": 1.77,
+   "median_m": 1.46,
    "median_share": 1.0
   },
   "BB-ALL": {
    "model": "ncep_gfswave016",
-   "median_m": 1.44,
-   "median_share": 0.06
+   "median_m": 1.6,
+   "median_share": 0.09
   },
   "BR-BA": {
    "model": "ncep_gfswave025",
-   "median_m": 0.98,
-   "median_share": 0.96
+   "median_m": 0.95,
+   "median_share": 0.99
   },
   "BR-ES": {
    "model": "ncep_gfswave025",
-   "median_m": 1.14,
-   "median_share": 0.9
+   "median_m": 1.05,
+   "median_share": 0.93
   },
   "BR-NE-CE": {
    "model": "ncep_gfswave016",
-   "median_m": 1.06,
+   "median_m": 1.07,
    "median_share": 0.79
   },
   "BR-NE-PE": {
    "model": "ncep_gfswave016",
-   "median_m": 1.0,
-   "median_share": 0.93
+   "median_m": 1.02,
+   "median_share": 0.88
   },
   "BR-NE-RN": {
    "model": "ncep_gfswave016",
-   "median_m": 1.18,
-   "median_share": 0.93
+   "median_m": 1.19,
+   "median_share": 0.95
   },
   "BR-NOR": {
    "model": "ncep_gfswave016",
-   "median_m": 1.36,
-   "median_share": 0.41
+   "median_m": 1.44,
+   "median_share": 0.42
   },
   "BR-RJ": {
    "model": "ncep_gfswave025",
    "median_m": 1.01,
-   "median_share": 0.99
+   "median_share": 1.0
   },
   "BR-RJL": {
    "model": "ncep_gfswave025",
-   "median_m": 1.3,
-   "median_share": 0.86
+   "median_m": 1.29,
+   "median_share": 0.96
   },
   "BR-RS-SUL": {
    "model": "ncep_gfswave025",
-   "median_m": 1.06,
-   "median_share": 0.93
+   "median_m": 1.31,
+   "median_share": 0.88
   },
   "BR-RS": {
    "model": "ncep_gfswave025",
-   "median_m": 1.42,
-   "median_share": 0.74
+   "median_m": 1.57,
+   "median_share": 0.8
   },
   "BR-SC-FLN": {
    "model": "ncep_gfswave025",
-   "median_m": 1.53,
-   "median_share": 0.56
+   "median_m": 1.63,
+   "median_share": 0.58
   },
   "BR-SC-NOR": {
    "model": "ncep_gfswave025",
-   "median_m": 1.0,
-   "median_share": 0.96
+   "median_m": 1.01,
+   "median_share": 0.92
   },
   "BR-SC-SUL": {
    "model": "ncep_gfswave025",
-   "median_m": 1.48,
-   "median_share": 0.84
+   "median_m": 1.61,
+   "median_share": 0.71
   },
   "BR-SP": {
    "model": "ncep_gfswave025",
-   "median_m": 0.96,
-   "median_share": 0.95
+   "median_m": 0.93,
+   "median_share": 0.96
   },
   "BS-ALL": {
    "model": "ncep_gfswave016",
-   "median_m": 1.27,
-   "median_share": 0.9
+   "median_m": 1.37,
+   "median_share": 0.68
   },
   "CA-BC-VI": {
    "model": "ecmwf_wam",
-   "median_m": 2.58,
-   "median_share": 0.74
+   "median_m": 2.57,
+   "median_share": 0.8
   },
   "CA-NS": {
    "model": "ncep_gfswave016",
-   "median_m": 1.25,
-   "median_share": 0.98
+   "median_m": 1.32,
+   "median_share": 0.94
   },
   "CL-CEN": {
    "model": "ncep_gfswave025",
-   "median_m": 1.91,
-   "median_share": 0.61
+   "median_m": 1.57,
+   "median_share": 0.65
   },
   "CL-MAU": {
    "model": "ncep_gfswave025",
-   "median_m": 1.61,
-   "median_share": 0.48
+   "median_m": 1.44,
+   "median_share": 0.62
   },
   "CL-NOR": {
    "model": "ncep_gfswave025",
-   "median_m": 1.64,
+   "median_m": 1.27,
    "median_share": 1.0
   },
   "CL-PIC": {
    "model": "ncep_gfswave025",
-   "median_m": 2.09,
-   "median_share": 0.82
+   "median_m": 1.73,
+   "median_share": 0.83
   },
   "CL-SUR": {
    "model": "ncep_gfswave025",
-   "median_m": 1.74,
-   "median_share": 1.0
+   "median_m": 1.64,
+   "median_share": 0.94
   },
   "CN-HAI": {
    "model": "ncep_gfswave016",
-   "median_m": 1.41,
-   "median_share": 0.02
+   "median_m": 1.14,
+   "median_share": 0.16
   },
   "CO-CAR": {
    "model": "ncep_gfswave016",
-   "median_m": 1.43,
+   "median_m": 1.73,
    "median_share": 1.0
   },
   "CO-PAC": {
    "model": "ncep_gfswave016",
-   "median_m": 0.55,
+   "median_m": 0.54,
    "median_share": 1.0
   },
   "CR-CAR": {
    "model": "ncep_gfswave016",
-   "median_m": 1.34,
+   "median_m": 1.69,
    "median_share": 1.0
   },
   "CR-GUA": {
    "model": "ncep_gfswave016",
-   "median_m": 0.96,
-   "median_share": 0.98
+   "median_m": 0.9,
+   "median_share": 1.0
   },
   "CR-NIC": {
    "model": "ncep_gfswave016",
-   "median_m": 0.89,
+   "median_m": 0.81,
    "median_share": 1.0
   },
   "CR-OSA": {
    "model": "ncep_gfswave016",
-   "median_m": 1.17,
-   "median_share": 0.74
+   "median_m": 1.04,
+   "median_share": 0.9
   },
   "CR-PAC": {
    "model": "ncep_gfswave016",
-   "median_m": 0.85,
+   "median_m": 0.8,
    "median_share": 1.0
   },
   "CV-ALL": {
    "model": "ncep_gfswave016",
-   "median_m": 1.24,
-   "median_share": 0.91
+   "median_m": 1.29,
+   "median_share": 0.02
   },
   "DE-ALL": {
    "model": "ncep_gfswave025",
-   "median_m": 1.11,
-   "median_share": 0.61
+   "median_m": 1.34,
+   "median_share": 0.95
   },
   "DK-ALL": {
    "model": "ncep_gfswave025",
-   "median_m": 1.37,
-   "median_share": 0.46
+   "median_m": 1.49,
+   "median_share": 0.22
   },
   "DO-ALL": {
    "model": "ncep_gfswave016",
-   "median_m": 1.31,
-   "median_share": 0.68
+   "median_m": 1.37,
+   "median_share": 0.5
   },
   "EC-COS": {
    "model": "ncep_gfswave016",
-   "median_m": 0.78,
+   "median_m": 0.73,
    "median_share": 1.0
   },
   "EC-GAL": {
    "model": "ncep_gfswave016",
-   "median_m": 1.07,
-   "median_share": 0.93
+   "median_m": 0.97,
+   "median_share": 0.9
   },
   "ES-AND": {
    "model": "ncep_gfswave016",
-   "median_m": 0.69,
-   "median_share": 0.99
+   "median_m": 0.56,
+   "median_share": 0.98
   },
   "ES-AST": {
    "model": "ncep_gfswave016",
-   "median_m": 1.7,
+   "median_m": 1.11,
    "median_share": 1.0
   },
   "ES-CAN": {
    "model": "ncep_gfswave016",
-   "median_m": 1.81,
-   "median_share": 0.99
+   "median_m": 1.14,
+   "median_share": 1.0
   },
   "ES-CN-E": {
    "model": "ncep_gfswave016",
-   "median_m": 1.46,
-   "median_share": 1.0
+   "median_m": 1.16,
+   "median_share": 0.98
   },
   "ES-CN-W": {
    "model": "ncep_gfswave016",
-   "median_m": 1.13,
+   "median_m": 1.0,
    "median_share": 0.76
   },
   "ES-GAL": {
    "model": "ncep_gfswave016",
-   "median_m": 2.04,
-   "median_share": 0.97
+   "median_m": 1.41,
+   "median_share": 1.0
   },
   "ES-PV": {
    "model": "ncep_gfswave016",
-   "median_m": 1.46,
+   "median_m": 0.92,
    "median_share": 1.0
   },
   "FJ-MAM": {
    "model": "ncep_gfswave025",
-   "median_m": 1.21,
-   "median_share": 0.47
+   "median_m": 1.36,
+   "median_share": 0.57
   },
   "FJ-SOU": {
    "model": "ncep_gfswave025",
-   "median_m": 1.3,
-   "median_share": 0.85
+   "median_m": 1.41,
+   "median_share": 0.99
   },
   "FR-BRE": {
    "model": "ncep_gfswave016",
-   "median_m": 1.58,
-   "median_share": 0.99
+   "median_m": 1.35,
+   "median_share": 1.0
   },
   "FR-GIR": {
    "model": "ncep_gfswave016",
-   "median_m": 1.92,
+   "median_m": 1.34,
    "median_share": 1.0
   },
   "FR-HOS": {
    "model": "ncep_gfswave016",
-   "median_m": 1.85,
+   "median_m": 1.23,
    "median_share": 1.0
   },
   "FR-PBA": {
    "model": "ncep_gfswave016",
-   "median_m": 1.85,
+   "median_m": 1.16,
    "median_share": 1.0
   },
   "FR-VEN": {
    "model": "ncep_gfswave016",
-   "median_m": 1.31,
+   "median_m": 0.98,
    "median_share": 1.0
   },
   "GB-CON": {
    "model": "ncep_gfswave016",
-   "median_m": 1.74,
+   "median_m": 1.72,
    "median_share": 1.0
   },
   "GB-DEV": {
    "model": "ncep_gfswave016",
-   "median_m": 1.35,
-   "median_share": 0.77
+   "median_m": 1.39,
+   "median_share": 0.95
   },
   "GB-NE": {
    "model": "ncep_gfswave025",
-   "median_m": 1.17,
-   "median_share": 0.62
+   "median_m": 0.84,
+   "median_share": 0.51
   },
   "GB-NIR": {
    "model": "ecmwf_wam",
-   "median_m": 1.2,
-   "median_share": 0.57
+   "median_m": 0.97,
+   "median_share": 0.65
   },
   "GB-SCO": {
    "model": "ncep_gfswave025",
-   "median_m": 1.79,
-   "median_share": 0.66
+   "median_m": 1.83,
+   "median_share": 0.42
   },
   "GB-SOU": {
    "model": "ncep_gfswave016",
-   "median_m": 1.32,
-   "median_share": 0.66
+   "median_m": 1.12,
+   "median_share": 0.93
   },
   "GB-WAL": {
    "model": "ncep_gfswave025",
    "median_m": 1.4,
-   "median_share": 0.92
+   "median_share": 1.0
   },
   "GH-ALL": {
    "model": "ncep_gfswave016",
@@ -404,462 +404,472 @@
   },
   "GP-ALL": {
    "model": "ncep_gfswave016",
-   "median_m": 1.39,
+   "median_m": 1.55,
    "median_share": 0.0
   },
   "GT-PAC": {
    "model": "ncep_gfswave016",
-   "median_m": 0.99,
+   "median_m": 0.95,
    "median_share": 1.0
   },
   "ID-BAL-BUK": {
    "model": "ncep_gfswave016",
-   "median_m": 1.25,
+   "median_m": 1.1,
    "median_share": 1.0
   },
   "ID-BAL-E": {
    "model": "ncep_gfswave016",
-   "median_m": 0.91,
-   "median_share": 0.48
+   "median_m": 0.74,
+   "median_share": 0.31
   },
   "ID-BAL-W": {
    "model": "ncep_gfswave016",
-   "median_m": 1.25,
+   "median_m": 1.1,
    "median_share": 1.0
   },
   "ID-JAV-E": {
    "model": "ncep_gfswave016",
-   "median_m": 1.06,
+   "median_m": 0.94,
    "median_share": 1.0
   },
   "ID-JAV-W": {
    "model": "ncep_gfswave016",
-   "median_m": 1.21,
+   "median_m": 1.0,
    "median_share": 1.0
   },
   "ID-KRU": {
    "model": "ncep_gfswave016",
-   "median_m": 1.29,
+   "median_m": 1.21,
    "median_share": 1.0
   },
   "ID-LOM": {
    "model": "ncep_gfswave016",
-   "median_m": 1.41,
+   "median_m": 1.15,
    "median_share": 1.0
   },
   "ID-MEN": {
    "model": "ncep_gfswave016",
-   "median_m": 0.94,
-   "median_share": 0.99
+   "median_m": 0.96,
+   "median_share": 0.95
   },
   "ID-NIA": {
    "model": "ncep_gfswave016",
-   "median_m": 0.98,
+   "median_m": 1.05,
    "median_share": 1.0
   },
   "ID-ROT": {
    "model": "ncep_gfswave016",
-   "median_m": 0.85,
+   "median_m": 0.82,
    "median_share": 1.0
   },
   "ID-SBW": {
    "model": "ncep_gfswave016",
-   "median_m": 1.02,
+   "median_m": 0.84,
    "median_share": 1.0
   },
   "ID-SMB": {
    "model": "ncep_gfswave016",
-   "median_m": 1.2,
+   "median_m": 1.04,
    "median_share": 1.0
   },
   "IE-NW": {
    "model": "ncep_gfswave025",
-   "median_m": 1.72,
-   "median_share": 0.96
+   "median_m": 1.78,
+   "median_share": 1.0
   },
   "IE-SE": {
    "model": "ncep_gfswave016",
-   "median_m": 1.69,
-   "median_share": 0.63
+   "median_m": 1.48,
+   "median_share": 0.4
   },
   "IE-SW": {
    "model": "ecmwf_wam",
-   "median_m": 1.85,
-   "median_share": 0.95
+   "median_m": 1.74,
+   "median_share": 1.0
   },
   "IN-E": {
    "model": "ncep_gfswave016",
-   "median_m": 0.88,
+   "median_m": 0.87,
    "median_share": 1.0
   },
   "IN-W": {
    "model": "ncep_gfswave016",
-   "median_m": 0.48,
-   "median_share": 0.78
+   "median_m": 0.56,
+   "median_share": 0.9
   },
   "IS-ALL": {
    "model": "ncep_gfswave025",
-   "median_m": 3.96,
-   "median_share": 0.42
+   "median_m": 3.32,
+   "median_share": 0.43
   },
   "IT-ALL": {
    "model": "ncep_gfswave016",
-   "median_m": 0.67,
-   "median_share": 0.62
+   "median_m": 0.32,
+   "median_share": 0.78
   },
   "IT-SAR": {
    "model": "ncep_gfswave016",
-   "median_m": 0.97,
-   "median_share": 0.96
+   "median_m": 1.04,
+   "median_share": 0.95
   },
   "JP-CHI": {
    "model": "ncep_gfswave016",
-   "median_m": 1.25,
-   "median_share": 0.39
+   "median_m": 1.48,
+   "median_share": 0.71
   },
   "JP-IBA": {
    "model": "ncep_gfswave016",
-   "median_m": 0.9,
-   "median_share": 0.81
+   "median_m": 1.35,
+   "median_share": 0.92
   },
   "JP-IZU": {
    "model": "ncep_gfswave016",
-   "median_m": 0.97,
-   "median_share": 0.2
+   "median_m": 1.03,
+   "median_share": 0.42
   },
   "JP-KYU": {
    "model": "ncep_gfswave016",
-   "median_m": 0.62,
-   "median_share": 0.84
+   "median_m": 0.82,
+   "median_share": 0.82
   },
   "JP-SHK": {
    "model": "ncep_gfswave016",
-   "median_m": 0.74,
-   "median_share": 0.68
+   "median_m": 0.95,
+   "median_share": 0.71
   },
   "JP-SHO": {
    "model": "ncep_gfswave016",
-   "median_m": 0.81,
-   "median_share": 0.87
+   "median_m": 0.76,
+   "median_share": 0.51
   },
   "KR-ALL": {
    "model": "ncep_gfswave016",
-   "median_m": 0.9,
-   "median_share": 0.45
+   "median_m": 1.39,
+   "median_share": 0.43
   },
   "LK-E": {
    "model": "ncep_gfswave016",
-   "median_m": 1.19,
-   "median_share": 0.27
+   "median_m": 1.44,
+   "median_share": 0.34
   },
   "LK-S": {
    "model": "ncep_gfswave016",
-   "median_m": 0.83,
+   "median_m": 1.07,
    "median_share": 1.0
   },
   "LR-ALL": {
    "model": "ncep_gfswave016",
-   "median_m": 0.88,
+   "median_m": 0.9,
    "median_share": 1.0
   },
   "MA-N": {
    "model": "ncep_gfswave016",
-   "median_m": 1.53,
-   "median_share": 1.0
+   "median_m": 1.13,
+   "median_share": 0.99
   },
   "MA-S": {
    "model": "ncep_gfswave016",
-   "median_m": 1.51,
+   "median_m": 1.04,
    "median_share": 1.0
   },
   "MA-TAG": {
    "model": "ncep_gfswave016",
-   "median_m": 1.07,
+   "median_m": 0.78,
    "median_share": 1.0
   },
   "MG-ALL": {
    "model": "ncep_gfswave025",
-   "median_m": 1.78,
-   "median_share": 0.3
+   "median_m": 1.8,
+   "median_share": 0.44
   },
   "MQ-ALL": {
    "model": "ncep_gfswave016",
-   "median_m": 1.45,
-   "median_share": 0.5
+   "median_m": 1.62,
+   "median_share": 0.55
   },
   "MU-ALL": {
    "model": "ncep_gfswave025",
-   "median_m": 1.0,
+   "median_m": 1.27,
    "median_share": 1.0
   },
   "MV-CEN": {
    "model": "ncep_gfswave016",
-   "median_m": 0.91,
+   "median_m": 1.36,
    "median_share": 0.31
   },
   "MV-NMA": {
    "model": "ncep_gfswave016",
-   "median_m": 0.93,
-   "median_share": 0.57
+   "median_m": 1.29,
+   "median_share": 0.55
   },
   "MV-SMA": {
    "model": "ncep_gfswave016",
-   "median_m": 0.83,
-   "median_share": 0.97
+   "median_m": 1.18,
+   "median_share": 0.71
   },
   "MV-SOU": {
    "model": "ncep_gfswave016",
-   "median_m": 0.79,
-   "median_share": 0.46
+   "median_m": 1.05,
+   "median_share": 0.6
   },
   "MX-BCN": {
    "model": "ecmwf_wam",
-   "median_m": 1.78,
+   "median_m": 1.75,
    "median_share": 0.98
   },
   "MX-BCS-N": {
    "model": "ncep_gfswave016",
-   "median_m": 1.04,
-   "median_share": 0.73
+   "median_m": 1.01,
+   "median_share": 0.68
   },
   "MX-BCS": {
    "model": "ncep_gfswave016",
-   "median_m": 0.64,
-   "median_share": 0.55
+   "median_m": 0.59,
+   "median_share": 0.42
   },
   "MX-CAR": {
    "model": "ncep_gfswave016",
-   "median_m": 0.72,
-   "median_share": 0.82
+   "median_m": 1.04,
+   "median_share": 0.9
   },
   "MX-NAY": {
    "model": "ncep_gfswave016",
-   "median_m": 0.67,
-   "median_share": 0.98
+   "median_m": 0.65,
+   "median_share": 0.95
   },
   "MX-OAX": {
    "model": "ncep_gfswave016",
-   "median_m": 1.03,
+   "median_m": 0.93,
    "median_share": 1.0
   },
   "MX-PAC": {
    "model": "ncep_gfswave016",
-   "median_m": 1.09,
-   "median_share": 0.9
+   "median_m": 0.98,
+   "median_share": 0.84
   },
   "MZ-INH": {
    "model": "ncep_gfswave025",
-   "median_m": 1.48,
-   "median_share": 0.12
+   "median_m": 1.7,
+   "median_share": 0.09
   },
   "MZ-S": {
    "model": "ncep_gfswave025",
-   "median_m": 1.75,
-   "median_share": 0.33
+   "median_m": 1.67,
+   "median_share": 0.26
   },
   "NA-ERO": {
    "model": "ncep_gfswave025",
-   "median_m": 1.64,
-   "median_share": 0.1
+   "median_m": 1.82,
+   "median_share": 0.0
   },
   "NI-NW": {
    "model": "ncep_gfswave016",
-   "median_m": 0.83,
+   "median_m": 0.79,
    "median_share": 1.0
   },
   "NI-RIV": {
    "model": "ncep_gfswave016",
-   "median_m": 0.99,
-   "median_share": 1.0
+   "median_m": 1.0,
+   "median_share": 0.83
   },
   "NL-ALL": {
    "model": "ncep_gfswave025",
-   "median_m": 0.72,
-   "median_share": 0.37
+   "median_m": 1.11,
+   "median_share": 0.69
   },
   "NO-N": {
    "model": "ncep_gfswave025",
-   "median_m": 2.06,
-   "median_share": 0.74
+   "median_m": 2.16,
+   "median_share": 0.7
   },
   "NO-S": {
    "model": "ncep_gfswave025",
-   "median_m": 2.44,
-   "median_share": 0.64
+   "median_m": 2.92,
+   "median_share": 0.77
   },
   "NZ-AKL": {
    "model": "ncep_gfswave025",
-   "median_m": 1.82,
+   "median_m": 2.53,
    "median_share": 1.0
   },
   "NZ-BOP": {
    "model": "ncep_gfswave025",
-   "median_m": 0.67,
-   "median_share": 0.9
+   "median_m": 0.76,
+   "median_share": 0.79
   },
   "NZ-GIS": {
    "model": "ncep_gfswave025",
-   "median_m": 1.04,
-   "median_share": 0.69
+   "median_m": 0.89,
+   "median_share": 0.71
   },
   "NZ-KAI": {
    "model": "ncep_gfswave025",
-   "median_m": 0.87,
-   "median_share": 0.47
+   "median_m": 0.94,
+   "median_share": 0.42
   },
   "NZ-NTL": {
    "model": "ncep_gfswave025",
-   "median_m": 1.01,
-   "median_share": 0.98
+   "median_m": 0.88,
+   "median_share": 0.96
   },
   "NZ-OTA": {
    "model": "ncep_gfswave025",
-   "median_m": 1.07,
-   "median_share": 0.24
+   "median_m": 1.4,
+   "median_share": 0.21
   },
   "NZ-RAG": {
    "model": "ncep_gfswave025",
-   "median_m": 1.52,
+   "median_m": 2.12,
    "median_share": 1.0
   },
   "NZ-TAR": {
    "model": "ncep_gfswave025",
-   "median_m": 1.57,
-   "median_share": 0.29
+   "median_m": 2.24,
+   "median_share": 0.34
   },
   "NZ-WC": {
    "model": "ncep_gfswave025",
-   "median_m": 1.81,
+   "median_m": 2.45,
    "median_share": 0.69
   },
   "NZ-WEL": {
    "model": "ncep_gfswave025",
-   "median_m": 1.58,
-   "median_share": 0.42
+   "median_m": 2.16,
+   "median_share": 0.3
   },
   "PA-BDT": {
    "model": "ncep_gfswave016",
-   "median_m": 1.36,
+   "median_m": 1.72,
    "median_share": 1.0
   },
   "PA-PAC": {
    "model": "ncep_gfswave016",
-   "median_m": 0.65,
+   "median_m": 0.53,
    "median_share": 1.0
+  },
+  "PE-ICA": {
+   "model": "ncep_gfswave025",
+   "median_m": 1.62,
+   "median_share": 0.85
   },
   "PE-LIM": {
    "model": "ncep_gfswave025",
-   "median_m": 1.7,
+   "median_m": 1.42,
    "median_share": 1.0
+  },
+  "PE-LIN": {
+   "model": "ncep_gfswave016",
+   "median_m": 1.28,
+   "median_share": 0.86
   },
   "PE-LLB": {
    "model": "ncep_gfswave016",
-   "median_m": 1.23,
+   "median_m": 1.08,
    "median_share": 1.0
   },
   "PE-NOR": {
    "model": "ncep_gfswave016",
-   "median_m": 0.92,
-   "median_share": 0.76
+   "median_m": 1.03,
+   "median_share": 0.93
   },
   "PE-SUR": {
    "model": "ncep_gfswave025",
-   "median_m": 1.62,
+   "median_m": 1.25,
    "median_share": 1.0
   },
   "PF-ISL": {
    "model": "ncep_gfswave025",
-   "median_m": 1.57,
-   "median_share": 0.63
+   "median_m": 1.63,
+   "median_share": 0.72
   },
   "PF-TAH": {
    "model": "ncep_gfswave025",
-   "median_m": 1.56,
-   "median_share": 0.61
+   "median_m": 1.64,
+   "median_share": 0.71
   },
   "PG-ALL": {
    "model": "ncep_gfswave016",
-   "median_m": 0.81,
-   "median_share": 0.28
+   "median_m": 0.79,
+   "median_share": 0.32
   },
   "PH-EAS": {
    "model": "ncep_gfswave016",
-   "median_m": 1.74,
+   "median_m": 1.71,
    "median_share": 1.0
   },
   "PH-LUZ": {
    "model": "ncep_gfswave016",
-   "median_m": 1.02,
-   "median_share": 0.91
+   "median_m": 0.84,
+   "median_share": 0.87
   },
   "PH-SIA": {
    "model": "ncep_gfswave016",
-   "median_m": 1.68,
+   "median_m": 1.72,
    "median_share": 1.0
   },
   "PR-N": {
    "model": "ncep_gfswave016",
-   "median_m": 1.18,
-   "median_share": 0.87
+   "median_m": 1.29,
+   "median_share": 0.88
   },
   "PR-NW": {
    "model": "ncep_gfswave016",
-   "median_m": 0.79,
-   "median_share": 0.7
+   "median_m": 1.33,
+   "median_share": 0.37
   },
   "PT-ALG": {
    "model": "ncep_gfswave016",
-   "median_m": 1.77,
+   "median_m": 1.35,
    "median_share": 1.0
   },
   "PT-AZO": {
    "model": "ncep_gfswave016",
-   "median_m": 1.8,
-   "median_share": 0.44
+   "median_m": 1.53,
+   "median_share": 0.58
   },
   "PT-CEN": {
    "model": "ncep_gfswave016",
-   "median_m": 1.96,
+   "median_m": 1.32,
    "median_share": 1.0
   },
   "PT-ERI": {
    "model": "ncep_gfswave016",
-   "median_m": 2.01,
+   "median_m": 1.38,
    "median_share": 1.0
   },
   "PT-LIS": {
    "model": "ncep_gfswave016",
-   "median_m": 1.53,
-   "median_share": 0.97
+   "median_m": 1.05,
+   "median_share": 1.0
   },
   "PT-MAD": {
    "model": "ncep_gfswave016",
-   "median_m": 1.15,
-   "median_share": 0.64
+   "median_m": 1.25,
+   "median_share": 0.65
   },
   "PT-NOR": {
    "model": "ncep_gfswave016",
-   "median_m": 2.09,
+   "median_m": 1.37,
    "median_share": 1.0
   },
   "PT-PEN": {
    "model": "ncep_gfswave016",
-   "median_m": 1.98,
+   "median_m": 1.32,
    "median_share": 1.0
   },
   "RE-ALL": {
    "model": "ncep_gfswave025",
-   "median_m": 0.98,
-   "median_share": 0.75
+   "median_m": 1.35,
+   "median_share": 0.62
   },
   "SN-ALL": {
    "model": "ncep_gfswave016",
-   "median_m": 1.45,
-   "median_share": 0.87
+   "median_m": 1.53,
+   "median_share": 0.8
   },
   "SV-LIB": {
    "model": "ncep_gfswave016",
-   "median_m": 1.03,
+   "median_m": 1.02,
    "median_share": 1.0
   },
   "SV-ORI": {
@@ -869,223 +879,223 @@
   },
   "TO-ALL": {
    "model": "ncep_gfswave025",
-   "median_m": 1.64,
-   "median_share": 0.18
+   "median_m": 1.62,
+   "median_share": 0.41
   },
   "TT-ALL": {
    "model": "ncep_gfswave016",
-   "median_m": 1.03,
+   "median_m": 1.15,
    "median_share": 1.0
   },
   "TW-E": {
    "model": "ncep_gfswave016",
-   "median_m": 1.32,
-   "median_share": 0.62
+   "median_m": 1.26,
+   "median_share": 0.64
   },
   "TW-NE": {
    "model": "ncep_gfswave016",
-   "median_m": 1.31,
-   "median_share": 0.74
+   "median_m": 1.53,
+   "median_share": 0.62
   },
   "US-CA-CEN": {
    "model": "ecmwf_wam",
-   "median_m": 2.18,
+   "median_m": 2.24,
    "median_share": 1.0
   },
   "US-CA-LA": {
    "model": "ecmwf_wam",
-   "median_m": 1.21,
-   "median_share": 1.0
+   "median_m": 1.12,
+   "median_share": 0.85
   },
   "US-CA-NOR": {
    "model": "ecmwf_wam",
-   "median_m": 2.97,
-   "median_share": 0.88
+   "median_m": 3.05,
+   "median_share": 0.99
   },
   "US-CA-OC": {
    "model": "ecmwf_wam",
-   "median_m": 1.3,
-   "median_share": 1.0
+   "median_m": 1.16,
+   "median_share": 0.99
   },
   "US-CA-SB": {
    "model": "ecmwf_wam",
-   "median_m": 1.26,
-   "median_share": 0.21
+   "median_m": 1.13,
+   "median_share": 0.08
   },
   "US-CA-SC": {
    "model": "ecmwf_wam",
-   "median_m": 2.03,
-   "median_share": 0.75
+   "median_m": 2.18,
+   "median_share": 0.5
   },
   "US-CA-SD": {
    "model": "ncep_gfswave016",
-   "median_m": 0.92,
-   "median_share": 0.92
+   "median_m": 0.83,
+   "median_share": 0.96
   },
   "US-CA-SF": {
    "model": "ecmwf_wam",
-   "median_m": 2.45,
-   "median_share": 0.99
+   "median_m": 2.47,
+   "median_share": 1.0
   },
   "US-FL-PAN": {
    "model": "ecmwf_wam",
-   "median_m": 0.71,
-   "median_share": 0.42
+   "median_m": 0.88,
+   "median_share": 0.58
   },
   "US-FL": {
    "model": "ncep_gfswave016",
-   "median_m": 0.82,
-   "median_share": 0.99
+   "median_m": 0.79,
+   "median_share": 0.89
   },
   "US-GULF": {
    "model": "ecmwf_wam",
-   "median_m": 0.85,
+   "median_m": 0.91,
    "median_share": 0.66
   },
   "US-HI-BIG": {
    "model": "ecmwf_wam",
-   "median_m": 0.93,
-   "median_share": 0.66
+   "median_m": 0.91,
+   "median_share": 0.86
   },
   "US-HI-KAU": {
    "model": "ecmwf_wam",
-   "median_m": 2.55,
-   "median_share": 0.59
+   "median_m": 2.47,
+   "median_share": 0.53
   },
   "US-HI-MAS": {
    "model": "ecmwf_wam",
-   "median_m": 0.65,
-   "median_share": 0.11
+   "median_m": 0.71,
+   "median_share": 0.02
   },
   "US-HI-MAU": {
    "model": "ecmwf_wam",
-   "median_m": 2.64,
-   "median_share": 0.54
+   "median_m": 2.92,
+   "median_share": 0.33
   },
   "US-HI-OAN": {
    "model": "ncep_gfswave016",
-   "median_m": 2.14,
-   "median_share": 0.91
+   "median_m": 2.04,
+   "median_share": 0.97
   },
   "US-HI-OAS": {
    "model": "ecmwf_wam",
-   "median_m": 1.44,
-   "median_share": 0.2
+   "median_m": 1.38,
+   "median_share": 0.0
   },
   "US-MID": {
    "model": "ncep_gfswave025",
-   "median_m": 1.04,
-   "median_share": 0.78
+   "median_m": 0.77,
+   "median_share": 0.64
   },
   "US-NE": {
    "model": "ecmwf_wam",
-   "median_m": 0.97,
-   "median_share": 0.71
+   "median_m": 0.94,
+   "median_share": 0.66
   },
   "US-NY-NJ": {
    "model": "ecmwf_wam",
-   "median_m": 1.11,
-   "median_share": 0.76
+   "median_m": 0.86,
+   "median_share": 0.77
   },
   "US-PNW": {
    "model": "ecmwf_wam",
-   "median_m": 2.86,
-   "median_share": 0.95
+   "median_m": 3.08,
+   "median_share": 0.98
   },
   "US-SC-GA": {
    "model": "ncep_gfswave016",
-   "median_m": 0.88,
-   "median_share": 0.86
+   "median_m": 0.77,
+   "median_share": 0.82
   },
   "US-SE": {
    "model": "ncep_gfswave025",
-   "median_m": 1.45,
-   "median_share": 0.76
+   "median_m": 1.07,
+   "median_share": 0.74
   },
   "UY-CAN": {
    "model": "ncep_gfswave025",
-   "median_m": 0.76,
-   "median_share": 0.77
+   "median_m": 0.97,
+   "median_share": 0.67
   },
   "UY-MAL": {
    "model": "ncep_gfswave025",
-   "median_m": 1.11,
-   "median_share": 0.88
+   "median_m": 1.43,
+   "median_share": 0.68
   },
   "UY-ROC": {
    "model": "ncep_gfswave025",
-   "median_m": 1.32,
-   "median_share": 0.78
+   "median_m": 1.64,
+   "median_share": 0.64
   },
   "VE-ALL": {
    "model": "ncep_gfswave016",
-   "median_m": 1.23,
+   "median_m": 1.36,
    "median_share": 1.0
   },
   "VE-MAR": {
    "model": "ncep_gfswave016",
-   "median_m": 1.11,
+   "median_m": 1.19,
    "median_share": 1.0
   },
   "VN-ALL": {
    "model": "ncep_gfswave016",
-   "median_m": 1.04,
+   "median_m": 0.69,
    "median_share": 1.0
   },
   "VU-ALL": {
    "model": "ncep_gfswave025",
-   "median_m": 1.47,
-   "median_share": 0.09
+   "median_m": 1.48,
+   "median_share": 0.0
   },
   "WS-ALL": {
    "model": "ncep_gfswave025",
-   "median_m": 1.76,
-   "median_share": 0.53
+   "median_m": 1.78,
+   "median_share": 0.37
   },
   "ZA-EC-JB": {
    "model": "ncep_gfswave025",
-   "median_m": 2.27,
-   "median_share": 0.98
+   "median_m": 2.29,
+   "median_share": 0.91
   },
   "ZA-EC-PE": {
    "model": "ncep_gfswave025",
-   "median_m": 2.45,
-   "median_share": 0.08
+   "median_m": 2.42,
+   "median_share": 0.1
   },
   "ZA-EC-WLD": {
    "model": "ncep_gfswave025",
-   "median_m": 2.01,
-   "median_share": 0.14
+   "median_m": 1.97,
+   "median_share": 0.09
   },
   "ZA-KZN-DBN": {
    "model": "ncep_gfswave025",
-   "median_m": 1.91,
-   "median_share": 0.36
+   "median_m": 1.84,
+   "median_share": 0.29
   },
   "ZA-KZN-N": {
    "model": "ncep_gfswave025",
-   "median_m": 1.91,
-   "median_share": 0.4
+   "median_m": 1.84,
+   "median_share": 0.37
   },
   "ZA-KZN-S": {
    "model": "ncep_gfswave025",
-   "median_m": 2.11,
-   "median_share": 0.25
+   "median_m": 2.02,
+   "median_share": 0.23
   },
   "ZA-WC-CPT": {
    "model": "ncep_gfswave025",
-   "median_m": 1.98,
-   "median_share": 0.96
+   "median_m": 2.02,
+   "median_share": 0.99
   },
   "ZA-WC-GR": {
    "model": "ncep_gfswave025",
-   "median_m": 2.02,
-   "median_share": 1.0
+   "median_m": 2.1,
+   "median_share": 0.9
   },
   "ZA-WC-WCO": {
    "model": "ncep_gfswave025",
-   "median_m": 1.62,
-   "median_share": 0.1
+   "median_m": 1.65,
+   "median_share": 0.18
   }
  },
  "flags": [
@@ -1093,59 +1103,29 @@
    "region": "AU-QLD-GC",
    "spot": "COOLANGATTA",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 98 %) y en 92 días 3 %"
+    "las olas casi nunca le entran de frente (4 % de las horas; la zona 88 %) y en 92 días 4 %"
    ],
    "facing": 2,
-   "swell": 107,
+   "swell": 133,
    "near": 54,
    "flipped": false,
    "whole": false,
    "type": 1,
    "top": false,
-   "share_long": 0.030141843971631204
-  },
-  {
-   "region": "AU-QLD-SC",
-   "spot": "DOUBLE ISLAND PT",
-   "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 4 %"
-   ],
-   "facing": 17,
-   "swell": 98,
-   "near": null,
-   "flipped": false,
-   "whole": false,
-   "type": 2,
-   "top": true,
-   "share_long": 0.0398936170212766
-  },
-  {
-   "region": "AU-TAS",
-   "spot": "CLIFTON BEACH",
-   "why": [
-    "las olas casi nunca le entran de frente (3 % de las horas; la zona 46 %) y en 92 días 4 %"
-   ],
-   "facing": 119,
-   "swell": 229,
-   "near": null,
-   "flipped": false,
-   "whole": false,
-   "type": 1,
-   "top": true,
-   "share_long": 0.03700097370983447
+   "share_long": 0.041666666666666664
   },
   {
    "region": "AU-TAS",
    "spot": "MARRAWAH",
    "why": [
-    "3.0 m de media, más del doble de la zona (1.5 m)",
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 46 %) y en 92 días 0 %"
+    "3.1 m de media, más del doble de la zona (1.4 m)",
+    "las olas casi nunca le entran de frente (0 % de las horas) y a su zona tampoco (20 %) y en 92 días 0 %"
    ],
    "facing": 344,
-   "swell": 235,
+   "swell": 227,
    "near": null,
    "flipped": false,
-   "whole": false,
+   "whole": true,
    "type": 1,
    "top": false,
    "share_long": 0.0
@@ -1154,10 +1134,10 @@
    "region": "AU-TAS",
    "spot": "GREEN POINT",
    "why": [
-    "3.0 m de media, más del doble de la zona (1.5 m)"
+    "3.1 m de media, más del doble de la zona (1.4 m)"
    ],
    "facing": 290,
-   "swell": 235,
+   "swell": 227,
    "near": null,
    "flipped": false,
    "whole": false,
@@ -1166,12 +1146,27 @@
   },
   {
    "region": "AU-VIC-SC",
+   "spot": "BREAMLEA",
+   "why": [
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 86 %) y en 92 días 1 %"
+   ],
+   "facing": 154,
+   "swell": 223,
+   "near": 146,
+   "flipped": false,
+   "whole": false,
+   "type": 1,
+   "top": false,
+   "share_long": 0.010638297872340425
+  },
+  {
+   "region": "AU-VIC-SC",
    "spot": "POINT IMPOSSIBLE",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 93 %) y en 92 días 1 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 86 %) y en 92 días 1 %"
    ],
    "facing": 127,
-   "swell": 203,
+   "swell": 223,
    "near": 151,
    "flipped": false,
    "whole": false,
@@ -1183,10 +1178,10 @@
    "region": "AU-VIC-SC",
    "spot": "TORQUAY BACK BEACH",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 93 %) y en 92 días 2 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 86 %) y en 92 días 2 %"
    ],
    "facing": 133,
-   "swell": 221,
+   "swell": 216,
    "near": 154,
    "flipped": false,
    "whole": false,
@@ -1198,10 +1193,10 @@
    "region": "AU-VIC-SC",
    "spot": "POINT ADDIS",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 93 %) y en 92 días 1 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 86 %) y en 92 días 1 %"
    ],
    "facing": 71,
-   "swell": 221,
+   "swell": 216,
    "near": 150,
    "flipped": false,
    "whole": false,
@@ -1213,10 +1208,10 @@
    "region": "AU-VIC-SC",
    "spot": "URQUHART BLUFF",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 93 %) y en 92 días 2 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 86 %) y en 92 días 2 %"
    ],
    "facing": 130,
-   "swell": 221,
+   "swell": 216,
    "near": 142,
    "flipped": false,
    "whole": false,
@@ -1225,31 +1220,16 @@
    "share_long": 0.0199468085106383
   },
   {
-   "region": "AU-VIC-SC",
-   "spot": "SPLIT POINT",
-   "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 93 %) y en 92 días 2 %"
-   ],
-   "facing": 160,
-   "swell": 229,
-   "near": 138,
-   "flipped": false,
-   "whole": false,
-   "type": 2,
-   "top": false,
-   "share_long": 0.01950354609929078
-  },
-  {
    "region": "AU-VIC-W",
    "spot": "WYE RIVER",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas) y a su zona tampoco (5 %) y en 92 días 1 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 32 %) y en 92 días 1 %"
    ],
    "facing": 110,
-   "swell": 229,
+   "swell": 223,
    "near": null,
    "flipped": false,
-   "whole": true,
+   "whole": false,
    "type": 1,
    "top": false,
    "share_long": 0.007978723404255319
@@ -1258,13 +1238,13 @@
    "region": "AU-VIC-W",
    "spot": "KENNETT RIVER",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas) y a su zona tampoco (5 %) y en 92 días 1 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 32 %) y en 92 días 1 %"
    ],
    "facing": 82,
-   "swell": 226,
+   "swell": 219,
    "near": null,
    "flipped": false,
-   "whole": true,
+   "whole": false,
    "type": 1,
    "top": false,
    "share_long": 0.012854609929078014
@@ -1273,13 +1253,13 @@
    "region": "AU-VIC-W",
    "spot": "PORT FAIRY EAST",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas) y a su zona tampoco (5 %) y en 92 días 0 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 32 %) y en 92 días 0 %"
    ],
    "facing": 140,
-   "swell": 219,
+   "swell": 211,
    "near": 172,
    "flipped": false,
-   "whole": true,
+   "whole": false,
    "type": 1,
    "top": false,
    "share_long": 0.0
@@ -1288,13 +1268,13 @@
    "region": "AU-VIC-W",
    "spot": "BRIDGEWATER BAY",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas) y a su zona tampoco (5 %) y en 92 días 0 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 32 %) y en 92 días 0 %"
    ],
    "facing": 125,
-   "swell": 226,
+   "swell": 216,
    "near": null,
    "flipped": false,
-   "whole": true,
+   "whole": false,
    "type": 1,
    "top": false,
    "share_long": 0.0
@@ -1306,7 +1286,7 @@
     "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 1 %"
    ],
    "facing": 7,
-   "swell": 233,
+   "swell": 239,
    "near": 270,
    "flipped": false,
    "whole": false,
@@ -1318,31 +1298,16 @@
    "region": "AU-WA-MR",
    "spot": "SOUTH POINT",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 2 %"
+    "las olas casi nunca le entran de frente (2 % de las horas; la zona 100 %) y en 92 días 2 %"
    ],
    "facing": 331,
-   "swell": 233,
+   "swell": 239,
    "near": 271,
    "flipped": false,
    "whole": false,
    "type": 3,
    "top": false,
-   "share_long": 0.01773049645390071
-  },
-  {
-   "region": "AU-WA-MR",
-   "spot": "PEA BREAK",
-   "why": [
-    "las olas casi nunca le entran de frente (1 % de las horas; la zona 100 %) y en 92 días 3 %"
-   ],
-   "facing": 313,
-   "swell": 246,
-   "near": 281,
-   "flipped": false,
-   "whole": false,
-   "type": 3,
-   "top": false,
-   "share_long": 0.03368794326241135
+   "share_long": 0.020390070921985817
   },
   {
    "region": "AU-WA-MR",
@@ -1351,7 +1316,7 @@
     "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 1 %"
    ],
    "facing": 350,
-   "swell": 246,
+   "swell": 252,
    "near": 280,
    "flipped": false,
    "whole": false,
@@ -1363,22 +1328,22 @@
    "region": "AU-WA-MR",
    "spot": "SMITHS",
    "why": [
-    "las olas casi nunca le entran de frente (1 % de las horas; la zona 100 %) y en 92 días 3 %"
+    "las olas casi nunca le entran de frente (4 % de las horas; la zona 100 %) y en 92 días 3 %"
    ],
    "facing": 318,
-   "swell": 246,
+   "swell": 252,
    "near": 281,
    "flipped": false,
    "whole": false,
    "type": 3,
    "top": false,
-   "share_long": 0.0274822695035461
+   "share_long": 0.03368794326241135
   },
   {
    "region": "BB-ALL",
    "spot": "BRANDONS",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas) y a su zona tampoco (6 %) y en 92 días 0 %"
+    "las olas casi nunca le entran de frente (0 % de las horas) y a su zona tampoco (9 %) y en 92 días 0 %"
    ],
    "facing": 277,
    "swell": 42,
@@ -1393,10 +1358,10 @@
    "region": "BB-ALL",
    "spot": "DRILL HALL",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas) y a su zona tampoco (6 %) y en 92 días 3 %"
+    "las olas casi nunca le entran de frente (0 % de las horas) y a su zona tampoco (9 %) y en 92 días 3 %"
    ],
    "facing": 180,
-   "swell": 88,
+   "swell": 85,
    "near": null,
    "flipped": false,
    "whole": true,
@@ -1405,28 +1370,13 @@
    "share_long": 0.034131205673758866
   },
   {
-   "region": "BR-BA",
-   "spot": "ITAPUÃ",
-   "why": [
-    "las olas casi nunca le entran de frente (4 % de las horas; la zona 96 %) y en 92 días 3 %"
-   ],
-   "facing": 224,
-   "swell": 107,
-   "near": 138,
-   "flipped": false,
-   "whole": false,
-   "type": 1,
-   "top": false,
-   "share_long": 0.027925531914893616
-  },
-  {
    "region": "BR-NE-PE",
    "spot": "CALHETAS",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 93 %) y en 92 días 0 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 88 %) y en 92 días 0 %"
    ],
    "facing": 19,
-   "swell": 103,
+   "swell": 112,
    "near": 86,
    "flipped": false,
    "whole": false,
@@ -1438,10 +1388,10 @@
    "region": "BR-NE-PE",
    "spot": "GAIBU",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 93 %) y en 92 días 3 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 88 %) y en 92 días 3 %"
    ],
    "facing": 37,
-   "swell": 103,
+   "swell": 112,
    "near": 83,
    "flipped": false,
    "whole": false,
@@ -1453,10 +1403,10 @@
    "region": "BR-RJL",
    "spot": "PRAIA GRANDE",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 86 %) y en 92 días 1 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 96 %) y en 92 días 1 %"
    ],
    "facing": 272,
-   "swell": 160,
+   "swell": 182,
    "near": 125,
    "flipped": false,
    "whole": false,
@@ -1468,10 +1418,10 @@
    "region": "BR-SC-NOR",
    "spot": "ENSEADA",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 96 %) y en 92 días 0 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 92 %) y en 92 días 0 %"
    ],
    "facing": 357,
-   "swell": 110,
+   "swell": 108,
    "near": 100,
    "flipped": false,
    "whole": false,
@@ -1483,10 +1433,10 @@
    "region": "BR-SC-NOR",
    "spot": "LAGOINHA",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 96 %) y en 92 días 0 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 92 %) y en 92 días 0 %"
    ],
    "facing": 316,
-   "swell": 100,
+   "swell": 96,
    "near": 79,
    "flipped": false,
    "whole": false,
@@ -1498,10 +1448,10 @@
    "region": "CA-BC-VI",
    "spot": "WYA POINT",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 74 %) y en 92 días 0 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 80 %) y en 92 días 0 %"
    ],
    "facing": 90,
-   "swell": 229,
+   "swell": 255,
    "near": 216,
    "flipped": false,
    "whole": false,
@@ -1513,31 +1463,31 @@
    "region": "CL-CEN",
    "spot": "PAPUDO",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 61 %) y en 92 días 0 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 65 %) y en 92 días 0 %"
    ],
    "facing": 19,
-   "swell": 247,
+   "swell": 257,
    "near": 278,
    "flipped": false,
    "whole": false,
    "type": 1,
    "top": false,
-   "share_long": 0.002216312056737589
+   "share_long": 0.0035460992907801418
   },
   {
    "region": "CL-NOR",
    "spot": "LA ISLA",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 0 %"
+    "las olas casi nunca le entran de frente (4 % de las horas; la zona 100 %) y en 92 días 1 %"
    ],
    "facing": 309,
-   "swell": 213,
+   "swell": 220,
    "near": 273,
    "flipped": false,
    "whole": false,
    "type": 3,
    "top": false,
-   "share_long": 0.0
+   "share_long": 0.007535460992907801
   },
   {
    "region": "CO-CAR",
@@ -1546,7 +1496,7 @@
     "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 3 %"
    ],
    "facing": 305,
-   "swell": 47,
+   "swell": 46,
    "near": 328,
    "flipped": false,
    "whole": false,
@@ -1573,10 +1523,10 @@
    "region": "CR-CAR",
    "spot": "SALSA BRAVA",
    "why": [
-    "las olas casi nunca le entran de frente (2 % de las horas; la zona 100 %) y en 92 días 4 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 4 %"
    ],
    "facing": 344,
-   "swell": 56,
+   "swell": 59,
    "near": 16,
    "flipped": false,
    "whole": false,
@@ -1588,10 +1538,10 @@
    "region": "CR-OSA",
    "spot": "MATAPALO",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 74 %) y en 92 días 0 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 90 %) y en 92 días 0 %"
    ],
    "facing": 131,
-   "swell": 210,
+   "swell": 216,
    "near": 271,
    "flipped": false,
    "whole": false,
@@ -1603,70 +1553,145 @@
    "region": "CV-ALL",
    "spot": "SANTA MARIA",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 91 %) y en 92 días 0 %"
+    "las olas casi nunca le entran de frente (0 % de las horas) y a su zona tampoco (2 %) y en 92 días 0 %"
    ],
    "facing": 183,
-   "swell": 3,
-   "near": null,
+   "swell": 10,
+   "near": 189,
    "flipped": false,
-   "whole": false,
+   "whole": true,
    "type": 1,
    "top": false,
-   "share_long": 0.0013297872340425532
+   "share_long": 0.0
+  },
+  {
+   "region": "CV-ALL",
+   "spot": "PONTA DO SINÓ",
+   "why": [
+    "las olas casi nunca le entran de frente (0 % de las horas) y a su zona tampoco (2 %) y en 92 días 0 %"
+   ],
+   "facing": 162,
+   "swell": 340,
+   "near": 194,
+   "flipped": false,
+   "whole": true,
+   "type": 3,
+   "top": false,
+   "share_long": 0.0
+  },
+  {
+   "region": "CV-ALL",
+   "spot": "PONTA LEME",
+   "why": [
+    "las olas casi nunca le entran de frente (4 % de las horas) y a su zona tampoco (2 %) y en 92 días 3 %"
+   ],
+   "facing": 136,
+   "swell": 10,
+   "near": 198,
+   "flipped": false,
+   "whole": true,
+   "type": 2,
+   "top": false,
+   "share_long": 0.027039007092198582
+  },
+  {
+   "region": "CV-ALL",
+   "spot": "MONTE LEÃO",
+   "why": [
+    "las olas casi nunca le entran de frente (0 % de las horas) y a su zona tampoco (2 %) y en 92 días 0 %"
+   ],
+   "facing": 178,
+   "swell": 340,
+   "near": 190,
+   "flipped": false,
+   "whole": true,
+   "type": 3,
+   "top": false,
+   "share_long": 0.0
+  },
+  {
+   "region": "CV-ALL",
+   "spot": "ALIBABA",
+   "why": [
+    "las olas casi nunca le entran de frente (3 % de las horas) y a su zona tampoco (2 %) y en 92 días 1 %"
+   ],
+   "facing": 247,
+   "swell": 340,
+   "near": 177,
+   "flipped": false,
+   "whole": true,
+   "type": 3,
+   "top": false,
+   "share_long": 0.005319148936170213
+  },
+  {
+   "region": "CV-ALL",
+   "spot": "PALMEIRA",
+   "why": [
+    "las olas casi nunca le entran de frente (0 % de las horas) y a su zona tampoco (2 %) y en 92 días 0 %"
+   ],
+   "facing": 167,
+   "swell": 342,
+   "near": 193,
+   "flipped": false,
+   "whole": true,
+   "type": 3,
+   "top": false,
+   "share_long": 0.0
   },
   {
    "region": "ES-AND",
    "spot": "LOS CAÑOS",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 99 %) y en 92 días 3 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 98 %) y en 92 días 2 %"
    ],
    "facing": 172,
-   "swell": 261,
+   "swell": 257,
    "near": 232,
    "flipped": false,
    "whole": false,
    "type": 1,
    "top": false,
-   "share_long": 0.032598714416896234
+   "share_long": 0.023875114784205693
   },
   {
    "region": "ES-AND",
    "spot": "BOLONIA",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 99 %) y en 92 días 1 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 98 %) y en 92 días 1 %"
    ],
    "facing": 191,
-   "swell": 307,
+   "swell": 63,
    "near": 221,
    "flipped": false,
    "whole": false,
    "type": 1,
    "top": false,
-   "share_long": 0.007582515611061552
+   "share_long": 0.007136485280999108
   },
   {
    "region": "ES-CAN",
    "spot": "OYAMBRE",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 99 %) y en 92 días 4 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 4 %"
    ],
    "facing": 32,
-   "swell": 312,
+   "swell": 311,
    "near": 349,
    "flipped": false,
    "whole": false,
    "type": 1,
    "top": false,
-   "share_long": 0.044849023090586145
+   "share_long": 0.04440497335701599
   },
   {
    "region": "ES-CAN",
    "spot": "LA CONCHA",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 99 %) y en 92 días 4 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 4 %"
    ],
    "facing": 36,
-   "swell": 321,
+   "swell": 320,
    "near": 337,
    "flipped": false,
    "whole": false,
@@ -1678,46 +1703,46 @@
    "region": "ES-CN-E",
    "spot": "FLAG BEACH",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 0 %"
+    "las olas casi nunca le entran de frente (2 % de las horas; la zona 98 %) y en 92 días 0 %"
    ],
    "facing": 72,
-   "swell": 329,
+   "swell": 319,
    "near": 292,
    "flipped": false,
    "whole": false,
    "type": 1,
    "top": false,
-   "share_long": 0.0
+   "share_long": 0.0026595744680851063
   },
   {
    "region": "ES-CN-W",
    "spot": "MELENARA",
    "why": [
-    "las olas casi nunca le entran de frente (5 % de las horas; la zona 76 %) y en 92 días 1 %"
+    "las olas casi nunca le entran de frente (1 % de las horas; la zona 76 %) y en 92 días 0 %"
    ],
    "facing": 130,
-   "swell": 352,
+   "swell": 6,
    "near": 331,
-   "flipped": true,
+   "flipped": false,
    "whole": false,
    "type": 1,
    "top": false,
-   "share_long": 0.008421985815602837
+   "share_long": 0.0017730496453900709
   },
   {
    "region": "ES-CN-W",
    "spot": "SARDINA",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 76 %) y en 92 días 1 %"
+    "las olas casi nunca le entran de frente (2 % de las horas; la zona 76 %) y en 92 días 2 %"
    ],
    "facing": 249,
-   "swell": 336,
+   "swell": 341,
    "near": 328,
    "flipped": false,
    "whole": false,
    "type": 1,
    "top": false,
-   "share_long": 0.013297872340425532
+   "share_long": 0.016400709219858155
   },
   {
    "region": "ES-PV",
@@ -1726,7 +1751,7 @@
     "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 3 %"
    ],
    "facing": 15,
-   "swell": 302,
+   "swell": 301,
    "near": 328,
    "flipped": false,
    "whole": false,
@@ -1741,7 +1766,7 @@
     "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 1 %"
    ],
    "facing": 64,
-   "swell": 321,
+   "swell": 320,
    "near": 332,
    "flipped": false,
    "whole": false,
@@ -1753,10 +1778,10 @@
    "region": "FJ-MAM",
    "spot": "RESTAURANTS",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 47 %) y en 92 días 0 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 57 %) y en 92 días 0 %"
    ],
    "facing": 354,
-   "swell": 231,
+   "swell": 232,
    "near": 252,
    "flipped": false,
    "whole": false,
@@ -1768,10 +1793,10 @@
    "region": "FJ-MAM",
    "spot": "WILKES PASSAGE",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 47 %) y en 92 días 1 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 57 %) y en 92 días 1 %"
    ],
    "facing": 297,
-   "swell": 204,
+   "swell": 212,
    "near": 256,
    "flipped": false,
    "whole": false,
@@ -1786,7 +1811,7 @@
     "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 0 %"
    ],
    "facing": 151,
-   "swell": 262,
+   "swell": 263,
    "near": 242,
    "flipped": false,
    "whole": false,
@@ -1810,13 +1835,28 @@
    "share_long": 0.03546099290780142
   },
   {
+   "region": "GB-CON",
+   "spot": "TREVAUNANCE COVE",
+   "why": [
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 4 %"
+   ],
+   "facing": 355,
+   "swell": 279,
+   "near": 304,
+   "flipped": false,
+   "whole": false,
+   "type": 1,
+   "top": false,
+   "share_long": 0.038120567375886524
+  },
+  {
    "region": "GB-NIR",
    "spot": "BALLYCASTLE",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 57 %) y en 92 días 4 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 65 %) y en 92 días 4 %"
    ],
    "facing": 32,
-   "swell": 285,
+   "swell": 290,
    "near": 332,
    "flipped": false,
    "whole": false,
@@ -1825,13 +1865,43 @@
    "share_long": 0.041223404255319146
   },
   {
+   "region": "GB-SCO",
+   "spot": "SANDSIDE BAY",
+   "why": [
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 42 %) y en 92 días 4 %"
+   ],
+   "facing": 91,
+   "swell": 299,
+   "near": 342,
+   "flipped": false,
+   "whole": false,
+   "type": 3,
+   "top": false,
+   "share_long": 0.03590425531914894
+  },
+  {
+   "region": "GB-WAL",
+   "spot": "BROAD HAVEN SOUTH",
+   "why": [
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 5 %"
+   ],
+   "facing": 149,
+   "swell": 247,
+   "near": 250,
+   "flipped": false,
+   "whole": false,
+   "type": 1,
+   "top": false,
+   "share_long": 0.04742729306487696
+  },
+  {
    "region": "GH-ALL",
    "spot": "DIXCOVE",
    "why": [
     "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 0 %"
    ],
    "facing": 107,
-   "swell": 187,
+   "swell": 189,
    "near": null,
    "flipped": false,
    "whole": false,
@@ -1846,7 +1916,7 @@
     "las olas casi nunca le entran de frente (0 % de las horas) y a su zona tampoco (0 %) y en 92 días 2 %"
    ],
    "facing": 300,
-   "swell": 66,
+   "swell": 70,
    "near": null,
    "flipped": false,
    "whole": true,
@@ -1861,7 +1931,7 @@
     "las olas casi nunca le entran de frente (0 % de las horas) y a su zona tampoco (0 %) y en 92 días 0 %"
    ],
    "facing": 270,
-   "swell": 65,
+   "swell": 67,
    "near": null,
    "flipped": false,
    "whole": true,
@@ -1876,7 +1946,7 @@
     "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 0 %"
    ],
    "facing": 286,
-   "swell": 205,
+   "swell": 210,
    "near": 322,
    "flipped": false,
    "whole": false,
@@ -1888,10 +1958,10 @@
    "region": "ID-BAL-E",
    "spot": "SABA",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 48 %) y en 92 días 0 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 31 %) y en 92 días 0 %"
    ],
    "facing": 116,
-   "swell": 199,
+   "swell": 201,
    "near": null,
    "flipped": false,
    "whole": false,
@@ -1903,25 +1973,25 @@
    "region": "ID-BAL-E",
    "spot": "LEBIH",
    "why": [
-    "las olas casi nunca le entran de frente (3 % de las horas; la zona 48 %) y en 92 días 4 %"
+    "las olas casi nunca le entran de frente (3 % de las horas; la zona 31 %) y en 92 días 4 %"
    ],
    "facing": 139,
-   "swell": 199,
+   "swell": 201,
    "near": null,
    "flipped": false,
    "whole": false,
    "type": 1,
    "top": false,
-   "share_long": 0.037677304964539006
+   "share_long": 0.03679078014184397
   },
   {
    "region": "ID-BAL-E",
    "spot": "PADANG GALAK",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 48 %) y en 92 días 0 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 31 %) y en 92 días 0 %"
    ],
    "facing": 132,
-   "swell": 199,
+   "swell": 201,
    "near": null,
    "flipped": false,
    "whole": false,
@@ -1933,10 +2003,10 @@
    "region": "ID-BAL-E",
    "spot": "SERANGAN",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 48 %) y en 92 días 0 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 31 %) y en 92 días 0 %"
    ],
    "facing": 145,
-   "swell": 210,
+   "swell": 214,
    "near": null,
    "flipped": false,
    "whole": false,
@@ -1951,7 +2021,7 @@
     "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 0 %"
    ],
    "facing": 293,
-   "swell": 206,
+   "swell": 210,
    "near": 249,
    "flipped": false,
    "whole": false,
@@ -1966,7 +2036,7 @@
     "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 0 %"
    ],
    "facing": 327,
-   "swell": 210,
+   "swell": 218,
    "near": null,
    "flipped": false,
    "whole": false,
@@ -1981,7 +2051,7 @@
     "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 0 %"
    ],
    "facing": 119,
-   "swell": 196,
+   "swell": 200,
    "near": 230,
    "flipped": false,
    "whole": false,
@@ -1996,7 +2066,7 @@
     "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 0 %"
    ],
    "facing": 140,
-   "swell": 211,
+   "swell": 215,
    "near": 227,
    "flipped": false,
    "whole": false,
@@ -2005,28 +2075,13 @@
    "share_long": 0.0008865248226950354
   },
   {
-   "region": "ID-MEN",
-   "spot": "PITSTOPS",
-   "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 99 %) y en 92 días 0 %"
-   ],
-   "facing": 290,
-   "swell": 196,
-   "near": null,
-   "flipped": false,
-   "whole": false,
-   "type": 3,
-   "top": false,
-   "share_long": 0.0
-  },
-  {
    "region": "ID-ROT",
    "spot": "T-LAND",
    "why": [
     "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 0 %"
    ],
    "facing": 290,
-   "swell": 225,
+   "swell": 227,
    "near": 246,
    "flipped": false,
    "whole": false,
@@ -2038,10 +2093,10 @@
    "region": "IE-NW",
    "spot": "AUGHRIS BEACH",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 96 %) y en 92 días 2 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 2 %"
    ],
    "facing": 25,
-   "swell": 287,
+   "swell": 284,
    "near": 318,
    "flipped": false,
    "whole": false,
@@ -2050,13 +2105,27 @@
    "share_long": 0.02127659574468085
   },
   {
+   "region": "IT-ALL",
+   "spot": "MONDELLO",
+   "why": [
+    "0.7 m de media, más del doble de la zona (0.3 m)"
+   ],
+   "facing": 54,
+   "swell": 324,
+   "near": null,
+   "flipped": false,
+   "whole": false,
+   "type": 1,
+   "top": false
+  },
+  {
    "region": "LR-ALL",
    "spot": "COTTON TREE",
    "why": [
     "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 0 %"
    ],
    "facing": 307,
-   "swell": 203,
+   "swell": 206,
    "near": 290,
    "flipped": false,
    "whole": false,
@@ -2068,16 +2137,16 @@
    "region": "MA-N",
    "spot": "DAR BOUAZZA",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 2 %"
+    "las olas casi nunca le entran de frente (1 % de las horas; la zona 99 %) y en 92 días 1 %"
    ],
    "facing": 61,
-   "swell": 320,
+   "swell": 316,
    "near": null,
    "flipped": false,
    "whole": false,
    "type": 2,
    "top": false,
-   "share_long": 0.01773049645390071
+   "share_long": 0.011081560283687944
   },
   {
    "region": "MA-S",
@@ -2086,7 +2155,7 @@
     "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 2 %"
    ],
    "facing": 230,
-   "swell": 307,
+   "swell": 300,
    "near": null,
    "flipped": false,
    "whole": false,
@@ -2101,7 +2170,7 @@
     "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 0 %"
    ],
    "facing": 193,
-   "swell": 304,
+   "swell": 298,
    "near": 209,
    "flipped": false,
    "whole": false,
@@ -2113,25 +2182,25 @@
    "region": "MV-CEN",
    "spot": "MULI INSIDE",
    "why": [
-    "las olas casi nunca le entran de frente (2 % de las horas; la zona 31 %) y en 92 días 1 %"
+    "las olas casi nunca le entran de frente (2 % de las horas; la zona 31 %) y en 92 días 0 %"
    ],
    "facing": 345,
-   "swell": 100,
+   "swell": 119,
    "near": null,
    "flipped": false,
    "whole": false,
    "type": 3,
    "top": false,
-   "share_long": 0.005319148936170213
+   "share_long": 0.0031028368794326243
   },
   {
    "region": "MX-NAY",
    "spot": "EL ANCLOTE",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 98 %) y en 92 días 0 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 95 %) y en 92 días 0 %"
    ],
    "facing": 149,
-   "swell": 239,
+   "swell": 241,
    "near": null,
    "flipped": false,
    "whole": false,
@@ -2146,7 +2215,7 @@
     "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 4 %"
    ],
    "facing": 301,
-   "swell": 210,
+   "swell": 212,
    "near": 210,
    "flipped": false,
    "whole": false,
@@ -2161,7 +2230,7 @@
     "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 0 %"
    ],
    "facing": 123,
-   "swell": 210,
+   "swell": 212,
    "near": 187,
    "flipped": false,
    "whole": false,
@@ -2170,43 +2239,43 @@
    "share_long": 0.0
   },
   {
-   "region": "MX-OAX",
-   "spot": "BARRA DE LA CRUZ",
-   "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 0 %"
-   ],
-   "facing": 122,
-   "swell": 197,
-   "near": null,
-   "flipped": false,
-   "whole": false,
-   "type": 2,
-   "top": true,
-   "share_long": 0.0
-  },
-  {
    "region": "MX-PAC",
    "spot": "BARRA DE POTOSI",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 90 %) y en 92 días 0 %"
+    "las olas casi nunca le entran de frente (1 % de las horas; la zona 84 %) y en 92 días 1 %"
    ],
    "facing": 329,
-   "swell": 211,
+   "swell": 216,
    "near": null,
    "flipped": false,
    "whole": false,
    "type": 1,
    "top": false,
-   "share_long": 0.004432624113475178
+   "share_long": 0.006648936170212766
+  },
+  {
+   "region": "MZ-INH",
+   "spot": "TOFO",
+   "why": [
+    "las olas casi nunca le entran de frente (4 % de las horas) y a su zona tampoco (9 %) y en 92 días 3 %"
+   ],
+   "facing": 15,
+   "swell": 169,
+   "near": 53,
+   "flipped": false,
+   "whole": true,
+   "type": 1,
+   "top": false,
+   "share_long": 0.028368794326241134
   },
   {
    "region": "NA-ERO",
    "spot": "SKELETON BAY",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas) y a su zona tampoco (10 %) y en 92 días 0 %"
+    "las olas casi nunca le entran de frente (0 % de las horas) y a su zona tampoco (0 %) y en 92 días 0 %"
    ],
    "facing": 321,
-   "swell": 212,
+   "swell": 219,
    "near": null,
    "flipped": false,
    "whole": true,
@@ -2215,13 +2284,112 @@
    "share_long": 0.0
   },
   {
+   "region": "NA-ERO",
+   "spot": "THE MOLE",
+   "why": [
+    "las olas casi nunca le entran de frente (0 % de las horas) y a su zona tampoco (0 %) y en 92 días 0 %"
+   ],
+   "facing": 295,
+   "swell": 220,
+   "near": null,
+   "flipped": false,
+   "whole": true,
+   "type": 1,
+   "top": false,
+   "share_long": 0.0008865248226950354
+  },
+  {
+   "region": "NZ-NTL",
+   "spot": "SHIPWRECK BAY",
+   "why": [
+    "2.5 m de media, más del doble de la zona (0.9 m)"
+   ],
+   "facing": 225,
+   "swell": 226,
+   "near": 19,
+   "flipped": false,
+   "whole": false,
+   "type": 2,
+   "top": true
+  },
+  {
+   "region": "NZ-NTL",
+   "spot": "SUPER TUBES",
+   "why": [
+    "2.5 m de media, más del doble de la zona (0.9 m)"
+   ],
+   "facing": 225,
+   "swell": 226,
+   "near": 27,
+   "flipped": false,
+   "whole": false,
+   "type": 2,
+   "top": true
+  },
+  {
+   "region": "NZ-NTL",
+   "spot": "MUKIES 2",
+   "why": [
+    "2.5 m de media, más del doble de la zona (0.9 m)"
+   ],
+   "facing": 225,
+   "swell": 226,
+   "near": 20,
+   "flipped": false,
+   "whole": false,
+   "type": 2,
+   "top": true
+  },
+  {
+   "region": "NZ-NTL",
+   "spot": "MUKIES 1",
+   "why": [
+    "2.5 m de media, más del doble de la zona (0.9 m)"
+   ],
+   "facing": 225,
+   "swell": 226,
+   "near": 23,
+   "flipped": false,
+   "whole": false,
+   "type": 2,
+   "top": true
+  },
+  {
+   "region": "NZ-NTL",
+   "spot": "PEAKS",
+   "why": [
+    "2.5 m de media, más del doble de la zona (0.9 m)"
+   ],
+   "facing": 225,
+   "swell": 226,
+   "near": 25,
+   "flipped": false,
+   "whole": false,
+   "type": 2,
+   "top": true
+  },
+  {
+   "region": "NZ-NTL",
+   "spot": "BAYLYS BEACH",
+   "why": [
+    "2.6 m de media, más del doble de la zona (0.9 m)"
+   ],
+   "facing": 232,
+   "swell": 228,
+   "near": null,
+   "flipped": false,
+   "whole": false,
+   "type": 1,
+   "top": false
+  },
+  {
    "region": "NZ-OTA",
    "spot": "PORPOISE BAY",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas) y a su zona tampoco (24 %) y en 92 días 4 %"
+    "las olas casi nunca le entran de frente (0 % de las horas) y a su zona tampoco (21 %) y en 92 días 4 %"
    ],
    "facing": 103,
-   "swell": 210,
+   "swell": 219,
    "near": null,
    "flipped": false,
    "whole": true,
@@ -2233,10 +2401,10 @@
    "region": "NZ-OTA",
    "spot": "COLAC BAY",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas) y a su zona tampoco (24 %) y en 92 días 0 %"
+    "las olas casi nunca le entran de frente (0 % de las horas) y a su zona tampoco (21 %) y en 92 días 0 %"
    ],
    "facing": 159,
-   "swell": 259,
+   "swell": 260,
    "near": null,
    "flipped": false,
    "whole": true,
@@ -2245,19 +2413,184 @@
    "share_long": 0.0
   },
   {
-   "region": "PE-LIM",
-   "spot": "LOS YUYOS",
+   "region": "PE-ICA",
+   "spot": "SAN GALLÁN",
    "why": [
-    "las olas casi nunca le entran de frente (2 % de las horas; la zona 100 %) y en 92 días 4 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 85 %) y en 92 días 0 %"
    ],
-   "facing": 288,
-   "swell": 216,
-   "near": 244,
+   "facing": 84,
+   "swell": 234,
+   "near": 243,
+   "flipped": true,
+   "whole": false,
+   "type": 0,
+   "top": false,
+   "share_long": 0.0
+  },
+  {
+   "region": "PE-ICA",
+   "spot": "CALETA POINT",
+   "why": [
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 85 %) y en 92 días 0 %"
+   ],
+   "facing": 109,
+   "swell": 233,
+   "near": 252,
    "flipped": false,
    "whole": false,
-   "type": 3,
+   "type": 2,
    "top": false,
-   "share_long": 0.044326241134751775
+   "share_long": 0.0
+  },
+  {
+   "region": "PE-ICA",
+   "spot": "PUERTO CABALLAS",
+   "why": [
+    "las olas casi nunca le entran de frente (4 % de las horas; la zona 85 %) y en 92 días 1 %"
+   ],
+   "facing": 321,
+   "swell": 228,
+   "near": null,
+   "flipped": false,
+   "whole": false,
+   "type": 0,
+   "top": false,
+   "share_long": 0.0070921985815602835
+  },
+  {
+   "region": "PE-LIM",
+   "spot": "PUERTO VIEJO",
+   "why": [
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 0 %"
+   ],
+   "facing": 0,
+   "swell": 220,
+   "near": 237,
+   "flipped": false,
+   "whole": false,
+   "type": 0,
+   "top": false,
+   "share_long": 0.0
+  },
+  {
+   "region": "PE-LIM",
+   "spot": "ENSENADA",
+   "why": [
+    "las olas casi nunca le entran de frente (3 % de las horas; la zona 100 %) y en 92 días 0 %"
+   ],
+   "facing": 319,
+   "swell": 223,
+   "near": 243,
+   "flipped": false,
+   "whole": false,
+   "type": 0,
+   "top": false,
+   "share_long": 0.004875886524822695
+  },
+  {
+   "region": "PE-LIM",
+   "spot": "LA PLAYITA",
+   "why": [
+    "las olas casi nunca le entran de frente (3 % de las horas; la zona 100 %) y en 92 días 0 %"
+   ],
+   "facing": 325,
+   "swell": 232,
+   "near": 256,
+   "flipped": false,
+   "whole": false,
+   "type": 0,
+   "top": false,
+   "share_long": 0.004432624113475178
+  },
+  {
+   "region": "PE-LIN",
+   "spot": "BERMEJO",
+   "why": [
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 86 %) y en 92 días 0 %"
+   ],
+   "facing": 333,
+   "swell": 229,
+   "near": 264,
+   "flipped": false,
+   "whole": false,
+   "type": 0,
+   "top": false,
+   "share_long": 0.0
+  },
+  {
+   "region": "PE-LIN",
+   "spot": "BARRANCA",
+   "why": [
+    "las olas casi nunca le entran de frente (4 % de las horas; la zona 86 %) y en 92 días 1 %"
+   ],
+   "facing": 303,
+   "swell": 228,
+   "near": 269,
+   "flipped": false,
+   "whole": false,
+   "type": 0,
+   "top": false,
+   "share_long": 0.007978723404255319
+  },
+  {
+   "region": "PE-LIN",
+   "spot": "CENTINELA",
+   "why": [
+    "las olas casi nunca le entran de frente (2 % de las horas; la zona 86 %) y en 92 días 0 %"
+   ],
+   "facing": 315,
+   "swell": 235,
+   "near": 341,
+   "flipped": false,
+   "whole": false,
+   "type": 0,
+   "top": false,
+   "share_long": 0.004432624113475178
+  },
+  {
+   "region": "PE-LIN",
+   "spot": "CARQUÍN",
+   "why": [
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 86 %) y en 92 días 0 %"
+   ],
+   "facing": 330,
+   "swell": 232,
+   "near": 336,
+   "flipped": false,
+   "whole": false,
+   "type": 0,
+   "top": false,
+   "share_long": 0.0
+  },
+  {
+   "region": "PE-LIN",
+   "spot": "EL PARAÍSO",
+   "why": [
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 86 %) y en 92 días 0 %"
+   ],
+   "facing": 17,
+   "swell": 232,
+   "near": 337,
+   "flipped": false,
+   "whole": false,
+   "type": 0,
+   "top": false,
+   "share_long": 0.0
+  },
+  {
+   "region": "PE-LIN",
+   "spot": "SALINAS",
+   "why": [
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 86 %) y en 92 días 0 %"
+   ],
+   "facing": 8,
+   "swell": 229,
+   "near": 340,
+   "flipped": false,
+   "whole": false,
+   "type": 0,
+   "top": false,
+   "share_long": 0.0
   },
   {
    "region": "PE-LLB",
@@ -2266,8 +2599,53 @@
     "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 0 %"
    ],
    "facing": 300,
-   "swell": 215,
-   "near": 256,
+   "swell": 217,
+   "near": 246,
+   "flipped": false,
+   "whole": false,
+   "type": 2,
+   "top": false,
+   "share_long": 0.0
+  },
+  {
+   "region": "PE-LLB",
+   "spot": "PUÉMAPE",
+   "why": [
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 0 %"
+   ],
+   "facing": 298,
+   "swell": 220,
+   "near": 324,
+   "flipped": false,
+   "whole": false,
+   "type": 0,
+   "top": false,
+   "share_long": 0.0
+  },
+  {
+   "region": "PE-LLB",
+   "spot": "PUERTO MORÍN",
+   "why": [
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 0 %"
+   ],
+   "facing": 12,
+   "swell": 225,
+   "near": null,
+   "flipped": false,
+   "whole": false,
+   "type": 0,
+   "top": false,
+   "share_long": 0.0
+  },
+  {
+   "region": "PE-NOR",
+   "spot": "LOS ÓRGANOS",
+   "why": [
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 93 %) y en 92 días 0 %"
+   ],
+   "facing": 12,
+   "swell": 288,
+   "near": 327,
    "flipped": false,
    "whole": false,
    "type": 2,
@@ -2276,16 +2654,46 @@
   },
   {
    "region": "PE-NOR",
-   "spot": "LOS ÓRGANOS",
+   "spot": "EL ÑURO",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 76 %) y en 92 días 0 %"
+    "las olas casi nunca le entran de frente (4 % de las horas; la zona 93 %) y en 92 días 3 %"
    ],
-   "facing": 12,
-   "swell": 280,
-   "near": 325,
+   "facing": 354,
+   "swell": 288,
+   "near": 323,
    "flipped": false,
    "whole": false,
    "type": 2,
+   "top": false,
+   "share_long": 0.030141843971631204
+  },
+  {
+   "region": "PE-NOR",
+   "spot": "LA CURVA",
+   "why": [
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 93 %) y en 92 días 0 %"
+   ],
+   "facing": 5,
+   "swell": 268,
+   "near": 302,
+   "flipped": false,
+   "whole": false,
+   "type": 0,
+   "top": false,
+   "share_long": 0.0
+  },
+  {
+   "region": "PE-NOR",
+   "spot": "YACILA",
+   "why": [
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 93 %) y en 92 días 0 %"
+   ],
+   "facing": 343,
+   "swell": 265,
+   "near": 277,
+   "flipped": false,
+   "whole": false,
+   "type": 0,
    "top": false,
    "share_long": 0.0
   },
@@ -2293,25 +2701,25 @@
    "region": "PH-SIA",
    "spot": "ROCK ISLAND",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 4 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 0 %"
    ],
    "facing": 180,
-   "swell": 60,
+   "swell": 67,
    "near": 42,
    "flipped": false,
    "whole": false,
    "type": 3,
    "top": false,
-   "share_long": 0.03679078014184397
+   "share_long": 0.0013297872340425532
   },
   {
    "region": "PR-NW",
    "spot": "GAS CHAMBERS",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 70 %) y en 92 días 0 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 37 %) y en 92 días 0 %"
    ],
    "facing": 234,
-   "swell": 38,
+   "swell": 34,
    "near": 285,
    "flipped": false,
    "whole": false,
@@ -2323,10 +2731,10 @@
    "region": "PR-NW",
    "spot": "CRASH BOAT",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 70 %) y en 92 días 0 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 37 %) y en 92 días 0 %"
    ],
    "facing": 239,
-   "swell": 38,
+   "swell": 34,
    "near": 285,
    "flipped": false,
    "whole": false,
@@ -2338,10 +2746,10 @@
    "region": "PR-NW",
    "spot": "CÓRCEGA",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 70 %) y en 92 días 0 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 37 %) y en 92 días 0 %"
    ],
    "facing": 246,
-   "swell": 23,
+   "swell": 18,
    "near": 284,
    "flipped": false,
    "whole": false,
@@ -2353,40 +2761,25 @@
    "region": "PT-ALG",
    "spot": "ZAVIAL",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 2 %"
+    "las olas casi nunca le entran de frente (5 % de las horas; la zona 100 %) y en 92 días 3 %"
    ],
    "facing": 173,
-   "swell": 288,
+   "swell": 282,
    "near": 280,
    "flipped": false,
    "whole": false,
    "type": 1,
    "top": false,
-   "share_long": 0.01950354609929078
+   "share_long": 0.0274822695035461
   },
   {
    "region": "PT-AZO",
    "spot": "ALMOXARIFE",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 44 %) y en 92 días 0 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 58 %) y en 92 días 0 %"
    ],
    "facing": 68,
-   "swell": 298,
-   "near": null,
-   "flipped": false,
-   "whole": false,
-   "type": 1,
-   "top": false,
-   "share_long": 0.0
-  },
-  {
-   "region": "PT-MAD",
-   "spot": "MACHICO",
-   "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 64 %) y en 92 días 0 %"
-   ],
-   "facing": 122,
-   "swell": 328,
+   "swell": 282,
    "near": null,
    "flipped": false,
    "whole": false,
@@ -2398,25 +2791,25 @@
    "region": "PT-MAD",
    "spot": "RIBEIRA DA JANELA",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 64 %) y en 92 días 4 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 65 %) y en 92 días 3 %"
    ],
    "facing": 80,
-   "swell": 322,
+   "swell": 311,
    "near": 205,
    "flipped": false,
    "whole": false,
    "type": 2,
    "top": false,
-   "share_long": 0.04210992907801418
+   "share_long": 0.028368794326241134
   },
   {
    "region": "RE-ALL",
    "spot": "BOUCAN CANOT",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 75 %) y en 92 días 0 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 62 %) y en 92 días 0 %"
    ],
    "facing": 311,
-   "swell": 211,
+   "swell": 210,
    "near": 279,
    "flipped": false,
    "whole": false,
@@ -2428,10 +2821,10 @@
    "region": "RE-ALL",
    "spot": "SAINT-LEU",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 75 %) y en 92 días 0 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 62 %) y en 92 días 0 %"
    ],
    "facing": 282,
-   "swell": 213,
+   "swell": 211,
    "near": 276,
    "flipped": false,
    "whole": false,
@@ -2443,10 +2836,10 @@
    "region": "RE-ALL",
    "spot": "BARACHOIS",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 75 %) y en 92 días 0 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 62 %) y en 92 días 0 %"
    ],
    "facing": 325,
-   "swell": 100,
+   "swell": 148,
    "near": 307,
    "flipped": false,
    "whole": false,
@@ -2458,10 +2851,10 @@
    "region": "RE-ALL",
    "spot": "AIGRETTES",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 75 %) y en 92 días 0 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 62 %) y en 92 días 0 %"
    ],
    "facing": 303,
-   "swell": 211,
+   "swell": 210,
    "near": 280,
    "flipped": false,
    "whole": false,
@@ -2473,86 +2866,176 @@
    "region": "SN-ALL",
    "spot": "NGOR LEFT",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 87 %) y en 92 días 0 %"
+    "las olas casi nunca le entran de frente (4 % de las horas; la zona 80 %) y en 92 días 1 %"
    ],
    "facing": 68,
-   "swell": 321,
+   "swell": 310,
    "near": 283,
    "flipped": false,
    "whole": false,
    "type": 3,
    "top": false,
-   "share_long": 0.0004432624113475177
+   "share_long": 0.006648936170212766
   },
   {
-   "region": "TO-ALL",
-   "spot": "MOTELS",
+   "region": "TW-E",
+   "spot": "DULAN",
    "why": [
-    "las olas casi nunca le entran de frente (4 % de las horas) y a su zona tampoco (18 %) y en 92 días 1 %"
+    "las olas casi nunca le entran de frente (1 % de las horas; la zona 64 %) y en 92 días 3 %"
    ],
-   "facing": 311,
-   "swell": 118,
-   "near": 301,
+   "facing": 164,
+   "swell": 88,
+   "near": 138,
    "flipped": false,
-   "whole": true,
-   "type": 3,
+   "whole": false,
+   "type": 1,
    "top": false,
-   "share_long": 0.012411347517730497
-  },
-  {
-   "region": "TO-ALL",
-   "spot": "KAMIKAZE'S",
-   "why": [
-    "las olas casi nunca le entran de frente (4 % de las horas) y a su zona tampoco (18 %) y en 92 días 1 %"
-   ],
-   "facing": 308,
-   "swell": 118,
-   "near": 301,
-   "flipped": false,
-   "whole": true,
-   "type": 3,
-   "top": false,
-   "share_long": 0.013297872340425532
-  },
-  {
-   "region": "TO-ALL",
-   "spot": "LIGHTHOUSE",
-   "why": [
-    "las olas casi nunca le entran de frente (4 % de las horas) y a su zona tampoco (18 %) y en 92 días 1 %"
-   ],
-   "facing": 319,
-   "swell": 118,
-   "near": 299,
-   "flipped": false,
-   "whole": true,
-   "type": 3,
-   "top": false,
-   "share_long": 0.007978723404255319
+   "share_long": 0.026595744680851064
   },
   {
    "region": "US-CA-CEN",
    "spot": "PIRATE'S COVE",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 3 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 0 %"
    ],
    "facing": 175,
-   "swell": 283,
+   "swell": 289,
    "near": 254,
    "flipped": false,
    "whole": false,
    "type": 1,
    "top": false,
-   "share_long": 0.02925531914893617
+   "share_long": 0.0
+  },
+  {
+   "region": "US-CA-CEN",
+   "spot": "AVILA BEACH",
+   "why": [
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 3 %"
+   ],
+   "facing": 193,
+   "swell": 289,
+   "near": 254,
+   "flipped": false,
+   "whole": false,
+   "type": 1,
+   "top": false,
+   "share_long": 0.030585106382978722
+  },
+  {
+   "region": "US-CA-CEN",
+   "spot": "CAYUCOS PIER",
+   "why": [
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 3 %"
+   ],
+   "facing": 191,
+   "swell": 288,
+   "near": 276,
+   "flipped": false,
+   "whole": false,
+   "type": 1,
+   "top": false,
+   "share_long": 0.026152482269503546
   },
   {
    "region": "US-CA-LA",
    "spot": "HAGGERTY'S",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 0 %"
+    "las olas casi nunca le entran de frente (4 % de las horas; la zona 85 %) y en 92 días 1 %"
    ],
    "facing": 337,
-   "swell": 263,
+   "swell": 266,
    "near": 237,
+   "flipped": false,
+   "whole": false,
+   "type": 3,
+   "top": false,
+   "share_long": 0.006648936170212766
+  },
+  {
+   "region": "US-CA-LA",
+   "spot": "CABRILLO BEACH",
+   "why": [
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 85 %) y en 92 días 0 %"
+   ],
+   "facing": 126,
+   "swell": 257,
+   "near": 262,
+   "flipped": false,
+   "whole": false,
+   "type": 1,
+   "top": false,
+   "share_long": 0.0031028368794326243
+  },
+  {
+   "region": "US-CA-NOR",
+   "spot": "DORAN BEACH",
+   "why": [
+    "las olas casi nunca le entran de frente (3 % de las horas; la zona 99 %) y en 92 días 4 %"
+   ],
+   "facing": 200,
+   "swell": 290,
+   "near": 259,
+   "flipped": false,
+   "whole": false,
+   "type": 1,
+   "top": false,
+   "share_long": 0.03546099290780142
+  },
+  {
+   "region": "US-CA-SB",
+   "spot": "REFUGIO",
+   "why": [
+    "las olas casi nunca le entran de frente (1 % de las horas) y a su zona tampoco (8 %) y en 92 días 3 %"
+   ],
+   "facing": 160,
+   "swell": 269,
+   "near": 184,
+   "flipped": false,
+   "whole": true,
+   "type": 2,
+   "top": false,
+   "share_long": 0.030141843971631204
+  },
+  {
+   "region": "US-CA-SC",
+   "spot": "FOUR MILE",
+   "why": [
+    "las olas casi nunca le entran de frente (1 % de las horas; la zona 50 %) y en 92 días 2 %"
+   ],
+   "facing": 185,
+   "swell": 289,
+   "near": 192,
+   "flipped": false,
+   "whole": false,
+   "type": 1,
+   "top": false,
+   "share_long": 0.01773049645390071
+  },
+  {
+   "region": "US-CA-SC",
+   "spot": "NATURAL BRIDGES",
+   "why": [
+    "las olas casi nunca le entran de frente (1 % de las horas; la zona 50 %) y en 92 días 3 %"
+   ],
+   "facing": 175,
+   "swell": 280,
+   "near": 197,
+   "flipped": false,
+   "whole": false,
+   "type": 3,
+   "top": false,
+   "share_long": 0.03280141843971631
+  },
+  {
+   "region": "US-CA-SC",
+   "spot": "MITCHELL'S COVE",
+   "why": [
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 50 %) y en 92 días 0 %"
+   ],
+   "facing": 161,
+   "swell": 280,
+   "near": 198,
    "flipped": false,
    "whole": false,
    "type": 3,
@@ -2560,43 +3043,13 @@
    "share_long": 0.0004432624113475177
   },
   {
-   "region": "US-CA-LA",
-   "spot": "CABRILLO BEACH",
-   "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 2 %"
-   ],
-   "facing": 126,
-   "swell": 252,
-   "near": 262,
-   "flipped": false,
-   "whole": false,
-   "type": 1,
-   "top": false,
-   "share_long": 0.020390070921985817
-  },
-  {
-   "region": "US-CA-SC",
-   "spot": "MITCHELL'S COVE",
-   "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 75 %) y en 92 días 3 %"
-   ],
-   "facing": 161,
-   "swell": 271,
-   "near": 198,
-   "flipped": false,
-   "whole": false,
-   "type": 3,
-   "top": false,
-   "share_long": 0.03235815602836879
-  },
-  {
    "region": "US-CA-SC",
    "spot": "38TH AVE",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 75 %) y en 92 días 0 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 50 %) y en 92 días 0 %"
    ],
    "facing": 144,
-   "swell": 271,
+   "swell": 280,
    "near": 196,
    "flipped": false,
    "whole": false,
@@ -2608,40 +3061,40 @@
    "region": "US-CA-SC",
    "spot": "SEWER PEAK",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 75 %) y en 92 días 3 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 50 %) y en 92 días 0 %"
    ],
    "facing": 158,
-   "swell": 271,
+   "swell": 280,
    "near": 195,
    "flipped": false,
    "whole": false,
    "type": 3,
    "top": false,
-   "share_long": 0.028368794326241134
+   "share_long": 0.0
   },
   {
    "region": "US-CA-SC",
    "spot": "CAPITOLA",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 75 %) y en 92 días 3 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 50 %) y en 92 días 0 %"
    ],
    "facing": 157,
-   "swell": 271,
+   "swell": 280,
    "near": 195,
    "flipped": false,
    "whole": false,
    "type": 1,
    "top": false,
-   "share_long": 0.027925531914893616
+   "share_long": 0.0
   },
   {
    "region": "US-HI-BIG",
    "spot": "HONOLI'I",
    "why": [
-    "2.3 m de media, más del doble de la zona (0.9 m)"
+    "2.7 m de media, más del doble de la zona (0.9 m)"
    ],
    "facing": 88,
-   "swell": 40,
+   "swell": 66,
    "near": null,
    "flipped": false,
    "whole": false,
@@ -2652,10 +3105,10 @@
    "region": "US-HI-BIG",
    "spot": "RICHARDSONS",
    "why": [
-    "2.4 m de media, más del doble de la zona (0.9 m)"
+    "2.8 m de media, más del doble de la zona (0.9 m)"
    ],
    "facing": 35,
-   "swell": 39,
+   "swell": 66,
    "near": null,
    "flipped": false,
    "whole": false,
@@ -2666,25 +3119,25 @@
    "region": "US-HI-BIG",
    "spot": "POHOIKI",
    "why": [
-    "2.0 m de media, más del doble de la zona (0.9 m)"
+    "2.6 m de media, más del doble de la zona (0.9 m)"
    ],
    "facing": 162,
-   "swell": 66,
+   "swell": 81,
    "near": null,
    "flipped": false,
    "whole": false,
    "type": 3,
    "top": false,
-   "share_long": 0.24468085106382978
+   "share_long": 0.19946808510638298
   },
   {
    "region": "US-HI-BIG",
    "spot": "LAUPAHOEHOE",
    "why": [
-    "2.3 m de media, más del doble de la zona (0.9 m)"
+    "2.6 m de media, más del doble de la zona (0.9 m)"
    ],
    "facing": 58,
-   "swell": 28,
+   "swell": 56,
    "near": null,
    "flipped": false,
    "whole": false,
@@ -2695,10 +3148,10 @@
    "region": "US-HI-BIG",
    "spot": "WAIPIO",
    "why": [
-    "2.3 m de media, más del doble de la zona (0.9 m)"
+    "2.5 m de media, más del doble de la zona (0.9 m)"
    ],
    "facing": 15,
-   "swell": 28,
+   "swell": 55,
    "near": null,
    "flipped": false,
    "whole": false,
@@ -2709,10 +3162,10 @@
    "region": "US-HI-BIG",
    "spot": "POLOLU",
    "why": [
-    "2.3 m de media, más del doble de la zona (0.9 m)"
+    "2.7 m de media, más del doble de la zona (0.9 m)"
    ],
    "facing": 57,
-   "swell": 37,
+   "swell": 63,
    "near": 319,
    "flipped": false,
    "whole": false,
@@ -2720,13 +3173,28 @@
    "top": false
   },
   {
+   "region": "US-HI-KAU",
+   "spot": "KALIHIWAI",
+   "why": [
+    "las olas casi nunca le entran de frente (1 % de las horas; la zona 53 %) y en 92 días 4 %"
+   ],
+   "facing": 284,
+   "swell": 15,
+   "near": 12,
+   "flipped": false,
+   "whole": false,
+   "type": 2,
+   "top": false,
+   "share_long": 0.04210992907801418
+  },
+  {
    "region": "US-HI-MAS",
    "spot": "MALA WHARF",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas) y a su zona tampoco (11 %) y en 92 días 1 %"
+    "las olas casi nunca le entran de frente (0 % de las horas) y a su zona tampoco (2 %) y en 92 días 1 %"
    ],
    "facing": 272,
-   "swell": 23,
+   "swell": 37,
    "near": 229,
    "flipped": false,
    "whole": true,
@@ -2735,13 +3203,28 @@
    "share_long": 0.011081560283687944
   },
   {
+   "region": "VN-ALL",
+   "spot": "LONG HAI",
+   "why": [
+    "las olas casi nunca le entran de frente (1 % de las horas; la zona 100 %) y en 92 días 5 %"
+   ],
+   "facing": 169,
+   "swell": 102,
+   "near": null,
+   "flipped": false,
+   "whole": false,
+   "type": 1,
+   "top": false,
+   "share_long": 0.04767652383826192
+  },
+  {
    "region": "VU-ALL",
    "spot": "LENAKEL",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas) y a su zona tampoco (9 %) y en 92 días 2 %"
+    "las olas casi nunca le entran de frente (0 % de las horas) y a su zona tampoco (0 %) y en 92 días 2 %"
    ],
    "facing": 266,
-   "swell": 156,
+   "swell": 188,
    "near": null,
    "flipped": false,
    "whole": true,
@@ -2753,10 +3236,10 @@
    "region": "ZA-EC-PE",
    "spot": "HOBIE BEACH",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas) y a su zona tampoco (8 %) y en 92 días 0 %"
+    "las olas casi nunca le entran de frente (0 % de las horas) y a su zona tampoco (10 %) y en 92 días 0 %"
    ],
    "facing": 24,
-   "swell": 200,
+   "swell": 191,
    "near": null,
    "flipped": false,
    "whole": true,
@@ -2768,10 +3251,10 @@
    "region": "ZA-EC-PE",
    "spot": "MILLERS",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas) y a su zona tampoco (8 %) y en 92 días 0 %"
+    "las olas casi nunca le entran de frente (0 % de las horas) y a su zona tampoco (10 %) y en 92 días 0 %"
    ],
    "facing": 15,
-   "swell": 200,
+   "swell": 191,
    "near": null,
    "flipped": false,
    "whole": true,
@@ -2783,10 +3266,10 @@
    "region": "ZA-EC-PE",
    "spot": "BAKED BEANS",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas) y a su zona tampoco (8 %) y en 92 días 0 %"
+    "las olas casi nunca le entran de frente (0 % de las horas) y a su zona tampoco (10 %) y en 92 días 0 %"
    ],
    "facing": 24,
-   "swell": 200,
+   "swell": 191,
    "near": null,
    "flipped": false,
    "whole": true,
@@ -2798,10 +3281,10 @@
    "region": "ZA-WC-CPT",
    "spot": "LLANDUDNO",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 96 %) y en 92 días 0 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 99 %) y en 92 días 0 %"
    ],
    "facing": 311,
-   "swell": 224,
+   "swell": 230,
    "near": 248,
    "flipped": false,
    "whole": false,
@@ -2813,10 +3296,10 @@
    "region": "ZA-WC-CPT",
    "spot": "LONG BEACH",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 96 %) y en 92 días 0 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 99 %) y en 92 días 0 %"
    ],
    "facing": 344,
-   "swell": 221,
+   "swell": 229,
    "near": 248,
    "flipped": false,
    "whole": false,
@@ -2825,13 +3308,28 @@
    "share_long": 0.003989361702127659
   },
   {
+   "region": "ZA-WC-CPT",
+   "spot": "FISH HOEK",
+   "why": [
+    "las olas casi nunca le entran de frente (1 % de las horas; la zona 99 %) y en 92 días 4 %"
+   ],
+   "facing": 122,
+   "swell": 219,
+   "near": 260,
+   "flipped": false,
+   "whole": false,
+   "type": 1,
+   "top": false,
+   "share_long": 0.04299645390070922
+  },
+  {
    "region": "ZA-WC-GR",
    "spot": "SANTOS",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 0 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 90 %) y en 92 días 0 %"
    ],
    "facing": 50,
-   "swell": 205,
+   "swell": 200,
    "near": 142,
    "flipped": false,
    "whole": false,
@@ -2843,10 +3341,10 @@
    "region": "ZA-WC-WCO",
    "spot": "MELKBOS",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas) y a su zona tampoco (10 %) y en 92 días 0 %"
+    "las olas casi nunca le entran de frente (0 % de las horas) y a su zona tampoco (18 %) y en 92 días 0 %"
    ],
    "facing": 310,
-   "swell": 226,
+   "swell": 233,
    "near": null,
    "flipped": false,
    "whole": true,
@@ -2858,10 +3356,10 @@
    "region": "ZA-WC-WCO",
    "spot": "PATERNOSTER",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas) y a su zona tampoco (10 %) y en 92 días 1 %"
+    "las olas casi nunca le entran de frente (0 % de las horas) y a su zona tampoco (18 %) y en 92 días 1 %"
    ],
    "facing": 322,
-   "swell": 224,
+   "swell": 232,
    "near": null,
    "flipped": false,
    "whole": true,
@@ -2873,10 +3371,10 @@
    "region": "ZA-WC-WCO",
    "spot": "JACOBSBAAI",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas) y a su zona tampoco (10 %) y en 92 días 1 %"
+    "las olas casi nunca le entran de frente (0 % de las horas) y a su zona tampoco (18 %) y en 92 días 1 %"
    ],
    "facing": 318,
-   "swell": 224,
+   "swell": 232,
    "near": null,
    "flipped": false,
    "whole": true,
@@ -7326,33 +7824,22 @@
    "lon": 18.322
   }
  ],
- "season_cleared": 92,
+ "season_cleared": 94,
  "zones": [
   {
-   "region": "AU-VIC-W",
-   "flagged": 4,
-   "spots": 9,
-   "points": 0,
-   "facing": 114,
-   "swell": 225,
+   "region": "CV-ALL",
+   "flagged": 6,
+   "spots": 8,
+   "points": 5,
+   "facing": 177,
+   "swell": 350,
    "names": [
-    "WYE RIVER",
-    "KENNETT RIVER",
-    "PORT FAIRY EAST",
-    "BRIDGEWATER BAY"
-   ]
-  },
-  {
-   "region": "TO-ALL",
-   "flagged": 3,
-   "spots": 6,
-   "points": 3,
-   "facing": 313,
-   "swell": 118,
-   "names": [
-    "MOTELS",
-    "KAMIKAZE'S",
-    "LIGHTHOUSE"
+    "SANTA MARIA",
+    "PONTA DO SINÓ",
+    "PONTA LEME",
+    "MONTE LEÃO",
+    "ALIBABA",
+    "PALMEIRA"
    ]
   },
   {
@@ -7361,7 +7848,7 @@
    "spots": 19,
    "points": 2,
    "facing": 21,
-   "swell": 200,
+   "swell": 191,
    "names": [
     "HOBIE BEACH",
     "MILLERS",
@@ -7374,7 +7861,7 @@
    "spots": 6,
    "points": 1,
    "facing": 317,
-   "swell": 225,
+   "swell": 232,
    "names": [
     "MELKBOS",
     "PATERNOSTER",
@@ -7384,912 +7871,150 @@
  ],
  "cells": [
   {
-   "region": "AU-NSW-SC",
-   "spot": "SURF BEACH",
+   "region": "AU-NSW-MN",
+   "spot": "WOOLGOOLGA",
    "cell": [
-    -36.0,
-    150.25
+    -30.0,
+    153.25
    ],
    "wave": null,
-   "why": "la API lo contesta desde una celda detrás de la playa (a 89° de hacia donde mira, 27 km)",
-   "km": 27.1,
+   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 85° de hacia donde mira, 13 km): 1.1 m de media contra 1.6 m en la de enfrente, a 31 km (ninguna a menos de 25 km)",
+   "km": 12.8,
    "front": null,
-   "h": 1.26,
+   "h": 1.09,
    "hf": null
   },
   {
-   "region": "AU-TAS",
-   "spot": "CLIFTON BEACH",
+   "region": "AU-NSW-MN",
+   "spot": "CRESCENT HEAD",
    "cell": [
-    -43.0,
-    147.5
+    -31.25,
+    153.0
    ],
    "wave": null,
-   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 129° de hacia donde mira, 2 km): 0.4 m de media contra 1.0 m en la de enfrente, a 29 km (ninguna a menos de 25 km)",
-   "km": 2.1,
+   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 116° de hacia donde mira, 7 km): 1.1 m de media contra 1.7 m en la de enfrente, a 26 km (ninguna a menos de 25 km)",
+   "km": 7.3,
    "front": null,
-   "h": 0.37,
+   "h": 1.13,
    "hf": null
   },
   {
-   "region": "AU-VIC-SC",
-   "spot": "POINT LONSDALE",
+   "region": "ES-AND",
+   "spot": "ROCHE",
    "cell": [
-    -38.25,
-    144.75
+    36.3333,
+    -6.1667
    ],
    "wave": null,
-   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 135° de hacia donde mira, 13 km): 0.7 m de media contra 1.5 m en la de enfrente, a 25 km (ninguna a menos de 25 km)",
-   "km": 13.5,
-   "front": null,
-   "h": 0.73,
-   "hf": null
-  },
-  {
-   "region": "AU-VIC-SC",
-   "spot": "COLLENDINA",
-   "cell": [
-    -38.25,
-    144.75
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde una celda detrás de la playa (a 105° de hacia donde mira, 18 km)",
-   "km": 18.0,
-   "front": null,
-   "h": 0.73,
-   "hf": null
-  },
-  {
-   "region": "BR-NE-CE",
-   "spot": "LAGOINHA",
-   "cell": [
-    -3.3333,
-    -39.0
-   ],
-   "wave": [
-    -3.3333,
-    -39.0
-   ],
-   "why": "punto de olas detrás de la playa (a 88° de hacia donde mira, 15 km)",
-   "km": 15.3,
+   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 98° de hacia donde mira, 4 km): 0.6 m de media contra 0.8 m en la de enfrente",
+   "km": 4.0,
    "front": [
-    -3.1667,
-    -39.1667
-   ],
-   "h": 1.12,
-   "hf": 1.18
-  },
-  {
-   "region": "BR-NE-PE",
-   "spot": "PORTO DE GALINHAS",
-   "cell": [
-    -8.6667,
-    -35.0
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde una celda detrás de la playa (a 92° de hacia donde mira, 18 km)",
-   "km": 17.8,
-   "front": [
-    -8.5,
-    -34.8333
-   ],
-   "h": 1.16,
-   "hf": 1.16
-  },
-  {
-   "region": "BR-RJ",
-   "spot": "POSTO 6",
-   "cell": [
-    -23.0,
-    -43.25
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 169° de hacia donde mira, 7 km): 1.0 m de media contra 1.4 m en la de enfrente, a 35 km (ninguna a menos de 25 km)",
-   "km": 6.5,
-   "front": null,
-   "h": 1.01,
-   "hf": null
-  },
-  {
-   "region": "BR-SC-NOR",
-   "spot": "MARISCAL",
-   "cell": [
-    -27.25,
-    -48.5
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 75° de hacia donde mira, 9 km): 0.6 m de media contra 1.4 m en la de enfrente, a 26 km (ninguna a menos de 25 km)",
-   "km": 8.9,
-   "front": null,
-   "h": 0.59,
-   "hf": null
-  },
-  {
-   "region": "CL-CEN",
-   "spot": "PAPUDO",
-   "cell": [
-    -32.5,
-    -71.5
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 101° de hacia donde mira, 5 km): 1.4 m de media contra 2.1 m en la de enfrente, a 40 km (ninguna a menos de 25 km)",
-   "km": 4.8,
-   "front": null,
-   "h": 1.43,
-   "hf": null
-  },
-  {
-   "region": "CL-CEN",
-   "spot": "EL QUISCO",
-   "cell": [
-    -33.5,
-    -71.75
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 132° de hacia donde mira, 13 km): 1.6 m de media contra 2.2 m en la de enfrente, a 32 km (ninguna a menos de 25 km)",
-   "km": 13.2,
-   "front": null,
-   "h": 1.56,
-   "hf": null
-  },
-  {
-   "region": "CL-MAU",
-   "spot": "COCHOLGÜE",
-   "cell": [
-    -36.5,
-    -73.0
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 82° de hacia donde mira, 11 km): 1.3 m de media contra 1.8 m en la de enfrente, a 27 km (ninguna a menos de 25 km)",
-   "km": 11.0,
-   "front": null,
-   "h": 1.29,
-   "hf": null
-  },
-  {
-   "region": "CL-MAU",
-   "spot": "PUNTA LAVAPIÉ",
-   "cell": [
-    -37.0,
-    -73.5
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 126° de hacia donde mira, 18 km): 1.6 m de media contra 2.4 m en la de enfrente",
-   "km": 18.0,
-   "front": [
-    -37.0,
-    -73.75
-   ],
-   "h": 1.64,
-   "hf": 2.39
-  },
-  {
-   "region": "CR-OSA",
-   "spot": "MATAPALO",
-   "cell": [
-    8.3333,
-    -83.3333
-   ],
-   "wave": [
-    8.3333,
-    -83.3333
-   ],
-   "why": "punto de olas detrás de la playa (a 94° de hacia donde mira, 7 km)",
-   "km": 6.8,
-   "front": [
-    8.1667,
-    -83.3333
-   ],
-   "h": 1.17,
-   "hf": 1.23
-  },
-  {
-   "region": "ES-CN-W",
-   "spot": "PUNTA BLANCA",
-   "cell": [
-    28.1667,
-    -16.8333
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 90° de hacia donde mira, 5 km): 0.6 m de media contra 1.0 m en la de enfrente",
-   "km": 5.2,
-   "front": [
-    28.1667,
-    -17.0
-   ],
-   "h": 0.62,
-   "hf": 1.04
-  },
-  {
-   "region": "ES-GAL",
-   "spot": "ORZAN",
-   "cell": [
-    43.5,
-    -8.3333
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde una celda detrás de la playa (a 79° de hacia donde mira, 15 km)",
-   "km": 15.4,
-   "front": [
-    43.5,
-    -8.5
-   ],
-   "h": 2.04,
-   "hf": 2.13
-  },
-  {
-   "region": "FR-PBA",
-   "spot": "LA BARRE",
-   "cell": [
-    43.6667,
-    -1.5
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde una celda detrás de la playa (a 79° de hacia donde mira, 16 km)",
-   "km": 15.9,
-   "front": [
-    43.5,
-    -1.6667
-   ],
-   "h": 1.85,
-   "hf": 1.76
-  },
-  {
-   "region": "FR-VEN",
-   "spot": "PONTAILLAC",
-   "cell": [
-    45.6667,
-    -1.1667
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 79° de hacia donde mira, 10 km): 0.3 m de media contra 1.7 m en la de enfrente",
-   "km": 10.0,
-   "front": [
-    45.6667,
-    -1.3333
-   ],
-   "h": 0.34,
-   "hf": 1.65
-  },
-  {
-   "region": "GB-CON",
-   "spot": "TREVAUNANCE COVE",
-   "cell": [
-    50.3333,
-    -5.3333
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde una celda detrás de la playa (a 76° de hacia donde mira, 9 km)",
-   "km": 9.3,
-   "front": [
-    50.5,
-    -5.1667
-   ],
-   "h": 1.65,
-   "hf": 1.74
-  },
-  {
-   "region": "GB-WAL",
-   "spot": "RHOSNEIGR",
-   "cell": [
-    53.25,
-    -4.75
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde una celda detrás de la playa (a 78° de hacia donde mira, 16 km)",
-   "km": 15.7,
-   "front": null,
-   "h": 1.23,
-   "hf": null
-  },
-  {
-   "region": "ID-LOM",
-   "spot": "SELONG BELANAK",
-   "cell": [
-    -9.0,
-    116.1667
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde una celda detrás de la playa (a 87° de hacia donde mira, 14 km)",
-   "km": 14.2,
-   "front": null,
-   "h": 1.46,
-   "hf": null
-  },
-  {
-   "region": "ID-MEN",
-   "spot": "PITSTOPS",
-   "cell": [
-    -1.8333,
-    99.3333
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 161° de hacia donde mira, 9 km): 0.7 m de media contra 1.2 m en la de enfrente, a 34 km (ninguna a menos de 25 km)",
-   "km": 9.0,
-   "front": null,
-   "h": 0.72,
-   "hf": null
-  },
-  {
-   "region": "ID-ROT",
-   "spot": "SQUEALERS",
-   "cell": [
-    -11.0,
-    122.8333
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde una celda detrás de la playa (a 85° de hacia donde mira, 16 km)",
-   "km": 15.6,
-   "front": [
-    -11.0,
-    122.6667
-   ],
-   "h": 0.85,
-   "hf": 0.89
-  },
-  {
-   "region": "ID-ROT",
-   "spot": "SUCKY MAMAS",
-   "cell": [
-    -11.0,
-    122.8333
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde una celda detrás de la playa (a 80° de hacia donde mira, 18 km)",
-   "km": 17.5,
-   "front": [
-    -11.0,
-    122.6667
-   ],
-   "h": 0.85,
-   "hf": 0.89
-  },
-  {
-   "region": "LK-E",
-   "spot": "ARUGAM BAY",
-   "cell": [
-    6.8333,
-    82.0
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde una celda detrás de la playa (a 92° de hacia donde mira, 18 km)",
-   "km": 17.9,
-   "front": null,
-   "h": 1.19,
-   "hf": null
-  },
-  {
-   "region": "LK-E",
-   "spot": "BABY POINT",
-   "cell": [
-    6.8333,
-    82.0
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde una celda detrás de la playa (a 77° de hacia donde mira, 18 km)",
-   "km": 18.1,
-   "front": null,
-   "h": 1.19,
-   "hf": null
-  },
-  {
-   "region": "LK-E",
-   "spot": "CROCODILE ROCK",
-   "cell": [
-    6.6667,
-    81.8333
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde una celda detrás de la playa (a 100° de hacia donde mira, 16 km)",
-   "km": 16.0,
-   "front": [
-    6.8333,
-    82.0
-   ],
-   "h": 1.19,
-   "hf": 1.19
-  },
-  {
-   "region": "MV-NMA",
-   "spot": "JAILBREAKS",
-   "cell": [
-    4.3333,
-    73.5
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 155° de hacia donde mira, 9 km): 0.6 m de media contra 0.9 m en la de enfrente",
-   "km": 8.9,
-   "front": [
-    4.3333,
-    73.6667
-   ],
-   "h": 0.65,
-   "hf": 0.93
-  },
-  {
-   "region": "MX-CAR",
-   "spot": "PLAYA DEL CARMEN",
-   "cell": [
-    20.6667,
-    -87.0
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 84° de hacia donde mira, 8 km): 0.6 m de media contra 0.8 m en la de enfrente",
-   "km": 8.4,
-   "front": [
-    20.6667,
-    -86.8333
+    36.1667,
+    -6.1667
    ],
    "h": 0.56,
-   "hf": 0.83
+   "hf": 0.82
   },
   {
-   "region": "MX-OAX",
-   "spot": "SAN AGUSTINILLO",
+   "region": "ES-AND",
+   "spot": "LA FONTANILLA",
    "cell": [
-    15.6667,
-    -96.6667
+    36.3333,
+    -6.1667
    ],
    "wave": null,
-   "why": "la API lo contesta desde una celda detrás de la playa (a 82° de hacia donde mira, 13 km)",
-   "km": 13.5,
+   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 79° de hacia donde mira, 8 km): 0.6 m de media contra 0.8 m en la de enfrente",
+   "km": 8.3,
    "front": [
-    15.5,
-    -96.5
+    36.1667,
+    -6.1667
    ],
-   "h": 1.11,
-   "hf": 1.33
+   "h": 0.56,
+   "hf": 0.82
   },
   {
-   "region": "MX-OAX",
-   "spot": "ZIPOLITE",
+   "region": "GB-NE",
+   "spot": "HARTLEPOOL",
    "cell": [
-    15.6667,
-    -96.6667
+    54.75,
+    -1.25
    ],
    "wave": null,
-   "why": "la API lo contesta desde una celda detrás de la playa (a 86° de hacia donde mira, 16 km)",
-   "km": 15.8,
-   "front": [
-    15.5,
-    -96.5
-   ],
-   "h": 1.11,
-   "hf": 1.33
-  },
-  {
-   "region": "NA-ERO",
-   "spot": "THE MOLE",
-   "cell": [
-    -22.75,
-    14.5
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 101° de hacia donde mira, 9 km): 1.1 m de media contra 1.9 m en la de enfrente, a 29 km (ninguna a menos de 25 km)",
-   "km": 8.6,
-   "front": null,
-   "h": 1.14,
-   "hf": null
-  },
-  {
-   "region": "NZ-BOP",
-   "spot": "MAKETU",
-   "cell": [
-    -37.75,
-    176.5
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 121° de hacia donde mira, 4 km): 0.6 m de media contra 0.9 m en la de enfrente, a 28 km (ninguna a menos de 25 km)",
-   "km": 3.9,
-   "front": null,
-   "h": 0.61,
-   "hf": null
-  },
-  {
-   "region": "NZ-OTA",
-   "spot": "ORETI BEACH",
-   "cell": [
-    -46.5,
-    168.25
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 88° de hacia donde mira, 7 km): 0.4 m de media contra 2.5 m en la de enfrente, a 56 km (ninguna a menos de 25 km)",
-   "km": 7.0,
-   "front": null,
-   "h": 0.45,
-   "hf": null
-  },
-  {
-   "region": "NZ-WEL",
-   "spot": "MAKARA BEACH",
-   "cell": [
-    -41.25,
-    174.5
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde una celda detrás de la playa (a 80° de hacia donde mira, 18 km)",
-   "km": 18.1,
-   "front": [
-    -41.0,
-    174.75
-   ],
-   "h": 1.69,
-   "hf": 1.58
-  },
-  {
-   "region": "PR-NW",
-   "spot": "JOBOS",
-   "cell": [
-    18.5,
-    -67.1667
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 84° de hacia donde mira, 10 km): 0.9 m de media contra 1.4 m en la de enfrente",
-   "km": 9.6,
-   "front": [
-    18.6667,
-    -67.0
-   ],
-   "h": 0.9,
-   "hf": 1.36
-  },
-  {
-   "region": "PR-NW",
-   "spot": "TABLE TOPS",
-   "cell": [
-    18.5,
-    -67.1667
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 85° de hacia donde mira, 3 km): 0.9 m de media contra 1.4 m en la de enfrente",
-   "km": 3.1,
-   "front": [
-    18.6667,
-    -67.1667
-   ],
-   "h": 0.9,
-   "hf": 1.4
-  },
-  {
-   "region": "PR-NW",
-   "spot": "INDICATORS",
-   "cell": [
-    18.3333,
-    -67.3333
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 95° de hacia donde mira, 7 km): 0.8 m de media contra 1.2 m en la de enfrente",
-   "km": 7.3,
-   "front": [
-    18.5,
-    -67.3333
-   ],
-   "h": 0.79,
-   "hf": 1.19
-  },
-  {
-   "region": "PR-NW",
-   "spot": "DOMES",
-   "cell": [
-    18.3333,
-    -67.3333
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 98° de hacia donde mira, 8 km): 0.8 m de media contra 1.2 m en la de enfrente",
-   "km": 7.6,
-   "front": [
-    18.5,
-    -67.3333
-   ],
-   "h": 0.79,
-   "hf": 1.19
-  },
-  {
-   "region": "PR-NW",
-   "spot": "SANDY BEACH",
-   "cell": [
-    18.3333,
-    -67.3333
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 98° de hacia donde mira, 9 km): 0.8 m de media contra 1.2 m en la de enfrente",
-   "km": 9.0,
-   "front": [
-    18.5,
-    -67.3333
-   ],
-   "h": 0.79,
-   "hf": 1.19
-  },
-  {
-   "region": "PR-NW",
-   "spot": "DOGMAN'S",
-   "cell": [
-    18.3333,
-    -67.3333
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 90° de hacia donde mira, 7 km): 0.8 m de media contra 1.2 m en la de enfrente",
-   "km": 7.2,
-   "front": [
-    18.5,
-    -67.3333
-   ],
-   "h": 0.79,
-   "hf": 1.19
-  },
-  {
-   "region": "PR-NW",
-   "spot": "STEPS",
-   "cell": [
-    18.3333,
-    -67.3333
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 84° de hacia donde mira, 7 km): 0.8 m de media contra 1.2 m en la de enfrente",
+   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 175° de hacia donde mira, 8 km): 0.7 m de media contra 1.0 m en la de enfrente, a 29 km (ninguna a menos de 25 km)",
    "km": 7.5,
-   "front": [
-    18.5,
-    -67.3333
-   ],
-   "h": 0.79,
-   "hf": 1.19
+   "front": null,
+   "h": 0.69,
+   "hf": null
   },
   {
-   "region": "PR-NW",
-   "spot": "TRES PALMAS",
+   "region": "ID-SBW",
+   "spot": "SCAR REEF",
    "cell": [
-    18.3333,
-    -67.3333
+    -8.8333,
+    116.6667
    ],
    "wave": null,
-   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 86° de hacia donde mira, 7 km): 0.8 m de media contra 1.2 m en la de enfrente",
-   "km": 7.0,
-   "front": [
-    18.5,
-    -67.3333
-   ],
-   "h": 0.79,
-   "hf": 1.19
+   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 84° de hacia donde mira, 10 km): 0.8 m de media contra 1.2 m en la de enfrente, a 36 km (ninguna a menos de 25 km)",
+   "km": 10.5,
+   "front": null,
+   "h": 0.8,
+   "hf": null
   },
   {
-   "region": "PR-NW",
-   "spot": "MARIA'S",
+   "region": "US-CA-SC",
+   "spot": "38TH AVE",
    "cell": [
-    18.3333,
-    -67.3333
+    36.942,
+    -122.0158
    ],
    "wave": null,
-   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 92° de hacia donde mira, 7 km): 0.8 m de media contra 1.2 m en la de enfrente",
-   "km": 7.2,
+   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 104° de hacia donde mira, 5 km): 1.6 m de media contra 2.3 m en la de enfrente",
+   "km": 4.6,
    "front": [
-    18.5,
-    -67.3333
+    36.8717,
+    -121.9737
    ],
-   "h": 0.79,
-   "hf": 1.19
+   "h": 1.56,
+   "hf": 2.27
   },
   {
-   "region": "PT-ALG",
-   "spot": "AMOREIRA",
+   "region": "US-CA-SC",
+   "spot": "SEWER PEAK",
    "cell": [
-    37.5,
-    -8.8333
+    36.942,
+    -122.0158
    ],
    "wave": null,
-   "why": "la API lo contesta desde una celda detrás de la playa (a 85° de hacia donde mira, 17 km)",
-   "km": 16.5,
+   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 93° de hacia donde mira, 4 km): 1.6 m de media contra 2.3 m en la de enfrente",
+   "km": 4.0,
    "front": [
-    37.3333,
-    -9.0
+    36.8717,
+    -121.9737
    ],
-   "h": 1.77,
-   "hf": 1.93
+   "h": 1.56,
+   "hf": 2.27
   },
   {
-   "region": "PT-MAD",
-   "spot": "JARDIM DO MAR",
+   "region": "US-CA-SC",
+   "spot": "CAPITOLA",
    "cell": [
-    32.6667,
-    -17.1667
+    36.942,
+    -122.0158
    ],
    "wave": null,
-   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 98° de hacia donde mira, 9 km): 1.2 m de media contra 1.7 m en la de enfrente",
-   "km": 9.1,
-   "front": [
-    32.6667,
-    -17.3333
-   ],
-   "h": 1.15,
-   "hf": 1.75
-  },
-  {
-   "region": "PT-MAD",
-   "spot": "PAUL DO MAR",
-   "cell": [
-    32.6667,
-    -17.1667
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 156° de hacia donde mira, 11 km): 1.2 m de media contra 1.8 m en la de enfrente",
-   "km": 11.5,
-   "front": [
-    32.8333,
-    -17.3333
-   ],
-   "h": 1.15,
-   "hf": 1.78
-  },
-  {
-   "region": "US-CA-NOR",
-   "spot": "MANCHESTER",
-   "cell": [
-    38.9104,
-    -123.7346
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde una celda detrás de la playa (a 108° de hacia donde mira, 7 km)",
+   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 83° de hacia donde mira, 7 km): 1.6 m de media contra 2.3 m en la de enfrente",
    "km": 6.6,
    "front": [
-    38.9807,
-    -123.7808
+    36.8717,
+    -121.9737
    ],
-   "h": 2.97,
-   "hf": 3.1
-  },
-  {
-   "region": "US-CA-SF",
-   "spot": "FORT POINT",
-   "cell": [
-    37.8559,
-    -122.4531
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 113° de hacia donde mira, 5 km): 0.3 m de media contra 2.4 m en la de enfrente",
-   "km": 5.5,
-   "front": [
-    37.7856,
-    -122.6506
-   ],
-   "h": 0.3,
-   "hf": 2.4
-  },
-  {
-   "region": "US-CA-SF",
-   "spot": "PACIFICA PIER",
-   "cell": [
-    37.5747,
-    -122.52
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde una celda detrás de la playa (a 75° de hacia donde mira, 7 km)",
-   "km": 6.9,
-   "front": [
-    37.645,
-    -122.5634
-   ],
-   "h": 2.49,
-   "hf": 2.49
-  },
-  {
-   "region": "US-CA-SF",
-   "spot": "MUIR BEACH",
-   "cell": [
-    37.7856,
-    -122.5301
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde una celda detrás de la playa (a 77° de hacia donde mira, 9 km)",
-   "km": 9.3,
-   "front": [
-    37.8559,
-    -122.6944
-   ],
-   "h": 1.97,
-   "hf": 2.24
-  },
-  {
-   "region": "US-HI-KAU",
-   "spot": "PAKALA",
-   "cell": [
-    21.8981,
-    -159.6506
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 87° de hacia donde mira, 4 km): 1.0 m de media contra 1.4 m en la de enfrente",
-   "km": 4.1,
-   "front": [
-    21.8981,
-    -159.7431
-   ],
-   "h": 1.0,
-   "hf": 1.45
-  },
-  {
-   "region": "US-NE",
-   "spot": "NARRAGANSETT",
-   "cell": [
-    41.3708,
-    -71.5086
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde una celda detrás de la playa (a 117° de hacia donde mira, 8 km)",
-   "km": 8.1,
-   "front": [
-    41.4411,
-    -71.3525
-   ],
-   "h": 0.97,
-   "hf": 1.03
-  },
-  {
-   "region": "US-PNW",
-   "spot": "OTTER ROCK",
-   "cell": [
-    44.8155,
-    -124.0803
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde una celda detrás de la playa (a 114° de hacia donde mira, 8 km)",
-   "km": 7.9,
-   "front": [
-    44.7452,
-    -124.1667
-   ],
-   "h": 2.85,
-   "hf": 3.13
-  },
-  {
-   "region": "US-PNW",
-   "spot": "BEVERLY BEACH",
-   "cell": [
-    44.8155,
-    -124.0803
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde una celda detrás de la playa (a 78° de hacia donde mira, 9 km)",
-   "km": 8.9,
-   "front": [
-    44.7452,
-    -124.1667
-   ],
-   "h": 2.85,
-   "hf": 3.13
-  },
-  {
-   "region": "ZA-EC-PE",
-   "spot": "CANNON ROCKS",
-   "cell": [
-    -33.75,
-    26.75
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde una celda detrás de la playa (a 85° de hacia donde mira, 20 km)",
-   "km": 19.6,
-   "front": null,
-   "h": 1.91,
-   "hf": null
-  },
-  {
-   "region": "ZA-KZN-S",
-   "spot": "SCOTTBURGH",
-   "cell": [
-    -30.5,
-    30.75
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde una celda detrás de la playa (a 100° de hacia donde mira, 24 km)",
-   "km": 24.5,
-   "front": [
-    -30.25,
-    31.0
-   ],
-   "h": 2.11,
-   "hf": 2.11
+   "h": 1.56,
+   "hf": 2.27
   }
  ],
+ "flagship_old": true,
  "open_meteo": {
-  "requests": 46,
-  "calls": 5097
+  "requests": 48,
+  "calls": 5339
  }
 }
