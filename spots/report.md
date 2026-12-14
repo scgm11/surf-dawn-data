@@ -1,6 +1,6 @@
 # Picos: reporte del último build
 
-217 regiones, 2532 picos. Errores: 0. Avisos: 44.
+219 regiones, 2640 picos. Errores: 0. Avisos: 45.
 
 ## Avisos
 
@@ -11,7 +11,8 @@
 - BR-ES/PRAIA DA COSTA: no direction open to the sea, moved 1412 m from the seed (facing 8 -> 103)
 - BR-BA: ncep_gfswave016 has no waves near 16 spots: ncep_gfswave025
 - BR-NE-PE: spots in 2 time zones (America/Recife 5, America/Maceio 5): America/Recife
-- PE-LIM: ncep_gfswave016 has no waves near 1 spots: ncep_gfswave025
+- PE-LIM: ncep_gfswave016 has no waves near 6 spots: ncep_gfswave025
+- PE-ICA: ncep_gfswave016 has no waves near 9 spots: ncep_gfswave025
 - MX-NAY: spots in 2 time zones (America/Mazatlan 4, America/Bahia_Banderas 6): America/Bahia_Banderas
 - US-CA-CEN/SANDSPIT: no direction open to the sea, moved 671 m from the seed (facing 270 -> 270)
 - US-CA-SF/LIMANTOUR: no direction open to the sea, moved 1380 m from the seed (facing 200 -> 195)
@@ -78,10 +79,12 @@
 | CL-PIC | 10 | 846 | ncep_gfswave025 | gfs_seamless | 2 | 597 m | 5 |
 | CL-MAU | 14 | 1059 | ncep_gfswave025 | gfs_seamless | 3 | 606 m | 2 |
 | CL-SUR | 10 | 785 | ncep_gfswave025 | gfs_seamless | 3 | 560 m | 1 |
-| PE-NOR | 10 | 835 | ncep_gfswave016 | gfs_seamless | 3 | 400 m | 1 |
-| PE-LLB | 8 | 751 | ncep_gfswave016 | gfs_seamless | 3 | 936 m | 0 |
-| PE-LIM | 15 | 1200 | ncep_gfswave025 | gfs_seamless | 2 | 233 m | 14 |
-| PE-SUR | 5 | 498 | ncep_gfswave025 | gfs_seamless | 1 | 576 m | 3 |
+| PE-NOR | 40 | 2434 | ncep_gfswave016 | gfs_seamless | 3 | 301 m | 2 |
+| PE-LLB | 13 | 1011 | ncep_gfswave016 | gfs_seamless | 3 | 936 m | 0 |
+| PE-LIN | 15 | 941 | ncep_gfswave016 | gfs_seamless | 0 | 52 m | 1 |
+| PE-LIM | 53 | 3625 | ncep_gfswave025 | gfs_seamless | 2 | 152 m | 48 |
+| PE-ICA | 9 | 698 | ncep_gfswave025 | gfs_seamless | 0 | 46 m | 8 |
+| PE-SUR | 16 | 1072 | ncep_gfswave025 | gfs_seamless | 1 | 336 m | 4 |
 | EC-COS | 13 | 974 | ncep_gfswave016 | gfs_seamless | 3 | 728 m | 0 |
 | EC-GAL | 5 | 505 | ncep_gfswave016 | gfs_seamless | 2 | 691 m | 0 |
 | CO-PAC | 5 | 476 | ncep_gfswave016 | gfs_seamless | 2 | 219 m | 0 |
