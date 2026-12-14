@@ -1,4 +1,3 @@
-TICON-3: downloading https://download.pangaea.de/dataset/951610/files/TICON_3.zip
 NOAA: 1260 harmonic stations
 JMA: 239 stations
 IMI: variable Water_Level, attributes {"": "", "actual_range": "-0.04, 5.79", "ioos_category": "Sea Level", "long_name": "sea surface height above local LAT", "units": "metres"}; time coverage 2026-01-01T00:00:00Z .. 2029-01-01T00:20:00Z
@@ -6,7 +5,7 @@ IMI: 38 stations (datum LAT)
 LINZ: 87 ports with CSV
 TICON-3: 3457 gauges {'Coastal': 2782, 'Lake': 132, 'River': 543}
 TICON-3: 2782 Coastal gauges, 2278 after merging duplicates within 1 km
-catalogs: 3902 stations in 67 s
+catalogs: 3902 stations in 91 s
 validación 9410230 La Jolla (Scripps Institution Wharf), CA: TICON gesla.usgs a 0.02 km, 35428 días; RMS FES 1.8 GOT 1.8 perth3 1.8 OTIS 1.8
 validación 1612340 HONOLULU, HI: TICON gesla.meds a 0.48 km, 39293 días; RMS FES 1.8 GOT 1.8 perth3 1.8 OTIS 1.8
 validación 9414290 SAN FRANCISCO (Golden Gate), CA: TICON gesla.jodc_jma a 0.04 km, 45167 días; RMS FES 3.5 GOT 3.5 perth3 3.6 OTIS 3.6
@@ -14,7 +13,7 @@ validación 8518750 NEW YORK (The Battery), NY: TICON gesla.uhslc a 0.05 km, 369
 validación 8724580 KEY WEST, FL: TICON gesla.uhslc a 0.30 km, 38697 días; RMS FES 1.6 GOT 1.6 perth3 1.6 OTIS 1.8
 validación 1910000 SUVA HARBOR, Viti Levu Island: TICON gesla.jodc_jma a 0.03 km, 1095 días; RMS FES 2.4 GOT 2.4 perth3 2.4 OTIS 2.5
 nodal corrections: FES
-pass 1: 272 ports for 155 regions
+pass 1: 273 ports for 157 regions
   noaa-1611347     noaa    -19..  83 cm  Port Allen, Hanapepe Bay, HI
   noaa-1611400     noaa    -15..  79 cm  NAWILIWILI, HI
   noaa-1612340     noaa    -13..  82 cm  HONOLULU, HI
@@ -238,6 +237,7 @@ pass 1: 272 ports for 155 regions
   ticon-9cf100     ticon    49.. 347 cm  TICON-3 28.500N 13.850W (gesla.noaa)
   ticon-458133     ticon    68.. 499 cm  TICON-3 10.340N 107.072E (gesla.meds)
   ticon-39e748     ticon    48.. 188 cm  TICON-3 18.467S 70.333W (gesla.uhslc)
+  ticon-50523e     ticon    35.. 156 cm  TICON-3 12.050S 77.150W (gesla.noaa)
   ticon-4a3da2     ticon    55.. 418 cm  TICON-3 37.098N 8.668W (gesla.meds)
   ticon-f5b09a     ticon    47.. 333 cm  TICON-3 12.973S 38.517W (gesla.cmems)
   ticon-283bad     ticon    58.. 472 cm  TICON-3 43.463N 8.326W (gesla.meds)
@@ -287,72 +287,263 @@ pass 1: 272 ports for 155 regions
   ticon-10c275     ticon    58.. 275 cm  TICON-3 44.520N 64.000W (gesla.uhslc)
   ticon-f1b139     ticon    45.. 260 cm  TICON-3 14.300N 91.917W (gesla.usgs)
   ticon-c17f38     ticon    34.. 159 cm  TICON-3 4.183N 73.517E (gesla.uhslc)
-GOT5.6: 163 points, 17520 hours each
+GOT5.6: 168 points, 17520 hours each
   downloading GOT5.5 (NASA GSFC) into /home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache
 INFO:pyTMD.datasets.fetch_gsfc_got:https://earth.gsfc.nasa.gov/sites/default/files/2024-07/GOT5.5.tar%201.gz -->
 
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 1357, in do_open
-    h.request(req.get_method(), req.selector, req.data, headers,
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 1386, in request
-    self._send_request(method, url, body, headers, encode_chunked)
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 1432, in _send_request
-    self.endheaders(body, encode_chunked=encode_chunked)
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 1381, in endheaders
-    self._send_output(message_body, encode_chunked=encode_chunked)
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 1141, in _send_output
-    self.send(msg)
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 1085, in send
-    self.connect()
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 1520, in connect
-    super().connect()
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 1051, in connect
-    self.sock = self._create_connection(
-                ^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/socket.py", line 865, in create_connection
-    raise exceptions[0]
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/socket.py", line 850, in create_connection
-    sock.connect(sa)
-OSError: [Errno 101] Network is unreachable
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/#README.Pub
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/extrapolated/2n2x.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/extrapolated/j1x.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/extrapolated/k1x.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/extrapolated/k2x.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/extrapolated/m2x.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/extrapolated/m4x.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/extrapolated/ms4x.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/extrapolated/mu2x.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/extrapolated/n2x.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/extrapolated/o1x.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/extrapolated/oo1x.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/extrapolated/p1x.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/extrapolated/q1x.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/extrapolated/s1x.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/extrapolated/s2x.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/extrapolated/sig1x.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/ocean_tides/2n2.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/ocean_tides/j1.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/ocean_tides/k1.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/ocean_tides/k2.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/ocean_tides/m2.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/ocean_tides/m4.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/ocean_tides/ms4.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/ocean_tides/mu2.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/ocean_tides/n2.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/ocean_tides/o1.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/ocean_tides/oo1.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/ocean_tides/p1.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/ocean_tides/q1.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/ocean_tides/s1.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/ocean_tides/s2.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/ocean_tides/sig1.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/load_tides/2n2load.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/load_tides/j1load.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/load_tides/k1load.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/load_tides/k2load.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/load_tides/m2load.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/load_tides/m4load.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/load_tides/ms4load.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/load_tides/mu2load.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/load_tides/n2load.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/load_tides/o1load.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/load_tides/oo1load.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/load_tides/p1load.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/load_tides/q1load.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/load_tides/s1load.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/load_tides/s2load.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.5/load_tides/sig1load.nc
+  downloading GOT5.6 (NASA GSFC) into /home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache
+INFO:pyTMD.datasets.fetch_gsfc_got:https://earth.gsfc.nasa.gov/sites/default/files/2024-07/GOT5.6.tar%201.gz -->
 
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/home/runner/work/surf-dawn-data/surf-dawn-data/tools/tide/build_tides.py", line 925, in <module>
-    sys.exit(main())
-             ^^^^^^
-  File "/home/runner/work/surf-dawn-data/surf-dawn-data/tools/tide/build_tides.py", line 808, in main
-    for (c, g, mid), v in zip(todo, G.heights_many(pts, t_all, CACHE)):
-                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/surf-dawn-data/surf-dawn-data/tools/tide/got.py", line 66, in heights_many
-    directory = ensure(cache)
-                ^^^^^^^^^^^^^
-  File "/home/runner/work/surf-dawn-data/surf-dawn-data/tools/tide/got.py", line 30, in ensure
-    pyTMD.datasets.fetch_gsfc_got(m, directory=cache)
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pyTMD/datasets/fetch_gsfc_got.py", line 131, in fetch_gsfc_got
-    name=URL.parts[-1], fileobj=URL.get(timeout=timeout), mode=TAR[model]
-                                ^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pyTMD/utilities.py", line 421, in get
-    return from_http(
-           ^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pyTMD/utilities.py", line 1326, in from_http
-    response = urllib2.urlopen(request, timeout=timeout, context=context)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 215, in urlopen
-    return opener.open(url, data, timeout)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 515, in open
-    response = self._open(req, data)
-               ^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 532, in _open
-    result = self._call_chain(self.handle_open, protocol, protocol +
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 492, in _call_chain
-    result = func(*args)
-             ^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 1405, in https_open
-    return self.do_open(http.client.HTTPSConnection, req,
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 1360, in do_open
-    raise URLError(err)
-urllib.error.URLError: <urlopen error [Errno 101] Network is unreachable>
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.6/#README.Pub
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.6/extrapolated/l2'x.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.6/extrapolated/m1'x.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.6/extrapolated/m3x.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.6/extrapolated/n2'x.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.6/ocean_tides/l2'.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.6/ocean_tides/m1'.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.6/ocean_tides/m3.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.6/ocean_tides/n2'.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.6/load_tides/l2'load.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.6/load_tides/m1'load.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.6/load_tides/m3load.nc
+INFO:pyTMD.datasets.fetch_gsfc_got:	/home/runner/work/surf-dawn-data/surf-dawn-data/tools/.tide_cache/GOT5.6/load_tides/n2'load.nc
+  AR-MDP       got-b94349     6.. 187 cm  13 spots
+  AR-MDP       got-7d5db3     6.. 193 cm  5 spots
+  AR-MDP       got-798f17     6.. 205 cm  3 spots
+  AR-BAN       got-7f9d52     5.. 171 cm  10 spots
+  AR-BAN       got-10ed3e     5.. 164 cm  6 spots
+  AR-SUR       got-b2745e     6.. 308 cm  2 spots
+  AR-SUR       got-2c8cf0     5.. 476 cm  1 spots
+  AR-SUR       got-1940fc     6.. 873 cm  1 spots
+  BR-RS        got-c9dd3b     6..  93 cm  7 spots
+  BR-RS        got-421e4e     6..  96 cm  6 spots
+  BR-RS        got-a0b2f5     6..  87 cm  3 spots
+  BR-RS-SUL    got-47f025     5.. 119 cm  2 spots
+  BR-SC-NOR    got-59c9d7     6.. 143 cm  7 spots
+  BR-SC-NOR    got-d8f761     5.. 219 cm  5 spots
+  BR-SC-NOR    got-d9ce28     6.. 166 cm  5 spots
+  BR-SP        got-4fc66e     5.. 162 cm  6 spots
+  BR-RJL       got-442fe7     5.. 146 cm  10 spots
+  BR-RJL       got-af45e1     5.. 159 cm  5 spots
+  BR-ES        got-d43a78     6.. 189 cm  9 spots
+  BR-ES        got-a6dd41     6.. 190 cm  4 spots
+  BR-ES        got-1426bf     5.. 327 cm  2 spots
+  BR-BA        got-bc9748     5.. 255 cm  6 spots
+  BR-BA        got-f2f875     6.. 259 cm  4 spots
+  BR-NE-CE     got-0a9164     6.. 545 cm  2 spots
+  BR-NE-RN     got-a8e5b2     5.. 286 cm  5 spots
+  BR-NE-RN     got-45461c     6.. 283 cm  5 spots
+  BR-NE-RN     got-f89309     5.. 285 cm  2 spots
+  BR-NE-PE     got-aa96f4     5.. 269 cm  3 spots
+  BR-NE-PE     got-1afd1e     6.. 264 cm  2 spots
+  CL-NOR       got-6c37f8     6.. 149 cm  5 spots
+  CL-CEN       got-8d3f90     6.. 177 cm  1 spots
+  CL-PIC       got-668790     5.. 186 cm  5 spots
+  CL-PIC       got-dfa80c     6.. 189 cm  5 spots
+  CL-MAU       got-398b01     6.. 192 cm  4 spots
+  CL-MAU       got-9e2e3f     6.. 188 cm  3 spots
+  CL-MAU       got-04ac46     5.. 191 cm  2 spots
+  CL-SUR       got-0d6795     5.. 199 cm  3 spots
+  CL-SUR       got-2c3e08     6.. 200 cm  2 spots
+  CL-SUR       got-877712     5.. 197 cm  2 spots
+  PE-NOR       got-a403a4     5.. 233 cm  5 spots
+  PE-LLB       got-bf340c     6.. 177 cm  5 spots
+  PE-LLB       got-3c06e1     5.. 161 cm  5 spots
+  PE-LLB       got-cbc131     6.. 167 cm  3 spots
+  PE-LIN       got-69c450     6.. 129 cm  5 spots
+  PE-LIN       got-19a303     5.. 129 cm  3 spots
+  PE-LIM       got-4d4b1f     5.. 119 cm  5 spots
+  PE-ICA       got-c21c3f     6.. 120 cm  5 spots
+  PE-ICA       got-035c18     6.. 122 cm  1 spots
+  EC-COS       got-26250e     5.. 366 cm  2 spots
+  EC-COS       got-cff16a     5.. 314 cm  2 spots
+  CO-PAC       got-377e5e     5.. 406 cm  3 spots
+  CO-CAR       got-201a4e     5..  56 cm  3 spots
+  CO-CAR       got-d2f680     6..  57 cm  1 spots
+  VE-ALL       got-c73835     5..  60 cm  1 spots
+  VE-MAR       got-c96e4a     6..  71 cm  1 spots
+  PA-PAC       got-81305b     6.. 397 cm  3 spots
+  PA-PAC       got-d7449a     6.. 410 cm  3 spots
+  PA-PAC       got-b6d772     6.. 518 cm  1 spots
+  PA-BDT       got-707910     6..  64 cm  4 spots
+  CR-GUA       got-47251d     6.. 293 cm  10 spots
+  CR-GUA       got-91f084     6.. 294 cm  2 spots
+  CR-NIC       got-6ac13d     5.. 299 cm  7 spots
+  CR-CAR       got-95d729     6..  67 cm  4 spots
+  CR-CAR       got-1e7916     5..  65 cm  1 spots
+  NI-RIV       got-e392e6     6.. 288 cm  8 spots
+  NI-NW        got-e7ff80     6.. 288 cm  3 spots
+  NI-NW        got-6f9c71     6.. 310 cm  1 spots
+  MX-OAX       got-56fcd4     6.. 143 cm  6 spots
+  MX-OAX       got-517ab1     5.. 133 cm  1 spots
+  MX-NAY       got-addc69     6.. 185 cm  4 spots
+  MX-NAY       got-25fa56     5.. 181 cm  3 spots
+  MX-BCS       got-cc1393     5.. 221 cm  1 spots
+  MX-BCS-N     got-8d76ed     6.. 258 cm  1 spots
+  MX-BCS-N     got-a806af     5.. 260 cm  1 spots
+  MX-CAR       got-713511     5..  38 cm  1 spots
+  BS-ALL       got-1ecd6e     5.. 134 cm  1 spots
+  TT-ALL       got-7c798b     6.. 116 cm  2 spots
+  US-HI-BIG    got-4f0d6d     5.. 113 cm  1 spots
+  CA-NS        got-e49ea1     5.. 219 cm  1 spots
+  AU-QLD-SC    got-bbede6     5.. 224 cm  21 spots
+  AU-QLD-SC    got-f4788e     6.. 229 cm  1 spots
+  AU-NSW-MN    got-04a56d     5.. 211 cm  5 spots
+  AU-VIC-W     got-4eb18f     5.. 169 cm  2 spots
+  AU-TAS       got-23237f     6.. 168 cm  2 spots
+  AU-SA-EYR    got-825ed8     6.. 178 cm  3 spots
+  AU-WA-MR     got-210825     5.. 117 cm  2 spots
+  AU-WA-NW     got-aea6dd     5.. 111 cm  2 spots
+  AU-WA-GAS    got-931af8     6.. 162 cm  2 spots
+  AU-WA-GAS    got-91ed50     6.. 161 cm  1 spots
+  NZ-WC        got-9dfe01     6.. 330 cm  2 spots
+  FJ-SOU       got-248797     5.. 199 cm  1 spots
+  VU-ALL       got-1a8699     5.. 160 cm  2 spots
+  PG-ALL       got-d9fb66     5.. 150 cm  1 spots
+  ID-JAV-E     got-52e97f     6.. 304 cm  7 spots
+  ID-JAV-E     got-4f1433     6.. 245 cm  1 spots
+  ID-JAV-W     got-096ac0     6.. 170 cm  4 spots
+  ID-LOM       got-659979     6.. 311 cm  7 spots
+  ID-LOM       got-cf393b     6.. 243 cm  2 spots
+  ID-SBW       got-e73e7a     5.. 351 cm  5 spots
+  ID-SBW       got-caf35c     5.. 309 cm  4 spots
+  ID-SMB       got-8e70be     6.. 359 cm  2 spots
+  ID-ROT       got-ee9d3e     5.. 380 cm  4 spots
+  ID-MEN       got-01f90a     5.. 131 cm  5 spots
+  ID-MEN       got-a21f3c     6.. 148 cm  4 spots
+  ID-MEN       got-9103e7     5.. 132 cm  1 spots
+  ID-NIA       got-d76764     6.. 105 cm  2 spots
+  ID-NIA       got-39b84c     6.. 111 cm  1 spots
+  ID-KRU       got-d30559     6.. 150 cm  3 spots
+  PH-SIA       got-7a5c53     5.. 225 cm  9 spots
+  PH-LUZ       got-b9d77f     5.. 138 cm  2 spots
+  PH-LUZ       got-529ee2     6.. 211 cm  2 spots
+  PH-EAS       got-47544d     5.. 223 cm  1 spots
+  PH-EAS       got-89910a     6.. 179 cm  1 spots
+  PH-EAS       got-67e4b2     6.. 181 cm  1 spots
+  LK-E         got-1868f1     6..  35 cm  7 spots
+  LK-S         got-c5390b     6..  80 cm  10 spots
+  LK-S         got-a41a13     5..  71 cm  1 spots
+  MV-CEN       got-7db3f1     6.. 121 cm  2 spots
+  TW-E         got-6614ad     6.. 209 cm  3 spots
+  TW-E         got-a95390     5.. 193 cm  1 spots
+  IN-W         got-af9925     6.. 115 cm  2 spots
+  IN-W         got-528c98     6.. 213 cm  1 spots
+  IN-E         got-b495c3     5.. 132 cm  2 spots
+  IN-E         got-61f897     5.. 120 cm  1 spots
+  VN-ALL       got-c38d4b     5.. 129 cm  2 spots
+  KR-ALL       got-cf197a     5..  51 cm  2 spots
+  KR-ALL       got-0e82ac     5.. 308 cm  2 spots
+  CN-HAI       got-0548a0     5.. 202 cm  1 spots
+  CN-HAI       got-2ee07d     6.. 209 cm  1 spots
+  ZA-WC-WCO    got-2172a0     5.. 215 cm  2 spots
+  ZA-WC-WCO    got-bb3de4     6.. 203 cm  1 spots
+  ZA-WC-GR     got-ca81fb     5.. 240 cm  7 spots
+  ZA-WC-GR     got-b9b340     5.. 233 cm  4 spots
+  ZA-WC-GR     got-ec35aa     5.. 225 cm  1 spots
+  ZA-EC-JB     got-f548fb     6.. 212 cm  10 spots
+  ZA-EC-PE     got-17532b     6.. 210 cm  7 spots
+  ZA-EC-PE     got-f19f9f     6.. 209 cm  2 spots
+  ZA-EC-WLD    got-e4029c     5.. 215 cm  2 spots
+  ZA-EC-WLD    got-041b3c     5.. 212 cm  2 spots
+  ZA-EC-WLD    got-8305b4     6.. 216 cm  1 spots
+  ZA-KZN-DBN   got-37ebca     5.. 227 cm  8 spots
+  ZA-KZN-N     got-f41e09     5.. 234 cm  4 spots
+  ZA-KZN-N     got-16f772     6.. 245 cm  1 spots
+  ZA-KZN-N     got-a0b028     6.. 253 cm  1 spots
+  ZA-KZN-S     got-e51afc     5.. 220 cm  5 spots
+  ZA-KZN-S     got-b0dc74     6.. 224 cm  4 spots
+  NA-ERO       got-f341c0     5.. 190 cm  2 spots
+  NA-ERO       got-439ad8     6.. 189 cm  1 spots
+  MA-TAG       got-c519b4     6.. 349 cm  14 spots
+  MA-TAG       got-acff56     6.. 357 cm  2 spots
+  MA-N         got-c344db     6.. 359 cm  2 spots
+  MA-N         got-f55b6c     5.. 359 cm  2 spots
+  MA-N         got-1f3dfc     5.. 359 cm  1 spots
+  MA-S         got-45dd2a     6.. 350 cm  4 spots
+  MA-S         got-360725     5.. 347 cm  2 spots
+  SN-ALL       got-316049     6.. 164 cm  7 spots
+  LR-ALL       got-92ddcb     6.. 166 cm  3 spots
+  GH-ALL       got-532262     5.. 189 cm  1 spots
+  MZ-S         got-7378ab     5.. 270 cm  3 spots
+  MZ-INH       got-110685     6.. 331 cm  3 spots
+  MG-ALL       got-0c4434     6..  64 cm  2 spots
+  ES-CAN       got-cd9364     5.. 463 cm  7 spots
+  ES-AST       got-ed8569     5.. 447 cm  3 spots
+  ES-AST       got-70a590     5.. 464 cm  1 spots
+  PT-CEN       got-8ce144     5.. 373 cm  1 spots
+  PT-ALG       got-f0b002     6.. 363 cm  1 spots
+  PT-MAD       got-043c05     6.. 264 cm  8 spots
+  IS-ALL       got-8ae671     5.. 307 cm  1 spots
+GOT5.6: 168 model points
+validación GOT5.6 noaa-9410230 La Jolla (Scripps Institution Wharf), CA: RMS 6.6 cm, rango 275 cm, modelo/oficial 0.95
+validación GOT5.6 noaa-1612340 HONOLULU, HI: RMS 5.5 cm, rango 95 cm, modelo/oficial 1.05
+validación GOT5.6 noaa-9414290 SAN FRANCISCO (Golden Gate), CA: RMS 6.6 cm, rango 278 cm, modelo/oficial 1.02
+validación GOT5.6 noaa-8518750 NEW YORK (The Battery), NY: RMS 19.6 cm, rango 222 cm, modelo/oficial 0.85
+validación GOT5.6 noaa-8724580 KEY WEST, FL: RMS 11.3 cm, rango 98 cm, modelo/oficial 0.96
+validación GOT5.6 noaa-9447130 SEATTLE (Madison St.), Elliott Bay, WA: RMS 137.1 cm, rango 522 cm, modelo/oficial 0.84
+validación GOT5.6 jma-wn 稚内 (JMA WN): RMS 7.0 cm, rango 49 cm, modelo/oficial 0.74
+validación GOT5.6 jma-ke 枝幸 (JMA KE): RMS 5.5 cm, rango 133 cm, modelo/oficial 0.86
+validación GOT5.6 jma-a0 紋別 (JMA A0): RMS 4.8 cm, rango 161 cm, modelo/oficial 0.97
+validación GOT5.6 linz-akaroa Akaroa: RMS 8.4 cm, rango 230 cm, modelo/oficial 1.01
+validación GOT5.6 linz-anakakata-bay Anakakata Bay: RMS 5.4 cm, rango 179 cm, modelo/oficial 1.04
+validación GOT5.6 linz-anawhata Anawhata: RMS 7.3 cm, rango 300 cm, modelo/oficial 1.05
+validación GOT5.6 imi-achill-island Achill Island (modelado): RMS 11.3 cm, rango 441 cm, modelo/oficial 0.96
+validación GOT5.6 imi-aranmore Aranmore: RMS 6.7 cm, rango 416 cm, modelo/oficial 0.99
+validación GOT5.6 imbituba Porto de Imbituba (DHN): RMS 7.4 cm, rango 100 cm, modelo/oficial 0.97
+validación GOT5.6 la-paloma La Paloma (SOHMA): RMS 9.9 cm, rango 74 cm, modelo/oficial 1.03
+validación GOT5.6 montevideo Montevideo (SOHMA): RMS 7.7 cm, rango 97 cm, modelo/oficial 0.86
+validación GOT5.6 punta-del-este Punta del Este (SOHMA): RMS 7.3 cm, rango 61 cm, modelo/oficial 0.84
+removing tide/got-04911c (no region uses it)
+removing tide/got-30731c (no region uses it)
+removing tide/got-331843 (no region uses it)
+done: 441 ports, 214 regions with ports, 2448/2545 spots, 11025 files 29.2 MB, 1230 s

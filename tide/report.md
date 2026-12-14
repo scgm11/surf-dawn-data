@@ -1,13 +1,13 @@
 # Mareas: reporte del último build
 
-Generado 2026-12-01 10:57 UTC por `tools/tide/build_tides.py`. Años: 2026, 2027. Correcciones nodales: pyTMD `FES`.
+Generado 2026-12-14 20:19 UTC por `tools/tide/build_tides.py`. Años: 2026, 2027. Correcciones nodales: pyTMD `FES`.
 
 ## Resumen
 
-- Puertos nuevos: 435 (got 163, imi 9, jma 10, linz 20, noaa 61, ticon 172); más los 4 de Uruguay y Brasil, sin cambios.
-- Regiones con puerto: 212 de 212 (más UY-CAN, UY-MAL, UY-ROC, BR-SC-FLN y BR-SC-SUL, congeladas); sin puerto: 0.
-- Picos con puerto: 2341 de 2432.
-- Archivos: 10875, 28.8 MB (cada mes ≤ 6144 bytes; el mayor: 4096).
+- Puertos nuevos: 441 (got 168, imi 9, jma 10, linz 20, noaa 61, ticon 173); más los 4 de Uruguay y Brasil, sin cambios.
+- Regiones con puerto: 214 de 214 (más UY-CAN, UY-MAL, UY-ROC, BR-SC-FLN y BR-SC-SUL, congeladas); sin puerto: 0.
+- Picos con puerto: 2448 de 2545.
+- Archivos: 11025, 29.2 MB (cada mes ≤ 6144 bytes; el mayor: 4096).
 - Marine Institute: datum `LAT`; predicciones hasta 2029-01-01T00:20:00Z.
 
 ## Validación TICON-3 vs NOAA
@@ -53,9 +53,9 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 | Clave | Fuente | Nombre | Datum | Rango (cm) | Horas completadas | Ajuste 30 períodos (RMS cm) |
 |---|---|---|---|---|---|---|
 | got-01f90a | got5.6:-1.851,99.244 | GOT5.6 1.851S 99.244E (ID-MEN) | MSL+59 cm (modelo) | 5..131 | — | 0.9 |
+| got-035c18 | got5.6:-14.940,-75.499 | GOT5.6 14.940S 75.499W (PE-ICA) | MSL+53 cm (modelo) | 6..122 | — | 0.9 |
 | got-041b3c | got5.6:-32.682,28.383 | GOT5.6 32.682S 28.383E (ZA-EC-WLD) | MSL+106 cm (modelo) | 5..212 | — | 1.4 |
 | got-043c05 | got5.6:32.643,-16.955 | GOT5.6 32.643N 16.955W (PT-MAD) | MSL+131 cm (modelo) | 6..264 | — | 1.4 |
-| got-04911c | got5.6:-3.677,-80.670 | GOT5.6 3.677S 80.670W (PE-NOR) | MSL+127 cm (modelo) | 6..246 | — | 1.3 |
 | got-04a56d | got5.6:-32.069,152.547 | GOT5.6 32.069S 152.547E (AU-NSW-MN) | MSL+95 cm (modelo) | 5..211 | — | 1.1 |
 | got-04ac46 | got5.6:-35.344,-72.430 | GOT5.6 35.344S 72.430W (CL-MAU) | MSL+87 cm (modelo) | 5..191 | — | 1.1 |
 | got-0548a0 | got5.6:18.630,110.222 | GOT5.6 18.630N 110.222E (CN-HAI) | MSL+102 cm (modelo) | 5..202 | — | 1.5 |
@@ -71,6 +71,7 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 | got-17532b | got5.6:-33.025,27.916 | GOT5.6 33.025S 27.916E (ZA-EC-PE) | MSL+105 cm (modelo) | 6..210 | — | 1.4 |
 | got-1868f1 | got5.6:6.783,81.822 | GOT5.6 6.783N 81.822E (LK-E) | MSL+21 cm (modelo) | 6..35 | — | 0.3 |
 | got-1940fc | got5.6:-40.812,-65.085 | GOT5.6 40.812S 65.085W (AR-SUR) | MSL+446 cm (modelo) | 6..873 | — | 4.8 |
+| got-19a303 | got5.6:-11.091,-77.632 | GOT5.6 11.091S 77.632W (PE-LIN) | MSL+65 cm (modelo) | 5..129 | — | 0.9 |
 | got-1a8699 | got5.6:-19.537,169.265 | GOT5.6 19.537S 169.265E (VU-ALL) | MSL+93 cm (modelo) | 5..160 | — | 0.9 |
 | got-1afd1e | got5.6:-11.000,-37.040 | GOT5.6 11.000S 37.040W (BR-NE-PE) | MSL+135 cm (modelo) | 6..264 | — | 1.5 |
 | got-1e7916 | got5.6:10.012,-83.063 | GOT5.6 10.012N 83.063W (CR-CAR) | MSL+36 cm (modelo) | 5..65 | — | 0.4 |
@@ -86,9 +87,7 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 | got-2c3e08 | got5.6:-39.741,-73.395 | GOT5.6 39.741S 73.395W (CL-SUR) | MSL+91 cm (modelo) | 6..200 | — | 1.2 |
 | got-2c8cf0 | got5.6:-41.053,-62.823 | GOT5.6 41.053S 62.823W (AR-SUR) | MSL+245 cm (modelo) | 5..476 | — | 2.7 |
 | got-2ee07d | got5.6:18.271,109.723 | GOT5.6 18.271N 109.723E (CN-HAI) | MSL+104 cm (modelo) | 6..209 | — | 1.7 |
-| got-30731c | got5.6:-6.880,-79.950 | GOT5.6 6.880S 79.950W (PE-LLB) | MSL+91 cm (modelo) | 5..177 | — | 1.0 |
 | got-316049 | got5.6:14.756,-17.496 | GOT5.6 14.756N 17.496W (SN-ALL) | MSL+81 cm (modelo) | 6..164 | — | 0.9 |
-| got-331843 | got5.6:-7.414,-79.589 | GOT5.6 7.414S 79.589W (PE-LLB) | MSL+88 cm (modelo) | 6..169 | — | 1.0 |
 | got-360725 | got5.6:30.198,-9.639 | GOT5.6 30.198N 9.639W (MA-S) | MSL+171 cm (modelo) | 5..347 | — | 1.9 |
 | got-377e5e | got5.6:6.099,-77.429 | GOT5.6 6.099N 77.429W (CO-PAC) | MSL+204 cm (modelo) | 5..406 | — | 2.1 |
 | got-37ebca | got5.6:-29.846,31.038 | GOT5.6 29.846S 31.038E (ZA-KZN-DBN) | MSL+114 cm (modelo) | 5..227 | — | 1.5 |
@@ -103,6 +102,7 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 | got-47251d | got5.6:10.238,-85.845 | GOT5.6 10.238N 85.845W (CR-GUA) | MSL+147 cm (modelo) | 6..293 | — | 1.4 |
 | got-47544d | got5.6:13.689,124.393 | GOT5.6 13.689N 124.393E (PH-EAS) | MSL+125 cm (modelo) | 5..223 | — | 1.4 |
 | got-47f025 | got5.6:-33.743,-53.370 | GOT5.6 33.743S 53.370W (BR-RS-SUL) | MSL+59 cm (modelo) | 5..119 | — | 1.1 |
+| got-4d4b1f | got5.6:-12.820,-76.560 | GOT5.6 12.820S 76.560W (PE-LIM) | MSL+55 cm (modelo) | 5..119 | — | 0.8 |
 | got-4eb18f | got5.6:-38.763,143.380 | GOT5.6 38.763S 143.380E (AU-VIC-W) | MSL+92 cm (modelo) | 5..169 | — | 1.3 |
 | got-4f0d6d | got5.6:19.380,-155.898 | GOT5.6 19.380N 155.898W (US-HI-BIG) | MSL+49 cm (modelo) | 5..113 | — | 0.7 |
 | got-4f1433 | got5.6:-8.222,111.079 | GOT5.6 8.222S 111.079E (ID-JAV-E) | MSL+120 cm (modelo) | 6..245 | — | 1.7 |
@@ -119,6 +119,7 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 | got-6614ad | got5.6:22.954,121.292 | GOT5.6 22.954N 121.292E (TW-E) | MSL+114 cm (modelo) | 6..209 | — | 1.4 |
 | got-668790 | got5.6:-34.129,-71.998 | GOT5.6 34.129S 71.998W (CL-PIC) | MSL+84 cm (modelo) | 5..186 | — | 1.1 |
 | got-67e4b2 | got5.6:10.986,125.808 | GOT5.6 10.986N 125.808E (PH-EAS) | MSL+93 cm (modelo) | 6..181 | — | 1.1 |
+| got-69c450 | got5.6:-10.761,-77.765 | GOT5.6 10.761S 77.765W (PE-LIN) | MSL+65 cm (modelo) | 6..129 | — | 0.9 |
 | got-6ac13d | got5.6:9.910,-85.642 | GOT5.6 9.910N 85.642W (CR-NIC) | MSL+150 cm (modelo) | 5..299 | — | 1.5 |
 | got-6c37f8 | got5.6:-20.280,-70.124 | GOT5.6 20.280S 70.124W (CL-NOR) | MSL+66 cm (modelo) | 6..149 | — | 1.0 |
 | got-6f9c71 | got5.6:12.760,-87.450 | GOT5.6 12.760N 87.450W (NI-NW) | MSL+154 cm (modelo) | 6..310 | — | 1.5 |
@@ -153,6 +154,7 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 | got-a0b028 | got5.6:-28.125,32.558 | GOT5.6 28.125S 32.558E (ZA-KZN-N) | MSL+127 cm (modelo) | 6..253 | — | 1.8 |
 | got-a0b2f5 | got5.6:-30.240,-50.230 | GOT5.6 30.240S 50.230W (BR-RS) | MSL+45 cm (modelo) | 6..87 | — | 1.2 |
 | got-a21f3c | got5.6:-2.385,99.838 | GOT5.6 2.385S 99.838E (ID-MEN) | MSL+67 cm (modelo) | 6..148 | — | 1.0 |
+| got-a403a4 | got5.6:-3.896,-80.867 | GOT5.6 3.896S 80.867W (PE-NOR) | MSL+120 cm (modelo) | 5..233 | — | 1.2 |
 | got-a41a13 | got5.6:5.961,80.709 | GOT5.6 5.961N 80.709E (LK-S) | MSL+37 cm (modelo) | 5..71 | — | 0.6 |
 | got-a6dd41 | got5.6:-20.739,-40.540 | GOT5.6 20.739S 40.540W (BR-ES) | MSL+103 cm (modelo) | 6..190 | — | 1.3 |
 | got-a806af | got5.6:26.250,-112.480 | GOT5.6 26.250N 112.480W (MX-BCS-N) | MSL+134 cm (modelo) | 5..260 | — | 1.8 |
@@ -174,6 +176,8 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 | got-bb3de4 | got5.6:-32.803,17.900 | GOT5.6 32.803S 17.900E (ZA-WC-WCO) | MSL+100 cm (modelo) | 6..203 | — | 1.3 |
 | got-bbede6 | got5.6:-26.583,153.098 | GOT5.6 26.583S 153.098E (AU-QLD-SC) | MSL+101 cm (modelo) | 5..224 | — | 1.3 |
 | got-bc9748 | got5.6:-14.344,-39.002 | GOT5.6 14.344S 39.002W (BR-BA) | MSL+132 cm (modelo) | 5..255 | — | 1.5 |
+| got-bf340c | got5.6:-6.920,-79.885 | GOT5.6 6.920S 79.885W (PE-LLB) | MSL+91 cm (modelo) | 6..177 | — | 1.0 |
+| got-c21c3f | got5.6:-14.150,-76.280 | GOT5.6 14.150S 76.280W (PE-ICA) | MSL+54 cm (modelo) | 6..120 | — | 0.9 |
 | got-c344db | got5.6:34.260,-6.679 | GOT5.6 34.260N 6.679W (MA-N) | MSL+178 cm (modelo) | 6..359 | — | 2.0 |
 | got-c38d4b | got5.6:16.062,108.249 | GOT5.6 16.062N 108.249E (VN-ALL) | MSL+76 cm (modelo) | 5..129 | — | 1.0 |
 | got-c519b4 | got5.6:30.550,-9.740 | GOT5.6 30.550N 9.740W (MA-TAG) | MSL+172 cm (modelo) | 6..349 | — | 1.9 |
@@ -183,6 +187,7 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 | got-c9dd3b | got5.6:-29.813,-50.048 | GOT5.6 29.813S 50.048W (BR-RS) | MSL+50 cm (modelo) | 6..93 | — | 1.2 |
 | got-ca81fb | got5.6:-34.054,22.393 | GOT5.6 34.054S 22.393E (ZA-WC-GR) | MSL+117 cm (modelo) | 5..240 | — | 1.6 |
 | got-caf35c | got5.6:-8.933,116.739 | GOT5.6 8.933S 116.739E (ID-SBW) | MSL+155 cm (modelo) | 5..309 | — | 2.2 |
+| got-cbc131 | got5.6:-7.518,-79.541 | GOT5.6 7.518S 79.541W (PE-LLB) | MSL+87 cm (modelo) | 6..167 | — | 1.0 |
 | got-cc1393 | got5.6:23.369,-110.205 | GOT5.6 23.369N 110.205W (MX-BCS) | MSL+116 cm (modelo) | 5..221 | — | 1.6 |
 | got-cd9364 | got5.6:43.439,-4.048 | GOT5.6 43.439N 4.048W (ES-CAN) | MSL+234 cm (modelo) | 5..463 | — | 2.6 |
 | got-cf197a | got5.6:37.975,128.760 | GOT5.6 37.975N 128.760E (KR-ALL) | MSL+31 cm (modelo) | 5..51 | — | 0.3 |
@@ -368,6 +373,7 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 | ticon-4c1497 | ticon3:-3.828,-32.403 | TICON-3 3.828S 32.403W (gesla.usgs) | MSL+ΣA (MSL+176 cm) | 47..320 | — | 1.6 |
 | ticon-4c1a6a | ticon3:14.678,-60.941 | TICON-3 14.678N 60.941W (gesla.fmi) | MSL+ΣA (MSL+67 cm) | 21..109 | — | 0.9 |
 | ticon-4f62f3 | ticon3:50.102,-5.542 | TICON-3 50.102N 5.542W (gesla.uhslc) | MSL+ΣA (MSL+386 cm) | 102..663 | — | 3.8 |
+| ticon-50523e | ticon3:-12.050,-77.150 | TICON-3 12.050S 77.150W (gesla.noaa) | MSL+ΣA (MSL+91 cm) | 35..156 | — | 0.8 |
 | ticon-513a8d | ticon3:43.357,-3.050 | TICON-3 43.357N 3.050W (gesla.meds) | MSL+ΣA (MSL+292 cm) | 63..523 | — | 2.4 |
 | ticon-5336d6 | ticon3:28.950,-13.567 | TICON-3 28.950N 13.567W (gesla.uhslc) | MSL+ΣA (MSL+197 cm) | 49..362 | — | 1.6 |
 | ticon-55de77 | ticon3:-4.582,-81.282 | TICON-3 4.582S 81.282W (gesla.cmems) | MSL+ΣA (MSL+144 cm) | 38..252 | — | 1.2 |
@@ -625,28 +631,50 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 - Sin puerto (Open-Meteo): PUERTO SAAVEDRA, MAR BRAVA (ticon-7b3808 a 97 km: cruza 56 km de tierra), CUCAO
 - Descartadas: `ticon-7b3808` 97 km, cruza 56 km de tierra
 
-### PE-NOR — Tumbes y Piura (10 picos)
+### PE-NOR — Tumbes y Piura (40 picos)
 
-- `ticon-55de77` TICON-3 4.582S 81.282W (gesla.cmems) — TICON-3, cruzando tierra: 7 picos a 15–58 km, radio 69 km
-- `ticon-d44c01` TICON-3 5.083S 81.167W (gesla.meds) — TICON-3, misma costa: 1 picos a 14–14 km, radio 25 km
-- `got-04911c` GOT5.6 3.677S 80.670W (PE-NOR) — modelo global GOT5.6: 2 picos a 0.0–48 km, radio 59 km
-- Descartadas: `ticon-d44c01` 71 km, cruza 40 km de tierra; `ticon-55de77` 75 km, cruza 62 km de tierra
+- `ticon-55de77` TICON-3 4.582S 81.282W (gesla.cmems) — TICON-3, misma costa: 26 picos a 1.2–58 km, radio 69 km (niveles 2,4)
+- `ticon-d44c01` TICON-3 5.083S 81.167W (gesla.meds) — TICON-3, misma costa: 5 picos a 5.2–49 km, radio 60 km (niveles 2,4)
+- `got-a403a4` GOT5.6 3.896S 80.867W (PE-NOR) — modelo global GOT5.6: 5 picos a 0.0–35 km, radio 45 km
+- Sin puerto (Open-Meteo): PUNTA SAL (ticon-55de77 a 75 km: cruza 72 km de tierra), NUNURA (ticon-d44c01 a 84 km: cruza 18 km de tierra), BAYÓVAR (ticon-d44c01 a 89 km: cruza 18 km de tierra), PUNTA TUR (ticon-d44c01 a 99 km: cruza 18 km de tierra)
+- Radios superpuestos (el reloj toma el puerto más cercano que lo cubre): MÁNCORA → got-a403a4, LAS POCITAS → got-a403a4, VICHAYITO → got-a403a4, LOS ÓRGANOS → got-a403a4, PUNTA BALLENAS → got-a403a4, CASA BLANCA → got-a403a4, LA CURVA → ticon-55de77, PUNTA BALCONES → ticon-55de77
+- Descartadas: `ticon-55de77` 62 km, cruza 23 km de tierra; `ticon-d44c01` 71 km, cruza 40 km de tierra
 
-### PE-LLB — La Libertad y Lambayeque (8 picos)
+### PE-LLB — La Libertad y Lambayeque (13 picos)
 
-- `got-30731c` GOT5.6 6.880S 79.950W (PE-LLB) — modelo global GOT5.6: 4 picos a 0.0–12 km, radio 22 km
-- `got-331843` GOT5.6 7.414S 79.589W (PE-LLB) — modelo global GOT5.6: 2 picos a 0.0–36 km, radio 47 km
-- `got-3c06e1` GOT5.6 8.145S 79.056W (PE-LLB) — modelo global GOT5.6: 2 picos a 0.0–10 km, radio 21 km
+- `got-bf340c` GOT5.6 6.920S 79.885W (PE-LLB) — modelo global GOT5.6: 5 picos a 0.0–11 km, radio 21 km
+- `got-3c06e1` GOT5.6 8.145S 79.056W (PE-LLB) — modelo global GOT5.6: 5 picos a 0.0–37 km, radio 48 km
+- `got-cbc131` GOT5.6 7.518S 79.541W (PE-LLB) — modelo global GOT5.6: 3 picos a 0.0–24 km, radio 34 km
 
-### PE-LIM — Lima (15 picos)
+### PE-LIN — Lima norte y Áncash (15 picos)
 
-- `ticon-41bc98` TICON-3 12.068S 77.167W (gesla.cmems) — TICON-3, misma costa: 14 picos a 16–56 km, radio 67 km (niveles 2,4)
-- `ticon-dad966` TICON-3 13.417S 76.133W (gesla.meds) — TICON-3, cruzando tierra: 1 picos a 57–57 km, radio 68 km
-- Descartadas: `ticon-50523e` 15 km, fuera por el tope de 3 puertos (nivel 4)
+- `ticon-50523e` TICON-3 12.050S 77.150W (gesla.noaa) — TICON-3, misma costa: 5 picos a 24–101 km, radio 111 km (niveles 2,4)
+- `got-69c450` GOT5.6 10.761S 77.765W (PE-LIN) — modelo global GOT5.6: 5 picos a 0.0–27 km, radio 37 km
+- `got-19a303` GOT5.6 11.091S 77.632W (PE-LIN) — modelo global GOT5.6: 3 picos a 0.0–14 km, radio 24 km
+- Sin puerto (Open-Meteo): PLAYA GRANDE, MARACANÁ
+- Radios superpuestos (el reloj toma el puerto más cercano que lo cubre): SALINAS → got-19a303
+- Descartadas: `ticon-41bc98` 26 km, cruza 19 km de tierra; `ticon-50523e` 105 km, cruza 19 km de tierra
 
-### PE-SUR — Ica y Arequipa (5 picos)
+### PE-LIM — Lima (53 picos)
 
-- `ticon-3b2a68` TICON-3 17.002S 72.108W (gesla.cmems) — TICON-3, misma costa: 5 picos a 8.5–110 km, radio 121 km (niveles 2,4)
+- `ticon-41bc98` TICON-3 12.068S 77.167W (gesla.cmems) — TICON-3, misma costa: 46 picos a 13–101 km, radio 111 km (niveles 2,4)
+- `ticon-dad966` TICON-3 13.417S 76.133W (gesla.meds) — TICON-3, cruzando tierra: 2 picos a 44–58 km, radio 68 km
+- `got-4d4b1f` GOT5.6 12.820S 76.560W (PE-LIM) — modelo global GOT5.6: 5 picos a 0.0–32 km, radio 42 km
+- Radios superpuestos (el reloj toma el puerto más cercano que lo cubre): ENSENADA → got-4d4b1f, LA COSTA → got-4d4b1f, TOTORITAS → got-4d4b1f, ASIA → got-4d4b1f, CHILCA → got-4d4b1f, CERRO AZUL → got-4d4b1f, PEPINOS → got-4d4b1f
+- Descartadas: `ticon-50523e` 13 km, fuera por el tope de 3 puertos (nivel 4); `ticon-dad966` 66 km, cruza 64 km de tierra; `ticon-41bc98` 75 km, cruza 14 km de tierra
+
+### PE-ICA — Ica (9 picos)
+
+- `ticon-dad966` TICON-3 13.417S 76.133W (gesla.meds) — TICON-3, cruzando tierra: 3 picos a 20–58 km, radio 68 km
+- `got-c21c3f` GOT5.6 14.150S 76.280W (PE-ICA) — modelo global GOT5.6: 5 picos a 0.0–21 km, radio 32 km
+- `got-035c18` GOT5.6 14.940S 75.499W (PE-ICA) — modelo global GOT5.6: 1 picos a 0.0–0.0 km, radio 10 km
+- Radios superpuestos (el reloj toma el puerto más cercano que lo cubre): PUNTA YUMAQUE → got-c21c3f
+- Descartadas: `ticon-dad966` 62 km, cruza 59 km de tierra
+
+### PE-SUR — Arequipa Moquegua y Tacna (16 picos)
+
+- `ticon-3b2a68` TICON-3 17.002S 72.108W (gesla.cmems) — TICON-3, misma costa: 13 picos a 8.5–110 km, radio 121 km (niveles 2,4)
+- `ticon-39e748` TICON-3 18.467S 70.333W (gesla.uhslc) — TICON-3, misma costa: 3 picos a 22–54 km, radio 64 km
 
 ### EC-COS — Costa de Ecuador (13 picos)
 
@@ -1554,9 +1582,9 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 
 - `ticon-0a453c` TICON-3 20.153S 57.490E (gesla.noaa) — TICON-3, cruzando tierra: 2 picos a 23–40 km, radio 51 km
 
-### CV-ALL — Cabo Verde (3 picos)
+### CV-ALL — Cabo Verde (8 picos)
 
-- `ticon-18a200` TICON-3 16.755N 22.983W (gesla.refmar) — TICON-3, misma costa: 3 picos a 17–72 km, radio 82 km (niveles 2,4)
+- `ticon-18a200` TICON-3 16.755N 22.983W (gesla.refmar) — TICON-3, misma costa: 8 picos a 0.4–72 km, radio 82 km (niveles 2,4)
 
 ### FR-PBA — País Vasco francés (23 picos)
 
