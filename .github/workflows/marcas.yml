@@ -1,0 +1,48 @@
+name: Logos y portadas
+# Los logos y las portadas de fotógrafos, escuelas y coaches para las apps de los teléfonos (tools/marcas.py,
+# docs/formatos.md «Logos y portadas»): cada uno los pone en su carpeta de Google Drive y esto los copia, chicos, a
+# marcas/. Una vez por día, y cuando cambia una de las listas (alguien nuevo sale con su logo en minutos). Necesita el
+# secreto DRIVE_KEY, una clave de Google solo para la API de Drive; sin él no copia nada.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "41 6 * * *"         # todos los días, 06:41 UTC (03:41 en Uruguay)
+  push:
+    branches: [main]
+    paths:
+      - "clases/escuelas.json"
+      - "fotos/**"
+permissions:
+  contents: write
+# Un grupo propio, como el de la Armada: en el de las que publican (data-commit-main) una corrida nueva cancela la
+# pendiente. Publica con pull --rebase y reintenta.
+concurrency:
+  group: marcas
+  cancel-in-progress: false
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow==12.2.0
+      - run: python3 -m unittest tools.test_marcas
+      - name: Copiar
+        env:
+          DRIVE_KEY: ${{ secrets.DRIVE_KEY }}
+        run: python3 tools/marcas.py
+      - name: Publicar
+        run: |
+          git config user.name "surf-dawn-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add marcas
+          if git diff --cached --quiet; then echo "sin cambios"; exit 0; fi
+          git commit -m "Logos y portadas: $(date -u +%Y-%m-%d) [skip ci]"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            sleep $((i * 20))
+          done
+          exit 1

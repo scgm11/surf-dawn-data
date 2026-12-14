@@ -480,3 +480,24 @@ cada corrida busca la más nueva en su catálogo STAC) o cuando GLORYS tiene un 
 corre un año); si no, solo se calculan los picos nuevos, al día siguiente de agregarlos. `caudal.json`: por boca, `q0` y el caudal de cada
 día en m³/s desde el 1/1/2016; cada corrida baja el de las bocas que falten con lo que sobra de 7.000
 llamadas de Open-Meteo (unas 285 por boca).
+
+## Logos y portadas: `marcas/`
+
+El logo y la portada de cada fotógrafo, escuela o coach, para los teléfonos (Fotos y Coaches y escuelas). Cada uno
+pone dos imágenes arriba de su carpeta de Google Drive, una llamada `logo` y otra `portada` (o `cover`, `capa`;
+jpg, png o webp), y las cambia cuando quiere; los fotógrafos, en la de sus álbumes, y las escuelas y coaches, en la
+del código (el `folder` de cada una en `clases/escuelas.json`). `tools/marcas.py` (`marcas.yml`, una vez por día y
+cuando cambia una lista) las copia chicas: el logo cuadrado de 256 px, la portada con su forma y 1200 px como mucho
+del lado más largo, en JPEG. De dos con el mismo nombre va la subida última. Los teléfonos no le piden estas imágenes
+a Drive.
+
+### `marcas/marcas.json` — de quién es cada archivo (teléfonos)
+
+```json
+{"clases": {"ejemplo": {"cover": "clases-ejemplo-portada-0b1c2d3e.jpg", "logo": "clases-ejemplo-logo-77aa01bc.jpg"}},
+ "fotos": {"vistaleste": {"logo": "fotos-vistaleste-logo-3fa9c2e1.jpg"}}}
+```
+
+`fotos` va por el `id` del fotógrafo y `clases` por el de la escuela o el coach; cada uno con `logo`, `cover` o los
+dos. Los archivos están en `marcas/` y llevan en el nombre el comienzo del md5 del original: una imagen nueva es un
+archivo nuevo, y un teléfono puede guardar el que bajó sin preguntar si cambió.
