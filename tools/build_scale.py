@@ -57,6 +57,10 @@ SPOT = {                                         # measured here and not at the 
     "US-GULF": "PADRE SEASHORE",                 # 30, FREEPORT JETTY and BELMAR off the median, KEALIA the biggest
     "US-HI-KAU": "HANALEI",                      # of Kauai
     "US-NY-NJ": "WILDWOOD",
+    "AU-WA-NW": "BLUE HOLES",                    # the same, 92 days to 2026-12-14 (the region's model), once spots
+    "BR-NE-PE": "CALHETAS",                      # added or taken out had moved the middle one: POINT MOORE the
+    "GB-SCO": "MACHIR BAY",                      # smallest of AU-WA-NW, PRAIA DO FRANCÊS in the smaller Alagoas,
+    "PH-LUZ": "MONALIZA POINT",                  # GOTT BAY and SABANG under the median
 }
 MIN_HS, MIN_T, MIN_HOURS = 0.3, 4.0, 4000        # less is not the sea: a land cell gives 0.0 m, 0.0 s (null before 5/2025)
 
