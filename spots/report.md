@@ -55,7 +55,7 @@
 | Región | Picos | Bytes | Olas | Viento | Puertos | Ajuste medio a la costa | Punto de olas |
 |---|---|---|---|---|---|---|---|
 | UY-CAN | 16 | 1026 | ncep_gfswave025 | gfs_seamless | 1 | — | 0 |
-| UY-MAL | 31 | 1896 | ncep_gfswave025 | gfs_seamless | 1 | — | 8 |
+| UY-MAL | 31 | 1895 | ncep_gfswave025 | gfs_seamless | 1 | — | 8 |
 | UY-ROC | 28 | 1586 | ncep_gfswave025 | gfs_seamless | 1 | — | 8 |
 | AR-MDP | 22 | 1303 | ncep_gfswave025 | gfs_seamless | 3 | 565 m | 0 |
 | AR-BAN | 16 | 1169 | ncep_gfswave025 | gfs_seamless | 2 | 587 m | 8 |
