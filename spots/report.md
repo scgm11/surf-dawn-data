@@ -70,7 +70,7 @@
 | BR-RJL | 20 | 1251 | ncep_gfswave025 | gfs_seamless | 3 | 527 m | 0 |
 | BR-ES | 18 | 1153 | ncep_gfswave025 | gfs_seamless | 3 | 405 m | 5 |
 | BR-BA | 20 | 1171 | ncep_gfswave025 | gfs_seamless | 3 | 442 m | 0 |
-| BR-NE-CE | 12 | 877 | ncep_gfswave016 | gfs_seamless | 3 | 821 m | 3 |
+| BR-NE-CE | 12 | 880 | ncep_gfswave016 | gfs_seamless | 3 | 821 m | 3 |
 | BR-NE-RN | 12 | 986 | ncep_gfswave016 | gfs_seamless | 3 | 622 m | 6 |
 | BR-NE-PE | 10 | 808 | ncep_gfswave016 | gfs_seamless | 3 | 647 m | 2 |
 | BR-NOR | 5 | 459 | ncep_gfswave016 | gfs_seamless | 1 | 305 m | 0 |
@@ -79,7 +79,7 @@
 | CL-PIC | 10 | 846 | ncep_gfswave025 | gfs_seamless | 2 | 597 m | 5 |
 | CL-MAU | 14 | 1085 | ncep_gfswave025 | gfs_seamless | 3 | 606 m | 4 |
 | CL-SUR | 10 | 785 | ncep_gfswave025 | gfs_seamless | 3 | 560 m | 1 |
-| PE-NOR | 40 | 2437 | ncep_gfswave016 | gfs_seamless | 3 | 301 m | 2 |
+| PE-NOR | 40 | 2465 | ncep_gfswave016 | gfs_seamless | 3 | 301 m | 4 |
 | PE-LLB | 13 | 1015 | ncep_gfswave016 | gfs_seamless | 3 | 936 m | 0 |
 | PE-LIN | 15 | 1053 | ncep_gfswave016 | gfs_seamless | 3 | 52 m | 1 |
 | PE-LIM | 53 | 3664 | ncep_gfswave025 | gfs_seamless | 3 | 152 m | 48 |
@@ -307,7 +307,7 @@
 | CL-MAU | LEBU | V | 1 m | 344° | — |
 | PE-NOR | MÁNCORA | V | 11 m | 341° | — |
 | PE-NOR | CABO BLANCO | V | 10 m | 352° | -4.17, -81.33 |
-| PE-NOR | LOBITOS | V | 80 m | 2° | — |
+| PE-NOR | LOBITOS | V | 80 m | 2° | -4.50, -81.33 |
 | PE-LLB | PACASMAYO | V | 20 m | 309° | — |
 | PE-LLB | CHICAMA | K | 457 m | 339° | — |
 | PE-LLB | HUANCHACO | V | 26 m | 284° | — |
@@ -332,7 +332,7 @@
 | CR-NIC | SANTA TERESA | K | 306 m | 218° | — |
 | CR-PAC | BOCA BARRANCA | V | — | 220° | — |
 | CR-PAC | PLAYA HERMOSA | K | 438 m | 213° | — |
-| CR-OSA | PAVONES | V | 89 m | 294° | 8.33, -83.33 |
+| CR-OSA | PAVONES | V | 89 m | 294° | 8.17, -83.33 |
 | CR-CAR | SALSA BRAVA | V | 77 m | 344° | — |
 | NI-RIV | POPOYO | V | 79 m | 220° | — |
 | NI-RIV | MADERAS | V | 30 m | 225° | — |

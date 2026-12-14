@@ -14,7 +14,7 @@ BR-RJ       17 spots   980 bytes  vcb9c21
 BR-RJL      20 spots  1251 bytes  vbf3a72
 BR-ES       18 spots  1153 bytes  vd3fd83
 BR-BA       20 spots  1171 bytes  v504839
-BR-NE-CE    12 spots   877 bytes  v8a102b
+BR-NE-CE    12 spots   880 bytes  va27fd3
 BR-NE-RN    12 spots   986 bytes  v7e1ec6
 BR-NE-PE    10 spots   808 bytes  v521057
 BR-NOR       5 spots   459 bytes  vf5f174
@@ -23,7 +23,7 @@ CL-CEN      20 spots  1478 bytes  v8c1604
 CL-PIC      10 spots   846 bytes  vbd77d9
 CL-MAU      14 spots  1085 bytes  v666505
 CL-SUR      10 spots   785 bytes  vb4123b
-PE-NOR      40 spots  2437 bytes  v532902
+PE-NOR      40 spots  2465 bytes  v18d6f8
 PE-LLB      13 spots  1015 bytes  v43f08e
 PE-LIN      15 spots  1053 bytes  vc89a87
 PE-LIM      53 spots  3664 bytes  v7905f4
@@ -40,7 +40,7 @@ PA-BDT       4 spots   392 bytes  v336715
 CR-GUA      12 spots   920 bytes  v87e900
 CR-NIC      10 spots   694 bytes  v4c8e98
 CR-PAC      10 spots   728 bytes  v974a4e
-CR-OSA       3 spots   426 bytes  v4bfbec
+CR-OSA       3 spots   426 bytes  v1ac333
 CR-CAR       5 spots   516 bytes  vc6ea5c
 NI-RIV       8 spots   586 bytes  v3be060
 NI-NW        4 spots   465 bytes  v36bf6b
