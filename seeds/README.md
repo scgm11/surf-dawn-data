@@ -54,3 +54,24 @@ PIPELINE,21.6650,-158.0520,R,V,web:hawaii-gis,top,WSL CT
   una región, el código viejo se queda con los picos que cambian de celda o de escala, y los que quedan
   iguales van al código nuevo. Las apps muestran el nombre, no el código, así que puede quedar raro:
   desde el 2026-11-07, `VE-ALL` es la costa central de Venezuela y Margarita es `VE-MAR`.
+
+## Al agregar picos
+
+Lo que tiene un pico de Uruguay lo tiene que tener cualquiera. Antes de subir, en la Mac:
+
+1. Cada pico nuevo en su `spots/<REGIÓN>.csv` (y la región en `regions.csv` si es nueva), mirado en el satélite.
+2. `python3 tools/check_seeds.py`, `python3 tools/build_zones.py --regions …` (local, para mirar orientación y
+   reparo; `spots/` no se sube: lo arma `zones.yml`) y `python3 tools/check_spots.py --regions … --no-wikidata --cells
+   OUT.json`: un pico que lee olas de una celda detrás de la playa lleva `wave=` con la de enfrente.
+3. `python3 tools/build_scale.py REGIÓN` para las regiones nuevas y para las que cambiaron de pico del medio (agregar
+   picos lo corre), y subir `seeds/scale.csv` con las semillas.
+4. `python3 -m unittest discover -s tools -p "test_*.py"`.
+
+Después de subir, solo: `zones.yml` arma las zonas y las bocas de los ríos; `tides.yml` elige los puertos de marea y,
+si cambiaron, vuelve a pedir las zonas; `armada.yml` (cada día) y `nivel.yml` (cada noche) el nivel del mar de los
+puertos nuevos; `viento.yml` la salinidad del día (a las 05:07 UTC; la historia el 5, o a mano con salinidad = mes);
+`era5.yml` el ERA5 de lo normal (cada noche). Lo único que no corre solo es lo normal:
+`watchos/tools/normals.sh ~/surf-dawn-data` en la Mac (repo surf-dawn) y subir `normals/normals.json`.
+
+A los dos días, `validation/completo.md` (`completo.yml`, todos los días; o `python3 tools/completo.py` en la Mac)
+tiene que estar sin faltas de los picos nuevos.

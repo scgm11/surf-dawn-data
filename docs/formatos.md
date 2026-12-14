@@ -315,6 +315,17 @@ Buscar los emblemáticos lleva casi una hora, así que lo demás se escribe ante
 en esa búsqueda, o corre con `--no-wikidata`, quedan los emblemáticos de la corrida anterior y
 `flagship_old` es `true`.
 
+### `validation/completo.md` y `validation/completo.json` — qué le falta a cada pico
+
+`tools/completo.py` (Action `completo.yml`, todos los días a las 14:47 UTC) revisa que cada pico de `spots/` tenga
+lo de todos: la escala de su región medida en el pico que toca (`seeds/scale.csv`, que guarda en `spot` dónde se
+midió), sus mareas (la región en `tide/regions.json` y la zona armada con esos puertos), el nivel del mar de esos
+puertos con su referencia y sus rayas, una celda de olas que no quede detrás de la playa (de `validation/spots.json`),
+su boca de río como la daría hoy `tools/agua_dulce.py`, su salinidad (en `estado.json` y en el archivo de su zona de
+`salinidad` y de `salinidad-historia`), el ERA5 de su región bajado en el pico de referencia de hoy y lo normal hecho
+después de ese ERA5. El JSON es `{"date", "skipped", "faltan": {control: {región: [qué falta]}}}`; lo que se agrega
+llega solo en uno o dos días, y lo que sigue ahí necesita una mano (`seeds/README.md`, «Al agregar picos»).
+
 ### `validation/lookup.md` — búsqueda por nombre
 
 `tools/lookup.py` (Action `lookup.yml`, a mano) lista, para los emblemáticos sin fuente o lejos de la
@@ -434,8 +445,9 @@ pedirle a GloFAS el caudal del día (latitud y longitud, `null` si no hay de dó
 tiene). El alcance de una desembocadura es medio km por la raíz de su caudal medio, entre 1 y 15 km (el arroyo
 Maldonado, 29 m³/s, 2,7 km; una laguna sin caudal, 1,5). Fuera de Uruguay es, de las que llegan, la que más
 pesa (su caudal sobre la distancia al cuadrado); en Uruguay, cada pico a mano, con los arroyos, las lagunas y
-el canal Andreoni. Lo arma `tools/agua_dulce.py`, a mano (`--clases` vuelve a sacar las clases del mismo
-archivo, sin HydroRIVERS).
+el canal Andreoni. Lo arma `tools/agua_dulce.py` en cada armado de las zonas (`zones.yml`), con las salidas al mar
+de HydroRIVERS que `bocas.yml` (a mano, una vez) deja en `outlets.json` del release `bocas` (`[lat, lon, caudal medio
+m³/s]`); `--clases` vuelve a sacar las clases del mismo archivo, sin HydroRIVERS.
 
 ### Release `salinidad` — `<ZONA>.json`, el día (teléfonos)
 

@@ -20,6 +20,8 @@ Where the spot in the middle of the list is not the region's sea (a bay, the sid
 gets the most or the least) the region is measured at the spot named in SPOT. Where the model has
 land at the spot (0.0 m all year, not null) it goes to the sea cell in front of it that build_zones
 would choose.
+The row keeps the spot it was measured at (spot; empty in the rows of before 14/12/2026), so tools/completo.py
+can tell a region whose middle spot changed since.
 A year weighs 26 calls of the free API (10,000 a day, 5,000 an hour): the answers are cached in
 tools/.cache/scale/ and the requests paced.
 
@@ -167,10 +169,11 @@ def main():
             print("%s: no waves at %.4f, %.4f in %s" % (code, lat, lon, model), file=sys.stderr)
             continue
         old[code] = {"region": code, "height": "%.2f" % s[0], "period": "%.1f" % s[1], "hs90": "%.2f" % s[2],
-                     "t90": "%.1f" % s[3], "hours": s[4], "lat": "%.4f" % lat, "lon": "%.4f" % lon, "model": model}
+                     "t90": "%.1f" % s[3], "hours": s[4], "lat": "%.4f" % lat, "lon": "%.4f" % lon, "model": model,
+                     "spot": z["s"][spot(z, code)][0]}
         print("%3d/%d %-11s %.2f m %4.1f s  (p90 %.2f m %4.1f s)" % (i + 1, len(codes), code, s[0], s[1], s[2], s[3]), flush=True)
         with open(OUT, "w", newline="") as f:
-            w = csv.DictWriter(f, ["region", "height", "period", "hs90", "t90", "hours", "lat", "lon", "model"])
+            w = csv.DictWriter(f, ["region", "height", "period", "hs90", "t90", "hours", "lat", "lon", "model", "spot"])
             w.writeheader()
             for k in sorted(old):
                 w.writerow(old[k])

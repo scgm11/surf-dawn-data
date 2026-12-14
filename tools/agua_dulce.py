@@ -20,8 +20,9 @@ and the canal Andreoni, which HydroRIVERS lacks), with the names of the streams;
 
 Writes salinidad/bocas.json: {"v": 1, "z": {zone: {spot: [class, km, mean m3/s, lat, lon, name]}}}; lat and lon are
 where tools/salinidad.py asks GloFAS for the day's flow (null where there is no stream to ask), the name null when
-unknown. Runs on a computer with HydroRIVERS unzipped (the continents' shapefiles, some 1.5 GB) and pyshp, when spots
-are added; the outlets can be kept with --outlets FILE (written if missing) to run again in seconds:
+unknown. Runs on a computer with HydroRIVERS unzipped (the continents' shapefiles, some 1.5 GB) and pyshp; the outlets
+can be kept with --outlets FILE (written if missing) to run again in seconds. bocas.yml does that once, into the release
+«bocas», and zones.yml runs it with them every time it builds the zones, so a spot added gets its mouth by itself:
 
     python3 tools/agua_dulce.py HYDRORIVERS_DIR [--outlets outlets.json]
 
@@ -178,6 +179,11 @@ def main():
         outs = outlets(a.hydrorivers)
         if a.outlets:
             json.dump(outs, open(a.outlets, "w"))
+    write(bocas(outs))
+
+
+def bocas(outs):
+    """bocas.json's zones for every spot of spots/r/, from the mouths outs (tools/completo.py asks it too)."""
     grid = {}
     for o in outs:
         grid.setdefault((int(math.floor(o[0] * 5)), int(math.floor(o[1] * 5))), []).append(o)
@@ -189,7 +195,7 @@ def main():
             m = fixed(zone, s[0]) if zone.startswith("UY-") else classify(s[1], s[2], grid)  # Uruguay is all in FIXED
             if m:
                 z.setdefault(zone, {})[s[0]] = m
-    write(z)
+    return z
 
 
 if __name__ == "__main__":

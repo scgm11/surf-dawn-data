@@ -1,0 +1,49 @@
+name: Bocas de los ríos
+# Las salidas al mar de los ríos de HydroRIVERS v10 (HydroSHEDS, www.hydrosheds.org; los ocho continentes, ~550 MB
+# comprimidos) en outlets.json del release «bocas» (tools/agua_dulce.py --outlets), y salinidad/bocas.json de nuevo con
+# ellas. Se corre a mano, una vez o cuando salga otra versión de HydroRIVERS: de ahí en más zones.yml rehace bocas.json
+# en cada armado de las zonas con ese outlets.json, así que un pico nuevo trae su boca sin que nadie la pida.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+# Un grupo propio, como armada.yml: en data-commit-main una corrida nueva cancela la pendiente de Picos o Mareas.
+concurrency:
+  group: bocas
+  cancel-in-progress: false
+jobs:
+  outlets:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyshp==2.3.1
+      - name: HydroRIVERS
+        run: |
+          mkdir -p /tmp/hydro
+          for c in af ar as au eu na sa si; do
+            curl -sSfL --retry 3 -o /tmp/hydro/$c.zip "https://data.hydrosheds.org/file/HydroRIVERS/HydroRIVERS_v10_${c}_shp.zip"
+            unzip -q -o /tmp/hydro/$c.zip -d /tmp/hydro/$c && rm /tmp/hydro/$c.zip
+          done
+      - name: Salidas al mar y bocas
+        run: python3 tools/agua_dulce.py /tmp/hydro --outlets /tmp/outlets.json
+      - name: Publicar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view bocas >/dev/null 2>&1 || gh release create bocas --prerelease --title "Bocas de los ríos" \
+            --notes "Las salidas al mar de los ríos de HydroRIVERS v10 (HydroSHEDS, www.hydrosheds.org): [lat, lon, caudal medio m3/s] (tools/agua_dulce.py)."
+          gh release upload bocas /tmp/outlets.json --clobber
+          git config user.name "surf-dawn-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add salinidad/bocas.json
+          git diff --cached --quiet && echo "sin cambios" && exit 0
+          git commit -m "Bocas: $(date -u +%Y-%m-%d)"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            sleep $((i * 20))
+          done
+          exit 1

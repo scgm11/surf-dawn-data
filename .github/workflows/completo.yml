@@ -1,0 +1,39 @@
+name: Qué le falta a cada pico
+# Revisa que cada pico de spots/ tenga escala, mareas, nivel del mar, celda de olas, boca de río, salinidad, ERA5 y lo
+# normal (tools/completo.py) y publica validation/completo.md y validation/completo.json. Todos los días después de
+# los trabajos de la noche y del nivel de la Armada (13:23): lo que un pico nuevo no trae a los dos días necesita una mano.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "47 14 * * *"        # todos los días, 14:47 UTC (11:47 en Uruguay)
+permissions:
+  contents: write
+# Un grupo propio, como armada.yml: en data-commit-main una corrida nueva cancela la pendiente de Picos o Mareas.
+concurrency:
+  group: completo
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Revisar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tools/completo.py
+      - name: Publicar
+        run: |
+          git config user.name "surf-dawn-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add validation/completo.md validation/completo.json
+          if git diff --cached --quiet; then echo "sin cambios"; exit 0; fi
+          git commit -m "Completo: $(date -u +%Y-%m-%d)"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            sleep $((i * 20))
+          done
+          exit 1

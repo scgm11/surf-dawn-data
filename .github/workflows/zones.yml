@@ -59,6 +59,15 @@ jobs:
           python3 tools/build_zones.py --strict 2>&1 | tee spots/build.log
       - name: Celdas para los campos de datos
         run: python3 tools/build_cells.py
+      - name: "Bocas de los ríos (tools/agua_dulce.py con las salidas al mar del release «bocas», de bocas.yml)"
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release download bocas -p outlets.json -D /tmp/bocas; then
+            python3 tools/agua_dulce.py --outlets /tmp/bocas/outlets.json
+          else
+            echo "sin outlets.json: correr bocas.yml"
+          fi
       - name: "Guardar cachés (también si el build se corta: la próxima corrida sigue desde ahí)"
         if: always()
         uses: actions/cache/save@v4
@@ -78,7 +87,7 @@ jobs:
         run: |
           git config user.name "surf-dawn-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add spots
+          git add spots salinidad/bocas.json
           git diff --cached --quiet && echo "sin cambios" && exit 0
           git commit -m "Picos: zonas $(date -u +%Y-%m-%d)"
           # si otro run publicó mientras tanto, en un choque queda el spots/ de este run
