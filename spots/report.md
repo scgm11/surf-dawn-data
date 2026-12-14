@@ -146,7 +146,7 @@
 | AU-QLD-SC | 27 | 1658 | ncep_gfswave025 | gfs_seamless | 3 | 243 m | 0 |
 | AU-QLD-GC | 24 | 1559 | ncep_gfswave025 | gfs_seamless | 2 | 201 m | 5 |
 | AU-NSW-NR | 26 | 1734 | ncep_gfswave025 | gfs_seamless | 3 | 318 m | 5 |
-| AU-NSW-MN | 34 | 2134 | ncep_gfswave025 | gfs_seamless | 3 | 409 m | 8 |
+| AU-NSW-MN | 34 | 2161 | ncep_gfswave025 | gfs_seamless | 3 | 409 m | 10 |
 | AU-NSW-NC | 30 | 1791 | ncep_gfswave025 | gfs_seamless | 3 | 473 m | 4 |
 | AU-NSW-SYD | 37 | 1896 | ncep_gfswave025 | gfs_seamless | 3 | 236 m | 1 |
 | AU-NSW-SC | 32 | 1758 | ncep_gfswave025 | gfs_seamless | 3 | 260 m | 1 |
@@ -185,7 +185,7 @@
 | ID-JAV-E | 8 | 654 | ncep_gfswave016 | gfs_seamless | 2 | 819 m | 0 |
 | ID-JAV-W | 7 | 618 | ncep_gfswave016 | gfs_seamless | 2 | 919 m | 0 |
 | ID-LOM | 13 | 935 | ncep_gfswave016 | gfs_seamless | 3 | 725 m | 1 |
-| ID-SBW | 9 | 696 | ncep_gfswave016 | gfs_seamless | 2 | — | 0 |
+| ID-SBW | 9 | 710 | ncep_gfswave016 | gfs_seamless | 2 | — | 1 |
 | ID-SMB | 2 | 299 | ncep_gfswave016 | gfs_seamless | 1 | — | 1 |
 | ID-ROT | 4 | 401 | ncep_gfswave016 | gfs_seamless | 1 | 402 m | 2 |
 | ID-MEN | 10 | 772 | ncep_gfswave016 | gfs_seamless | 3 | — | 1 |
@@ -244,7 +244,7 @@
 | ES-CAN | 15 | 952 | ncep_gfswave016 | gfs_seamless | 2 | 765 m | 5 |
 | ES-AST | 14 | 911 | ncep_gfswave016 | gfs_seamless | 3 | 716 m | 0 |
 | ES-GAL | 18 | 1097 | ncep_gfswave016 | gfs_seamless | 3 | 232 m | 3 |
-| ES-AND | 15 | 948 | ncep_gfswave016 | gfs_seamless | 3 | 442 m | 0 |
+| ES-AND | 15 | 996 | ncep_gfswave016 | gfs_seamless | 3 | 442 m | 3 |
 | ES-CN-E | 11 | 932 | ncep_gfswave016 | gfs_seamless | 3 | 442 m | 2 |
 | ES-CN-W | 17 | 1172 | ncep_gfswave016 | gfs_seamless | 3 | 392 m | 3 |
 | PT-NOR | 19 | 1116 | ncep_gfswave016 | gfs_seamless | 2 | 270 m | 1 |
@@ -438,7 +438,7 @@
 | AU-NSW-NR | LENNOX HEAD | V | 23 m | 40° | — |
 | AU-NSW-NR | ANGOURIE POINT | K | 130 m | 89° | — |
 | AU-NSW-MN | SCOTTS HEAD | V | 23 m | 28° | -30.75, 153.25 |
-| AU-NSW-MN | CRESCENT HEAD | V | 3 m | 51° | — |
+| AU-NSW-MN | CRESCENT HEAD | V | 3 m | 51° | -31.00, 153.25 |
 | AU-NSW-NC | BAR BEACH | K | 120 m | 147° | — |
 | AU-NSW-NC | MEREWETHER | V | 38 m | 122° | — |
 | AU-NSW-SYD | NORTH NARRABEEN | K | 172 m | 120° | — |
@@ -521,7 +521,7 @@
 | ID-LOM | DESERT POINT | V | 51 m | 318° | — |
 | ID-LOM | GERUPUK | V | 392 m | 213° | — |
 | ID-SBW | LAKEY PEAK | V | — | 235° | — |
-| ID-SBW | SCAR REEF | V | 675 m | 320° | — |
+| ID-SBW | SCAR REEF | V | 675 m | 320° | -9.00, 116.67 |
 | ID-SBW | SUPERSUCK | V | 49 m | 331° | — |
 | ID-ROT | T-LAND | V | 964 m | 290° | — |
 | ID-MEN | HT'S | V | 157 m | 35° | — |

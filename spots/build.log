@@ -90,7 +90,7 @@ CA-NS       11 spots   825 bytes  vb8d330
 AU-QLD-SC   27 spots  1658 bytes  vb8d972
 AU-QLD-GC   24 spots  1559 bytes  v2a40a4
 AU-NSW-NR   26 spots  1734 bytes  vca5ef7
-AU-NSW-MN   34 spots  2134 bytes  v484850
+AU-NSW-MN   34 spots  2161 bytes  vf2be2d
 AU-NSW-NC   30 spots  1791 bytes  v52e906
 AU-NSW-SYD  37 spots  1896 bytes  vd2b4e1
 AU-NSW-SC   32 spots  1758 bytes  vc29e24
@@ -129,7 +129,7 @@ ID-BAL-E    11 spots   826 bytes  v2c8282
 ID-JAV-E     8 spots   654 bytes  vb9ba0f
 ID-JAV-W     7 spots   618 bytes  v7d6b48
 ID-LOM      13 spots   935 bytes  v989bbb
-ID-SBW       9 spots   696 bytes  v79531a
+ID-SBW       9 spots   710 bytes  vf3f8fc
 ID-SMB       2 spots   299 bytes  v7f6d9c
 ID-ROT       4 spots   401 bytes  v2982c9
 ID-MEN      10 spots   772 bytes  vb140ea
@@ -188,7 +188,7 @@ ES-PV       25 spots  1363 bytes  v6de9f2
 ES-CAN      15 spots   952 bytes  vb1c14a
 ES-AST      14 spots   911 bytes  v5c50ac
 ES-GAL      18 spots  1097 bytes  v89121c
-ES-AND      15 spots   948 bytes  vd85bdb
+ES-AND      15 spots   996 bytes  va9ee69
 ES-CN-E     11 spots   932 bytes  v6baec7
 ES-CN-W     17 spots  1172 bytes  v53caff
 PT-NOR      19 spots  1116 bytes  v984750
