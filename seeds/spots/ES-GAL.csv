@@ -2,7 +2,7 @@ name,lat,lon,type,conf,src,flags,note
 PANTIN,43.6406,-8.1116,B,V,local,nosnap top checked,Valdoviño; Pantin Classic; satélite 2026-11
 A FROUXEIRA,43.6110,-8.1670,B,L,local,,Valdoviño; posicion aproximada
 DONIÑOS,43.4980,-8.3196,B,V,local,nosnap checked,Ferrol; satélite 2026-11
-ORZAN,43.3710,-8.4040,B,K,local,,A Coruña
+ORZAN,43.3710,-8.4040,B,K,local,wave=43.5;-8.5,A Coruña
 SANTA CRISTINA,43.3399,-8.3793,B,V,local,nosnap checked,Oleiros; satélite 2026-11
 BASTIAGUEIRO,43.3418,-8.3636,B,V,local,nosnap checked,Oleiros; satélite 2026-11
 BARRAÑAN,43.3118,-8.5522,B,V,local,nosnap checked,Arteixo; satélite 2026-11

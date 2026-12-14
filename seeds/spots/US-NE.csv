@@ -25,7 +25,7 @@ HORSENECK,41.5057,-71.0563,B,K,local,nosnap wave=41.4411;-70.964 checked,Westpor
 RUGGLES,41.4680,-71.2962,R,V,web:mondo.surf,top wave=41.4411;-71.223,Newport
 EASTON'S BEACH,41.4890,-71.2970,B,K,local,wave=41.4411;-71.223,Newport
 SECOND BEACH,41.4892,-71.2661,B,V,local,nosnap checked wave=41.4411;-71.223,Middletown; satélite 2026-11
-NARRAGANSETT,41.4325,-71.4568,B,V,local,nosnap checked,satélite 2026-11
+NARRAGANSETT,41.4325,-71.4568,B,V,local,nosnap checked wave=41.4411;-71.3525,satélite 2026-11
 POINT JUDITH,41.3612,-71.4804,R,V,local,nosnap checked,satélite 2026-11
 MATUNUCK,41.3732,-71.5390,R,V,local,nosnap facing=175 checked,orientación a mano (la calculada miraba a la laguna o la bahía); satélite 2026-11
 MISQUAMICUT,41.3190,-71.7980,B,K,local,,Westerly

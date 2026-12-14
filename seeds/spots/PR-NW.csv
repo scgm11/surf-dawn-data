@@ -1,15 +1,15 @@
 name,lat,lon,type,conf,src,flags,note
 GAS CHAMBERS,18.4603,-67.1655,R,V,local,nosnap checked,Isabela; izquierda pesada; satélite 2026-11
 SHACKS,18.5165,-67.1012,R,V,local,nosnap wave=18.6667;-67.1667 checked,Isabela; satélite 2026-11
-JOBOS,18.5148,-67.0767,R,V,local,nosnap top checked,Isabela; arrecife; satélite 2026-11
+JOBOS,18.5148,-67.0767,R,V,local,nosnap top checked wave=18.6667;-67.0,Isabela; arrecife; satélite 2026-11
 WILDERNESS,18.4870,-67.1610,R,V,osm:way/433148435,top checked,Aguadilla; frente a las ruinas del faro de Punta Borinquen
 CRASH BOAT,18.4578,-67.1640,B,V,local,nosnap checked,Aguadilla; satélite 2026-11
-TABLE TOPS,18.5076,-67.1386,R,V,local,nosnap checked,Aguadilla; Punta Borinquen; satélite 2026-11
-INDICATORS,18.3612,-67.2711,R,V,local,nosnap swell=340 checked,Rincón norte; ola grande; satélite 2026-11
-DOMES,18.3653,-67.2702,R,V,local,nosnap top swell=340 checked,Rincón; frente a la cúpula del reactor; satélite 2026-11
-SANDY BEACH,18.3707,-67.2578,B,V,local,nosnap checked facing=340,Rincón; satélite 2026-11
-DOGMAN'S,18.3556,-67.2693,R,V,local,nosnap swell=340 checked,Rincón; satélite 2026-11
-STEPS,18.3497,-67.2647,R,V,local,nosnap swell=340 checked,Rincón; satélite 2026-11
-TRES PALMAS,18.3505,-67.2696,R,V,osm:way/128565797,nosnap top swell=340 checked,Rincón; ola grande de invierno; reserva marina frente a Steps; satélite 2026-11
-MARIA'S,18.3577,-67.2703,R,V,local,nosnap swell=340 checked,Rincón; satélite 2026-11
+TABLE TOPS,18.5076,-67.1386,R,V,local,nosnap checked wave=18.6667;-67.1667,Aguadilla; Punta Borinquen; satélite 2026-11
+INDICATORS,18.3612,-67.2711,R,V,local,nosnap swell=340 checked wave=18.5;-67.3333,Rincón norte; ola grande; satélite 2026-11
+DOMES,18.3653,-67.2702,R,V,local,nosnap top swell=340 checked wave=18.5;-67.3333,Rincón; frente a la cúpula del reactor; satélite 2026-11
+SANDY BEACH,18.3707,-67.2578,B,V,local,nosnap checked facing=340 wave=18.5;-67.3333,Rincón; satélite 2026-11
+DOGMAN'S,18.3556,-67.2693,R,V,local,nosnap swell=340 checked wave=18.5;-67.3333,Rincón; satélite 2026-11
+STEPS,18.3497,-67.2647,R,V,local,nosnap swell=340 checked wave=18.5;-67.3333,Rincón; satélite 2026-11
+TRES PALMAS,18.3505,-67.2696,R,V,osm:way/128565797,nosnap top swell=340 checked wave=18.5;-67.3333,Rincón; ola grande de invierno; reserva marina frente a Steps; satélite 2026-11
+MARIA'S,18.3577,-67.2703,R,V,local,nosnap swell=340 checked wave=18.5;-67.3333,Rincón; satélite 2026-11
 CÓRCEGA,18.3300,-67.2535,B,K,local,,Rincón sur

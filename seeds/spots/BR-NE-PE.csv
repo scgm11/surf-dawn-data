@@ -2,7 +2,7 @@ name,lat,lon,type,conf,src,flags,note
 CALHETAS,-8.3448,-34.9441,B,V,local,nosnap checked,Cabo de Santo Agostinho; satélite 2026-11
 GAIBU,-8.3416,-34.9492,B,V,local,nosnap checked,satélite 2026-11
 CUPE,-8.4600,-35.0000,B,L,local,,Ipojuca
-PORTO DE GALINHAS,-8.5069,-34.9964,B,V,local,nosnap checked,satélite 2026-11
+PORTO DE GALINHAS,-8.5069,-34.9964,B,V,local,nosnap checked wave=-8.5;-34.8333,satélite 2026-11
 MARACAÍPE,-8.5259,-35.0067,B,V,local,nosnap wave=-8.5;-34.8333 checked,satélite 2026-11
 PRAIA DO FRANCÊS,-9.7748,-35.8439,B,V,local,nosnap checked,Marechal Deodoro; satélite 2026-11
 PAJUÇARA,-9.6670,-35.7100,B,L,local,,Maceió

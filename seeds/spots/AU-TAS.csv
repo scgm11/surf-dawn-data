@@ -1,6 +1,6 @@
 name,lat,lon,type,conf,src,flags,note
 SHIPSTERN BLUFF,-43.2085,147.7505,R,K,local,top,ola grande; Tasman NP
-CLIFTON BEACH,-42.9895,147.5190,B,K,local,top,Hobart
+CLIFTON BEACH,-42.9895,147.5190,B,K,local,top wave=-43.25;147.5,Hobart
 PARK BEACH,-42.8679,147.6143,B,V,local,nosnap checked,Dodges Ferry; satélite 2026-11
 MARION BAY,-42.8204,147.8704,B,V,local,nosnap checked,satélite 2026-11
 PIRATES BAY,-43.0153,147.9270,B,V,local,nosnap checked,Eaglehawk Neck; satélite 2026-11

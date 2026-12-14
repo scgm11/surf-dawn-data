@@ -19,8 +19,8 @@ NESKOWIN,45.1010,-123.9945,B,L,local,,
 D RIVER,44.9678,-124.0187,B,V,local,nosnap checked,Lincoln City; satélite 2026-11
 GLENEDEN,44.8761,-124.0399,B,V,local,nosnap checked wave=44.8858;-124.1331,satélite 2026-11
 DEPOE BAY,44.8070,-124.0640,R,K,local,,"posición dudosa (revisado 20/11, sin fuente)"
-OTTER ROCK,44.7450,-124.0670,B,K,local,top,
-BEVERLY BEACH,44.7370,-124.0660,B,K,local,,"posición dudosa (revisado 20/11, sin fuente)"
+OTTER ROCK,44.7450,-124.0670,B,K,local,top wave=44.7452;-124.1667,
+BEVERLY BEACH,44.7370,-124.0660,B,K,local,wave=44.7452;-124.1667,"posición dudosa (revisado 20/11, sin fuente)"
 AGATE BEACH,44.6589,-124.0608,B,V,local,nosnap checked wave=44.6046;-124.2,Newport; satélite 2026-11
 NYE BEACH,44.6370,-124.0680,B,K,local,,Newport
 SOUTH BEACH,44.6080,-124.0680,B,K,local,,Newport

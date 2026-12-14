@@ -1,5 +1,5 @@
 name,lat,lon,type,conf,src,flags,note
-POINT LONSDALE,-38.2891,144.6041,B,V,local,nosnap checked,Back Beach; satélite 2026-11
+POINT LONSDALE,-38.2891,144.6041,B,V,local,nosnap checked wave=-38.5;144.5,Back Beach; satélite 2026-11
 OCEAN GROVE,-38.2770,144.5200,B,L,local,,
 BARWON BLUFF,-38.2906,144.5002,P,V,local,nosnap swell=225 checked,Barwon Heads; satélite 2026-11
 13TH BEACH,-38.2862,144.4655,B,V,local,nosnap checked,satélite 2026-11
@@ -18,5 +18,5 @@ AIREYS INLET,-38.4640,144.1010,B,L,local,,
 SPLIT POINT,-38.4693,144.1043,P,V,local,nosnap checked,Aireys Inlet; satélite 2026-11
 FAIRHAVEN,-38.4687,144.0842,B,V,local,nosnap checked,satélite 2026-11
 LORNE POINT,-38.5469,143.9855,P,V,local,nosnap top swell=230 checked,satélite 2026-11
-COLLENDINA,-38.2725,144.5457,B,V,local,nosnap checked,Ocean Grove; satélite 2026-11
+COLLENDINA,-38.2725,144.5457,B,V,local,nosnap checked wave=-38.5;144.5,Ocean Grove; satélite 2026-11
 MOGGS CREEK,-38.4691,144.0665,B,V,local,nosnap checked,Fairhaven; satélite 2026-11

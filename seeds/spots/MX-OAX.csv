@@ -9,6 +9,6 @@ LA PUNTA,15.8304,-97.0465,P,V,local,nosnap top checked,extremo sur de Zicatela; 
 BARRA DE COLOTEPEC,15.8200,-97.0150,B,L,local,,desembocadura; posición aproximada
 LA ESCOBILLA,15.7400,-96.7500,B,L,local,,posición aproximada
 MAZUNTE,15.6630,-96.5550,B,K,local,,
-SAN AGUSTINILLO,15.6640,-96.5410,B,K,local,,
-ZIPOLITE,15.6610,-96.5190,B,K,local,,rompiente pesada
+SAN AGUSTINILLO,15.6640,-96.5410,B,K,local,wave=15.5;-96.5,
+ZIPOLITE,15.6610,-96.5190,B,K,local,wave=15.5;-96.5,rompiente pesada
 BARRA DE LA CRUZ,15.8205,-95.9651,P,V,local,nosnap top checked,derecha larga; Santiago Astata; satélite 2026-11

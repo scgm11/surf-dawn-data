@@ -17,7 +17,7 @@ CRANTOCK,50.4056,-5.1236,B,V,local,nosnap wave=50.5;-5.1667 checked facing=300,s
 HOLYWELL BAY,50.3921,-5.1469,B,V,local,nosnap wave=50.5;-5.1667 checked,satélite 2026-11
 PERRANPORTH,50.3470,-5.1590,B,K,local,wave=50.5;-5.1667,
 CHAPEL PORTH,50.3009,-5.2352,B,V,local,nosnap facing=300 checked,orientación a mano (la calculada miraba a otra costa); satélite 2026-11
-TREVAUNANCE COVE,50.3150,-5.2060,B,L,local,,St Agnes; posicion aproximada
+TREVAUNANCE COVE,50.3150,-5.2060,B,L,local,wave=50.5;-5.1667,St Agnes; posicion aproximada
 PORTHTOWAN,50.2900,-5.2490,B,K,local,,
 PORTREATH,50.2616,-5.2935,B,V,local,nosnap checked,satélite 2026-11
 GWITHIAN,50.2251,-5.3959,B,V,local,nosnap checked,satélite 2026-11

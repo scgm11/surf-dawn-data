@@ -203,6 +203,13 @@ class CellsWithFront(unittest.TestCase):
         self.assertEqual(out[0]["front"], list(front))
         self.assertEqual((out[0]["h"], out[0]["hf"]), (0.24, 0.94))
 
+        # its seed says bay (Fort Point, inside the Golden Gate): its own cell, on purpose
+        with mock.patch.object(om, "cells", lambda m, pts: [cells[p] for p in pts]), \
+                mock.patch.object(om, "front_points", lambda m, items, max_km=om.FIX_KM: [front] * len(items)), \
+                mock.patch.object(check_spots, "fetch_points",
+                                  lambda want, used, days=14: {k: ([means.get(k, 1.0)] * 48, []) for k in want}):
+            self.assertEqual(check_spots.check_cells([self.ZONE], used, bay={("US-X", "LAGOON")}), [])
+
         # with no cell in front within FIX_KM, the nearest one farther judges it, and none is proposed
         with mock.patch.object(om, "cells", lambda m, pts: [cells[p] for p in pts]), \
                 mock.patch.object(om, "front_points", lambda m, items, max_km=om.FIX_KM:

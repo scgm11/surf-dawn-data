@@ -305,7 +305,8 @@ detrás de la playa y tiene menos del 70 % de las olas de la de enfrente (una la
 leían el agua de atrás de la isla de barrera los picos de Texas). La grilla de ECMWF WAM es la
 gaussiana reducida O1280 (filas cada 0,07°), no una de 0,1°. Para cada uno propone la celda de
 enfrente (a menos de 75° y de 25 km, con olas y desde la que contesta la API), el `wave=` para su
-semilla. Con `--cells OUT.json` revisa solo las celdas, sin tocar `validation/`. El JSON tiene `flags`
+semilla; el que la semilla marca `bay` (adentro de una bahía o un estuario, o detrás de una isla) lee su propia celda a
+propósito y no se marca. Con `--cells OUT.json` revisa solo las celdas, sin tocar `validation/`. El JSON tiene `flags`
 (`region`, `spot`, `why`, `top`), `cells` (`region`, `spot`, `wave`, `cell`, `km`, `why`, `front`,
 `h`, `hf`: la celda de enfrente y la altura media en la suya y en esa), `flagship`
 (`status`: `ok`, `lejos`, `revisado`, `sin fuente` o `error`; `km`, `qid`, `wd_lat`, `wd_lon`) y, por

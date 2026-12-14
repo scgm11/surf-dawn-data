@@ -1,5 +1,5 @@
 name,lat,lon,type,conf,src,flags,note
-RHOSNEIGR,53.2250,-4.5180,B,L,local,,Anglesey; posicion aproximada
+RHOSNEIGR,53.2250,-4.5180,B,L,local,wave=53.0;-4.75,Anglesey; posicion aproximada
 PORTH OER,52.8357,-4.7229,B,V,local,nosnap checked,Whistling Sands; Llyn; satélite 2026-11
 HELLS MOUTH,52.8084,-4.5497,B,V,local,nosnap checked,Porth Neigwl; Llyn; satélite 2026-11
 PORTH CEIRIAD,52.7949,-4.5021,B,V,local,nosnap checked,Llyn; satélite 2026-11

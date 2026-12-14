@@ -21,7 +21,8 @@ validation/spots.json (docs/formatos.md):
   behind the beach, a spot the API moves to a cell behind it or more than CELL_KM away, and a spot
   whose own cell is behind its beach with under LOW of the waves of the cell in front of it (a lagoon,
   a bay behind a barrier island) are listed, each with that cell in front: the `wave=` for its seed.
-  `--cells OUT.json` does only this.
+  A spot whose seed says `bay` (inside a bay or an estuary, or behind an island: its own cell's waves,
+  on purpose) is not. `--cells OUT.json` does only this.
 - §5.8 Flagship spots (`top` in the seeds): their position against public sources: the nearest item
   within WD_KM whose name matches the spot's (tools/lib/names.py) in Wikidata or GeoNames; without
   one, in OpenStreetMap (Nominatim in the spot's country, then Overpass around it). Farther than WD_FAR_KM is flagged; with neither
@@ -182,11 +183,12 @@ def mean_height(series):
     return sum(hs) / len(hs) if len(hs) >= 24 else None
 
 
-def check_cells(zs, used, waves=None):
+def check_cells(zs, used, waves=None, bay=()):
     """[{region, spot, cell, km, wave, why, front, h, hf}] of the spots whose cell is not a good one:
     front is the cell in front of it (openmeteo.front_point: the `wave=` to give it in its seed, None
     if there is none within FIX_KM), h and hf the mean wave height (m) in its cell and there over the
-    last DAYS days. waves: what fetch_waves() brought for the run, if it did."""
+    last DAYS days. waves: what fetch_waves() brought for the run, if it did. bay: the (zone, spot) whose
+    seed says `bay`, left out."""
     waves = dict(waves or {})
     seen = []
     asked = {z["id"]: [(s[5], s[6]) if len(s) >= 7 else (s[1], s[2]) for s in z["s"]] for z in zs}
@@ -201,6 +203,8 @@ def check_cells(zs, used, waves=None):
         where = openmeteo.cells(model, asked[z["id"]])
         used["calls"] += new
         for i, (s, c) in enumerate(zip(z["s"], where)):
+            if (z["id"], s[0]) in bay:
+                continue
             spot, wave, looks = (s[1], s[2]), ((s[5], s[6]) if len(s) >= 7 else None), toward(z, i)
             why = cell_problem(model, spot, wave, c, looks)
             if why or own_behind(model, spot, wave, c, looks):
@@ -397,9 +401,10 @@ def main():
                          "printed and written to OUT.json, validation/ untouched")
     a = ap.parse_args()
     zs = zones(set(a.regions or []))
+    bay = {(z["id"], r["name"]) for z in zs for r in seeds.spots(z["id"]) if r["f"].get("bay")}
     if a.cells:
         used = {"calls": 0.0, "requests": 0}
-        cl = check_cells(zs, used)
+        cl = check_cells(zs, used, bay=bay)
         for c in cl:
             print("%-10s %-24s %s%s" % (c["region"], c["spot"], c["why"], "" if c["front"] is None else
                                         "  -> wave=%s;%s" % tuple(c["front"])))
@@ -482,7 +487,7 @@ def main():
         print("%d facing flags cleared over %d days" % (cleared, LONG_DAYS))
     result["zones"] = whole_zones(result["flags"], zs)
     print("%d zones that almost never get their waves head-on" % len(result["zones"]))
-    result["cells"] = check_cells(zs, used, waves)
+    result["cells"] = check_cells(zs, used, waves, bay)
     print("%d spots whose cell is not a good one" % len(result["cells"]))
     # The flagship search can take an hour. All of the above is saved first, with the last run's flagship
     # spots, so that a run cut off on the way does not lose it (the workflow publishes what there is).
