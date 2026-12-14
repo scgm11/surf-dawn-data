@@ -17,6 +17,7 @@ from unittest import mock
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(HERE))
 sys.path.insert(0, HERE)
+import agua_dulce  # noqa: E402
 import armada  # noqa: E402
 import marea_meteo  # noqa: E402
 import nivel  # noqa: E402
@@ -206,6 +207,23 @@ class SalinityCandidates(unittest.TestCase):
         self.assertEqual({way(p) for p in side if km(p) == 5}, {30, 60, 90, 270, 300, 330})
         self.assertEqual({way(p) for p in behind if km(p) == 5}, {120, 150, 180, 210, 240})
         self.assertEqual(salinidad.candidates(("XX", "A", 0.0, 0.0, 0, (1.0, 2.0)))[0], (1.0, 2.0))
+
+
+class DryMouths(unittest.TestCase):
+    """agua_dulce: a mouth in DRY is no fresh water (Chilca's quebrada, 3.3 m3/s by HydroSHEDS, dry most of the year;
+    the user on 2026-12-14: «sacala»)."""
+
+    def grid(self, *outs):
+        g = {}
+        for o in outs:
+            g.setdefault((int(math.floor(o[0] * 5)), int(math.floor(o[1] * 5))), []).append(o)
+        return g
+
+    def test_chilca_left_out(self):
+        chilca = (-12.52708, -76.76458, 3.325)
+        self.assertIsNone(agua_dulce.classify(-12.5306, -76.7616, self.grid(chilca)))
+        other = (-12.52708, -76.76458 + 1e-3, 3.325)                                    # the same flow elsewhere counts
+        self.assertEqual(agua_dulce.classify(-12.5306, -76.7616, self.grid(other))[0], "boca")
 
 
 class CellsWithFront(unittest.TestCase):

@@ -16,7 +16,8 @@ reaches it, the one with the most flow over its distance squared (a plume spread
 
 HydroSHEDS takes some coastal lagoons for the sea and puts the mouth where a stream enters the lagoon. Uruguay's are
 set by hand in FIXED (the lagoons of OpenStreetMap, water=lagoon,
-and the canal Andreoni, which HydroRIVERS lacks), with the names of the streams; elsewhere a mouth has no name.
+and the canal Andreoni, which HydroRIVERS lacks), with the names of the streams; elsewhere a mouth has no name. It also
+gives a flow to some quebradas of desert coasts that are dry most of the year: those are left out in DRY.
 
 Writes salinidad/bocas.json: {"v": 1, "z": {zone: {spot: [class, km, mean m3/s, lat, lon, name]}}}; lat and lon are
 where tools/salinidad.py asks GloFAS for the day's flow (null where there is no stream to ask), the name null when
@@ -39,6 +40,9 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 OUT = os.path.join(ROOT, "salinidad", "bocas.json")
 REACH = 15.0                     # km: mouths farther than this are not looked at, and no plume reaches farther
 BOCA = (1.5, 3.0)                # km at most, m3/s at least
+DRY = {                          # HydroRIVERS' mouths that bring no water most of the year: (lat, lon) as in its outlets
+    (-12.52708, -76.76458),      # the Quebrada de Chilca (Lima), 3.3 m3/s by HydroSHEDS (14/12/2026)
+}
 
 # Uruguay, spot by spot: km, mean m3/s, where to ask GloFAS, the name; the class is kind()'s, and a spot out of its
 # mouth's reach is left out. The lagoons' bars open and close; closed, no fresh water comes out, and nothing says when.
@@ -127,7 +131,7 @@ def classify(lat, lon, grid):
         for j in range(gj - 1, gj + 2):
             for o in grid.get((i, j), ()):
                 d = km(lat, lon, o[0], o[1])
-                if d <= REACH and o[2] > 0 and kind(d, o[2]):
+                if d <= REACH and o[2] > 0 and (o[0], o[1]) not in DRY and kind(d, o[2]):
                     near.append((d, o[2], o[0], o[1]))
     if not near:
         return None

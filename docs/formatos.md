@@ -446,7 +446,8 @@ pedirle a GloFAS el caudal del día (latitud y longitud, `null` si no hay de dó
 tiene). El alcance de una desembocadura es medio km por la raíz de su caudal medio, entre 1 y 15 km (el arroyo
 Maldonado, 29 m³/s, 2,7 km; una laguna sin caudal, 1,5). Fuera de Uruguay es, de las que llegan, la que más
 pesa (su caudal sobre la distancia al cuadrado); en Uruguay, cada pico a mano, con los arroyos, las lagunas y
-el canal Andreoni. Lo arma `tools/agua_dulce.py` en cada armado de las zonas (`zones.yml`), con las salidas al mar
+el canal Andreoni. Las quebradas de costas desérticas a las que HydroRIVERS les da caudal, pero que están secas casi
+todo el año, no cuentan (`DRY` en `tools/agua_dulce.py`: la de Chilca). Lo arma `tools/agua_dulce.py` en cada armado de las zonas (`zones.yml`), con las salidas al mar
 de HydroRIVERS de `outlets.json` en el release `bocas` (`[lat, lon, caudal medio m³/s]`). Ese archivo se hace una vez
 en una computadora, con los ocho continentes de HydroRIVERS (data.hydrosheds.org no deja bajarlos desde Actions):
 `python3 tools/agua_dulce.py DIR --outlets outlets.json` y `gh release upload bocas outlets.json`. Sin el release,
