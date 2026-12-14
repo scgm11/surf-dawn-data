@@ -49,7 +49,7 @@ CHECKS = [                       # the report's order, and what to do
     ("mareas", "Mareas", "tides.yml (corre sola con los picos nuevos y vuelve a pedir las zonas)"),
     ("nivel", "Nivel del mar", "armada.yml (cada día) y nivel.yml (cada noche, o a mano)"),
     ("celda", "Celda de olas", "`wave=` en la semilla: la celda de enfrente (`tools/check_spots.py --cells`)"),
-    ("bocas", "Bocas de ríos", "zones.yml (con `outlets.json` del release «bocas») o bocas.yml"),
+    ("bocas", "Bocas de ríos", "zones.yml (con `outlets.json` del release «bocas»: `docs/formatos.md`)"),
     ("salinidad", "Salinidad", "viento.yml (cada día; la historia el 5, o a mano con salinidad = mes)"),
     ("era5", "ERA5", "era5.yml (cada noche)"),
     ("normal", "Lo normal", "`watchos/tools/normals.sh ~/surf-dawn-data` en la Mac y subir `normals/normals.json`"),

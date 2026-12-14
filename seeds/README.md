@@ -67,7 +67,7 @@ Lo que tiene un pico de Uruguay lo tiene que tener cualquiera. Antes de subir, e
    picos lo corre), y subir `seeds/scale.csv` con las semillas.
 4. `python3 -m unittest discover -s tools -p "test_*.py"`.
 
-Después de subir, solo: `zones.yml` arma las zonas y las bocas de los ríos; `tides.yml` elige los puertos de marea y,
+Después de subir, solo: `zones.yml` arma las zonas y las bocas de los ríos (con `outlets.json` del release `bocas`); `tides.yml` elige los puertos de marea y,
 si cambiaron, vuelve a pedir las zonas; `armada.yml` (cada día) y `nivel.yml` (cada noche) el nivel del mar de los
 puertos nuevos; `viento.yml` la salinidad del día (a las 05:07 UTC; la historia el 5, o a mano con salinidad = mes);
 `era5.yml` el ERA5 de lo normal (cada noche). Lo único que no corre solo es lo normal:

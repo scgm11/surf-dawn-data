@@ -446,8 +446,10 @@ tiene). El alcance de una desembocadura es medio km por la raíz de su caudal me
 Maldonado, 29 m³/s, 2,7 km; una laguna sin caudal, 1,5). Fuera de Uruguay es, de las que llegan, la que más
 pesa (su caudal sobre la distancia al cuadrado); en Uruguay, cada pico a mano, con los arroyos, las lagunas y
 el canal Andreoni. Lo arma `tools/agua_dulce.py` en cada armado de las zonas (`zones.yml`), con las salidas al mar
-de HydroRIVERS que `bocas.yml` (a mano, una vez) deja en `outlets.json` del release `bocas` (`[lat, lon, caudal medio
-m³/s]`); `--clases` vuelve a sacar las clases del mismo archivo, sin HydroRIVERS.
+de HydroRIVERS de `outlets.json` en el release `bocas` (`[lat, lon, caudal medio m³/s]`). Ese archivo se hace una vez
+en una computadora, con los ocho continentes de HydroRIVERS (data.hydrosheds.org no deja bajarlos desde Actions):
+`python3 tools/agua_dulce.py DIR --outlets outlets.json` y `gh release upload bocas outlets.json`. Sin el release,
+`zones.yml` deja `bocas.json` como está. `--clases` vuelve a sacar las clases del mismo archivo, sin HydroRIVERS.
 
 ### Release `salinidad` — `<ZONA>.json`, el día (teléfonos)
 
