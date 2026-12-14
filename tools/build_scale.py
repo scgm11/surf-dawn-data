@@ -61,7 +61,8 @@ SPOT = {                                         # measured here and not at the 
     "BR-NE-PE": "CALHETAS",                      # added or taken out had moved the middle one: POINT MOORE the
     "GB-SCO": "MACHIR BAY",                      # smallest of AU-WA-NW, PRAIA DO FRANCÊS in the smaller Alagoas,
     "PH-LUZ": "MONALIZA POINT",                  # GOTT BAY and SABANG under the median
-}
+    "ES-AND": "LOS CAÑOS",                       # the same, 2026-12-14: LOS BATELES, the middle one, reads the Conil
+}                                                # cell of the biggest since its wave=
 MIN_HS, MIN_T, MIN_HOURS = 0.3, 4.0, 4000        # less is not the sea: a land cell gives 0.0 m, 0.0 s (null before 5/2025)
 
 

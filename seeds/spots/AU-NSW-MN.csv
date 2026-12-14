@@ -1,7 +1,7 @@
 name,lat,lon,type,conf,src,flags,note
 CORINDI BEACH,-30.0306,153.2018,B,V,local,nosnap checked,satélite 2026-11
 ARRAWARRA,-30.0578,153.2041,P,V,local,nosnap checked,Arrawarra Headland; satélite 2026-11
-WOOLGOOLGA,-30.1060,153.2040,P,K,local,swell=105,
+WOOLGOOLGA,-30.1060,153.2040,P,K,local,swell=105 wave=-30.25;153.25,
 EMERALD BEACH,-30.1709,153.1900,B,V,local,nosnap checked,satélite 2026-11
 SAPPHIRE BEACH,-30.2294,153.1543,B,V,local,nosnap checked,satélite 2026-11
 MOONEE BEACH,-30.2105,153.1617,B,V,local,nosnap facing=100 checked,orientación a mano (la calculada miraba a otra costa); satélite 2026-11
@@ -15,7 +15,7 @@ SCOTTS HEAD,-30.7432,152.9979,P,V,local,nosnap top checked,satélite 2026-11
 GRASSY HEAD,-30.7922,152.9978,P,K,web:anycamp,,
 BACK BEACH,-30.8801,153.0350,B,V,local,nosnap checked,South West Rocks; satélite 2026-11
 HAT HEAD,-31.0538,153.0547,B,V,local,nosnap wave=-31.0;153.25 checked facing=30,satélite 2026-11
-CRESCENT HEAD,-31.1862,152.9831,P,V,local,nosnap top checked,punto derecho; longboard; satélite 2026-11
+CRESCENT HEAD,-31.1862,152.9831,P,V,local,nosnap top checked wave=-31.0;153.25,punto derecho; longboard; satélite 2026-11
 DELICATE NOBBY,-31.2609,152.9705,P,V,local,nosnap checked,Crescent Head norte; satélite 2026-11
 POINT PLOMER,-31.3114,152.9731,P,V,local,nosnap checked,Limeburners Creek NP; satélite 2026-11
 TOWN BEACH,-31.4276,152.9178,B,V,local,nosnap checked,Port Macquarie; satélite 2026-11

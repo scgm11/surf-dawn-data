@@ -5,9 +5,9 @@ LA VICTORIA,36.5130,-6.2760,B,L,local,,Cadiz; posicion aproximada
 CORTADURA,36.4900,-6.2530,B,L,local,,Cadiz; posicion aproximada
 CAMPOSOTO,36.4270,-6.2308,B,V,local,nosnap checked,San Fernando; satélite 2026-11
 LA BARROSA,36.3550,-6.1890,B,K,local,,Chiclana-Sancti Petri
-ROCHE,36.3000,-6.1480,B,L,local,,Conil; posicion aproximada
-LOS BATELES,36.2712,-6.0925,B,V,local,nosnap checked,Conil; satélite 2026-11
-LA FONTANILLA,36.2814,-6.1002,B,V,local,nosnap checked,Conil; satélite 2026-11
+ROCHE,36.3000,-6.1480,B,L,local,wave=36.1667;-6.1667,Conil; posicion aproximada
+LOS BATELES,36.2712,-6.0925,B,V,local,nosnap checked wave=36.1667;-6.1667,Conil; satélite 2026-11
+LA FONTANILLA,36.2814,-6.1002,B,V,local,nosnap checked wave=36.1667;-6.1667,Conil; satélite 2026-11
 EL PALMAR,36.2390,-6.0790,B,K,local,,Vejer
 ZAHORA,36.1971,-6.0447,B,V,local,nosnap checked,Barbate; satélite 2026-11
 LOS CAÑOS,36.1864,-6.0247,B,V,local,nosnap checked,Caños de Meca; satélite 2026-11

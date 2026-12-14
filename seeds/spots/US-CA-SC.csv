@@ -9,12 +9,12 @@ MITCHELL'S COVE,36.9523,-122.0409,R,V,local,nosnap checked,satélite 2026-11
 STEAMER LANE,36.9505,-122.0265,P,K,local,top swell=255 wave=36.8717;-122.0921,WC
 COWELL'S,36.9609,-122.0245,B,V,local,nosnap facing=180 checked,orientación a mano (la calculada miraba a la laguna o la bahía); satélite 2026-11
 26TH AVE,36.9580,-121.9810,B,V,local,nosnap checked,satélite 2026-11
-38TH AVE,36.9575,-121.9678,R,V,local,nosnap checked,satélite 2026-11
-SEWER PEAK,36.9535,-121.9729,R,V,local,nosnap checked,satélite 2026-11
+38TH AVE,36.9575,-121.9678,R,V,local,nosnap checked bay,satélite 2026-11
+SEWER PEAK,36.9535,-121.9729,R,V,local,nosnap checked bay,satélite 2026-11
 THE HOOK,36.9593,-121.9644,R,V,local,nosnap swell=255 checked,satélite 2026-11
 PLEASURE POINT,36.9546,-121.9710,R,V,local,nosnap top swell=255 checked,satélite 2026-11
 MORAN LAKE,36.9560,-121.9784,B,V,local,nosnap checked,satélite 2026-11
-CAPITOLA,36.9710,-121.9515,B,K,local,,
+CAPITOLA,36.9710,-121.9515,B,K,local,bay,
 SEACLIFF,36.9717,-121.9141,B,V,local,nosnap checked,satélite 2026-11
 RIO DEL MAR,36.9690,-121.9030,B,L,local,,
 MANRESA,36.9321,-121.8635,B,V,local,nosnap checked,satélite 2026-11
