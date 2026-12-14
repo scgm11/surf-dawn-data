@@ -19,7 +19,7 @@ Regiones de 20–60 picos. Los códigos son una propuesta; se fijan en la fase 1
 - Centroamérica: GT-PAC · SV-LIB La Libertad · SV-ORI Oriente · NI-RIV Rivas · NI-NW Chinandega/León · CR-GUA Guanacaste norte · CR-NIC Nicoya sur · CR-PAC Pacífico central · CR-OSA Osa · CR-CAR Caribe · PA-PAC Pacífico · PA-BDT Bocas del Toro
 - Caribe: XC-ANT (varios países, código ISO por pico)
 - CO: CO-PAC Chocó · CO-CAR Caribe · EC: EC-COS costa · EC-GAL Galápagos
-- PE: PE-NOR Tumbes y Piura · PE-LLB La Libertad y Lambayeque · PE-LIM Lima · PE-SUR Ica/Arequipa
+- PE: PE-NOR Tumbes y Piura · PE-LLB La Libertad y Lambayeque · PE-LIN Lima norte y Áncash · PE-LIM Lima · PE-ICA Ica · PE-SUR Arequipa, Moquegua y Tacna
 - CL: CL-NOR Arica–Antofagasta · CL-CEN Valparaíso · CL-PIC Pichilemu · CL-MAU Maule y Biobío · CL-SUR Araucanía–Los Lagos
 - BR: BR-RS · BR-PR · BR-SC-FLN y BR-SC-SUL (ya están) · BR-SP · BR-RJ Río · BR-RJL Saquarema y Lagos · BR-ES · BR-BA · BR-NE Nordeste y Noronha
 - AR: AR-MDP Mar del Plata–Necochea · AR-BAN Pinamar/Gesell · UY: UY-MAL y UY-ROC (ya están)

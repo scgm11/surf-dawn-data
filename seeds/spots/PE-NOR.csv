@@ -1,11 +1,41 @@
 name,lat,lon,type,conf,src,flags,note
-ZORRITOS,-3.6770,-80.6700,P,L,local,swell=285,Tumbes
-PUNTA SAL,-3.9710,-80.9890,P,L,local,,Tumbes
+ZORRITOS,-3.6659,-80.6533,P,V,web:hazlaportuola.pe,nosnap checked swell=285,Tumbes; Hazla por tu Ola; satélite 2026-12
+PUNTA SAL,-3.9804,-80.9828,P,V,web:hazlaportuola.pe,nosnap checked,Tumbes; Hazla por tu Ola; satélite 2026-12
 MÁNCORA,-4.1059,-81.0595,P,V,local,nosnap top checked,satélite 2026-11
 LAS POCITAS,-4.1200,-81.0780,R,L,local,,Máncora-Vichayito
 VICHAYITO,-4.1320,-81.1000,B,L,local,,
 LOS ÓRGANOS,-4.1778,-81.1424,P,V,local,nosnap checked,Punta Veleros; satélite 2026-11
 CABO BLANCO,-4.2500,-81.2326,P,V,local,nosnap top swell=290 checked wave=-4.1667;-81.3333,satélite 2026-11
-PUNTA PANICO,-4.2630,-81.2482,P,L,web:mondo.surf,,"El Alto; 1,8 km al SO de Cabo Blanco"
+PUNTA PANICO,-4.2506,-81.2375,P,V,web:hazlaportuola.pe,nosnap checked,El Alto; Hazla por tu Ola y Capitanía; satélite 2026-12
 LOBITOS,-4.4517,-81.2875,P,V,local,nosnap top swell=250 checked,satélite 2026-11
 COLÁN,-5.0000,-81.0700,B,L,local,,Paita
+PUNTA MERO,-3.8962,-80.8667,P,V,web:hazlaportuola.pe,nosnap checked,Canoas de Punta Sal; Hazla por tu Ola; satélite 2026-12
+CANOAS,-3.9145,-80.8956,,V,web:hazlaportuola.pe,nosnap checked,Canoas de Punta Sal; Hazla por tu Ola; satélite 2026-12
+PEÑA REDONDA,-3.9271,-80.9126,,V,web:hazlaportuola.pe,nosnap checked,Canoas de Punta Sal; Hazla por tu Ola; satélite 2026-12
+PUNTA SAL NORTE,-3.9560,-80.9582,,V,web:hazlaportuola.pe,nosnap checked,Canoas de Punta Sal; Hazla por tu Ola; satélite 2026-12
+PUNTA BALLENAS,-4.1073,-81.0648,P,V,web:hazlaportuola.pe,nosnap checked,Máncora; Hazla por tu Ola; satélite 2026-12
+CASA BLANCA,-4.1781,-81.1365,,V,web:hazlaportuola.pe,nosnap checked,Los Órganos; Hazla por tu Ola; satélite 2026-12
+EL ÑURO,-4.2176,-81.1823,P,V,web:hazlaportuola.pe,nosnap checked,Los Órganos; Hazla por tu Ola; satélite 2026-12
+PIEDRA FILUDA,-4.2242,-81.1979,,V,web:hazlaportuola.pe,nosnap checked,Los Órganos; Hazla por tu Ola; satélite 2026-12
+PICO POINT,-4.2472,-81.2251,P,V,web:hazlaportuola.pe,nosnap checked,El Alto; Hazla por tu Ola; satélite 2026-12
+PUNTA LOBO,-4.2603,-81.2465,P,V,web:hazlaportuola.pe,nosnap checked,El Alto; Hazla por tu Ola; satélite 2026-12
+RESTÍN,-4.3034,-81.2627,,V,web:hazlaportuola.pe,nosnap checked,El Alto; Hazla por tu Ola; satélite 2026-12
+LOS AMARILLOS,-4.3662,-81.2563,,V,web:hazlaportuola.pe,nosnap checked,Lobitos; Hazla por tu Ola; satélite 2026-12
+TRES CRUCES,-4.4051,-81.2605,,V,web:hazlaportuola.pe,nosnap checked,Lobitos; Hazla por tu Ola; satélite 2026-12
+DOS MUELLES,-4.4203,-81.2657,,V,web:hazlaportuola.pe,nosnap checked,Lobitos; Hazla por tu Ola; satélite 2026-12
+LAS BOLAS,-4.4334,-81.2697,,V,web:hazlaportuola.pe,nosnap checked,Lobitos; Hazla por tu Ola; satélite 2026-12
+PISCINAS,-4.4458,-81.2765,,V,web:hazlaportuola.pe,nosnap checked,Lobitos; Hazla por tu Ola; satélite 2026-12
+LOS MUELLES,-4.4491,-81.2793,,V,web:hazlaportuola.pe,nosnap checked,Lobitos; Hazla por tu Ola; satélite 2026-12
+EL HUECO,-4.4517,-81.2909,,V,web:hazlaportuola.pe,nosnap checked,Lobitos; Hazla por tu Ola; satélite 2026-12
+BATERÍAS,-4.4578,-81.2991,,V,web:hazlaportuola.pe,nosnap checked,Lobitos; Hazla por tu Ola; satélite 2026-12
+PUNTA ARENAS,-4.5879,-81.2912,,V,web:hazlaportuola.pe,nosnap checked,Talara; Hazla por tu Ola; satélite 2026-12
+EL GOLF,-4.6067,-81.2974,,V,web:hazlaportuola.pe,nosnap checked,Negritos; Hazla por tu Ola; satélite 2026-12
+TONDERO,-4.6209,-81.2982,,V,web:hazlaportuola.pe,nosnap checked,Talara; Hazla por tu Ola; satélite 2026-12
+BOMBEROS,-4.6571,-81.3077,,V,web:hazlaportuola.pe,nosnap checked,Negritos; Hazla por tu Ola y Apple; satélite 2026-12
+LA CURVA,-4.6682,-81.3226,,V,web:hazlaportuola.pe,nosnap checked,Negritos; Hazla por tu Ola; satélite 2026-12
+PUNTA BALCONES,-4.6809,-81.3281,P,V,web:hazlaportuola.pe,nosnap checked,Negritos; Hazla por tu Ola; satélite 2026-12
+LA ISLILLA,-5.2023,-81.1928,,V,web:hazlaportuola.pe,nosnap checked wave=-5.1667;-81.3333,Paita; Hazla por tu Ola; satélite 2026-12
+YACILA,-5.1299,-81.1696,,V,web:hazlaportuola.pe,nosnap checked,Paita; Apple; satélite 2026-12
+NUNURA,-5.8358,-81.1237,,V,web:hazlaportuola.pe,nosnap checked,Sechura; Hazla por tu Ola; satélite 2026-12
+BAYÓVAR,-5.8792,-81.1428,,V,web:hazlaportuola.pe,nosnap checked,Sechura; Hazla por tu Ola; satélite 2026-12
+PUNTA TUR,-5.9737,-81.1493,P,V,web:hazlaportuola.pe,nosnap checked,Sechura; Hazla por tu Ola; satélite 2026-12

@@ -13,4 +13,42 @@ PUNTA ROCAS,-12.3530,-76.8176,R,V,local,nosnap top checked,satélite 2026-11
 PUNTA NEGRA,-12.3700,-76.7920,P,K,local,,"posición dudosa (revisado 20/11, sin fuente)"
 SAN BARTOLO,-12.3880,-76.7830,P,K,local,,
 SANTA MARÍA,-12.4022,-76.7770,B,V,local,nosnap checked,satélite 2026-11
-CERRO AZUL,-13.0300,-76.4830,P,K,local,swell=230,Cañete
+CERRO AZUL,-13.0253,-76.4852,P,V,web:hazlaportuola.pe,nosnap checked swell=230,Cañete; Hazla por tu Ola; satélite 2026-12
+LOS DELFINES,-12.1162,-77.0535,,V,web:hazlaportuola.pe,nosnap checked,Costa Verde; Hazla por tu Ola; satélite 2026-12
+TRES PICOS,-12.1208,-77.0501,,V,web:hazlaportuola.pe,nosnap checked,Miraflores; Hazla por tu Ola; satélite 2026-12
+PUNTA ROQUITAS,-12.1236,-77.0455,,V,web:hazlaportuola.pe,nosnap checked,Miraflores; Hazla por tu Ola; satélite 2026-12
+LA PAMPILLA,-12.1258,-77.0422,,V,web:hazlaportuola.pe,nosnap checked,Miraflores; Hazla por tu Ola; satélite 2026-12
+BARRANQUITO,-12.1455,-77.0280,,V,web:hazlaportuola.pe,nosnap checked,Barranco; Hazla por tu Ola y Apple; satélite 2026-12
+LOS PAVOS,-12.1425,-77.0285,,V,web:hazlaportuola.pe,nosnap checked,Barranco; Hazla por tu Ola y Apple; satélite 2026-12
+LAS SOMBRILLAS,-12.1567,-77.0272,,V,web:hazlaportuola.pe,nosnap checked,Barranco; Hazla por tu Ola y Apple; satélite 2026-12
+ALA MOANA,-12.1583,-77.0277,,V,web:hazlaportuola.pe,nosnap checked,Chorrillos; Hazla por tu Ola; satélite 2026-12
+TRIÁNGULO,-12.1620,-77.0291,,V,web:hazlaportuola.pe,nosnap checked,Chorrillos; Hazla por tu Ola; satélite 2026-12
+VILLA,-12.2211,-77.0031,,V,web:hazlaportuola.pe,nosnap checked,Chorrillos; Hazla por tu Ola; satélite 2026-12
+CONCHÁN,-12.2521,-76.9384,,V,web:hazlaportuola.pe,nosnap checked,Lurín; Hazla por tu Ola; satélite 2026-12
+SAN PEDRO,-12.2893,-76.8816,,V,web:hazlaportuola.pe,nosnap checked,Lurín; Hazla por tu Ola; satélite 2026-12
+ARICA,-12.3050,-76.8519,,V,web:hazlaportuola.pe,nosnap checked,Lurín; Hazla por tu Ola; satélite 2026-12
+EL SILENCIO,-12.3144,-76.8408,,V,web:hazlaportuola.pe,nosnap checked,Punta Hermosa; Hazla por tu Ola; satélite 2026-12
+ULUWATER,-12.3216,-76.8401,,V,web:hazlaportuola.pe,nosnap checked,Punta Hermosa; Hazla por tu Ola; satélite 2026-12
+PACHARACAS,-12.3314,-76.8346,,V,web:hazlaportuola.pe,nosnap checked,Punta Hermosa; Hazla por tu Ola; satélite 2026-12
+PLAYA NORTE,-12.3351,-76.8316,,V,web:hazlaportuola.pe,nosnap checked,Punta Hermosa; Hazla por tu Ola; satélite 2026-12
+EL PASO,-12.3395,-76.8284,,V,web:hazlaportuola.pe,nosnap checked,Punta Hermosa; Hazla por tu Ola; satélite 2026-12
+LA ISLA,-12.3415,-76.8227,,V,web:hazlaportuola.pe,nosnap checked,Punta Hermosa; Hazla por tu Ola; satélite 2026-12
+KONTIKI,-12.3473,-76.8221,,V,web:hazlaportuola.pe,nosnap checked,Punta Hermosa; Hazla por tu Ola; satélite 2026-12
+EXPLOSIVOS,-12.3546,-76.8139,,V,web:hazlaportuola.pe,nosnap checked,Punta Negra; Hazla por tu Ola; satélite 2026-12
+SANTA ROSA,-12.3806,-76.7898,,V,web:hazlaportuola.pe,nosnap checked,San Bartolo; Hazla por tu Ola; satélite 2026-12
+EL HUAICO,-12.3836,-76.7907,,V,web:hazlaportuola.pe,nosnap checked,San Bartolo; Hazla por tu Ola; satélite 2026-12
+PEÑA ROSA,-12.3853,-76.7904,,V,web:hazlaportuola.pe,nosnap checked,San Bartolo; Hazla por tu Ola; satélite 2026-12
+PEÑASCAL,-12.3875,-76.7890,,V,web:hazlaportuola.pe,nosnap checked,San Bartolo; Hazla por tu Ola; satélite 2026-12
+PUERTO NUEVO,-12.5746,-76.7124,,V,web:hazlaportuola.pe,nosnap checked,San Antonio; Hazla por tu Ola; satélite 2026-12
+PUERTO VIEJO,-12.5867,-76.7079,,V,web:hazlaportuola.pe,nosnap checked,San Antonio; Hazla por tu Ola; satélite 2026-12
+ENSENADA,-12.6481,-76.6722,,V,web:hazlaportuola.pe,checked,Mala; Hazla por tu Ola; satélite 2026-12
+LA COSTA,-12.6781,-76.6605,,V,web:hazlaportuola.pe,checked,Mala; Hazla por tu Ola; satélite 2026-12
+TOTORITAS,-12.6863,-76.6572,,V,web:hazlaportuola.pe,nosnap checked,Mala; Hazla por tu Ola; satélite 2026-12
+ASIA,-12.7854,-76.5971,,V,web:hazlaportuola.pe,nosnap checked,Asia; Hazla por tu Ola; satélite 2026-12
+PASAMAYITO,-12.8203,-76.5601,,V,web:hazlaportuola.pe,nosnap checked,Asia; Hazla por tu Ola; satélite 2026-12
+PUERTO FIEL,-12.9460,-76.5081,,V,web:hazlaportuola.pe,nosnap checked facing=300,Cerro Azul; Hazla por tu Ola; satélite 2026-12
+LA PLAYITA,-12.9498,-76.5119,,V,web:hazlaportuola.pe,nosnap checked,Cerro Azul; Hazla por tu Ola; satélite 2026-12
+PEPINOS,-13.1259,-76.4069,,V,web:hazlaportuola.pe,nosnap checked,Cañete; Hazla por tu Ola; satélite 2026-12
+LA ESTRELLA,-12.1351,-77.0294,,V,web:miraflores.gob.pe,checked,Miraflores; Municipalidad y Apple; satélite 2026-12
+SAN BARTOLO SUR,-12.3930,-76.7810,,V,web:hazlaportuola.pe,nosnap checked,San Bartolo; Capitanía; satélite 2026-12
+CHILCA,-12.5300,-76.7611,B,V,web:deaventura.pe,checked,Chilca; deaventura.pe y Apple; satélite 2026-12

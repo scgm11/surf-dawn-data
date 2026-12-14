@@ -26,8 +26,10 @@ CL-MAU,CL,Maule y Biobío,Maule and Biobío,Maule e Biobío
 CL-SUR,CL,Araucanía a Los Lagos,Araucanía to Los Lagos,Araucanía a Los Lagos
 PE-NOR,PE,Tumbes y Piura,Tumbes and Piura,Tumbes e Piura
 PE-LLB,PE,La Libertad y Lambayeque,La Libertad and Lambayeque,La Libertad e Lambayeque
+PE-LIN,PE,Lima norte y Áncash,North Lima and Áncash,Norte de Lima e Áncash
 PE-LIM,PE,Lima,Lima,Lima
-PE-SUR,PE,Ica y Arequipa,Ica and Arequipa,Ica e Arequipa
+PE-ICA,PE,Ica,Ica,Ica
+PE-SUR,PE,Arequipa Moquegua y Tacna,Arequipa Moquegua and Tacna,Arequipa Moquegua e Tacna
 EC-COS,EC,Costa de Ecuador,Ecuador coast,Costa do Equador
 EC-GAL,EC,Galápagos,Galápagos,Galápagos
 CO-PAC,CO,Pacífico colombiano,Colombian Pacific,Pacífico colombiano

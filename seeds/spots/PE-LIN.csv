@@ -1,0 +1,16 @@
+name,lat,lon,type,conf,src,flags,note
+PLAYA GRANDE,-9.7750,-78.2458,,V,web:hazlaportuola.pe,nosnap checked,Culebras; Hazla por tu Ola; satélite 2026-12
+BERMEJO,-10.5662,-77.9071,,V,web:hazlaportuola.pe,nosnap checked,Huarmey; Hazla por tu Ola; satélite 2026-12
+BARRANCA,-10.7682,-77.7647,,V,web:hazlaportuola.pe,nosnap checked,Barranca; Hazla por tu Ola; satélite 2026-12
+EL FARAÓN,-10.8083,-77.7521,B,V,local,nosnap checked,Supe Puerto; pin del usuario; satélite 2026-12
+CENTINELA,-11.0643,-77.6368,,V,web:hazlaportuola.pe,nosnap checked,Huacho; Hazla por tu Ola; satélite 2026-12
+CARQUÍN,-11.0908,-77.6321,,V,web:hazlaportuola.pe,nosnap checked,Carquín; Hazla por tu Ola; satélite 2026-12
+EL PARAÍSO,-11.2140,-77.6062,,V,web:hazlaportuola.pe,nosnap checked,Huacho; Hazla por tu Ola; satélite 2026-12
+SALINAS,-11.2900,-77.6496,,V,web:hazlaportuola.pe,nosnap checked,Huacho; Hazla por tu Ola; satélite 2026-12
+PASAMAYO,-11.6701,-77.2007,,V,web:hazlaportuola.pe,nosnap checked,Ancón; Hazla por tu Ola; satélite 2026-12
+BAHÍA BLANCA,-11.8330,-77.1870,,V,web:hazlaportuola.pe,nosnap checked,Ventanilla; Capitanía y Hazla por tu Ola; satélite 2026-12
+CONCHITAS,-11.7430,-77.1709,,V,web:hazlaportuola.pe,nosnap checked,Ancón; Hazla por tu Ola y Apple; satélite 2026-12
+CHANCAYLLO,-11.4996,-77.3201,B,V,web:turismoperuano.com,checked,Chancay; turismoperuano.com y Apple; satélite 2026-12
+CHORRILLOS,-10.7607,-77.7646,B,V,web:turismoperuano.com,checked,Barranca; turismoperuano.com y Apple; satélite 2026-12
+CALETA VIDAL,-10.8604,-77.7033,B,V,web:nortechicobarranca.blogspot.com,checked,Supe; Apple; satélite 2026-12
+MARACANÁ,-10.0195,-78.1912,B,V,web:ytuqueplanes.com,checked wave=-10.1667;-78.3333,Huarmey; PromPerú y Apple; satélite 2026-12
