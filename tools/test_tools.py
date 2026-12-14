@@ -5,6 +5,7 @@ import datetime
 import glob
 import io
 import json
+import math
 import os
 import sys
 import tempfile
@@ -19,6 +20,7 @@ sys.path.insert(0, HERE)
 import armada  # noqa: E402
 import marea_meteo  # noqa: E402
 import nivel  # noqa: E402
+import salinidad  # noqa: E402
 import build_scale  # noqa: E402
 import build_zones  # noqa: E402
 import check_seeds  # noqa: E402
@@ -181,6 +183,29 @@ class CellControl(unittest.TestCase):
         self.assertFalse(check_spots.own_behind(m, spot, None, lagoon, 250))                # a swell window that way
         self.assertFalse(check_spots.own_behind(m, spot, None, (27.5810, -97.2290), 115))   # under a km: says nothing
         self.assertFalse(check_spots.own_behind(m, spot, (27.522, -97.1556), lagoon, 115))  # it has a wave point
+
+
+class SalinityCandidates(unittest.TestCase):
+    """salinidad.candidates: the wave point, the line seawards, then the other ways round at each distance, aside
+    before behind (on 2026-12-14 the line of Noosa's points, of Seger, Kids Corner and El Paraíso ran along the coast
+    and never got to the sea; behind, Kids Corner's nearest sea cell was in another bay)."""
+
+    def test_other_ways_after_the_line(self):
+        c = salinidad.candidates(("XX", "A", 0.0, 0.0, 0, None))
+        km = lambda p: round(math.hypot(p[0], p[1]) * 111.0)
+        way = lambda p: round(math.degrees(math.atan2(p[1], p[0]))) % 360
+        n = len(salinidad.STEPS_KM)
+        self.assertEqual([(km(p), way(p)) for p in c[1:n]], [(k, 0) for k in salinidad.STEPS_KM[1:]])
+        rest = c[n:]
+        side = [p for p in rest if min(way(p), 360 - way(p)) <= 90]
+        self.assertEqual(rest, side + [p for p in rest if p not in side])               # aside first, then behind
+        behind = rest[len(side):]                                                       # (Kids Corner: not Ekas)
+        for ps in (side, behind):
+            self.assertEqual([km(p) for p in ps], sorted(km(p) for p in ps))            # nearest first
+        self.assertEqual({way(p) for p in rest[:2]}, {30, 330})                         # nearest seawards first
+        self.assertEqual({way(p) for p in side if km(p) == 5}, {30, 60, 90, 270, 300, 330})
+        self.assertEqual({way(p) for p in behind if km(p) == 5}, {120, 150, 180, 210, 240})
+        self.assertEqual(salinidad.candidates(("XX", "A", 0.0, 0.0, 0, (1.0, 2.0)))[0], (1.0, 2.0))
 
 
 class CellsWithFront(unittest.TestCase):

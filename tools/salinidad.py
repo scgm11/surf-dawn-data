@@ -77,6 +77,7 @@ YEARS = 30                                       # what is normal: the last 30 w
 LEAST_YEARS = 20                                 # a month with fewer has no normal
 LEAST_COMMON = 24                                # months of GLO12 and GLORYS together for the shift
 STEPS_KM = (0, 5, 10, 15, 20, 30)                # from the spot seawards, until a cell is sea
+AROUND = ((30, 60, 90), (120, 150, 180))         # then at each of those the other ways: aside, then behind
 HOURS_BEFORE, HOURS_AFTER = 240, 240             # the day file by the hour: ten days before today's 00 UTC, ten after
 DAYS_BEFORE = 30                                 # and by the day the thirty before that
 HISTORY_FROM = datetime.date(2010, 1, 1)
@@ -259,12 +260,20 @@ def spots(zones=None):
 
 
 def candidates(spot):
-    """Where to look for the spot's sea, in order: its wave point, then from the spot seawards every STEPS_KM."""
+    """Where to look for the spot's sea, in order: its wave point, then from the spot seawards every STEPS_KM, then
+    at each of those distances the other ways round (AROUND), for a coast that runs the way the spot looks: all
+    aside before any behind, which can be another bay."""
     zone, name, lat, lon, facing, wave = spot
     out = [wave] if wave else []
-    a = math.radians(facing or 0)
-    for km in STEPS_KM:
-        out.append((lat + km / 111.0 * math.cos(a), lon + km / (111.0 * math.cos(math.radians(lat))) * math.sin(a)))
+
+    def at(km, deg):
+        a = math.radians(deg)
+        return lat + km / 111.0 * math.cos(a), lon + km / (111.0 * math.cos(math.radians(lat))) * math.sin(a)
+
+    f = facing or 0
+    out += [at(km, f) for km in STEPS_KM]
+    for ways in AROUND:
+        out += [at(km, f + d * s) for km in STEPS_KM[1:] for d in ways for s in ((1,) if d == 180 else (1, -1))]
     return out
 
 
