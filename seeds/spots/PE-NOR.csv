@@ -7,7 +7,7 @@ VICHAYITO,-4.1320,-81.1000,B,L,local,,
 LOS ÓRGANOS,-4.1778,-81.1424,P,V,local,nosnap checked,Punta Veleros; satélite 2026-11
 CABO BLANCO,-4.2500,-81.2326,P,V,local,nosnap top swell=290 checked wave=-4.1667;-81.3333,satélite 2026-11
 PUNTA PANICO,-4.2506,-81.2375,P,V,web:hazlaportuola.pe,nosnap checked,El Alto; Hazla por tu Ola y Capitanía; satélite 2026-12
-LOBITOS,-4.4517,-81.2875,P,V,local,nosnap top swell=250 checked,satélite 2026-11
+LOBITOS,-4.4517,-81.2875,P,V,local,nosnap top swell=250 checked wave=-4.5;-81.3333,satélite 2026-11
 COLÁN,-5.0000,-81.0700,B,L,local,,Paita
 PUNTA MERO,-3.8962,-80.8667,P,V,web:hazlaportuola.pe,nosnap checked,Canoas de Punta Sal; Hazla por tu Ola; satélite 2026-12
 CANOAS,-3.9145,-80.8956,,V,web:hazlaportuola.pe,nosnap checked,Canoas de Punta Sal; Hazla por tu Ola; satélite 2026-12
@@ -22,7 +22,7 @@ PUNTA LOBO,-4.2603,-81.2465,P,V,web:hazlaportuola.pe,nosnap checked,El Alto; Haz
 RESTÍN,-4.3034,-81.2627,,V,web:hazlaportuola.pe,nosnap checked,El Alto; Hazla por tu Ola; satélite 2026-12
 LOS AMARILLOS,-4.3662,-81.2563,,V,web:hazlaportuola.pe,nosnap checked,Lobitos; Hazla por tu Ola; satélite 2026-12
 TRES CRUCES,-4.4051,-81.2605,,V,web:hazlaportuola.pe,nosnap checked,Lobitos; Hazla por tu Ola; satélite 2026-12
-DOS MUELLES,-4.4203,-81.2657,,V,web:hazlaportuola.pe,nosnap checked,Lobitos; Hazla por tu Ola; satélite 2026-12
+DOS MUELLES,-4.4203,-81.2657,,V,web:hazlaportuola.pe,nosnap checked wave=-4.5;-81.3333,Lobitos; Hazla por tu Ola; satélite 2026-12
 LAS BOLAS,-4.4334,-81.2697,,V,web:hazlaportuola.pe,nosnap checked,Lobitos; Hazla por tu Ola; satélite 2026-12
 PISCINAS,-4.4458,-81.2765,,V,web:hazlaportuola.pe,nosnap checked,Lobitos; Hazla por tu Ola; satélite 2026-12
 LOS MUELLES,-4.4491,-81.2793,,V,web:hazlaportuola.pe,nosnap checked,Lobitos; Hazla por tu Ola; satélite 2026-12
