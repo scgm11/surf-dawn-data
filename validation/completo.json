@@ -1,0 +1,317 @@
+{
+ "date": "2026-12-14",
+ "faltan": {
+  "celda": {
+   "AU-NSW-SC": [
+    "SURF BEACH: celda detrás, sin otra enfrente"
+   ],
+   "AU-TAS": [
+    "CLIFTON BEACH: celda detrás, sin otra enfrente"
+   ],
+   "AU-VIC-SC": [
+    "POINT LONSDALE: celda detrás, sin otra enfrente",
+    "COLLENDINA: celda detrás, sin otra enfrente"
+   ],
+   "BR-NE-CE": [
+    "LAGOINHA: celda detrás (enfrente -3.1667;-39.1667)"
+   ],
+   "BR-NE-PE": [
+    "PORTO DE GALINHAS: celda detrás (enfrente -8.5;-34.8333)"
+   ],
+   "BR-RJ": [
+    "POSTO 6: celda detrás, sin otra enfrente"
+   ],
+   "BR-SC-NOR": [
+    "MARISCAL: celda detrás, sin otra enfrente"
+   ],
+   "CL-CEN": [
+    "PAPUDO: celda detrás, sin otra enfrente",
+    "EL QUISCO: celda detrás, sin otra enfrente"
+   ],
+   "CL-MAU": [
+    "COCHOLGÜE: celda detrás, sin otra enfrente",
+    "PUNTA LAVAPIÉ: celda detrás (enfrente -37.0;-73.75)"
+   ],
+   "CR-OSA": [
+    "MATAPALO: celda detrás (enfrente 8.1667;-83.3333)"
+   ],
+   "ES-CN-W": [
+    "PUNTA BLANCA: celda detrás (enfrente 28.1667;-17.0)"
+   ],
+   "ES-GAL": [
+    "ORZAN: celda detrás (enfrente 43.5;-8.5)"
+   ],
+   "FR-PBA": [
+    "LA BARRE: celda detrás (enfrente 43.5;-1.6667)"
+   ],
+   "FR-VEN": [
+    "PONTAILLAC: celda detrás (enfrente 45.6667;-1.3333)"
+   ],
+   "GB-CON": [
+    "TREVAUNANCE COVE: celda detrás (enfrente 50.5;-5.1667)"
+   ],
+   "GB-WAL": [
+    "RHOSNEIGR: celda detrás, sin otra enfrente"
+   ],
+   "ID-LOM": [
+    "SELONG BELANAK: celda detrás, sin otra enfrente"
+   ],
+   "ID-MEN": [
+    "PITSTOPS: celda detrás, sin otra enfrente"
+   ],
+   "ID-ROT": [
+    "SQUEALERS: celda detrás (enfrente -11.0;122.6667)",
+    "SUCKY MAMAS: celda detrás (enfrente -11.0;122.6667)"
+   ],
+   "LK-E": [
+    "ARUGAM BAY: celda detrás, sin otra enfrente",
+    "BABY POINT: celda detrás, sin otra enfrente",
+    "CROCODILE ROCK: celda detrás (enfrente 6.8333;82.0)"
+   ],
+   "MV-NMA": [
+    "JAILBREAKS: celda detrás (enfrente 4.3333;73.6667)"
+   ],
+   "MX-CAR": [
+    "PLAYA DEL CARMEN: celda detrás (enfrente 20.6667;-86.8333)"
+   ],
+   "MX-OAX": [
+    "SAN AGUSTINILLO: celda detrás (enfrente 15.5;-96.5)",
+    "ZIPOLITE: celda detrás (enfrente 15.5;-96.5)"
+   ],
+   "NA-ERO": [
+    "THE MOLE: celda detrás, sin otra enfrente"
+   ],
+   "NZ-BOP": [
+    "MAKETU: celda detrás, sin otra enfrente"
+   ],
+   "NZ-OTA": [
+    "ORETI BEACH: celda detrás, sin otra enfrente"
+   ],
+   "NZ-WEL": [
+    "MAKARA BEACH: celda detrás (enfrente -41.0;174.75)"
+   ],
+   "PR-NW": [
+    "JOBOS: celda detrás (enfrente 18.6667;-67.0)",
+    "TABLE TOPS: celda detrás (enfrente 18.6667;-67.1667)",
+    "INDICATORS: celda detrás (enfrente 18.5;-67.3333)",
+    "DOMES: celda detrás (enfrente 18.5;-67.3333)",
+    "SANDY BEACH: celda detrás (enfrente 18.5;-67.3333)",
+    "DOGMAN'S: celda detrás (enfrente 18.5;-67.3333)",
+    "STEPS: celda detrás (enfrente 18.5;-67.3333)",
+    "TRES PALMAS: celda detrás (enfrente 18.5;-67.3333)",
+    "MARIA'S: celda detrás (enfrente 18.5;-67.3333)"
+   ],
+   "PT-ALG": [
+    "AMOREIRA: celda detrás (enfrente 37.3333;-9.0)"
+   ],
+   "PT-MAD": [
+    "JARDIM DO MAR: celda detrás (enfrente 32.6667;-17.3333)",
+    "PAUL DO MAR: celda detrás (enfrente 32.8333;-17.3333)"
+   ],
+   "US-CA-NOR": [
+    "MANCHESTER: celda detrás (enfrente 38.9807;-123.7808)"
+   ],
+   "US-CA-SF": [
+    "FORT POINT: celda detrás (enfrente 37.7856;-122.6506)",
+    "PACIFICA PIER: celda detrás (enfrente 37.645;-122.5634)",
+    "MUIR BEACH: celda detrás (enfrente 37.8559;-122.6944)"
+   ],
+   "US-HI-KAU": [
+    "PAKALA: celda detrás (enfrente 21.8981;-159.7431)"
+   ],
+   "US-NE": [
+    "NARRAGANSETT: celda detrás (enfrente 41.4411;-71.3525)"
+   ],
+   "US-PNW": [
+    "OTTER ROCK: celda detrás (enfrente 44.7452;-124.1667)",
+    "BEVERLY BEACH: celda detrás (enfrente 44.7452;-124.1667)"
+   ],
+   "ZA-EC-PE": [
+    "CANNON ROCKS: celda detrás, sin otra enfrente"
+   ],
+   "ZA-KZN-S": [
+    "SCOTTBURGH: celda detrás (enfrente -30.25;31.0)"
+   ]
+  },
+  "era5": {
+   "PE-ICA": [
+    "sin bajar"
+   ],
+   "PE-LIN": [
+    "sin bajar"
+   ],
+   "PE-NOR": [
+    "bajada en ZORRITOS, que se movió"
+   ]
+  },
+  "escala": {
+   "AU-WA-NW": [
+    "medida a 45 km de POINT MOORE, el pico que toca"
+   ],
+   "BR-NE-PE": [
+    "medida a 168 km de PRAIA DO FRANCÊS, el pico que toca"
+   ],
+   "GB-SCO": [
+    "medida a 85 km de GOTT BAY, el pico que toca"
+   ],
+   "PH-LUZ": [
+    "medida a 166 km de SABANG, el pico que toca"
+   ]
+  },
+  "mareas": {
+   "PE-ICA": [
+    "la región no está en tide/regions.json"
+   ],
+   "PE-LIN": [
+    "la región no está en tide/regions.json"
+   ]
+  },
+  "normal": {
+   "PE-ICA": [
+    "sin lo normal"
+   ],
+   "PE-LIN": [
+    "sin lo normal"
+   ]
+  },
+  "salinidad": {
+   "AU-QLD-SC": [
+    "FIRST POINT: sin celda (estado.json)",
+    "LITTLE COVE: sin celda (estado.json)",
+    "TEA TREE BAY: sin celda (estado.json)"
+   ],
+   "CV-ALL": [
+    "PONTA DO SINÓ: sin la historia",
+    "PONTA LEME: sin la historia",
+    "MONTE LEÃO: sin la historia",
+    "ALIBABA: sin la historia",
+    "PALMEIRA: sin la historia"
+   ],
+   "ID-LOM": [
+    "SEGER: sin celda (estado.json)",
+    "KIDS CORNER: sin celda (estado.json)"
+   ],
+   "PE-ICA": [
+    "JAHUAY: sin la historia",
+    "SAN GALLÁN: sin la historia",
+    "PUNTA YUMAQUE: sin la historia",
+    "PUNTA LOBOS: sin la historia",
+    "PUNTA ZÁRATE: sin la historia",
+    "SACASEMITA: sin la historia",
+    "PUNTA SACASEMITA: sin la historia",
+    "CALETA POINT: sin la historia",
+    "PUERTO CABALLAS: sin la historia"
+   ],
+   "PE-LIM": [
+    "LOS DELFINES: sin la historia",
+    "TRES PICOS: sin la historia",
+    "PUNTA ROQUITAS: sin la historia",
+    "LA PAMPILLA: sin la historia",
+    "BARRANQUITO: sin la historia",
+    "LOS PAVOS: sin la historia",
+    "LAS SOMBRILLAS: sin la historia",
+    "ALA MOANA: sin la historia",
+    "TRIÁNGULO: sin la historia",
+    "VILLA: sin la historia",
+    "CONCHÁN: sin la historia",
+    "SAN PEDRO: sin la historia",
+    "ARICA: sin la historia",
+    "EL SILENCIO: sin la historia",
+    "ULUWATER: sin la historia",
+    "PACHARACAS: sin la historia",
+    "PLAYA NORTE: sin la historia",
+    "EL PASO: sin la historia",
+    "LA ISLA: sin la historia",
+    "KONTIKI: sin la historia",
+    "EXPLOSIVOS: sin la historia",
+    "SANTA ROSA: sin la historia",
+    "EL HUAICO: sin la historia",
+    "PEÑA ROSA: sin la historia",
+    "PEÑASCAL: sin la historia",
+    "PUERTO NUEVO: sin la historia",
+    "PUERTO VIEJO: sin la historia",
+    "ENSENADA: sin la historia",
+    "LA COSTA: sin la historia",
+    "TOTORITAS: sin la historia",
+    "ASIA: sin la historia",
+    "PASAMAYITO: sin la historia",
+    "PUERTO FIEL: sin la historia",
+    "LA PLAYITA: sin la historia",
+    "PEPINOS: sin la historia",
+    "LA ESTRELLA: sin la historia",
+    "SAN BARTOLO SUR: sin la historia",
+    "CHILCA: sin la historia"
+   ],
+   "PE-LIN": [
+    "PLAYA GRANDE: sin la historia",
+    "BERMEJO: sin la historia",
+    "BARRANCA: sin la historia",
+    "EL FARAÓN: sin la historia",
+    "CENTINELA: sin la historia",
+    "CARQUÍN: sin la historia",
+    "EL PARAÍSO: sin celda (estado.json)",
+    "SALINAS: sin la historia",
+    "PASAMAYO: sin la historia",
+    "BAHÍA BLANCA: sin la historia",
+    "CONCHITAS: sin la historia",
+    "CHANCAYLLO: sin la historia",
+    "CHORRILLOS: sin la historia",
+    "CALETA VIDAL: sin la historia",
+    "MARACANÁ: sin la historia"
+   ],
+   "PE-LLB": [
+    "BOCA DE RÍO: sin la historia",
+    "PUÉMAPE: sin la historia",
+    "EL BRUJO: sin la historia",
+    "SALAVERRY: sin la historia",
+    "PUERTO MORÍN: sin la historia"
+   ],
+   "PE-NOR": [
+    "PUNTA MERO: sin la historia",
+    "CANOAS: sin la historia",
+    "PEÑA REDONDA: sin la historia",
+    "PUNTA SAL NORTE: sin la historia",
+    "PUNTA BALLENAS: sin la historia",
+    "CASA BLANCA: sin la historia",
+    "EL ÑURO: sin la historia",
+    "PIEDRA FILUDA: sin la historia",
+    "PICO POINT: sin la historia",
+    "PUNTA LOBO: sin la historia",
+    "RESTÍN: sin la historia",
+    "LOS AMARILLOS: sin la historia",
+    "TRES CRUCES: sin la historia",
+    "DOS MUELLES: sin la historia",
+    "LAS BOLAS: sin la historia",
+    "PISCINAS: sin la historia",
+    "LOS MUELLES: sin la historia",
+    "EL HUECO: sin la historia",
+    "BATERÍAS: sin la historia",
+    "PUNTA ARENAS: sin la historia",
+    "EL GOLF: sin la historia",
+    "TONDERO: sin la historia",
+    "BOMBEROS: sin la historia",
+    "LA CURVA: sin la historia",
+    "PUNTA BALCONES: sin la historia",
+    "LA ISLILLA: sin la historia",
+    "YACILA: sin la historia",
+    "NUNURA: sin la historia",
+    "BAYÓVAR: sin la historia",
+    "PUNTA TUR: sin la historia"
+   ],
+   "PE-SUR": [
+    "PUNTA DE BOMBÓN: sin la historia",
+    "EL OLÓN: sin la historia",
+    "PIEDRAS NEGRAS: sin la historia",
+    "LA CRUZ: sin la historia",
+    "BOCA DEL RÍO: sin la historia",
+    "LOS PALOS: sin la historia",
+    "EL CHORRO: sin la historia",
+    "CERRILLOS: sin la historia",
+    "MOLLENDO: sin la historia",
+    "POCOMA: sin la historia",
+    "LOS HORNOS: sin la historia"
+   ]
+  }
+ },
+ "skipped": []
+}
