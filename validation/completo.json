@@ -1,27 +1,6 @@
 {
  "date": "2026-12-14",
  "faltan": {
-  "celda": {
-   "AU-NSW-MN": [
-    "WOOLGOOLGA: celda detrás, sin otra enfrente",
-    "CRESCENT HEAD: celda detrás, sin otra enfrente"
-   ],
-   "ES-AND": [
-    "ROCHE: celda detrás (enfrente 36.1667;-6.1667)",
-    "LA FONTANILLA: celda detrás (enfrente 36.1667;-6.1667)"
-   ],
-   "GB-NE": [
-    "HARTLEPOOL: celda detrás, sin otra enfrente"
-   ],
-   "ID-SBW": [
-    "SCAR REEF: celda detrás, sin otra enfrente"
-   ],
-   "US-CA-SC": [
-    "38TH AVE: celda detrás (enfrente 36.8717;-121.9737)",
-    "SEWER PEAK: celda detrás (enfrente 36.8717;-121.9737)",
-    "CAPITOLA: celda detrás (enfrente 36.8717;-121.9737)"
-   ]
-  },
   "era5": {
    "BR-NE-CE": [
     "bajada en PARACURU, hoy la referencia es CALHAU"
@@ -31,6 +10,9 @@
    ],
    "CR-OSA": [
     "bajada en PAVONES, hoy la referencia es ZANCUDO"
+   ],
+   "ES-AND": [
+    "bajada en REGLA, hoy la referencia es ROCHE"
    ],
    "ID-ROT": [
     "bajada en T-LAND, hoy la referencia es SQUEALERS"
@@ -96,125 +78,8 @@
     "SEGER: sin celda (estado.json)",
     "KIDS CORNER: sin celda (estado.json)"
    ],
-   "PE-ICA": [
-    "JAHUAY: sin la historia",
-    "SAN GALLÁN: sin la historia",
-    "PUNTA YUMAQUE: sin la historia",
-    "PUNTA LOBOS: sin la historia",
-    "PUNTA ZÁRATE: sin la historia",
-    "SACASEMITA: sin la historia",
-    "PUNTA SACASEMITA: sin la historia",
-    "CALETA POINT: sin la historia",
-    "PUERTO CABALLAS: sin la historia"
-   ],
-   "PE-LIM": [
-    "LOS DELFINES: sin la historia",
-    "TRES PICOS: sin la historia",
-    "PUNTA ROQUITAS: sin la historia",
-    "LA PAMPILLA: sin la historia",
-    "BARRANQUITO: sin la historia",
-    "LOS PAVOS: sin la historia",
-    "LAS SOMBRILLAS: sin la historia",
-    "ALA MOANA: sin la historia",
-    "TRIÁNGULO: sin la historia",
-    "VILLA: sin la historia",
-    "CONCHÁN: sin la historia",
-    "SAN PEDRO: sin la historia",
-    "ARICA: sin la historia",
-    "EL SILENCIO: sin la historia",
-    "ULUWATER: sin la historia",
-    "PACHARACAS: sin la historia",
-    "PLAYA NORTE: sin la historia",
-    "EL PASO: sin la historia",
-    "LA ISLA: sin la historia",
-    "KONTIKI: sin la historia",
-    "EXPLOSIVOS: sin la historia",
-    "SANTA ROSA: sin la historia",
-    "EL HUAICO: sin la historia",
-    "PEÑA ROSA: sin la historia",
-    "PEÑASCAL: sin la historia",
-    "PUERTO NUEVO: sin la historia",
-    "PUERTO VIEJO: sin la historia",
-    "ENSENADA: sin la historia",
-    "LA COSTA: sin la historia",
-    "TOTORITAS: sin la historia",
-    "ASIA: sin la historia",
-    "PASAMAYITO: sin la historia",
-    "PUERTO FIEL: sin la historia",
-    "LA PLAYITA: sin la historia",
-    "PEPINOS: sin la historia",
-    "LA ESTRELLA: sin la historia",
-    "SAN BARTOLO SUR: sin la historia",
-    "CHILCA: sin la historia"
-   ],
    "PE-LIN": [
-    "PLAYA GRANDE: sin la historia",
-    "BERMEJO: sin la historia",
-    "BARRANCA: sin la historia",
-    "EL FARAÓN: sin la historia",
-    "CENTINELA: sin la historia",
-    "CARQUÍN: sin la historia",
-    "EL PARAÍSO: sin celda (estado.json)",
-    "SALINAS: sin la historia",
-    "PASAMAYO: sin la historia",
-    "BAHÍA BLANCA: sin la historia",
-    "CONCHITAS: sin la historia",
-    "CHANCAYLLO: sin la historia",
-    "CHORRILLOS: sin la historia",
-    "CALETA VIDAL: sin la historia",
-    "MARACANÁ: sin la historia"
-   ],
-   "PE-LLB": [
-    "BOCA DE RÍO: sin la historia",
-    "PUÉMAPE: sin la historia",
-    "EL BRUJO: sin la historia",
-    "SALAVERRY: sin la historia",
-    "PUERTO MORÍN: sin la historia"
-   ],
-   "PE-NOR": [
-    "PUNTA MERO: sin la historia",
-    "CANOAS: sin la historia",
-    "PEÑA REDONDA: sin la historia",
-    "PUNTA SAL NORTE: sin la historia",
-    "PUNTA BALLENAS: sin la historia",
-    "CASA BLANCA: sin la historia",
-    "EL ÑURO: sin la historia",
-    "PIEDRA FILUDA: sin la historia",
-    "PICO POINT: sin la historia",
-    "PUNTA LOBO: sin la historia",
-    "RESTÍN: sin la historia",
-    "LOS AMARILLOS: sin la historia",
-    "TRES CRUCES: sin la historia",
-    "DOS MUELLES: sin la historia",
-    "LAS BOLAS: sin la historia",
-    "PISCINAS: sin la historia",
-    "LOS MUELLES: sin la historia",
-    "EL HUECO: sin la historia",
-    "BATERÍAS: sin la historia",
-    "PUNTA ARENAS: sin la historia",
-    "EL GOLF: sin la historia",
-    "TONDERO: sin la historia",
-    "BOMBEROS: sin la historia",
-    "LA CURVA: sin la historia",
-    "PUNTA BALCONES: sin la historia",
-    "LA ISLILLA: sin la historia",
-    "YACILA: sin la historia",
-    "NUNURA: sin la historia",
-    "BAYÓVAR: sin la historia",
-    "PUNTA TUR: sin la historia"
-   ],
-   "PE-SUR": [
-    "PUNTA DE BOMBÓN: sin la historia",
-    "EL OLÓN: sin la historia",
-    "PIEDRAS NEGRAS: sin la historia",
-    "LA CRUZ: sin la historia",
-    "BOCA DEL RÍO: sin la historia",
-    "LOS PALOS: sin la historia",
-    "EL CHORRO: sin la historia",
-    "CERRILLOS: sin la historia",
-    "MOLLENDO: sin la historia",
-    "POCOMA: sin la historia",
-    "LOS HORNOS: sin la historia"
+    "EL PARAÍSO: sin celda (estado.json)"
    ]
   }
  },
