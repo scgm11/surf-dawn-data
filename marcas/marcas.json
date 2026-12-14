@@ -1,4 +1,9 @@
 {
  "clases": {},
- "fotos": {}
+ "fotos": {
+  "vistaleste": {
+   "cover": "fotos-vistaleste-portada-a8f52b93.jpg",
+   "logo": "fotos-vistaleste-logo-5debf2b5.jpg"
+  }
+ }
 }
