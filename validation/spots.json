@@ -19,8 +19,8 @@
   },
   "AU-NSW-MN": {
    "model": "ncep_gfswave025",
-   "median_m": 1.45,
-   "median_share": 0.46
+   "median_m": 1.47,
+   "median_share": 0.45
   },
   "AU-NSW-NC": {
    "model": "ncep_gfswave025",
@@ -294,8 +294,8 @@
   },
   "ES-AND": {
    "model": "ncep_gfswave016",
-   "median_m": 0.56,
-   "median_share": 0.98
+   "median_m": 0.63,
+   "median_share": 0.67
   },
   "ES-AST": {
    "model": "ncep_gfswave016",
@@ -1643,7 +1643,7 @@
    "region": "ES-AND",
    "spot": "LOS CAÑOS",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 98 %) y en 92 días 2 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 67 %) y en 92 días 2 %"
    ],
    "facing": 172,
    "swell": 257,
@@ -1658,7 +1658,7 @@
    "region": "ES-AND",
    "spot": "BOLONIA",
    "why": [
-    "las olas casi nunca le entran de frente (0 % de las horas; la zona 98 %) y en 92 días 1 %"
+    "las olas casi nunca le entran de frente (0 % de las horas; la zona 67 %) y en 92 días 1 %"
    ],
    "facing": 191,
    "swell": 63,
@@ -7869,152 +7869,10 @@
    ]
   }
  ],
- "cells": [
-  {
-   "region": "AU-NSW-MN",
-   "spot": "WOOLGOOLGA",
-   "cell": [
-    -30.0,
-    153.25
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 85° de hacia donde mira, 13 km): 1.1 m de media contra 1.6 m en la de enfrente, a 31 km (ninguna a menos de 25 km)",
-   "km": 12.8,
-   "front": null,
-   "h": 1.09,
-   "hf": null
-  },
-  {
-   "region": "AU-NSW-MN",
-   "spot": "CRESCENT HEAD",
-   "cell": [
-    -31.25,
-    153.0
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 116° de hacia donde mira, 7 km): 1.1 m de media contra 1.7 m en la de enfrente, a 26 km (ninguna a menos de 25 km)",
-   "km": 7.3,
-   "front": null,
-   "h": 1.13,
-   "hf": null
-  },
-  {
-   "region": "ES-AND",
-   "spot": "ROCHE",
-   "cell": [
-    36.3333,
-    -6.1667
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 98° de hacia donde mira, 4 km): 0.6 m de media contra 0.8 m en la de enfrente",
-   "km": 4.0,
-   "front": [
-    36.1667,
-    -6.1667
-   ],
-   "h": 0.56,
-   "hf": 0.82
-  },
-  {
-   "region": "ES-AND",
-   "spot": "LA FONTANILLA",
-   "cell": [
-    36.3333,
-    -6.1667
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 79° de hacia donde mira, 8 km): 0.6 m de media contra 0.8 m en la de enfrente",
-   "km": 8.3,
-   "front": [
-    36.1667,
-    -6.1667
-   ],
-   "h": 0.56,
-   "hf": 0.82
-  },
-  {
-   "region": "GB-NE",
-   "spot": "HARTLEPOOL",
-   "cell": [
-    54.75,
-    -1.25
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 175° de hacia donde mira, 8 km): 0.7 m de media contra 1.0 m en la de enfrente, a 29 km (ninguna a menos de 25 km)",
-   "km": 7.5,
-   "front": null,
-   "h": 0.69,
-   "hf": null
-  },
-  {
-   "region": "ID-SBW",
-   "spot": "SCAR REEF",
-   "cell": [
-    -8.8333,
-    116.6667
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 84° de hacia donde mira, 10 km): 0.8 m de media contra 1.2 m en la de enfrente, a 36 km (ninguna a menos de 25 km)",
-   "km": 10.5,
-   "front": null,
-   "h": 0.8,
-   "hf": null
-  },
-  {
-   "region": "US-CA-SC",
-   "spot": "38TH AVE",
-   "cell": [
-    36.942,
-    -122.0158
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 104° de hacia donde mira, 5 km): 1.6 m de media contra 2.3 m en la de enfrente",
-   "km": 4.6,
-   "front": [
-    36.8717,
-    -121.9737
-   ],
-   "h": 1.56,
-   "hf": 2.27
-  },
-  {
-   "region": "US-CA-SC",
-   "spot": "SEWER PEAK",
-   "cell": [
-    36.942,
-    -122.0158
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 93° de hacia donde mira, 4 km): 1.6 m de media contra 2.3 m en la de enfrente",
-   "km": 4.0,
-   "front": [
-    36.8717,
-    -121.9737
-   ],
-   "h": 1.56,
-   "hf": 2.27
-  },
-  {
-   "region": "US-CA-SC",
-   "spot": "CAPITOLA",
-   "cell": [
-    36.942,
-    -122.0158
-   ],
-   "wave": null,
-   "why": "la API lo contesta desde su celda, que queda detrás de la playa (a 83° de hacia donde mira, 7 km): 1.6 m de media contra 2.3 m en la de enfrente",
-   "km": 6.6,
-   "front": [
-    36.8717,
-    -121.9737
-   ],
-   "h": 1.56,
-   "hf": 2.27
-  }
- ],
+ "cells": [],
  "flagship_old": true,
  "open_meteo": {
   "requests": 48,
-  "calls": 5339
+  "calls": 5331
  }
 }

@@ -1,6 +1,6 @@
 # Picos: controles por pico
 
-Generado 2026-12-14 21:40 UTC por `tools/check_spots.py` (issue #7, §5.2, §5.4 y §5.8). 219 regiones, 2640 picos.
+Generado 2026-12-14 22:54 UTC por `tools/check_spots.py` (issue #7, §5.2, §5.4 y §5.8). 219 regiones, 2640 picos.
 
 - **Orientación (§5.2):** olas de los últimos 14 días y los próximos 2 en el punto de olas de cada pico (el modelo de su zona). Se marca un pico al que las olas de al menos 0.3 m casi nunca le llegan a menos de 55° de hacia donde mira, o de su ventana de swell si la tiene (menos del 5 % de las horas) mientras a su zona sí (al menos 25 %).
 - **Zona entera:** en una zona donde la mayoría tampoco las recibe de frente (menos del 25 %) los vecinos no dicen nada: ahí se marca el pico con mar (olas de al menos 0.3 m en el 25 % de las horas o más) que casi nunca las recibe de frente.
@@ -8,7 +8,7 @@ Generado 2026-12-14 21:40 UTC por `tools/check_spots.py` (issue #7, §5.2, §5.4
 - **Vecinos (§5.4):** se marca un pico sin olas todo ese tiempo, o con más del doble de la altura media de su zona.
 - **Celdas:** la celda de la que contesta la API a cada pico, abajo las que no son buenas.
 - **Emblemáticos (§5.8, de la corrida anterior):** la posición contra fuentes públicas (el ítem más cercano con su nombre en Wikidata o GeoNames, hasta 6 km; si no, OpenStreetMap; si no, el ítem de otro nombre del que se tomó a mano la posición, en el `src` de la semilla): 324 bien (a menos de 1.5 km; 13 de ellos por la fuente de su semilla), 1 lejos, 14 lejos pero revisados a mano (el ítem es el pueblo, un hotel u otra ola: `checked` en la semilla), 53 sin fuente (revisar a mano; `validation/lookup.md` tiene lo que hay con su nombre alrededor), 0 sin respuesta.
-- Open-Meteo: 48 pedidos, ~5339 llamadas de las 10.000 diarias gratuitas.
+- Open-Meteo: 48 pedidos, ~5331 llamadas de las 10.000 diarias gratuitas.
 
 ## Orientación probablemente del lado equivocado (1)
 
@@ -28,21 +28,11 @@ Zonas con 3 picos o más que, en 92 días, casi nunca recibieron las olas de fre
 | ZA-EC-PE | 3 de 19 | 2 | 21° | 191° | HOBIE BEACH, MILLERS, BAKED BEANS |
 | ZA-WC-WCO | 3 de 6 | 1 | 317° | 232° | MELKBOS, PATERNOSTER, JACOBSBAAI |
 
-## Celdas de olas para mirar (9)
+## Celdas de olas para mirar (0)
 
 La celda desde la que contesta la API cuando se le pregunta como las apps (sin `cell_selection`). Se marca el punto de olas que la API corre o que queda detrás de la playa (a más de 75° de hacia donde mira, o de su ventana de swell), el pico que la API corre a una celda detrás de la playa o a más de 35 km, y el que contesta desde su propia celda cuando esa queda detrás de la playa y tiene menos del 70 % de las olas de la de enfrente (una laguna, una bahía detrás de una isla de barrera o de una punta). A veces es con razón: su celda es tierra y la siguiente queda de costado. Se corrige con `wave=` en la semilla, después de mirar la celda; «Enfrente» es la celda que se propone (a menos de 75° y de 25 km, con olas, y desde la que contesta la API), con la altura media de las dos.
 
-| Región | Pico | Punto de olas | Celda | Por qué | Enfrente |
-|---|---|---|---|---|---|
-| AU-NSW-MN | WOOLGOOLGA | — | -30.00, 153.25 (1.1 m) | la API lo contesta desde su celda, que queda detrás de la playa (a 85° de hacia donde mira, 13 km): 1.1 m de media contra 1.6 m en la de enfrente, a 31 km (ninguna a menos de 25 km) | — |
-| AU-NSW-MN | CRESCENT HEAD | — | -31.25, 153.00 (1.1 m) | la API lo contesta desde su celda, que queda detrás de la playa (a 116° de hacia donde mira, 7 km): 1.1 m de media contra 1.7 m en la de enfrente, a 26 km (ninguna a menos de 25 km) | — |
-| ES-AND | ROCHE | — | 36.33, -6.17 (0.6 m) | la API lo contesta desde su celda, que queda detrás de la playa (a 98° de hacia donde mira, 4 km): 0.6 m de media contra 0.8 m en la de enfrente | 36.1667;-6.1667 (0.8 m) |
-| ES-AND | LA FONTANILLA | — | 36.33, -6.17 (0.6 m) | la API lo contesta desde su celda, que queda detrás de la playa (a 79° de hacia donde mira, 8 km): 0.6 m de media contra 0.8 m en la de enfrente | 36.1667;-6.1667 (0.8 m) |
-| GB-NE | HARTLEPOOL | — | 54.75, -1.25 (0.7 m) | la API lo contesta desde su celda, que queda detrás de la playa (a 175° de hacia donde mira, 8 km): 0.7 m de media contra 1.0 m en la de enfrente, a 29 km (ninguna a menos de 25 km) | — |
-| ID-SBW | SCAR REEF | — | -8.83, 116.67 (0.8 m) | la API lo contesta desde su celda, que queda detrás de la playa (a 84° de hacia donde mira, 10 km): 0.8 m de media contra 1.2 m en la de enfrente, a 36 km (ninguna a menos de 25 km) | — |
-| US-CA-SC | 38TH AVE | — | 36.94, -122.02 (1.6 m) | la API lo contesta desde su celda, que queda detrás de la playa (a 104° de hacia donde mira, 5 km): 1.6 m de media contra 2.3 m en la de enfrente | 36.8717;-121.9737 (2.3 m) |
-| US-CA-SC | SEWER PEAK | — | 36.94, -122.02 (1.6 m) | la API lo contesta desde su celda, que queda detrás de la playa (a 93° de hacia donde mira, 4 km): 1.6 m de media contra 2.3 m en la de enfrente | 36.8717;-121.9737 (2.3 m) |
-| US-CA-SC | CAPITOLA | — | 36.94, -122.02 (1.6 m) | la API lo contesta desde su celda, que queda detrás de la playa (a 83° de hacia donde mira, 7 km): 1.6 m de media contra 2.3 m en la de enfrente | 36.8717;-121.9737 (2.3 m) |
+Ninguna.
 
 ## Picos marcados (153)
 
@@ -86,8 +76,8 @@ Muchos son puntas y arrecifes donde la ola entra dando la vuelta (la orientació
 | CV-ALL | MONTE LEÃO |  | 178° | 340° | 190° | las olas casi nunca le entran de frente (0 % de las horas) y a su zona tampoco (2 %) y en 92 días 0 % |
 | CV-ALL | ALIBABA |  | 247° | 340° | 177° | las olas casi nunca le entran de frente (3 % de las horas) y a su zona tampoco (2 %) y en 92 días 1 % |
 | CV-ALL | PALMEIRA |  | 167° | 342° | 193° | las olas casi nunca le entran de frente (0 % de las horas) y a su zona tampoco (2 %) y en 92 días 0 % |
-| ES-AND | LOS CAÑOS |  | 172° | 257° | 232° | las olas casi nunca le entran de frente (0 % de las horas; la zona 98 %) y en 92 días 2 % |
-| ES-AND | BOLONIA |  | 191° | 63° | 221° | las olas casi nunca le entran de frente (0 % de las horas; la zona 98 %) y en 92 días 1 % |
+| ES-AND | LOS CAÑOS |  | 172° | 257° | 232° | las olas casi nunca le entran de frente (0 % de las horas; la zona 67 %) y en 92 días 2 % |
+| ES-AND | BOLONIA |  | 191° | 63° | 221° | las olas casi nunca le entran de frente (0 % de las horas; la zona 67 %) y en 92 días 1 % |
 | ES-CAN | OYAMBRE |  | 32° | 311° | 349° | las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 4 % |
 | ES-CAN | LA CONCHA |  | 36° | 320° | 337° | las olas casi nunca le entran de frente (0 % de las horas; la zona 100 %) y en 92 días 4 % |
 | ES-CN-E | FLAG BEACH |  | 72° | 319° | 292° | las olas casi nunca le entran de frente (2 % de las horas; la zona 98 %) y en 92 días 0 % |
@@ -221,7 +211,7 @@ AU-NSW-SYD/OURS, AU-VIC-SC/WINKIPOP, AU-WA-MR/MAIN BREAK, AU-WA-MR/NORTH POINT, 
 | AR-BAN | ncep_gfswave025 | 1.2 m | 91 % |
 | AR-MDP | ncep_gfswave025 | 1.3 m | 81 % |
 | AR-SUR | ncep_gfswave025 | 0.8 m | 88 % |
-| AU-NSW-MN | ncep_gfswave025 | 1.4 m | 46 % |
+| AU-NSW-MN | ncep_gfswave025 | 1.5 m | 45 % |
 | AU-NSW-NC | ncep_gfswave025 | 1.4 m | 81 % |
 | AU-NSW-NR | ncep_gfswave025 | 1.5 m | 48 % |
 | AU-NSW-SC | ncep_gfswave025 | 1.6 m | 33 % |
@@ -276,7 +266,7 @@ AU-NSW-SYD/OURS, AU-VIC-SC/WINKIPOP, AU-WA-MR/MAIN BREAK, AU-WA-MR/NORTH POINT, 
 | DO-ALL | ncep_gfswave016 | 1.4 m | 50 % |
 | EC-COS | ncep_gfswave016 | 0.7 m | 100 % |
 | EC-GAL | ncep_gfswave016 | 1.0 m | 90 % |
-| ES-AND | ncep_gfswave016 | 0.6 m | 98 % |
+| ES-AND | ncep_gfswave016 | 0.6 m | 67 % |
 | ES-AST | ncep_gfswave016 | 1.1 m | 100 % |
 | ES-CAN | ncep_gfswave016 | 1.1 m | 100 % |
 | ES-CN-E | ncep_gfswave016 | 1.2 m | 98 % |
