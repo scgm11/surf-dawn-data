@@ -489,7 +489,9 @@ jpg, png o webp), y las cambia cuando quiere; los fotógrafos, en la de sus álb
 del código (el `folder` de cada una en `clases/escuelas.json`). `tools/marcas.py` (`marcas.yml`, una vez por día y
 cuando cambia una lista) las copia chicas: el logo cuadrado de 256 px, la portada con su forma y 1200 px como mucho
 del lado más largo, en JPEG. De dos con el mismo nombre va la subida última. Los teléfonos no le piden estas imágenes
-a Drive.
+a Drive. Drive cambia una imagen pero no la saca: si la carpeta ya no tiene logo o portada, queda la de antes (así queda
+lo que alguien tenía antes de ponerlo en su carpeta), y se van al salir de la lista. Una carpeta en la que cualquiera puede
+agregar archivos no se toma.
 
 ### `marcas/marcas.json` — de quién es cada archivo (teléfonos)
 

@@ -12,8 +12,9 @@ on:
     paths:
       - "clases/escuelas.json"
       - "fotos/**"
-permissions:
-  contents: write
+# Lo de Drive no es de confianza: el trabajo que copia (abre las imágenes con Pillow) no puede escribir en el repo, y el
+# que publica no abre ninguna imagen: revisa marcas/ (tools/marcas.py --check) y sube solo eso.
+permissions: {}
 # Un grupo propio, como el de la Armada: en el de las que publican (data-commit-main) una corrida nueva cancela la
 # pendiente. Publica con pull --rebase y reintenta.
 concurrency:
@@ -23,8 +24,12 @@ jobs:
   copy:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    permissions:
+      contents: read
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -34,6 +39,27 @@ jobs:
         env:
           DRIVE_KEY: ${{ secrets.DRIVE_KEY }}
         run: python3 tools/marcas.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: marcas
+          path: marcas/
+          retention-days: 1
+          if-no-files-found: error
+  publish:
+    needs: copy
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - run: rm -rf marcas
+      - uses: actions/download-artifact@v4
+        with:
+          name: marcas
+          path: marcas
+      - name: Revisar
+        run: python3 tools/marcas.py --check
       - name: Publicar
         run: |
           git config user.name "surf-dawn-bot"

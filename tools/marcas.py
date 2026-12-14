@@ -8,7 +8,13 @@ los de `out`) y clases/escuelas.json (`folder` de cada una, la del código).
 
 Cada archivo lleva en su nombre el md5 que Drive da del original: si no cambió, no se baja de nuevo; si cambió, va con
 otro nombre, y los teléfonos no se quedan con el de antes. Si Drive no contesta por una carpeta, o una imagen nueva no
-se puede leer, queda lo que había.
+se puede leer, queda lo que había. Drive cambia una imagen, no la saca: si la carpeta ya no tiene logo o portada, queda
+la de antes (así queda lo que alguien tenía antes de ponerlo en su carpeta); se van al salir de la lista.
+
+Lo que llega de Drive no es de confianza: una carpeta en la que cualquiera puede agregar archivos no se toma (cualquiera
+pondría un logo), Pillow abre solo JPEG, PNG y WebP y nada más grande que MOST_PX, y la clave va en un encabezado, nunca
+en una dirección. marcas.yml corre esto sin permiso de escribir; el trabajo que publica revisa marcas/ con --check
+(solo marcas.json y JPEG chicos con nombre de marcas) antes de subirlo.
 
     DRIVE_KEY=... python3 tools/marcas.py
 """
@@ -26,6 +32,10 @@ ROOT = os.path.dirname(HERE)
 API = "https://www.googleapis.com/drive/v3/files"
 TYPES = ("image/jpeg", "image/png", "image/webp")          # lo que Pillow lee sin nada más (Brands.types en las apps)
 MOST = 25 << 20                                            # un original más grande no se baja
+MOST_PX = 40_000_000                                       # ni se abre uno de más píxeles (una bomba de descompresión)
+FORMATS = ("JPEG", "PNG", "WEBP")                          # los únicos que Pillow abre acá
+SHIP = 2 << 20                                             # lo más que pesa un archivo de marcas/ (BrandStore.most)
+FILE = re.compile(r"[a-z0-9-]{1,120}\.jpg")                # un archivo de marcas/ (Brands.isFile)
 LOGO = 256                                                 # px de lado
 COVER = 1200                                               # px del lado más largo
 
@@ -55,16 +65,21 @@ def slug(s):
 
 def name(kind, who, r, md5):
     """El archivo en marcas/: «fotos-vistaleste-logo-3fa9c2e1.jpg»."""
-    return "%s-%s-%s-%s.jpg" % (kind, slug(who), "logo" if r == "logo" else "portada", (md5 or "0")[:8].lower())
+    hexa = re.sub(r"[^0-9a-f]", "", (md5 or "").lower())[:8] or "0"
+    return "%s-%s-%s-%s.jpg" % (kind, slug(who), "logo" if r == "logo" else "portada", hexa)
 
 
 def small(data, r):
     """La imagen chica, en JPEG: el logo cuadrado de LOGO px (lo del medio), la portada con su forma y el lado más
     largo de COVER px como mucho. Lo transparente, blanco. ValueError si no es una imagen."""
+    import warnings
     from PIL import Image, ImageOps
+    Image.MAX_IMAGE_PIXELS = MOST_PX
     try:
-        im = Image.open(io.BytesIO(data))
-        im.load()
+        with warnings.catch_warnings():
+            warnings.simplefilter("error", Image.DecompressionBombWarning)
+            im = Image.open(io.BytesIO(data), formats=FORMATS)
+            im.load()
     except Exception as e:
         raise ValueError("no es una imagen: %s" % e)
     im = ImageOps.exif_transpose(im)
@@ -128,25 +143,34 @@ class Drive:
     def __init__(self, key):
         self.key = key
 
+    def request(self, url):
+        """El pedido, con la clave en su encabezado: nunca en la dirección (ni en un error que la muestre)."""
+        return urllib.request.Request(url, headers={"User-Agent": "surf-dawn-data", "X-Goog-Api-Key": self.key})
+
     def get(self, url):
-        req = urllib.request.Request(url, headers={"User-Agent": "surf-dawn-data"})
-        with urllib.request.urlopen(req, timeout=60) as r:
+        with urllib.request.urlopen(self.request(url), timeout=60) as r:
             return r.read(MOST + 1)
 
     def images(self, folder):
-        """Las imágenes de arriba de la carpeta, la más nueva primero; None si Drive no contesta."""
+        """Las imágenes de arriba de la carpeta, la más nueva primero; None si Drive no contesta o si cualquiera puede
+        agregar archivos a la carpeta (canAddChildren con la clave sola: compartida como editor)."""
         q = "'%s' in parents and trashed = false and mimeType contains 'image/'" % folder
+        about = API + "/" + urllib.parse.quote(folder) + "?" + urllib.parse.urlencode({
+            "fields": "capabilities(canAddChildren)", "supportsAllDrives": "true"})
         url = API + "?" + urllib.parse.urlencode({
             "q": q, "fields": "files(id,name,mimeType,md5Checksum,size)", "orderBy": "modifiedTime desc",
-            "pageSize": "100", "supportsAllDrives": "true", "includeItemsFromAllDrives": "true", "key": self.key})
+            "pageSize": "100", "supportsAllDrives": "true", "includeItemsFromAllDrives": "true"})
         try:
+            if (json.loads(self.get(about)).get("capabilities") or {}).get("canAddChildren") is not False:
+                print("  %s: cualquiera puede agregar archivos a la carpeta; no se toma" % folder)
+                return None
             return json.loads(self.get(url)).get("files") or []
         except Exception as e:
             print("  Drive no contestó por %s: %s" % (folder, e))
             return None
 
     def file(self, fid):
-        return self.get(API + "/" + urllib.parse.quote(fid) + "?alt=media&key=" + urllib.parse.quote(self.key))
+        return self.get(API + "/" + urllib.parse.quote(fid) + "?alt=media")
 
 
 def run(drive, root=ROOT):
@@ -162,7 +186,9 @@ def run(drive, root=ROOT):
             if kept:
                 index[kind][who] = kept
             continue
-        got = {}
+        had = (before.get(kind) or {}).get(who) or {}
+        got = {r: n for r, n in had.items() if r in ("logo", "cover") and isinstance(n, str) and FILE.fullmatch(n)
+               and os.path.exists(os.path.join(out, n))}       # Drive cambia, no saca
         for r, f in sorted(pick(files).items()):
             if int(f.get("size") or 0) > MOST:
                 print("  %s/%s: %s es muy grande" % (kind, who, f["name"]))
@@ -174,10 +200,7 @@ def run(drive, root=ROOT):
                     data = small(drive.file(f["id"]), r)
                 except Exception as e:
                     print("  %s/%s: %s no se pudo copiar: %s" % (kind, who, f["name"], e))
-                    old = ((before.get(kind) or {}).get(who) or {}).get(r)
-                    if old and os.path.exists(os.path.join(out, old)):
-                        got[r] = old                     # queda la de antes
-                    continue
+                    continue                             # queda la de antes
                 with open(path, "wb") as fh:
                     fh.write(data)
                 print("  %s/%s: %s → %s" % (kind, who, f["name"], fname))
@@ -194,7 +217,43 @@ def run(drive, root=ROOT):
     return index
 
 
+def check(out):
+    """Lo que el trabajo que publica revisa de marcas/ antes de subirlo (lo armó otro, sin permiso de escribir): solo
+    marcas.json, con fotos y clases, y JPEG de nombre de marcas y de SHIP como mucho, cada uno de los que nombra. []: bien;
+    si no, lo que está mal."""
+    bad = []
+    index = read(os.path.join(out, "marcas.json"))
+    if not isinstance(index, dict) or set(index) - {"fotos", "clases"} \
+            or not all(isinstance(v, dict) for v in index.values()):
+        bad.append("marcas.json")
+        index = {}
+    files = set()
+    for f in sorted(os.listdir(out)):
+        p = os.path.join(out, f)
+        if f == "marcas.json" and os.path.isfile(p) and not os.path.islink(p):
+            continue
+        if not FILE.fullmatch(f) or os.path.islink(p) or not os.path.isfile(p) or os.path.getsize(p) > SHIP:
+            bad.append(f)
+            continue
+        with open(p, "rb") as fh:
+            if fh.read(3) != b"\xff\xd8\xff":
+                bad.append(f)
+                continue
+        files.add(f)
+    for kind in index.values():
+        for who, m in kind.items():
+            for r, n in (m.items() if isinstance(m, dict) else [("?", None)]):
+                if r not in ("logo", "cover") or n not in files:
+                    bad.append("%s/%s" % (who, r))
+    return bad
+
+
 def main():
+    if sys.argv[1:] == ["--check"]:
+        bad = check(os.path.join(ROOT, "marcas"))
+        for b in bad:
+            print("::error::marcas/ no se publica: %s" % b)
+        return 1 if bad else 0
     key = os.environ.get("DRIVE_KEY", "").strip()
     if not key:
         print("::warning::sin la clave de Drive (el secreto DRIVE_KEY): no se copia nada")
