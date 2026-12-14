@@ -23,24 +23,12 @@ CL-CEN      20 spots  1451 bytes  v1a0ab5
 CL-PIC      10 spots   846 bytes  vbd77d9
 CL-MAU      14 spots  1059 bytes  veee41c
 CL-SUR      10 spots   785 bytes  vb4123b
-  osmdata: 884752 coastline pieces
-PE-NOR      40 spots  2434 bytes  v40c66a
-PE-LLB      13 spots  1011 bytes  v41fd92
-PE-LIN      15 spots   941 bytes  vb695fc
-  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
-PE-LIM      53 spots  3625 bytes  v9d987d
-  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
-  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
-  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
-  open-meteo: ncep_gfswave016 at -15.1667,-75.5000: No data is available for this location
-  open-meteo: ncep_gfswave016 at -15.1667,-75.6667: No data is available for this location
-  open-meteo: ncep_gfswave016 at -15.3333,-75.5000: No data is available for this location
-  open-meteo: ncep_gfswave016 at -15.1667,-75.8333: No data is available for this location
-  open-meteo: ncep_gfswave016 at -15.3333,-75.3333: No data is available for this location
-  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
-  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
-PE-ICA       9 spots   698 bytes  ve1fa21
-PE-SUR      16 spots  1072 bytes  v77a099
+PE-NOR      40 spots  2437 bytes  v532902
+PE-LLB      13 spots  1015 bytes  v43f08e
+PE-LIN      15 spots  1053 bytes  vc89a87
+PE-LIM      53 spots  3664 bytes  v7905f4
+PE-ICA       9 spots   811 bytes  v50f987
+PE-SUR      16 spots  1110 bytes  v3f924c
 EC-COS      13 spots   974 bytes  v6be511
 EC-GAL       5 spots   505 bytes  v7b5f13
 CO-PAC       5 spots   476 bytes  ve55bd7
