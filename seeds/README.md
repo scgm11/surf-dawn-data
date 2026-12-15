@@ -70,8 +70,12 @@ Lo que tiene un pico de Uruguay lo tiene que tener cualquiera. Antes de subir, e
 Después de subir, solo: `zones.yml` arma las zonas y las bocas de los ríos (con `outlets.json` del release `bocas`); `tides.yml` elige los puertos de marea y,
 si cambiaron, vuelve a pedir las zonas; `armada.yml` (cada día) y `nivel.yml` (cada noche) el nivel del mar de los
 puertos nuevos; `viento.yml` la salinidad del día (a las 05:07 UTC; la historia el 5, o a mano con salinidad = mes);
-`era5.yml` el ERA5 de lo normal (cada noche). Lo único que no corre solo es lo normal:
+`era5.yml` el ERA5 de lo normal (cada noche). Lo que no corre solo es lo normal:
 `watchos/tools/normals.sh ~/surf-dawn-data` en la Mac (repo surf-dawn) y subir `normals/normals.json`.
+
+Tampoco las páginas de los picos de surfdawn.app: cuando `zones.yml` terminó (y lo normal, si cambió), en
+surf-dawn-web `python3 tools/picos_data.py ~/surf-dawn-data` y `python3 tools/site_gen.py`, y subirlas (su README,
+«Picos»). `python3 tools/parity.py picos` en surf-dawn avisa si quedaron atrás.
 
 A los dos días, `validation/completo.md` (`completo.yml`, todos los días; o `python3 tools/completo.py` en la Mac)
 tiene que estar sin faltas de los picos nuevos.
