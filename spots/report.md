@@ -167,7 +167,7 @@
 | NZ-TAR | 7 | 573 | ncep_gfswave025 | gfs_seamless | 2 | 154 m | 0 |
 | NZ-BOP | 11 | 930 | ncep_gfswave025 | gfs_seamless | 3 | 529 m | 5 |
 | NZ-GIS | 13 | 934 | ncep_gfswave025 | gfs_seamless | 1 | 143 m | 11 |
-| NZ-WEL | 13 | 975 | ncep_gfswave025 | gfs_seamless | 3 | 150 m | 5 |
+| NZ-WEL | 13 | 999 | ncep_gfswave025 | gfs_seamless | 3 | 150 m | 7 |
 | NZ-KAI | 9 | 824 | ncep_gfswave025 | gfs_seamless | 3 | 332 m | 6 |
 | NZ-OTA | 13 | 1015 | ncep_gfswave025 | gfs_seamless | 3 | 213 m | 2 |
 | NZ-WC | 4 | 433 | ncep_gfswave025 | gfs_seamless | 2 | 536 m | 0 |
