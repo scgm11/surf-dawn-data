@@ -1,9 +1,9 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "faltan": {
-  "era5": {
+  "normal": {
    "NZ-WEL": [
-    "bajada en MAKARA BEACH, hoy la referencia es LYALL BAY"
+    "ERA5 bajado el 2026-12-16, lo normal es del 2026-12-15"
    ]
   }
  },
