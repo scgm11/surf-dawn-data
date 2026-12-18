@@ -1,6 +1,6 @@
 # Qué le falta a cada pico
 
-2026-12-17, 2640 picos en 219 zonas (`tools/completo.py`, todos los días en completo.yml). Lo que se agrega llega solo en uno o dos días; lo que sigue acá después de eso necesita una mano.
+2026-12-18, 2640 picos en 219 zonas (`tools/completo.py`, todos los días en completo.yml). Lo que se agrega llega solo en uno o dos días; lo que sigue acá después de eso necesita una mano.
 
 | | Zonas | Faltas | Qué lo arregla |
 |---|---|---|---|
