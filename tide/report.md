@@ -1,12 +1,12 @@
 # Mareas: reporte del último build
 
-Generado 2026-12-19 18:34 UTC por `tools/tide/build_tides.py`. Años: 2026, 2027. Correcciones nodales: pyTMD `FES`.
+Generado 2026-12-19 18:49 UTC por `tools/tide/build_tides.py`. Años: 2026, 2027. Correcciones nodales: pyTMD `FES`.
 
 ## Resumen
 
 - Puertos nuevos: 441 (got 168, imi 9, jma 10, linz 20, noaa 61, ticon 173); más los 4 de Uruguay y Brasil, sin cambios.
 - Regiones con puerto: 214 de 214 (más UY-CAN, UY-MAL, UY-ROC, BR-SC-FLN y BR-SC-SUL, congeladas); sin puerto: 0.
-- Picos con puerto: 2451 de 2549.
+- Picos con puerto: 2452 de 2550.
 - Archivos: 11025, 29.1 MB (cada mes ≤ 6144 bytes; el mayor: 4096).
 - Marine Institute: datum `LAT`; predicciones hasta 2029-01-01T00:20:00Z.
 
@@ -1194,9 +1194,9 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 - Radios superpuestos (el reloj toma el puerto más cercano que lo cubre): TE ARAI → linz-omaha-bridge, FORESTRY → linz-omaha-bridge
 - Descartadas: `linz-weiti-river-entrance` 5.6 km, fuera por el tope de 3 puertos (nivel 3); `ticon-563267` 6.8 km, cruza 65 km de tierra; `linz-whangaroa` 7.1 km, fuera por el tope de 3 puertos (nivel 3); `linz-leigh` 10 km, fuera por el tope de 3 puertos (nivel 1)
 
-### NZ-AKL — Auckland oeste (9 picos)
+### NZ-AKL — Auckland oeste (10 picos)
 
-- `linz-anawhata` Anawhata — oficial, misma costa: 7 picos a 1.5–12 km, radio 22 km (niveles 1,3)
+- `linz-anawhata` Anawhata — oficial, misma costa: 8 picos a 1.5–12 km, radio 22 km (niveles 1,3)
 - `linz-paratutae-island` Paratutae Island — oficial, misma costa: 2 picos a 1.7–42 km, radio 53 km
 - Descartadas: `linz-helensville` 18 km, fuera por el tope de 3 puertos (nivel 3); `linz-onehunga` 28 km, fuera por el tope de 3 puertos (nivel 3); `linz-auckland` 29 km, fuera por el tope de 3 puertos (nivel 3); `ticon-c2422a` 29 km, fuera por el tope de 3 puertos (nivel 4)
 
