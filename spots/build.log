@@ -106,7 +106,7 @@ AU-WA-PER   17 spots  1229 bytes  v086d12
 AU-WA-NW     6 spots   642 bytes  v07d66d
 AU-WA-GAS    3 spots   396 bytes  ve2fd99
 NZ-NTL      18 spots  1302 bytes  ve64967
-NZ-AKL       9 spots   681 bytes  vc0cc3c
+NZ-AKL      10 spots   729 bytes  v48e779
 NZ-RAG       5 spots   461 bytes  vcdefcf
 NZ-TAR       7 spots   573 bytes  vc53103
 NZ-BOP      11 spots   930 bytes  v00fef7
@@ -262,4 +262,4 @@ warning: PT-AZO/PRAIA DA VITÓRIA: no direction open to the sea from facing 140:
 warning: GB-WAL: ncep_gfswave016 has no waves near 4 spots: ncep_gfswave025
 warning: IE-SW/VENTRY: no direction open to the sea from facing 198: check the facing (no shelter)
 warning: NL-ALL: ncep_gfswave016 has no waves near 9 spots: ncep_gfswave025
-219 regions, 2644 spots, 0 errors, 45 warnings
+219 regions, 2645 spots, 0 errors, 45 warnings
