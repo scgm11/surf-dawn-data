@@ -25,7 +25,7 @@ import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")))
-from ciram_parse_core import parse, problems  # noqa: E402
+from ciram_parse_core import early_titles, parse, problems  # noqa: E402
 from tools.lib import tide as T  # noqa: E402
 
 PORTS = {
@@ -65,6 +65,8 @@ def main():
     if len(data) != days:
         print("%s %d: tabla incompleta, %d días de %d" % (a.port, year, len(data), days), file=sys.stderr)
         return 3
+    for line in early_titles(year, data):
+        print("%s %d: %s" % (a.port, year, line))
     bad = problems(year, data)
     if bad:
         print("%s %d: tabla mal leída:\n  %s" % (a.port, year, "\n  ".join(bad)), file=sys.stderr)

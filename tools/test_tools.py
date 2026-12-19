@@ -367,6 +367,30 @@ class Imbituba(unittest.TestCase):
         self.assertEqual(len(data[(1, 24)]), 12)
         self.assertFalse([p for p in ciram.problems(year, data) if "fuera de orden" in p])
 
+    def test_heights_with_a_point(self):
+        """The table of 2027 writes 0.7 where the ones before wrote 0,7."""
+        page = [word(10, 20, "2027"), word(32, 100, "1/1"), word(32, 110, "0:19"), word(60, 110, "▼"), word(70, 110, "0.4"),
+                word(32, 120, "6:51"), word(60, 120, "▲"), word(70, 120, "0.7"), word(32, 130, "20:59"), word(60, 130, "▼"), word(70, 130, "-0.1")]
+        with mock.patch.object(ciram, "words", lambda pdf: [page]):
+            year, data = ciram.parse("x.pdf")
+        self.assertEqual(year, 2027)
+        self.assertEqual(data[(1, 1)], [(0, 19, 0.4, False), (6, 51, 0.7, True), (20, 59, -0.1, False)])
+
+    def test_a_title_printed_a_line_early(self):
+        """September 2027: «9/9» comes before the last extreme of the 8th."""
+        data = {(9, 8): [(8, 29, 0.4, True), (13, 31, 0.6, True)], (9, 9): [(21, 59, 0.3, False), (0, 1, 0.3, False), (3, 4, 0.2, False)]}
+        self.assertEqual(len(ciram.early_titles(2027, data)), 1)
+        self.assertEqual(data[(9, 8)][-1], (21, 59, 0.3, False))
+        self.assertEqual(data[(9, 9)], [(0, 1, 0.3, False), (3, 4, 0.2, False)])
+        self.assertEqual(ciram.problems(2027, data), [])
+
+    def test_only_a_title_printed_early_is_mended(self):
+        late = {(9, 8): [(13, 31, 0.6, True), (22, 30, 0.3, False)], (9, 9): [(21, 59, 0.3, False), (0, 1, 0.3, False)]}      # not after the day before
+        middle = {(1, 23): [(9, 0, 0.5, True)], (1, 24): [(4, 59, 0.6, True), (13, 31, 0.5, True), (12, 16, 0.4, False)]}
+        for data in (late, middle):
+            self.assertEqual(ciram.early_titles(2027, data), [])
+            self.assertIn("fuera de orden", ciram.problems(2027, data)[0])
+
     def test_problems(self):
         ok = {(1, 1): [(2, 0, 0.5, True), (8, 0, 0.1, False)], (1, 2): [(0, 0, 0.5, True)]}
         self.assertEqual(ciram.problems(2026, ok), [])

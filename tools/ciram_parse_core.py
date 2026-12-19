@@ -14,6 +14,26 @@ def words(pdf):
 MAX_GAP_H = 16        # between two extremes in a row: a diurnal stretch of the table reaches 14.6 h
 
 
+def early_titles(year, data):
+    """Mends in place a day's title printed one line early in the table itself (2027: «9/9» comes before the
+    21:59 of the 8th): the first extreme, later than the rest of its day, goes to the end of the day before
+    if it comes after all of that one's. Returns what it moved, as readable lines."""
+    def minutes(r):
+        return r[0] * 60 + r[1]
+    out = []
+    for key in sorted(data):
+        rows = data[key]
+        rest = [minutes(r) for r in rows[1:]]
+        if not rest or rest != sorted(rest) or minutes(rows[0]) <= rest[-1]:
+            continue
+        d = dt.date(year, key[0], key[1]) - dt.timedelta(days=1)
+        before = data.get((d.month, d.day))
+        if d.year == year and before and minutes(before[-1]) < minutes(rows[0]):
+            out.append("%02d:%02d del %02d/%02d pasa al %02d/%02d: el título del día está un renglón antes" % (rows[0][0], rows[0][1], key[1], key[0], d.day, d.month))
+            before.append(rows.pop(0))
+    return out
+
+
 def problems(year, data):
     """What is wrong with a parsed table, as readable lines: an extreme read after a later one of its
     day (it landed on the wrong day) or two extremes in a row too far apart (some were lost)."""
@@ -93,7 +113,7 @@ def parse(pdf, verbose=False):
                     while j < len(items) and abs(items[j][1] - y) < 5 and not re.fullmatch(r"\d{1,2}:\d{2}", items[j][3]) and not re.fullmatch(r"\d{1,2}/\d{1,2}", items[j][3]):
                         rest += items[j][3]
                         j += 1
-                    hm = re.search(r"(▲|▼)\s*(-?\d+,\d)", rest)
+                    hm = re.search(r"(▲|▼)\s*(-?\d+[.,]\d)", rest)
                     if hm:
                         data[day].append((int(tm.group(1)), int(tm.group(2)), float(hm.group(2).replace(",", ".")), hm.group(1) == "▲"))
                     i = j
