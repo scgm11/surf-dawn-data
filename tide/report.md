@@ -1,13 +1,13 @@
 # Mareas: reporte del último build
 
-Generado 2026-12-15 11:52 UTC por `tools/tide/build_tides.py`. Años: 2026, 2027. Correcciones nodales: pyTMD `FES`.
+Generado 2026-12-19 18:34 UTC por `tools/tide/build_tides.py`. Años: 2026, 2027. Correcciones nodales: pyTMD `FES`.
 
 ## Resumen
 
 - Puertos nuevos: 441 (got 168, imi 9, jma 10, linz 20, noaa 61, ticon 173); más los 4 de Uruguay y Brasil, sin cambios.
 - Regiones con puerto: 214 de 214 (más UY-CAN, UY-MAL, UY-ROC, BR-SC-FLN y BR-SC-SUL, congeladas); sin puerto: 0.
-- Picos con puerto: 2448 de 2545.
-- Archivos: 11025, 29.2 MB (cada mes ≤ 6144 bytes; el mayor: 4096).
+- Picos con puerto: 2451 de 2549.
+- Archivos: 11025, 29.1 MB (cada mes ≤ 6144 bytes; el mayor: 4096).
 - Marine Institute: datum `LAT`; predicciones hasta 2029-01-01T00:20:00Z.
 
 ## Validación TICON-3 vs NOAA
@@ -242,7 +242,6 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 | linz-anawhata | linz:Anawhata | Anawhata | Chart Datum (LINZ) | 20..340 | — | 3.1 |
 | linz-ben-gunn-wharf | linz:Ben Gunn Wharf | Ben Gunn Wharf | Chart Datum (LINZ) | 10..259 | — | 3.4 |
 | linz-castlepoint | linz:Castlepoint | Castlepoint | Chart Datum (LINZ) | 0..180 | — | 2.6 |
-| linz-dargaville | linz:Dargaville | Dargaville | Chart Datum (LINZ) | 50..450 | — | 6.8 |
 | linz-dog-island | linz:Dog Island | Dog Island | Chart Datum (LINZ) | 40..330 | — | 2.8 |
 | linz-gisborne | linz:Gisborne | Gisborne | Chart Datum (LINZ) | 40..220 | — | 2.7 |
 | linz-green-island | linz:Green Island | Green Island | Chart Datum (LINZ) | 0..227 | — | 2.7 |
@@ -252,6 +251,7 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 | linz-marsden-point | linz:Marsden Point | Marsden Point | Chart Datum (LINZ) | 30..300 | — | 2.9 |
 | linz-moturiki-island | linz:Moturiki Island | Moturiki Island | Chart Datum (LINZ) | 10..220 | — | 2.8 |
 | linz-new-brighton-pier | linz:New Brighton Pier | New Brighton Pier | Chart Datum (LINZ) | 20..259 | — | 3.7 |
+| linz-omaha-bridge | linz:Omaha Bridge | Omaha Bridge | Chart Datum (LINZ) | 20..290 | — | 3.2 |
 | linz-paratutae-island | linz:Paratutae Island | Paratutae Island | Chart Datum (LINZ) | 20..360 | — | 3.3 |
 | linz-port-ohope-wharf | linz:Port Ōhope Wharf | Port Ōhope Wharf | Chart Datum (LINZ) | 0..210 | — | 2.9 |
 | linz-port-taranaki | linz:Port Taranaki | Port Taranaki | Chart Datum (LINZ) | 10..390 | — | 3.4 |
@@ -1185,12 +1185,14 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 - `got-91ed50` GOT5.6 24.366S 113.406E (AU-WA-GAS) — modelo global GOT5.6: 1 picos a 0.0–0.0 km, radio 10 km
 - Descartadas: `ticon-d814a1` 64 km, cruza 35 km de tierra
 
-### NZ-NTL — Northland (14 picos)
+### NZ-NTL — Northland y Auckland este (18 picos)
 
+- `linz-marsden-point` Marsden Point — oficial, misma costa: 8 picos a 6.8–40 km, radio 50 km (niveles 1,3)
 - `linz-ben-gunn-wharf` Ben Gunn Wharf — oficial, cruzando tierra: 7 picos a 24–59 km, radio 70 km
-- `linz-marsden-point` Marsden Point — oficial, misma costa: 6 picos a 6.8–31 km, radio 41 km (niveles 1,3)
-- `linz-dargaville` Dargaville — oficial, cruzando tierra: 1 picos a 11–11 km, radio 22 km
-- Descartadas: `ticon-563267` 6.8 km, cruza 65 km de tierra; `linz-whangaroa` 7.1 km, fuera por el tope de 3 puertos (nivel 3); `linz-whangarei` 19 km, fuera por el tope de 3 puertos (nivel 3); `linz-town-basin` 22 km, fuera por el tope de 3 puertos (nivel 3)
+- `linz-omaha-bridge` Omaha Bridge — oficial, misma costa: 2 picos a 6.4–30 km, radio 40 km
+- Sin puerto (Open-Meteo): BAYLYS BEACH (linz-dargaville a 11 km: fuera por el tope de 3 puertos)
+- Radios superpuestos (el reloj toma el puerto más cercano que lo cubre): TE ARAI → linz-omaha-bridge, FORESTRY → linz-omaha-bridge
+- Descartadas: `linz-weiti-river-entrance` 5.6 km, fuera por el tope de 3 puertos (nivel 3); `ticon-563267` 6.8 km, cruza 65 km de tierra; `linz-whangaroa` 7.1 km, fuera por el tope de 3 puertos (nivel 3); `linz-leigh` 10 km, fuera por el tope de 3 puertos (nivel 1)
 
 ### NZ-AKL — Auckland oeste (9 picos)
 

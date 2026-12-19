@@ -5,7 +5,7 @@ IMI: 38 stations (datum LAT)
 LINZ: 87 ports with CSV
 TICON-3: 3457 gauges {'Coastal': 2782, 'Lake': 132, 'River': 543}
 TICON-3: 2782 Coastal gauges, 2278 after merging duplicates within 1 km
-catalogs: 3902 stations in 40 s
+catalogs: 3902 stations in 59 s
 validación 9410230 La Jolla (Scripps Institution Wharf), CA: TICON gesla.usgs a 0.02 km, 35428 días; RMS FES 1.8 GOT 1.8 perth3 1.8 OTIS 1.8
 validación 1612340 HONOLULU, HI: TICON gesla.meds a 0.48 km, 39293 días; RMS FES 1.8 GOT 1.8 perth3 1.8 OTIS 1.8
 validación 9414290 SAN FRANCISCO (Golden Gate), CA: TICON gesla.jodc_jma a 0.04 km, 45167 días; RMS FES 3.5 GOT 3.5 perth3 3.6 OTIS 3.6
@@ -97,7 +97,6 @@ pass 1: 273 ports for 157 regions
   linz-anawhata    linz     20.. 340 cm  Anawhata
   linz-ben-gunn-wharf linz     10.. 259 cm  Ben Gunn Wharf
   linz-castlepoint linz      0.. 180 cm  Castlepoint
-  linz-dargaville  linz     50.. 450 cm  Dargaville
   linz-dog-island  linz     40.. 330 cm  Dog Island
   linz-gisborne    linz     40.. 220 cm  Gisborne
   linz-green-island linz      0.. 227 cm  Green Island
@@ -107,6 +106,7 @@ pass 1: 273 ports for 157 regions
   linz-marsden-point linz     30.. 300 cm  Marsden Point
   linz-moturiki-island linz     10.. 220 cm  Moturiki Island
   linz-new-brighton-pier linz     20.. 259 cm  New Brighton Pier
+  linz-omaha-bridge linz     20.. 290 cm  Omaha Bridge
   linz-paratutae-island linz     20.. 360 cm  Paratutae Island
   linz-port-taranaki linz     10.. 390 cm  Port Taranaki
   linz-port-ohope-wharf linz      0.. 210 cm  Port Ōhope Wharf
@@ -475,4 +475,5 @@ validación GOT5.6 imbituba Porto de Imbituba (DHN): RMS 7.4 cm, rango 100 cm, m
 validación GOT5.6 la-paloma La Paloma (SOHMA): RMS 9.9 cm, rango 74 cm, modelo/oficial 1.03
 validación GOT5.6 montevideo Montevideo (SOHMA): RMS 7.7 cm, rango 97 cm, modelo/oficial 0.86
 validación GOT5.6 punta-del-este Punta del Este (SOHMA): RMS 7.3 cm, rango 61 cm, modelo/oficial 0.84
-done: 441 ports, 214 regions with ports, 2448/2545 spots, 11025 files 29.2 MB, 391 s
+removing tide/linz-dargaville (no region uses it)
+done: 441 ports, 214 regions with ports, 2451/2549 spots, 11025 files 29.1 MB, 469 s
