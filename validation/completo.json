@@ -1,5 +1,28 @@
 {
- "date": "2026-12-19",
- "faltan": {},
+ "date": "2026-12-20",
+ "faltan": {
+  "era5": {
+   "NZ-NTL": [
+    "bajada en SHIPWRECK BAY, hoy la referencia es RED BEACH"
+   ]
+  },
+  "nivel": {
+   "NZ-NTL": [
+    "linz-omaha-bridge sin rayas"
+   ]
+  },
+  "salinidad": {
+   "NZ-AKL": [
+    "MAORI BAY: sin la historia"
+   ],
+   "NZ-NTL": [
+    "TE ARAI: sin la historia",
+    "FORESTRY: sin la historia",
+    "TAWHARANUI: sin la historia",
+    "RED BEACH: sin la historia",
+    "TAKAPUNA: sin celda (estado.json)"
+   ]
+  }
+ },
  "skipped": []
 }
