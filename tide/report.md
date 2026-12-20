@@ -1,12 +1,12 @@
 # Mareas: reporte del último build
 
-Generado 2026-12-19 18:49 UTC por `tools/tide/build_tides.py`. Años: 2026, 2027. Correcciones nodales: pyTMD `FES`.
+Generado 2026-12-20 11:41 UTC por `tools/tide/build_tides.py`. Años: 2026, 2027. Correcciones nodales: pyTMD `FES`.
 
 ## Resumen
 
 - Puertos nuevos: 441 (got 168, imi 9, jma 10, linz 20, noaa 61, ticon 173); más los 4 de Uruguay y Brasil, sin cambios.
 - Regiones con puerto: 214 de 214 (más UY-CAN, UY-MAL, UY-ROC, BR-SC-FLN y BR-SC-SUL, congeladas); sin puerto: 0.
-- Picos con puerto: 2452 de 2550.
+- Picos con puerto: 2453 de 2551.
 - Archivos: 11025, 29.1 MB (cada mes ≤ 6144 bytes; el mayor: 4096).
 - Marine Institute: datum `LAT`; predicciones hasta 2029-01-01T00:20:00Z.
 
@@ -1185,14 +1185,14 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 - `got-91ed50` GOT5.6 24.366S 113.406E (AU-WA-GAS) — modelo global GOT5.6: 1 picos a 0.0–0.0 km, radio 10 km
 - Descartadas: `ticon-d814a1` 64 km, cruza 35 km de tierra
 
-### NZ-NTL — Northland y Auckland este (18 picos)
+### NZ-NTL — Northland y Auckland este (19 picos)
 
 - `linz-marsden-point` Marsden Point — oficial, misma costa: 8 picos a 6.8–40 km, radio 50 km (niveles 1,3)
 - `linz-ben-gunn-wharf` Ben Gunn Wharf — oficial, cruzando tierra: 7 picos a 24–59 km, radio 70 km
-- `linz-omaha-bridge` Omaha Bridge — oficial, misma costa: 2 picos a 6.4–30 km, radio 40 km
+- `linz-omaha-bridge` Omaha Bridge — oficial, misma costa: 3 picos a 6.4–50 km, radio 60 km
 - Sin puerto (Open-Meteo): BAYLYS BEACH (linz-dargaville a 11 km: fuera por el tope de 3 puertos)
 - Radios superpuestos (el reloj toma el puerto más cercano que lo cubre): TE ARAI → linz-omaha-bridge, FORESTRY → linz-omaha-bridge
-- Descartadas: `linz-weiti-river-entrance` 5.6 km, fuera por el tope de 3 puertos (nivel 3); `ticon-563267` 6.8 km, cruza 65 km de tierra; `linz-whangaroa` 7.1 km, fuera por el tope de 3 puertos (nivel 3); `linz-leigh` 10 km, fuera por el tope de 3 puertos (nivel 1)
+- Descartadas: `linz-weiti-river-entrance` 5.6 km, fuera por el tope de 3 puertos (nivel 3); `ticon-563267` 6.8 km, cruza 65 km de tierra; `ticon-c2422a` 6.8 km, cruza 27 km de tierra; `linz-auckland` 6.8 km, fuera por el tope de 3 puertos (nivel 1)
 
 ### NZ-AKL — Auckland oeste (10 picos)
 
