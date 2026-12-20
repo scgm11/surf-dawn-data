@@ -520,6 +520,21 @@ agregar archivos no se toma.
 dos. Los archivos están en `marcas/` y llevan en el nombre el comienzo del md5 del original: una imagen nueva es un
 archivo nuevo, y un teléfono puede guardar el que bajó sin preguntar si cambió.
 
+## Cámaras en vivo: `camaras/camaras.json` (teléfonos)
+
+```json
+[{"spot": "UY-MAL/PLAYA GRANDE", "name": "SkylineWebcams", "url": "https://www.skylinewebcams.com/en/webcam/uruguay/maldonado/piriapolis/playa-grande.html"},
+ {"spot": "PE-LLB/CHICAMA", "name": "SkylineWebcams · Playa", "url": "https://www.skylinewebcams.com/webcam/peru/department-of-la-libertad/ascope-province/playa-de-chicama.html"}]
+```
+
+El botón «Cámara en vivo» de la página de un pico, en el iPhone y en Android: abre la página de la cámara, la de su
+dueño, en el navegador (la app la enlaza, nunca la incrusta). `spot` es el id del pico (`REGIÓN/nombre`, como en
+`seeds/spots/<REGIÓN>.csv`), `name` lo que dice el menú cuando el pico tiene más de una (distinto en cada una) y `url`
+la página, en https. Solo cámaras que cualquiera ve gratis y sin cuenta. Para sumar o sacar una: cambiar esta lista y
+subirla a `main`; `tools/check_camaras.py` la revisa (lo corre «Logos y portadas», que además pone al día
+`novedades.json`), y los teléfonos la toman la próxima vez que se abren. Una cámara mal escrita la saltean; una lista que
+no se lee, o mientras no la bajaron, muestran la que traen (la de la versión de la app).
+
 ## Qué cambió: `novedades.json` (teléfonos)
 
 ```json
@@ -531,7 +546,8 @@ archivo nuevo, y un teléfono puede guardar el que bajó sin preguntar si cambi�
 ```
 
 Cuándo cambió (`t`, segundos UTC) cada lista que miran los teléfonos: `fotos` (`fotos/*.json`), `clases`
-(`clases/escuelas.json`), `marcas` (`marcas/marcas.json`) y `picos` (`spots/idx.json` y `spots/idx/`). Un teléfono pide
+(`clases/escuelas.json`), `marcas` (`marcas/marcas.json`), `picos` (`spots/idx.json` y `spots/idx/`) y `camaras`
+(`camaras/camaras.json`). Un teléfono pide
 este archivo al abrirse, a lo sumo cada 10 minutos, y baja solo la lista que cambió desde que la leyó; una leída menos de
 30 minutos después del cambio la vuelve a pedir, porque GitHub Pages guarda cada archivo 10 minutos. Por las dudas mira
 igual las tres primeras una vez por día y los picos una vez por semana. `h` es lo que dicen los archivos, para que
