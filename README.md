@@ -20,6 +20,7 @@ verificación de Search Console: no borrarlo.
 | `models.csv` | Los modelos elegidos por región (el resto usa la regla por defecto) | a mano, desde `validation/models-suggested.csv` |
 | `normals/` | Lo normal de cada región para Cómo viene en el iPhone: cuántos días de cada mes dan olas (`normals.json`) | la app, con las respuestas de ERA5 que baja `tools/era5_normals.py` (Action `era5.yml`, release `era5`) |
 | `salinidad/` | El agua dulce cerca de cada pico (`bocas.json`) para la salinidad del mar de los teléfonos, que va en los releases `salinidad` (el día de cada zona) y `salinidad-historia` (cada día desde 2010) | `tools/agua_dulce.py` (a mano); los releases, `tools/salinidad.py` (Action `viento.yml`) |
+| `novedades.json` | Cuándo cambió cada lista que miran los teléfonos: piden este archivo y bajan solo lo que cambió | `tools/novedades.py` (Actions `zones.yml` y `marcas.yml`) |
 | `seeds/` | Las tablas de las que sale todo: continentes, países, regiones y picos | a mano ([`seeds/README.md`](seeds/README.md)) |
 | `manual/` | El manual de las apps en PDF, el link público de la tienda Connect IQ: en español ([`manual/Surf-Dawn-manual.pdf`](https://scgm11.github.io/surf-dawn-data/manual/Surf-Dawn-manual.pdf)) y en inglés ([`manual/Surf-Dawn-manual-en.pdf`](https://scgm11.github.io/surf-dawn-data/manual/Surf-Dawn-manual-en.pdf)) | copiado de `docs/Surf-Dawn-manual.pdf` del repo de las apps en cada versión de la tienda |
 

@@ -519,3 +519,21 @@ agregar archivos no se toma.
 `fotos` va por el `id` del fotógrafo y `clases` por el de la escuela o el coach; cada uno con `logo`, `cover` o los
 dos. Los archivos están en `marcas/` y llevan en el nombre el comienzo del md5 del original: una imagen nueva es un
 archivo nuevo, y un teléfono puede guardar el que bajó sin preguntar si cambió.
+
+## Qué cambió: `novedades.json` (teléfonos)
+
+```json
+{"v": 1,
+ "fotos": {"t": 1797276388, "h": "0b1c2d3e4f5a"},
+ "clases": {"t": 1797766423, "h": "77aa01bc2d3e"},
+ "marcas": {"t": 1797766371, "h": "3fa9c2e15b6d"},
+ "picos": {"t": 1797767099, "h": "9e8d7c6b5a4f"}}
+```
+
+Cuándo cambió (`t`, segundos UTC) cada lista que miran los teléfonos: `fotos` (`fotos/*.json`), `clases`
+(`clases/escuelas.json`), `marcas` (`marcas/marcas.json`) y `picos` (`spots/idx.json` y `spots/idx/`). Un teléfono pide
+este archivo al abrirse, a lo sumo cada 10 minutos, y baja solo la lista que cambió desde que la leyó; una leída menos de
+30 minutos después del cambio la vuelve a pedir, porque GitHub Pages guarda cada archivo 10 minutos. Por las dudas mira
+igual las tres primeras una vez por día y los picos una vez por semana. `h` es lo que dicen los archivos, para que
+`tools/novedades.py` sepa si cambiaron. Lo corren `zones.yml` y `marcas.yml` al publicar; después de cambiar una lista a
+mano, mirar que «Logos y portadas» haya terminado bien. Las versiones de las apps sin esto siguen pidiendo cada lista.

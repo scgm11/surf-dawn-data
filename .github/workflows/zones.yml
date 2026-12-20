@@ -93,4 +93,7 @@ jobs:
           # si otro run publicó mientras tanto, en un choque queda el spots/ de este run
           # (en un rebase, «theirs» es el commit que se está aplicando: el de este run)
           git pull --rebase -X theirs origin "${GITHUB_REF_NAME}"
+          python3 tools/novedades.py          # cuándo cambió el índice, para los teléfonos
+          git add novedades.json
+          git diff --cached --quiet || git commit -m "Novedades: $(date -u +%Y-%m-%d)"
           git push origin "HEAD:${GITHUB_REF_NAME}"
