@@ -523,14 +523,17 @@ archivo nuevo, y un teléfono puede guardar el que bajó sin preguntar si cambi�
 ## Cámaras en vivo: `camaras/camaras.json` (teléfonos)
 
 ```json
-[{"spot": "UY-MAL/PLAYA GRANDE", "name": "SkylineWebcams", "url": "https://www.skylinewebcams.com/en/webcam/uruguay/maldonado/piriapolis/playa-grande.html"},
- {"spot": "PE-LLB/CHICAMA", "name": "SkylineWebcams · Playa", "url": "https://www.skylinewebcams.com/webcam/peru/department-of-la-libertad/ascope-province/playa-de-chicama.html"},
+[{"spot": "UY-MAL/PLAYA GRANDE", "name": "SkylineWebcams", "url": "https://www.skylinewebcams.com/en/webcam/uruguay/maldonado/piriapolis/playa-grande.html#live"},
+ {"spot": "PE-LLB/CHICAMA", "name": "SkylineWebcams · Playa", "url": "https://www.skylinewebcams.com/webcam/peru/department-of-la-libertad/ascope-province/playa-de-chicama.html#live"},
  {"spot": "AR-BAN/SAN BERNARDO", "name": "YouTube · Paseos y Turismo", "url": "https://www.youtube.com/watch?v=ONhWpU8JbWQ", "youtube": "ONhWpU8JbWQ"}]
 ```
 
 El botón «Cámara en vivo» de la página de un pico, en el iPhone y en Android. Con `youtube` (el id del directo, los 11
 caracteres de su dirección), la app muestra el video en una página suya, con el reproductor de YouTube: solo en las que
 su dueño deja incrustar. Sin `youtube`, abre la página de la cámara, la de su dueño, en el navegador, sin incrustarla.
+Si en esa página el video queda más abajo de la primera pantalla, `url` termina en el lugar donde está: el id de un
+elemento (`#live`), un texto de al lado (`#:~:text=Live%20video`) o los dos juntos (`#id:~:text=…`: el id, si no encuentra
+el texto), así se abre con el video a la vista.
 Si un directo se reinicia con otro id, cambiar `youtube` acá. `spot` es el id del pico (`REGIÓN/nombre`, como en
 `seeds/spots/<REGIÓN>.csv`), `name` lo que dice el menú cuando el pico tiene más de una (distinto en cada una) y `url`
 la página, en https. Solo cámaras que cualquiera ve gratis y sin cuenta. Para sumar o sacar una: cambiar esta lista y
