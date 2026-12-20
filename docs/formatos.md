@@ -524,11 +524,14 @@ archivo nuevo, y un teléfono puede guardar el que bajó sin preguntar si cambi�
 
 ```json
 [{"spot": "UY-MAL/PLAYA GRANDE", "name": "SkylineWebcams", "url": "https://www.skylinewebcams.com/en/webcam/uruguay/maldonado/piriapolis/playa-grande.html"},
- {"spot": "PE-LLB/CHICAMA", "name": "SkylineWebcams · Playa", "url": "https://www.skylinewebcams.com/webcam/peru/department-of-la-libertad/ascope-province/playa-de-chicama.html"}]
+ {"spot": "PE-LLB/CHICAMA", "name": "SkylineWebcams · Playa", "url": "https://www.skylinewebcams.com/webcam/peru/department-of-la-libertad/ascope-province/playa-de-chicama.html"},
+ {"spot": "AR-BAN/SAN BERNARDO", "name": "YouTube · Paseos y Turismo", "url": "https://www.youtube.com/watch?v=ONhWpU8JbWQ", "youtube": "ONhWpU8JbWQ"}]
 ```
 
-El botón «Cámara en vivo» de la página de un pico, en el iPhone y en Android: abre la página de la cámara, la de su
-dueño, en el navegador (la app la enlaza, nunca la incrusta). `spot` es el id del pico (`REGIÓN/nombre`, como en
+El botón «Cámara en vivo» de la página de un pico, en el iPhone y en Android. Con `youtube` (el id del directo, los 11
+caracteres de su dirección), la app muestra el video en una página suya, con el reproductor de YouTube: solo en las que
+su dueño deja incrustar. Sin `youtube`, abre la página de la cámara, la de su dueño, en el navegador, sin incrustarla.
+Si un directo se reinicia con otro id, cambiar `youtube` acá. `spot` es el id del pico (`REGIÓN/nombre`, como en
 `seeds/spots/<REGIÓN>.csv`), `name` lo que dice el menú cuando el pico tiene más de una (distinto en cada una) y `url`
 la página, en https. Solo cámaras que cualquiera ve gratis y sin cuenta. Para sumar o sacar una: cambiar esta lista y
 subirla a `main`; `tools/check_camaras.py` la revisa (lo corre «Logos y portadas», que además pone al día

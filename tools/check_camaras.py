@@ -2,7 +2,7 @@
 
 Revisa que se lea como la leen las apps: una lista de {"spot", "name", "url"}, cada pico con su id de las semillas
 (REGIÓN/nombre, como en seeds/spots/<REGIÓN>.csv), la página en https y, en un mismo pico, un nombre distinto por
-cámara (es lo que dice el menú). Una cámara mal escrita la saltean las apps; una lista que no se lee, también: muestran
+cámara (es lo que dice el menú). "youtube", el id del video en vivo, va solo en las que su dueño deja incrustar. Una cámara mal escrita la saltean las apps; una lista que no se lee, también: muestran
 la que traen.
 
     python3 tools/check_camaras.py
@@ -11,6 +11,7 @@ import csv
 import glob
 import json
 import os
+import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -38,6 +39,8 @@ def problems(cams, ids):
             out.append("%d: no hay pico %s en seeds/spots" % (i, c["spot"]))
         if not c["url"].startswith("https://"):
             out.append("%d: la página no es https: %s" % (i, c["url"]))
+        if "youtube" in c and not re.fullmatch(r"[A-Za-z0-9_-]{11}", str(c["youtube"])):
+            out.append("%d: youtube no es el id de un video: %s" % (i, c["youtube"]))
         if (c["spot"], c["name"]) in seen:
             out.append("%d: %s ya tiene una cámara llamada %s" % (i, c["spot"], c["name"]))
         seen.add((c["spot"], c["name"]))
