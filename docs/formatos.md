@@ -541,6 +541,20 @@ subirla a `main`; `tools/check_camaras.py` la revisa (lo corre «Logos y portada
 `novedades.json`), y los teléfonos la toman la próxima vez que se abren. Una cámara mal escrita la saltean; una lista que
 no se lee, o mientras no la bajaron, muestran la que traen (la de la versión de la app).
 
+## Videos de los picos: `videos/videos.json` (teléfonos)
+
+```json
+[{"spot": "UY-MAL/LA POSTA", "name": "LA POSTA · Surf Dawn", "url": "https://www.youtube.com/watch?v=abcdefghijk", "youtube": "abcdefghijk"}]
+```
+
+El botón del video en la barra de la página de un pico, en el iPhone y en Android: un video de YouTube del pico, que la
+app muestra en una página suya con el reproductor de YouTube, como una cámara que se puede incrustar. El mismo formato
+que `camaras/camaras.json`: `spot` es el id del pico, `name` lo que dice debajo del video (distinto en cada video de un
+mismo pico), `url` la página del video en YouTube y `youtube` su id (los 11 caracteres de su dirección). Un pico sin
+video no muestra el botón. Para sumar uno: una línea en esta lista, subida a `main`; `python3 tools/check_camaras.py
+videos/videos.json` la revisa, y los teléfonos la toman la próxima vez que se abren, sin versión nueva. Un video mal
+escrito lo saltean; una lista que no se lee, o mientras no la bajaron, muestran la que traen.
+
 ## Qué cambió: `novedades.json` (teléfonos)
 
 ```json
@@ -548,12 +562,14 @@ no se lee, o mientras no la bajaron, muestran la que traen (la de la versión de
  "fotos": {"t": 1797276388, "h": "0b1c2d3e4f5a"},
  "clases": {"t": 1797766423, "h": "77aa01bc2d3e"},
  "marcas": {"t": 1797766371, "h": "3fa9c2e15b6d"},
- "picos": {"t": 1797767099, "h": "9e8d7c6b5a4f"}}
+ "picos": {"t": 1797767099, "h": "9e8d7c6b5a4f"},
+ "camaras": {"t": 1797807835, "h": "e7bd4065977a"},
+ "videos": {"t": 1797871113, "h": "5c1d2e3f4a5b"}}
 ```
 
 Cuándo cambió (`t`, segundos UTC) cada lista que miran los teléfonos: `fotos` (`fotos/*.json`), `clases`
-(`clases/escuelas.json`), `marcas` (`marcas/marcas.json`), `picos` (`spots/idx.json` y `spots/idx/`) y `camaras`
-(`camaras/camaras.json`). Un teléfono pide
+(`clases/escuelas.json`), `marcas` (`marcas/marcas.json`), `picos` (`spots/idx.json` y `spots/idx/`), `camaras`
+(`camaras/camaras.json`) y `videos` (`videos/videos.json`). Un teléfono pide
 este archivo al abrirse, a lo sumo cada 10 minutos, y baja solo la lista que cambió desde que la leyó; una leída menos de
 30 minutos después del cambio la vuelve a pedir, porque GitHub Pages guarda cada archivo 10 minutos. Por las dudas mira
 igual las tres primeras una vez por día y los picos una vez por semana. `h` es lo que dicen los archivos, para que

@@ -1,11 +1,13 @@
-"""camaras/camaras.json: las cámaras en vivo de los picos que muestran los teléfonos (docs/formatos.md, «Cámaras»).
+"""camaras/camaras.json: las cámaras en vivo de los picos que muestran los teléfonos (docs/formatos.md, «Cámaras»), y
+videos/videos.json, los videos de los picos, que tienen el mismo formato («Videos de los picos»).
 
 Revisa que se lea como la leen las apps: una lista de {"spot", "name", "url"}, cada pico con su id de las semillas
 (REGIÓN/nombre, como en seeds/spots/<REGIÓN>.csv), la página en https y, en un mismo pico, un nombre distinto por
 cámara (es lo que dice el menú). "youtube", el id del video en vivo, va solo en las que su dueño deja incrustar. Una cámara mal escrita la saltean las apps; una lista que no se lee, también: muestran
 la que traen.
 
-    python3 tools/check_camaras.py
+    python3 tools/check_camaras.py                        # las cámaras
+    python3 tools/check_camaras.py videos/videos.json     # los videos
 """
 import csv
 import glob
@@ -47,20 +49,21 @@ def problems(cams, ids):
     return out
 
 
-def main(root=ROOT):
+def main(root=ROOT, file=FILE):
     try:
-        with open(os.path.join(root, FILE), encoding="utf-8") as f:
+        with open(os.path.join(root, file), encoding="utf-8") as f:
             cams = json.load(f)
     except (OSError, ValueError) as e:
-        print("::error::%s no se lee: %s" % (FILE, e))
+        print("::error::%s no se lee: %s" % (file, e))
         return 1
     bad = problems(cams, spot_ids(root))
     for p in bad:
-        print("::error::%s %s" % (FILE, p))
+        print("::error::%s %s" % (file, p))
     if not bad:
-        print("%s: %d cámaras en %d picos" % (FILE, len(cams), len({c["spot"] for c in cams})))
+        print("%s: %d %s en %d picos" % (file, len(cams), "cámaras" if file == FILE else "videos",
+                                         len({c["spot"] for c in cams})))
     return 1 if bad else 0
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(main(file=sys.argv[1] if len(sys.argv) > 1 else FILE))

@@ -13,6 +13,7 @@ on:
       - "clases/escuelas.json"
       - "fotos/**"
       - "camaras/camaras.json"
+      - "videos/videos.json"
 # Lo de Drive no es de confianza: el trabajo que copia (abre las imágenes con Pillow) no puede escribir en el repo, y el
 # que publica no abre ninguna imagen: revisa marcas/ (tools/marcas.py --check) y sube solo eso.
 permissions: {}
@@ -88,6 +89,7 @@ jobs:
           git config user.name "surf-dawn-bot"
           git config user.email "actions@users.noreply.github.com"
           python3 tools/check_camaras.py || echo "::warning::camaras/camaras.json tiene errores: las apps saltean esas cámaras"
+          python3 tools/check_camaras.py videos/videos.json || echo "::warning::videos/videos.json tiene errores: las apps saltean esos videos"
           for i in 1 2 3 4 5; do
             git fetch origin "${GITHUB_REF_NAME}" && git reset --hard FETCH_HEAD
             python3 tools/novedades.py
