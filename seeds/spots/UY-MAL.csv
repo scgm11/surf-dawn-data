@@ -12,7 +12,11 @@ OCEAN PARK,-34.8787,-55.1115,B,V,osm:relation/2511685,nosnap facing=174,
 TÍO TOM,-34.8783,-55.0791,B,V,local,nosnap facing=183,Chihuahua; la orilla frente al parador Tío Tom. Satélite 2026-11-18: estaba 290 m al O
 PUNTA DEL CHILENO,-34.9126,-55.015,B,V,local,nosnap facing=147,v1 (spots.json 2026-10)
 MAILHOS,-34.9585,-54.9455,B,K,osm:way/516420469,nosnap facing=304 swell=225,Punta del Este; muelle de Mailhos en la Mansa; abierto solo al O: anda con el swell del SO que da la vuelta (el usuario 2026-11-19: con el del SE no entra)
-LA VIRGEN,-34.9648,-54.9402,P,V,local,nosnap facing=139 wave=-35.0;-54.75,las piedras frente a la imagen de la Virgen de la Candelaria. Satélite 2026-11-18: la v1 de 2026-10 lo ponía 190 m al SO en la rambla
+SOYP,-34.9638,-54.9540,R,V,local,nosnap facing=345 swell=225,"reef de piedra: izquierda en la esquina NO de la península, al oeste de la playita de La Marea; como MAILHOS anda con el swell que dobla la península. Flecha del usuario (2026-12-21)"
+PATORA,-34.9712,-54.9544,R,V,local,nosnap facing=270,"reef de piedra: izquierda en la costa oeste de la península frente a la calle Los Sargos. Flecha del usuario (2026-12-21)"
+SHIT POINT,-34.9727,-54.9504,R,V,local,nosnap facing=105 wave=-35.0;-54.75,"reef de piedra: derecha en la costa este de la península, del otro lado de la calle Los Sargos. Flecha del usuario (2026-12-21)"
+LA VIRGEN,-34.9656,-54.9404,P,V,local,nosnap facing=207 swell=137 wave=-35.0;-54.75,"izquierda en la cara sur de la punta de la Virgen (Punta Cacho), del otro lado de EL MARTILLO: marca del usuario (2026-12-21). Antes en las piedras de la punta misma mirando a 139; la v1 de 2026-10 lo ponía 190 m al SO en la rambla"
+EL MARTILLO,-34.9649,-54.9388,P,V,local,nosnap facing=68 swell=137 wave=-35.0;-54.75,"derecha en la cara este de la punta de la Virgen (Punta Cacho), del lado de EL EMIR: marca del usuario (2026-12-21)"
 EL EMIR,-34.9629,-54.94,B,V,local,nosnap facing=118 swell=137 wave=-35.0;-54.75,"v1 (spots.json 2026-10); en la curva junto a la Punta la orilla mira al ESE: el mar se mide como en LOS DEDOS y LA OLLA (2026-12-14)"
 LOS DEDOS,-34.9600,-54.9377,B,V,local,nosnap facing=135 wave=-35.0;-54.75,"en el agua frente al final de la calle 31 (Emilio Inzaurraga), 240 m al SSO de la escultura de La Mano (el usuario 2026-11-23: «va al final de la calle 31»). La v1 de 2026-10 lo ponía 280 m al NE, pasando la mano"
 LA OLLA,-34.9555,-54.9302,P,V,local,nosnap facing=137 wave=-35.0;-54.75,"la punta de piedra de la Brava entre La Mano y Zorba (el usuario 2026-11-23: «la punta de piedra a la izquierda es La Olla»; se ve en el satélite). La v1 de 2026-10 lo ponía 200 m al NE en la arena, casi en Zorba"
@@ -20,6 +24,7 @@ ZORBA,-34.9540,-54.9290,B,V,local,nosnap facing=133 wave=-35.0;-54.75,"donde la 
 LA PLAGE,-34.9436,-54.9142,B,V,local,nosnap facing=148 wave=-35.0;-54.75,frente al parador La Plage (Parada 12 de la Brava; medido en el satélite 2026-11-18: la v1 de 2026-10 lo ponía en la orilla 150 m al SO)
 PARADA 20,-34.9355,-54.9003,B,V,local,nosnap facing=145 wave=-35.0;-54.75,v1 (spots.json 2026-10)
 PARADA 30,-34.9246,-54.8801,B,V,local,nosnap facing=158 wave=-35.0;-54.75,la arena frente al parador de la Parada 30. Satélite 2026-11-18: la v1 de 2026-10 lo ponía 220 m al E
+EL PENDORCHO,-34.9248,-54.8758,P,V,local,nosnap facing=145 wave=-35.0;-54.75,"punta de piedra 400 m al E de la Parada 30: derecha del lado de La Barra e izquierda del de Punta del Este (el usuario 2026-12-21); ubicada en el satélite y en una toma de dron de @vistaleste"
 LA BOCA,-34.9195,-54.8664,B,V,local,nosnap facing=145,v1 (spots.json 2026-10)
 LA MARTINEZ,-34.9168,-54.8625,B,V,local,nosnap facing=150,La Barra; la playita entre la boca y La Posta del otro lado de la salida (el usuario). Satélite 2026-11-18: la v1 de 2026-10 lo ponía 80 m mar adentro
 LA POSTA,-34.9167,-54.8586,B,V,local,nosnap facing=181,v1 (spots.json 2026-10)
