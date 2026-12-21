@@ -1,5 +1,5 @@
 UY-CAN      16 spots  1026 bytes  vaa60ce
-UY-MAL      31 spots  1895 bytes  v2c5a69
+UY-MAL      36 spots  2185 bytes  va52fe5
 UY-ROC      28 spots  1586 bytes  vf5cf40
 AR-MDP      22 spots  1303 bytes  v9914be
 AR-BAN      16 spots  1169 bytes  vd466e7
@@ -262,4 +262,4 @@ warning: PT-AZO/PRAIA DA VITÓRIA: no direction open to the sea from facing 140:
 warning: GB-WAL: ncep_gfswave016 has no waves near 4 spots: ncep_gfswave025
 warning: IE-SW/VENTRY: no direction open to the sea from facing 198: check the facing (no shelter)
 warning: NL-ALL: ncep_gfswave016 has no waves near 9 spots: ncep_gfswave025
-219 regions, 2646 spots, 0 errors, 45 warnings
+219 regions, 2651 spots, 0 errors, 45 warnings
