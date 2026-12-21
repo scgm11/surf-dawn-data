@@ -1,14 +1,14 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "faltan": {
-  "era5": {
-   "NZ-NTL": [
-    "bajada en SHIPWRECK BAY, hoy la referencia es RED BEACH"
-   ]
-  },
   "nivel": {
    "NZ-NTL": [
     "linz-omaha-bridge sin rayas"
+   ]
+  },
+  "normal": {
+   "NZ-NTL": [
+    "ERA5 bajado el 2026-12-21, lo normal es del 2026-12-19"
    ]
   },
   "salinidad": {
@@ -20,7 +20,7 @@
     "FORESTRY: sin la historia",
     "TAWHARANUI: sin la historia",
     "RED BEACH: sin la historia",
-    "TAKAPUNA: sin celda (estado.json)"
+    "TAKAPUNA: sin la historia"
    ]
   }
  },
