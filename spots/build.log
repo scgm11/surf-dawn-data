@@ -8,7 +8,6 @@ BR-RS       18 spots  1213 bytes  v2616bd
 BR-RS-SUL    2 spots   359 bytes  vc55832
 BR-SC-FLN   14 spots  1039 bytes  ve9aa53
 BR-SC-SUL    6 spots   551 bytes  v18bda9
-  osmdata: 884752 coastline pieces
 BR-SC-LAG   11 spots   850 bytes  v10cbca
 BR-SC-NOR   20 spots  1345 bytes  v096f4b
 BR-SP       30 spots  1629 bytes  v92870c
@@ -200,7 +199,7 @@ PT-ERI       9 spots   622 bytes  v982ca1
 PT-LIS      15 spots   908 bytes  v8c594a
 PT-ALG      18 spots  1134 bytes  vb5933a
 PT-AZO       8 spots   698 bytes  vd859c7
-PT-MAD       8 spots   706 bytes  ve3243f
+PT-MAD       8 spots   706 bytes  vd234eb
 GB-CON      28 spots  1730 bytes  v6c559c
 GB-DEV       9 spots   629 bytes  vceecd7
 GB-SOU       3 spots   435 bytes  vdf5838
