@@ -1,13 +1,13 @@
 # Mareas: reporte del último build
 
-Generado 2026-12-22 13:29 UTC por `tools/tide/build_tides.py`. Años: 2026, 2027. Correcciones nodales: pyTMD `FES`.
+Generado 2026-12-22 14:59 UTC por `tools/tide/build_tides.py`. Años: 2026, 2027. Correcciones nodales: pyTMD `FES`.
 
 ## Resumen
 
-- Puertos nuevos: 441 (got 168, imi 9, jma 10, linz 20, noaa 61, ticon 173); más los 4 de Uruguay y Brasil, sin cambios.
-- Regiones con puerto: 214 de 214 (más UY-CAN, UY-MAL, UY-ROC, BR-SC-FLN y BR-SC-SUL, congeladas); sin puerto: 0.
-- Picos con puerto: 2453 de 2551.
-- Archivos: 11025, 29.1 MB (cada mes ≤ 6144 bytes; el mayor: 4096).
+- Puertos nuevos: 442 (got 169, imi 9, jma 10, linz 20, noaa 61, ticon 173); más los 4 de Uruguay y Brasil, sin cambios.
+- Regiones con puerto: 215 de 215 (más UY-CAN, UY-MAL, UY-ROC, BR-SC-FLN y BR-SC-SUL, congeladas); sin puerto: 0.
+- Picos con puerto: 2464 de 2562.
+- Archivos: 11050, 29.2 MB (cada mes ≤ 6144 bytes; el mayor: 4096).
 - Marine Institute: datum `LAT`; predicciones hasta 2029-01-01T00:20:00Z.
 
 ## Validación TICON-3 vs NOAA
@@ -94,6 +94,7 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 | got-398b01 | got5.6:-36.078,-72.797 | GOT5.6 36.078S 72.797W (CL-MAU) | MSL+87 cm (modelo) | 6..192 | — | 1.1 |
 | got-39b84c | got5.6:0.569,97.734 | GOT5.6 0.569N 97.734E (ID-NIA) | MSL+51 cm (modelo) | 6..111 | — | 0.8 |
 | got-3c06e1 | got5.6:-8.145,-79.056 | GOT5.6 8.145S 79.056W (PE-LLB) | MSL+83 cm (modelo) | 5..161 | — | 1.0 |
+| got-4129a5 | got5.6:-28.483,-48.766 | GOT5.6 28.483S 48.766W (BR-SC-LAG) | MSL+59 cm (modelo) | 5..105 | — | 1.4 |
 | got-421e4e | got5.6:-29.386,-49.759 | GOT5.6 29.386S 49.759W (BR-RS) | MSL+53 cm (modelo) | 6..96 | — | 1.2 |
 | got-439ad8 | got5.6:-22.115,14.268 | GOT5.6 22.115S 14.268E (NA-ERO) | MSL+97 cm (modelo) | 6..189 | — | 1.1 |
 | got-442fe7 | got5.6:-22.944,-42.220 | GOT5.6 22.944S 42.220W (BR-RJL) | MSL+83 cm (modelo) | 5..146 | — | 1.1 |
@@ -526,6 +527,10 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 ### BR-RS-SUL — Rio Grande do Sul sur (2 picos)
 
 - `got-47f025` GOT5.6 33.743S 53.370W (BR-RS-SUL) — modelo global GOT5.6: 2 picos a 0.0–13 km, radio 24 km
+
+### BR-SC-LAG — Laguna y Farol de Santa Marta (11 picos)
+
+- `got-4129a5` GOT5.6 28.483S 48.766W (BR-SC-LAG) — modelo global GOT5.6: 11 picos a 0.0–17 km, radio 27 km
 
 ### BR-SC-NOR — Santa Catarina norte y Paraná (20 picos)
 
