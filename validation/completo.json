@@ -1,14 +1,14 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "faltan": {
+  "era5": {
+   "NZ-NTL": [
+    "bajada en RED BEACH, hoy la referencia es SHIPWRECK BAY"
+   ]
+  },
   "nivel": {
    "NZ-NTL": [
     "linz-omaha-bridge sin rayas"
-   ]
-  },
-  "normal": {
-   "NZ-NTL": [
-    "ERA5 bajado el 2026-12-21, lo normal es del 2026-12-19"
    ]
   },
   "salinidad": {
@@ -21,6 +21,13 @@
     "TAWHARANUI: sin la historia",
     "RED BEACH: sin la historia",
     "TAKAPUNA: sin la historia"
+   ],
+   "UY-MAL": [
+    "SOYP: sin la historia",
+    "PATORA: sin la historia",
+    "SHIT POINT: sin la historia",
+    "EL MARTILLO: sin la historia",
+    "EL PENDORCHO: sin la historia"
    ]
   }
  },
