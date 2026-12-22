@@ -1,0 +1,12 @@
+name,lat,lon,type,conf,src,flags,note
+ITAPIRUBÁ SUL,-28.3471,-48.7126,B,V,osm:relation/6955075,,la punta norte junto al morro
+PRAIA DO GI,-28.4480,-48.7605,B,V,osm:relation/6450237,,
+MAR GROSSO,-28.4828,-48.7658,B,V,osm:relation/6450228,,Circuito Catarinense 2026
+MOLHES DA BARRA,-28.4952,-48.7610,B,V,osm:node/4670291873,facing=58 swell=155,junto al molle norte de la Barra de Laguna; el mar del SSE entra dando la vuelta
+GRAVATÁ,-28.5075,-48.7535,B,V,osm:relation/5826774,,
+PRAIA DA TEREZA,-28.5248,-48.7630,B,V,osm:relation/6440220,,
+IPUÃ,-28.5495,-48.7830,B,V,osm:relation/6411204,,Ypuã en OSM
+GALHETA,-28.5635,-48.7886,B,V,osm:relation/6411203,facing=79,la esquina sur de la bahía de Ypuã
+PRAINHA DO FAROL,-28.6017,-48.8170,B,V,osm:relation/6450230,swell=155,Farol de Santa Marta; el mar del S y del SE entra doblando el cabo
+PRAIA DO CARDOSO,-28.6085,-48.8340,B,V,osm:relation/6450227,,ola grande; Brasileiro de Ondas Grandes
+PRAIA DA CIGANA,-28.6126,-48.8508,B,V,osm:relation/6450226,,
