@@ -161,7 +161,7 @@
 | AU-WA-PER | 17 | 1229 | ncep_gfswave025 | gfs_seamless | 3 | 513 m | 0 |
 | AU-WA-NW | 6 | 642 | ncep_gfswave025 | gfs_seamless | 2 | 89 m | 1 |
 | AU-WA-GAS | 3 | 396 | ncep_gfswave025 | gfs_seamless | 2 | 41 m | 0 |
-| NZ-NTL | 19 | 1361 | ncep_gfswave025 | gfs_seamless | 3 | 130 m | 3 |
+| NZ-NTL | 19 | 1360 | ncep_gfswave025 | gfs_seamless | 3 | 130 m | 3 |
 | NZ-AKL | 10 | 729 | ncep_gfswave025 | gfs_seamless | 2 | 289 m | 0 |
 | NZ-RAG | 5 | 461 | ncep_gfswave025 | gfs_seamless | 1 | 43 m | 0 |
 | NZ-TAR | 7 | 573 | ncep_gfswave025 | gfs_seamless | 2 | 154 m | 0 |
