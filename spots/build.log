@@ -8,6 +8,8 @@ BR-RS       18 spots  1213 bytes  v2616bd
 BR-RS-SUL    2 spots   359 bytes  vc55832
 BR-SC-FLN   14 spots  1039 bytes  ve9aa53
 BR-SC-SUL    6 spots   551 bytes  v18bda9
+  osmdata: 884752 coastline pieces
+BR-SC-LAG   11 spots   850 bytes  v10cbca
 BR-SC-NOR   20 spots  1345 bytes  v096f4b
 BR-SP       30 spots  1629 bytes  v92870c
 BR-RJ       17 spots   980 bytes  vcb9c21
@@ -262,4 +264,4 @@ warning: PT-AZO/PRAIA DA VITÓRIA: no direction open to the sea from facing 140:
 warning: GB-WAL: ncep_gfswave016 has no waves near 4 spots: ncep_gfswave025
 warning: IE-SW/VENTRY: no direction open to the sea from facing 198: check the facing (no shelter)
 warning: NL-ALL: ncep_gfswave016 has no waves near 9 spots: ncep_gfswave025
-219 regions, 2651 spots, 0 errors, 45 warnings
+220 regions, 2662 spots, 0 errors, 45 warnings

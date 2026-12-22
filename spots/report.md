@@ -1,6 +1,6 @@
 # Picos: reporte del último build
 
-219 regiones, 2651 picos. Errores: 0. Avisos: 45.
+220 regiones, 2662 picos. Errores: 0. Avisos: 45.
 
 ## Avisos
 
@@ -64,6 +64,7 @@
 | BR-RS-SUL | 2 | 359 | ncep_gfswave025 | gfs_seamless | 1 | 229 m | 0 |
 | BR-SC-FLN | 14 | 1039 | ncep_gfswave025 | gfs_seamless | 1 | — | 14 |
 | BR-SC-SUL | 6 | 551 | ncep_gfswave025 | gfs_seamless | 1 | — | 0 |
+| BR-SC-LAG | 11 | 850 | ncep_gfswave025 | gfs_seamless | 1 | 39 m | 0 |
 | BR-SC-NOR | 20 | 1345 | ncep_gfswave025 | gfs_seamless | 3 | 336 m | 6 |
 | BR-SP | 30 | 1629 | ncep_gfswave025 | gfs_seamless | 3 | 313 m | 1 |
 | BR-RJ | 17 | 980 | ncep_gfswave025 | gfs_seamless | 1 | 157 m | 1 |
