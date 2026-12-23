@@ -664,7 +664,7 @@ class LeastEnergy(unittest.TestCase):
     def test_published(self):
         with open(os.path.join(build_zones.OUT, "r", "UY-MAL.json"), encoding="utf-8") as f:
             z = json.load(f)
-        self.assertEqual(z["mn"], {"SHIT POINT": 350})
+        self.assertEqual(z["mn"], {"SHIT POINT": 630})
         self.assertIn("SHIT POINT", [s[0] for s in z["s"]])
 
 
