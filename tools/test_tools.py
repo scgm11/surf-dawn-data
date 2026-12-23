@@ -654,6 +654,20 @@ class WindTest(unittest.TestCase):
         self.assertEqual(wind.gfs_time(datetime.datetime(2026, 11, 13, 0)), ("2026111300", 0))
 
 
+class LeastEnergy(unittest.TestCase):
+    """The spots that only work with a big sea (seed min=, "mn" in the region): in reason on its scale."""
+
+    def test_flag(self):
+        self.assertEqual(build_zones.seeds.flags("nosnap facing=105 min=350 wave=-35.0;-54.75"),
+                         {"nosnap": True, "facing": 105, "min": 350, "wave": (-35.0, -54.75)})
+
+    def test_published(self):
+        with open(os.path.join(build_zones.OUT, "r", "UY-MAL.json"), encoding="utf-8") as f:
+            z = json.load(f)
+        self.assertEqual(z["mn"], {"SHIT POINT": 350})
+        self.assertIn("SHIT POINT", [s[0] for s in z["s"]])
+
+
 class TimeZone(unittest.TestCase):
     """tools/build_zones.py: a region's time zone ("tz"), the one most of its spots are in."""
 

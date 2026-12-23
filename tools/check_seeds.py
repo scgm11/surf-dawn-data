@@ -79,6 +79,8 @@ def check_region(code, errors, warnings, present=False):
             m = re.fullmatch(r"(?:facing|swell)=(\d{1,3})", fl)
             if m and int(m.group(1)) < 360:
                 continue
+            if re.fullmatch(r"min=\d{2,4}", fl):
+                continue
             m = re.fullmatch(r"wave=(-?\d+(?:\.\d+)?);(-?\d+(?:\.\d+)?)", fl)
             if m:
                 continue

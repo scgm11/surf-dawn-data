@@ -127,6 +127,11 @@ de las zonas.
   reloj mide el swell contra ella y no contra la orientación, sin el corte de `x` (la ventana ya
   cuenta con la punta que el swell rodea); el viento sigue con la orientación y `x`. Solo en las
   regiones que tienen alguna, y aparte de `s` como `x`.
+- `mn` (opcional): los picos que solo andan con mar grande, `{"NOMBRE": kJ}` (la semilla `min=`): la
+  energía (`1,962 × (altura m × período s)²`) hasta la que el puntaje de las olas de ese pico es cero;
+  de ahí sube hasta el tope de `w`, el mismo de sus vecinos. 350 kJ son 1,5 m de 9 s. Tiene que estar
+  entre el tope de FLAT y el de la escala de la región (en `UY-MAL`, de 20 a 829); si no, las apps no lo
+  toman. Las apps anteriores no lo leen.
 - El id de un pico en el reloj es `<REGIÓN>/<NOMBRE>`.
 
 ### Cuando cambia una región

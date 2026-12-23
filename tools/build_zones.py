@@ -160,7 +160,7 @@ def build_region(code, reg, country, models, ports, offline, rep):
         spots.append({"name": r["name"], "lat": round(lat, 4), "lon": round(lon, 4), "facing": int(facing) % 360,
                       "kind": r["kind"], "wave": f.get("wave"), "top": bool(f.get("top")), "snap": snapped,
                       "conf": r["conf"], "nosnap": bool(f.get("nosnap")), "fixed": "facing" in f, "seed": (r["lat"], r["lon"]),
-                      "swell": f.get("swell")})
+                      "swell": f.get("swell"), "min": f.get("min")})
     if not spots:
         errs.append("%s: no spot left" % code)
         return None
@@ -244,10 +244,18 @@ def build_region(code, reg, country, models, ports, offline, rep):
         body["w"] = SCALES[code]                   # where its waves' score tops out (tools/build_scale.py)
     if any(s["swell"] is not None for s in spots):
         body["sw"] = [s["swell"] for s in spots]   # the swell windows (seed swell=), apart from "s" as "x"
+    least = {s["name"]: s["min"] for s in spots if s["min"] is not None}
+    h, p = SCALES.get(code, (1.8, 13.0))
+    for name, e in least.items():
+        # over FLAT's top on the region's scale and under the scale's own, or the apps do not take it (Score.Scale.of)
+        if not 25 < e / (h / 1.8 * p / 13) ** 2 < 1074:
+            errs.append("%s/%s: min=%d kJ out of the region's scale" % (code, name, e))
+    if least:
+        body["mn"] = least                         # the least energy a spot works with, kJ (seed min=), by its name
     body["tz"] = tz                                # the region's time zone (region_tz): its sessions' hours
     v = version(body)
     out = {"id": code, "v": v}
-    out.update({k: body[k] for k in ("c", "tz", "n", "np", "m", "p", "s", "x", "w", "sw") if k in body})
+    out.update({k: body[k] for k in ("c", "tz", "n", "np", "m", "p", "s", "x", "w", "sw", "mn") if k in body})
     text = dump(out)
     size = len(text.encode("utf-8"))
     if size > MAX_BYTES:
