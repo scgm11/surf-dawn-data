@@ -1,0 +1,9 @@
+name,lat,lon,type,conf,src,flags,note
+KATA,7.8165,98.2988,B,V,osm:relation/4235947,top checked,Phuket; monzón del SO (may-oct); satélite 2026-12
+KATA NOI,7.8075,98.2987,B,V,osm:relation/4235946,checked,Phuket; satélite 2026-12
+KALIM,7.9105,98.2950,R,V,osm:way/188637523,checked,"derecha de arrecife, poca agua con marea baja; satélite 2026-12"
+KAMALA,7.9530,98.2822,B,V,osm:relation/6892478,checked,Phuket; satélite 2026-12
+SURIN,7.9760,98.2782,B,V,osm:relation/14010442,checked,Phuket; satélite 2026-12
+NAI HARN,7.7757,98.3056,B,V,osm:relation/6162518,checked,Phuket; satélite 2026-12
+MEMORIES,8.7200,98.2343,B,V,osm:node/6163802940,checked,Khao Lak; satélite 2026-12
+PAKARANG,8.7362,98.2212,R,K,osm:node/255587531,checked,Khao Lak; satélite 2026-12

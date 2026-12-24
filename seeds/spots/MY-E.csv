@@ -1,0 +1,9 @@
+name,lat,lon,type,conf,src,flags,note
+CHERATING,4.1233,103.3980,P,V,osm:way/338189711,top checked swell=60,"izquierda de punta, el pico más conocido de Malasia; monzón del NE (nov-mar); satélite 2026-12"
+BALOK,3.9400,103.3805,B,V,osm:node/5655474357,checked,satélite 2026-12
+TELUK CEMPEDAK,3.8130,103.3724,B,V,osm:node/1718867897,checked,Kuantan; satélite 2026-12
+KEMASIK,4.4161,103.4568,B,V,osm:way/906264758,checked,Terengganu; satélite 2026-12
+BATU BURUK,5.3125,103.1612,B,V,osm:way/584341836,checked,Kuala Terengganu; satélite 2026-12
+JUARA,2.7930,104.2035,B,V,osm:node/262579324,checked wave=2.8333;104.3333,isla Tioman; satélite 2026-12
+TANJUNG BALAU,1.6155,104.2579,B,V,osm:node/2920429706,checked,"el más cercano a Singapur, con Desaru; satélite 2026-12"
+DESARU,1.5506,104.2609,B,V,osm:way/230066657,checked,satélite 2026-12
