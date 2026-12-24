@@ -1,5 +1,5 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "faltan": {
   "escala": {
    "PT-MAD": [
@@ -12,6 +12,11 @@
    ],
    "NZ-NTL": [
     "linz-omaha-bridge sin rayas"
+   ]
+  },
+  "salinidad": {
+   "UY-ROC": [
+    "LA MULA: sin celda (estado.json)"
    ]
   }
  },
