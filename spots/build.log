@@ -156,6 +156,9 @@ TW-NE        5 spots   507 bytes  vcd8d8f
 IN-W         3 spots   375 bytes  v3260ef
 IN-E         3 spots   398 bytes  vb58cae
 VN-ALL       5 spots   493 bytes  v0f389f
+  osmdata: 884752 coastline pieces
+MY-E         8 spots   620 bytes  vc768ce
+TH-PHU       8 spots   535 bytes  v87419a
 KR-ALL       6 spots   544 bytes  v8bf08b
 CN-HAI       2 spots   312 bytes  v148923
 ZA-WC-CPT   20 spots  1319 bytes  v83f9ea
@@ -263,4 +266,4 @@ warning: PT-AZO/PRAIA DA VITÓRIA: no direction open to the sea from facing 140:
 warning: GB-WAL: ncep_gfswave016 has no waves near 4 spots: ncep_gfswave025
 warning: IE-SW/VENTRY: no direction open to the sea from facing 198: check the facing (no shelter)
 warning: NL-ALL: ncep_gfswave016 has no waves near 9 spots: ncep_gfswave025
-220 regions, 2663 spots, 0 errors, 45 warnings
+222 regions, 2679 spots, 0 errors, 45 warnings
