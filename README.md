@@ -79,6 +79,9 @@ está en [`tide/report.md`](tide/report.md): unos 266 puertos para unas 155 regi
   hay, las constantes armónicas de **TICON-3** (mareógrafos GESLA-3) con correcciones nodales de pyTMD.
   Las predicciones de TICON-3 se comparan con las de NOAA en las mismas estaciones (el reporte trae la
   tabla: entre 1,6 y 3,7 cm de error RMS).
+- **Si una fuente no contesta**, el armado sigue: quedan sus puertos ya publicados en `tide/`, y si les falta
+  el año que viene, sale del mismo análisis armónico. La corrida lo avisa y `tide/report.md` lo dice. TICON-3 y
+  GOT5.6 tienen además una copia propia en el release `fuentes-mareas`, que `tides.yml` usa si no tiene la caché.
 - **Donde no hay mareógrafo cerca** (Argentina, buena parte de Indonesia, Centroamérica, Maldivas…): el
   modelo global **GOT5.6** de la NASA (R. Ray, GSFC; dominio público), con sus grillas extendidas a la
   costa, predicho con pyTMD en un pico de cada grupo de picos a menos de 50 km (`tools/tide/got.py`).

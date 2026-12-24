@@ -22,6 +22,9 @@
    yet (JMA's last 9 hours of next year, Marine Institute's next year) come from a harmonic
    analysis of the published ones (tools/tide/harmonic.py), and the month's src says so.
 3. harmonics.json: the watch's 30-period fit of the current year (t0 = Jan 1, 00:00 UTC).
+   A source that does not answer does not stop the build: its stations are the ones already in
+   ports.json and their heights the files already in tide/ (a year they lack comes from the same
+   harmonic analysis), until a run finds it again; report.md and the run's warnings name it.
 4. ports.json, regions.json, report.md. The ports of Uruguay and Brazil (montevideo,
    punta-del-este, la-paloma, imbituba: tools/sohma_tide.py, tools/ciram_tide.py) and the regions
    UY-CAN, UY-MAL, UY-ROC, BR-SC-FLN and BR-SC-SUL are left exactly as they are (set by hand: UY-CAN
@@ -114,6 +117,26 @@ def slug(s):
 
 # ---------------------------------------------------------------- catalogs
 
+def source_down(rep, kind, why, n):
+    """A source that does not answer: in the report, and as a warning of the Action's run."""
+    text = "%s no contestó (%s): quedan sus %d puertos ya publicados" % (LIC[kind][1], why, n)
+    rep["warnings"].append(text)
+    log("::warning title=Mareas::" + text)
+
+
+def published_stations(kind):
+    """The stations of a source that tide/ already has, from ports.json: the ones the regions use."""
+    path = os.path.join(OUT, "ports.json")
+    if not os.path.exists(path):
+        return []
+    with open(path, encoding="utf-8") as f:
+        ports = json.load(f)
+    # days: ports.json does not say the record of a TICON-3 gauge; one in use counts as long enough
+    return [{"key": p["key"], "kind": kind, "official": kind != "ticon", "lat": p["lat"], "lon": p["lon"],
+             "name": p["name"], "ref": p["src"].split(":", 1)[1], "src": p["src"], "datum": p["datum"],
+             "days": MIN_DAYS, "published": True} for p in ports if p["key"].startswith(kind + "-")]
+
+
 def load_catalogs(year, ticon_zip, rep):
     """All candidate stations: official ones and TICON-3 Coastal gauges (one per spot within 1 km)."""
     st = []
@@ -129,48 +152,75 @@ def load_catalogs(year, ticon_zip, rep):
         s["license"], s["credit"] = LIC[s["kind"]]
         st.append(s)
 
-    noaa = S.noaa_stations()
-    log("NOAA: %d harmonic stations" % len(noaa))
-    for s in noaa:
-        add({"key": "noaa-" + s["id"], "kind": "noaa", "official": True, "lat": s["lat"], "lon": s["lon"],
-             "name": s["name"], "ref": s["id"], "src": "noaa:" + s["id"], "datum": "MLLW"})
-    jma = S.jma_stations(year)
-    log("JMA: %d stations" % len(jma))
-    for s in jma:
-        add({"key": "jma-" + s["code"].lower(), "kind": "jma", "official": True, "lat": s["lat"], "lon": s["lon"],
-             "name": "%s (JMA %s)" % (s["name"], s["code"]), "ref": s["code"], "src": "jma:" + s["code"],
-             "datum": "DL (潮位表基準面, JMA)"})
-    info = S.imi_info()
-    var = "Water_Level_LAT" if "Water_Level_LAT" in info else "Water_Level"
-    wl = info.get(var, {})
-    log("IMI: variable %s, attributes %s; time coverage %s .. %s" % (
-        var, json.dumps(wl, ensure_ascii=False)[:600], info.get("NC_GLOBAL", {}).get("time_coverage_start"),
-        info.get("NC_GLOBAL", {}).get("time_coverage_end")))
-    txt = " ".join(wl.values()).lower()
-    imi_datum = "LAT" if ("lat" in var.lower() or "lowest astronomical" in txt or " lat" in txt) else \
-        ("OD Malin" if "malin" in txt else "datum del Marine Institute")
-    rep["imi_datum"] = imi_datum
-    rep["imi_coverage"] = info.get("NC_GLOBAL", {}).get("time_coverage_end", "?")
-    imi = S.imi_stations()
-    log("IMI: %d stations (datum %s)" % (len(imi), imi_datum))
-    for s in imi:
-        add({"key": "imi-" + slug(s["name"]), "kind": "imi", "official": True, "lat": s["lat"], "lon": s["lon"],
-             "name": s["name"] + (" (modelado)" if s["modelled"] else ""), "ref": s["id"], "var": var,
-             "src": "imi:" + s["id"], "datum": imi_datum})
-    linz = S.linz_ports(year)
-    n = 0
-    for name, years in sorted(linz.items()):
-        y = year if year in years else min(years)
+    def source(kind, stations):
+        """The stations of a source, or the ones published from it when it does not answer."""
         try:
-            lat, lon = S.linz_position(name, y)
-        except S.SourceError as e:
-            rep["warnings"].append("LINZ %s: %s" % (name, e))
-            continue
-        n += 1
-        add({"key": "linz-" + slug(name), "kind": "linz", "official": True, "lat": lat, "lon": lon,
-             "name": name, "ref": name, "years": sorted(years), "src": "linz:" + name, "datum": "Chart Datum (LINZ)"})
-    log("LINZ: %d ports with CSV" % n)
+            got = stations()
+            if not got:
+                raise S.SourceError("lista vacía")
+        except (S.SourceError, ValueError, KeyError) as e:      # also a maintenance page in place of the list
+            got = published_stations(kind)
+            source_down(rep, kind, e, len(got))
+        for s in got:
+            add(s)
 
+    def noaa():
+        noaa = S.noaa_stations()
+        log("NOAA: %d harmonic stations" % len(noaa))
+        return [{"key": "noaa-" + s["id"], "kind": "noaa", "official": True, "lat": s["lat"], "lon": s["lon"],
+                 "name": s["name"], "ref": s["id"], "src": "noaa:" + s["id"], "datum": "MLLW"} for s in noaa]
+
+    def jma():
+        jma = S.jma_stations(year)
+        log("JMA: %d stations" % len(jma))
+        return [{"key": "jma-" + s["code"].lower(), "kind": "jma", "official": True, "lat": s["lat"], "lon": s["lon"],
+                 "name": "%s (JMA %s)" % (s["name"], s["code"]), "ref": s["code"], "src": "jma:" + s["code"],
+                 "datum": "DL (潮位表基準面, JMA)"} for s in jma]
+
+    def imi():
+        info = S.imi_info()
+        var = "Water_Level_LAT" if "Water_Level_LAT" in info else "Water_Level"
+        wl = info.get(var, {})
+        log("IMI: variable %s, attributes %s; time coverage %s .. %s" % (
+            var, json.dumps(wl, ensure_ascii=False)[:600], info.get("NC_GLOBAL", {}).get("time_coverage_start"),
+            info.get("NC_GLOBAL", {}).get("time_coverage_end")))
+        txt = " ".join(wl.values()).lower()
+        imi_datum = "LAT" if ("lat" in var.lower() or "lowest astronomical" in txt or " lat" in txt) else \
+            ("OD Malin" if "malin" in txt else "datum del Marine Institute")
+        imi = S.imi_stations()
+        rep["imi_datum"] = imi_datum
+        rep["imi_coverage"] = info.get("NC_GLOBAL", {}).get("time_coverage_end", "?")
+        log("IMI: %d stations (datum %s)" % (len(imi), imi_datum))
+        return [{"key": "imi-" + slug(s["name"]), "kind": "imi", "official": True, "lat": s["lat"], "lon": s["lon"],
+                 "name": s["name"] + (" (modelado)" if s["modelled"] else ""), "ref": s["id"], "var": var,
+                 "src": "imi:" + s["id"], "datum": imi_datum} for s in imi]
+
+    def linz():
+        out = []
+        for name, years in sorted(S.linz_ports(year).items()):
+            y = year if year in years else min(years)
+            try:
+                lat, lon = S.linz_position(name, y)
+            except S.SourceDown:
+                raise
+            except S.SourceError as e:
+                rep["warnings"].append("LINZ %s: %s" % (name, e))
+                continue
+            out.append({"key": "linz-" + slug(name), "kind": "linz", "official": True, "lat": lat, "lon": lon,
+                        "name": name, "ref": name, "years": sorted(years), "src": "linz:" + name,
+                        "datum": "Chart Datum (LINZ)"})
+        log("LINZ: %d ports with CSV" % len(out))
+        return out
+
+    source("noaa", noaa)
+    source("jma", jma)
+    source("imi", imi)
+    source("linz", linz)
+
+    if not ticon_zip:                         # main says why
+        for s in published_stations("ticon"):
+            add(s)
+        return st, []
     gauges = S.ticon_gauges(ticon_zip)
     types = {}
     for g in gauges:
@@ -350,6 +400,8 @@ class Heights:
         if k not in self.noaa_cache:
             try:
                 self.noaa_cache[k] = (S.noaa_year(sid, year, "MLLW"), "MLLW")
+            except S.SourceDown:               # not another datum because the server is down
+                raise
             except S.SourceError as e:
                 log("  noaa %s %d MLLW: %s; trying MSL" % (sid, year, e))
                 self.noaa_cache[k] = (S.noaa_year(sid, year, "MSL"), "MSL")
@@ -361,6 +413,8 @@ class Heights:
             return self.cache[s["key"]]
         kind = s["kind"]
         y, datum = {}, s["datum"]
+        if s.get("published"):
+            raise S.SourceDown("%s: su fuente no contesta" % s["key"])
         for yr in self.years:
             if kind == "noaa":
                 y[yr], datum = self.noaa(s["ref"], yr)
@@ -371,6 +425,8 @@ class Heights:
             elif kind == "linz":
                 try:
                     y[yr] = S.linz_year(s["ref"], yr, set(s["years"]))
+                except S.SourceDown:
+                    raise
                 except S.SourceError as e:
                     log("  %s: %s" % (s["key"], e))
                     y[yr] = np.full(len(S.year_hours(yr)), np.nan)
@@ -416,21 +472,47 @@ class Heights:
                 out["datum"] = "MSL"
             out["offset"] = off
         else:
-            t = np.concatenate([S.year_hours(yr) for yr in self.years]).astype(float)
-            v = np.concatenate([y[yr] for yr in self.years])
-            good = int(np.isfinite(v).sum())
-            if good < 300 * 24:
-                raise S.SourceError("%s: only %d hours published" % (s["key"], good))
-            if good < len(v):
-                v2, n, rms = H.fill(t, v, self.corr)
-                k = 0
-                for yr in self.years:
-                    m = len(y[yr])
-                    out["mask"][yr] = ~np.isfinite(y[yr])
-                    out["filled"][yr] = int(out["mask"][yr].sum())
-                    y[yr] = v2[k:k + m]
-                    k += m
-                out["rms_fill"] = rms
+            self.fill(s, out)
+        return self.keep(s, out)
+
+    def fill(self, s, out):
+        """The hours with nothing published, from a harmonic analysis of the others."""
+        y = out["y"]
+        t = np.concatenate([S.year_hours(yr) for yr in self.years]).astype(float)
+        v = np.concatenate([y[yr] for yr in self.years])
+        good = int(np.isfinite(v).sum())
+        if good < 300 * 24:
+            raise S.SourceError("%s: only %d hours published" % (s["key"], good))
+        if good < len(v):
+            v2, n, rms = H.fill(t, v, self.corr)
+            k = 0
+            for yr in self.years:
+                m = len(y[yr])
+                out["mask"][yr] = ~np.isfinite(y[yr])
+                out["filled"][yr] = int(out["mask"][yr].sum())
+                y[yr] = v2[k:k + m]
+                k += m
+            out["rms_fill"] = rms
+
+    def published(self, s):
+        """series() from the months already in tide/, for a port whose source does not answer."""
+        y, datum = {}, s["datum"]
+        for yr in self.years:
+            y[yr] = np.full(len(S.year_hours(yr)), np.nan)
+            for m in range(1, 13):
+                path = os.path.join(OUT, s["key"], "%d-%02d.json" % (yr, m))
+                if os.path.exists(path):
+                    with open(path, encoding="utf-8") as f:
+                        d = json.load(f)
+                    a = (dt.date(yr, m, 1) - dt.date(yr, 1, 1)).days * 24
+                    y[yr][a:a + len(d["h"])] = d["h"]
+                    datum = d.get("datum", datum)
+        out = {"y": y, "datum": datum, "filled": {}, "mask": {}, "rms_fill": 0.0}
+        self.fill(s, out)
+        return self.keep(s, out)
+
+    def keep(self, s, out):
+        y = out["y"]
         lo = min(float(np.min(v)) for v in y.values())
         hi = max(float(np.max(v)) for v in y.values())
         if lo < -999 or hi > 999:
@@ -438,6 +520,21 @@ class Heights:
         out["lo"], out["hi"] = lo, hi
         self.cache[s["key"]] = out
         return out
+
+
+def fall_back(s, e, heights, stale, rep):
+    """A port whose heights did not come (e): its files stay as they are (stale), or a year they lack
+    is made from them. False when it has none."""
+    if have_files(s["key"], heights.years):
+        stale.add(s["key"])
+        rep["warnings"].append("%s: %s; quedan los archivos de la corrida anterior" % (s["key"], e))
+        return True
+    try:
+        heights.published(s)
+    except S.SourceError:
+        return False
+    rep["warnings"].append("%s: %s; lo que falta sale de los archivos de la corrida anterior" % (s["key"], e))
+    return True
 
 
 def have_files(key, years):
@@ -468,6 +565,9 @@ def validate(st, coastal, heights, year, rep):
         g = coastal[near[0]]
         try:
             obs, datum = heights.noaa(sid, year)
+        except S.SourceDown as e:
+            rep["warnings"].append("validación: %s" % e)
+            break
         except S.SourceError as e:
             rep["warnings"].append("validación %s: %s" % (sid, e))
             continue
@@ -735,11 +835,15 @@ def main():
     ticon_zip = os.path.join(CACHE, "TICON_3.zip")
     if not os.path.exists(ticon_zip):
         log("TICON-3: downloading %s" % S.TICON_ZIP)
-        data = S.get(S.TICON_ZIP, timeout=600)
-        with open(ticon_zip + ".part", "wb") as f:
-            f.write(data)
-        os.replace(ticon_zip + ".part", ticon_zip)
-    man = S.ticon_manual(ticon_zip)
+        try:
+            data = S.get(S.TICON_ZIP, timeout=600)
+            with open(ticon_zip + ".part", "wb") as f:
+                f.write(data)
+            os.replace(ticon_zip + ".part", ticon_zip)
+        except S.SourceError as e:
+            source_down(rep, "ticon", e, len(published_stations("ticon")))
+            ticon_zip = None
+    man = S.ticon_manual(ticon_zip) if ticon_zip else ""
     if man:
         log("TICON-3 user manual (columns):\n" + man)
 
@@ -772,10 +876,7 @@ def main():
                 ser = heights.series(s)
                 log("  %-16s %-5s %5.0f..%4.0f cm  %s" % (s["key"], s["kind"], ser["lo"], ser["hi"], s["name"]))
             except S.SourceError as e:
-                if have_files(s["key"], years):
-                    stale.add(s["key"])
-                    rep["warnings"].append("%s: %s; quedan los archivos de la corrida anterior" % (s["key"], e))
-                else:
+                if not fall_back(s, e, heights, stale, rep):
                     excluded[s["key"]] = "descarga fallida"
                     rep["warnings"].append("%s: %s; descartado" % (s["key"], e))
                     new_fail = True
@@ -805,7 +906,12 @@ def main():
         t_all = np.concatenate([S.year_hours(yr) for yr in years])
         pts = [(m["lat"], m["lon"]) for _, _, m in todo]
         log("GOT5.6: %d points, %d hours each" % (len(pts), len(t_all)))
-        for (c, g, mid), v in zip(todo, G.heights_many(pts, t_all, CACHE)):
+        try:
+            model = G.heights_many(pts, t_all, CACHE)
+        except Exception as e:                             # noqa: BLE001 - its files could not be downloaded
+            model = [G.ModelError(str(e)[:200])] * len(pts)
+            source_down(rep, "got", str(e)[:200], len(published_stations("got")))
+        for (c, g, mid), v in zip(todo, model):
             heights.got["got-" + hashlib.sha1(("%.3f,%.3f" % (mid["lat"], mid["lon"])).encode()).hexdigest()[:6]] = v
     for c, g, mid in todo:
         r = sel[c]
@@ -817,18 +923,21 @@ def main():
              "datum": "MSL (modelo)"}
         s["license"], s["credit"] = LIC["got"]
         try:
-            ser = heights.series(s)
+            heights.series(s)
         except S.SourceError as e:
-            rep["warnings"].append("%s: %s" % (c, e))
             log("  %s: %s" % (c, e))
-            continue
+            if not fall_back(s, e, heights, stale, rep):
+                rep["warnings"].append("%s: %s" % (c, e))
+                continue
         st.append(s)
         ds = [(sp, geo.km((mid["lat"], mid["lon"]), (sp["lat"], sp["lon"])), 6, 0) for sp in g]
         r["ports"].append({"i": len(st) - 1, "spots": ds, "radius": int(math.ceil(max(x[1] for x in ds))) + 10,
                            "tier": 6})
         r["nop"] = [sp for sp in r["nop"] if not any(sp is x for x in g)]
         got_n += 1
-        log("  %-12s %s %5.0f..%4.0f cm  %d spots" % (c, s["key"], ser["lo"], ser["hi"], len(g)))
+        ser = heights.cache.get(s["key"])
+        log("  %-12s %s %s  %d spots" % (c, s["key"], "%5.0f..%4.0f cm" % (ser["lo"], ser["hi"]) if ser else
+                                         "sin cambios", len(g)))
     log("GOT5.6: %d model points" % got_n)
     if got_n:
         validate_got(st, heights, years[0], rep)

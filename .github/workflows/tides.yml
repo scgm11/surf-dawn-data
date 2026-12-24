@@ -30,12 +30,22 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install numpy==2.3.4 pyTMD==3.0.9 h5py==3.12.1 dask==2024.12.1 global-land-mask==1.0.0
+      - name: Pruebas (las de otros workflows van sin pyTMD, y saltean estas)
+        run: python3 -m unittest tools/test_tides.py
       - name: Caché (TICON-3 y descargas)
         uses: actions/cache/restore@v4
         with:
           path: tools/.tide_cache
           key: tides-${{ github.run_id }}
           restore-keys: tides-
+      - name: "Sin caché: la copia de respaldo (release «fuentes-mareas»: TICON-3 y GOT5.6, por si PANGAEA o la NASA no contestan)"
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ ! -f tools/.tide_cache/TICON_3.zip ] || [ ! -f tools/.tide_cache/.GOT5.6-ok ]; then
+            gh release download fuentes-mareas -p tide_cache.tar -D /tmp/mareas && tar -xf /tmp/mareas/tide_cache.tar -C tools \
+              || echo "sin copia de respaldo: se bajan de su origen"
+          fi
       - name: Mareas
         run: |
           set -o pipefail
@@ -50,6 +60,22 @@ jobs:
         with:
           path: tools/.tide_cache
           key: tides-${{ github.run_id }}
+      - name: "La copia de respaldo, la primera vez (son versiones fijas: no cambian)"
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view fuentes-mareas --json assets --jq '.assets[].name' 2>/dev/null | grep -qx tide_cache.tar; then
+            echo "ya está"; exit 0
+          fi
+          if [ ! -f tools/.tide_cache/TICON_3.zip ] || [ ! -f tools/.tide_cache/.GOT5.5-ok ] || [ ! -f tools/.tide_cache/.GOT5.6-ok ]; then
+            echo "falta alguna: la próxima vez"; exit 0
+          fi
+          tar -cf /tmp/tide_cache.tar -C tools .tide_cache
+          ls -l /tmp/tide_cache.tar
+          gh release view fuentes-mareas >/dev/null 2>&1 || gh release create fuentes-mareas --latest=false \
+            --title "Fuentes de las mareas (copia de respaldo)" \
+            --notes "TICON-3 (Hart-Davis et al. 2022, CC BY 4.0, doi:10.1594/PANGAEA.951610) y GOT5.5 y GOT5.6 (R. Ray, NASA GSFC, dominio público), como los baja tools/tide/build_tides.py. Los usa tides.yml cuando no tiene la caché."
+          gh release upload fuentes-mareas /tmp/tide_cache.tar || echo "::warning title=Mareas::no se pudo guardar la copia de respaldo"
       - name: Publicar
         if: always()
         env:

@@ -30,9 +30,12 @@ jobs:
         run: python3 tools/armada.py
       - name: La referencia del nivel de cada puerto
         # nivel/<puerto>.json, lo que las apps restan al nivel de Open-Meteo (tools/nivel.py, scgm11/surf-dawn#84);
-        # si falla, queda la de antes
+        # si falla, queda la de antes. También si ninguna estación contestó: la corrida queda en rojo, pero el
+        # pronóstico de Open-Meteo de ese día, que no se puede pedir después, se publica igual
+        if: ${{ !cancelled() }}
         run: python3 tools/nivel.py || echo "sin la referencia nueva"
       - name: Publicar
+        if: ${{ !cancelled() }}
         run: |
           git config user.name "surf-dawn-bot"
           git config user.email "actions@users.noreply.github.com"
