@@ -373,6 +373,19 @@ app (repo de las apps: `swift run normals --answers`, con `watchos/tools/normals
 una vez por semana (unos 50 KB); una región que no está, o que no es válida (12 meses de tres números
 crecientes entre 0 y 31), queda sin "lo normal". Los relojes no lo leen.
 
+### `normals/spots.json` — los días propios de los picos con mar mínimo (la web)
+
+```json
+{
+"PA-BDT/SILVERBACKS": [[7.7,9.7,10.6],[6.4,9.3,11.8], ...],
+...
+}
+```
+
+Por cada pico con `mn` en su región, los mismos 12 meses de `m` contados solo en ese pico: los de la región son
+los de cualquiera de sus picos. Sale de la misma corrida que `normals.json` y lo lee la página del pico en
+surfdawn.app; las apps no.
+
 ### Release `era5` — las respuestas de las que sale
 
 `<REGIÓN>.json.gz`: las siete respuestas de Open-Meteo de una región tal como llegan (`wind`, ERA5
