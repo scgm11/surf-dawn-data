@@ -212,8 +212,8 @@
 | IN-W | 3 | 375 | ncep_gfswave016 | gfs_seamless | 2 | 617 m | 0 |
 | IN-E | 3 | 398 | ncep_gfswave016 | gfs_seamless | 2 | 26 m | 1 |
 | VN-ALL | 5 | 493 | ncep_gfswave016 | gfs_seamless | 3 | 591 m | 0 |
-| MY-E | 8 | 620 | ncep_gfswave016 | gfs_seamless | 0 | 43 m | 1 |
-| TH-PHU | 8 | 535 | ncep_gfswave016 | gfs_seamless | 0 | 17 m | 0 |
+| MY-E | 8 | 727 | ncep_gfswave016 | gfs_seamless | 3 | 43 m | 1 |
+| TH-PHU | 8 | 602 | ncep_gfswave016 | gfs_seamless | 2 | 17 m | 0 |
 | KR-ALL | 6 | 544 | ncep_gfswave016 | gfs_seamless | 3 | 72 m | 0 |
 | CN-HAI | 2 | 312 | ncep_gfswave016 | gfs_seamless | 2 | 48 m | 0 |
 | ZA-WC-CPT | 20 | 1319 | ncep_gfswave025 | gfs_seamless | 1 | 244 m | 3 |
