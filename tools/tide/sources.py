@@ -46,13 +46,26 @@ class SourceError(Exception):
     pass
 
 
+class SourceDown(SourceError):
+    """The server does not answer (time out, 5xx, 429), against a server that says no (404, 400)."""
+
+
+GIVE_UP = 2                       # requests in a row that fail (each with its retries) before leaving a server alone
+_failed = {}                      # host: those requests
+
+
 def get(url, tries=3, timeout=120, pause=0.0, quiet404=False):
-    """Bytes of url, with retries; 404 raises SourceError at once."""
+    """Bytes of url, with retries; 404 raises SourceError at once. SourceDown when the server does not
+    answer, and at once from the third request on: a server that is down took 6 minutes per port."""
     last = None
+    host = urllib.parse.urlsplit(url).netloc
+    if _failed.get(host, 0) >= GIVE_UP:
+        raise SourceDown("%s: %s no contesta" % (url, host))
     for k in range(tries):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout) as r:
                 data = r.read()
+            _failed[host] = 0
             if pause:
                 time.sleep(pause)
             return data
@@ -65,7 +78,10 @@ def get(url, tries=3, timeout=120, pause=0.0, quiet404=False):
         except Exception as e:  # noqa: BLE001 (timeouts, resets)
             last = e
         time.sleep(5 * (k + 1))
-    raise SourceError("%s: %s" % (url, last))
+    if isinstance(last, urllib.error.HTTPError) and last.code < 500 and last.code != 429:
+        raise SourceError("%s: %s" % (url, last))
+    _failed[host] = _failed.get(host, 0) + 1
+    raise SourceDown("%s: %s" % (url, last))
 
 
 def year_hours(year):
