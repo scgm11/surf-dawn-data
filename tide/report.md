@@ -1,14 +1,27 @@
 # Mareas: reporte del último build
 
-Generado 2026-12-24 12:15 UTC por `tools/tide/build_tides.py`. Años: 2026, 2027. Correcciones nodales: pyTMD `FES`.
+Generado 2026-12-24 19:07 UTC por `tools/tide/build_tides.py`. Años: 2026, 2027. Correcciones nodales: pyTMD `FES`.
 
 ## Resumen
 
-- Puertos nuevos: 442 (got 169, imi 9, jma 10, linz 20, noaa 61, ticon 173); más los 4 de Uruguay y Brasil, sin cambios.
-- Regiones con puerto: 215 de 215 (más UY-CAN, UY-MAL, UY-ROC, BR-SC-FLN y BR-SC-SUL, congeladas); sin puerto: 0.
-- Picos con puerto: 2464 de 2562.
-- Archivos: 11050, 29.2 MB (cada mes ≤ 6144 bytes; el mayor: 4096).
-- Marine Institute: datum `LAT`; predicciones hasta 2029-01-01T00:20:00Z.
+- Puertos nuevos: 447 (got 170, imi 9, jma 10, linz 20, noaa 61, ticon 177); más los 4 de Uruguay y Brasil, sin cambios.
+- Regiones con puerto: 217 de 217 (más UY-CAN, UY-MAL, UY-ROC, BR-SC-FLN y BR-SC-SUL, congeladas); sin puerto: 0.
+- Picos con puerto: 2480 de 2578.
+- Archivos: 10950, 28.9 MB (cada mes ≤ 6144 bytes; el mayor: 4096).
+- Marine Institute: datum `None`; predicciones hasta None.
+
+## Avisos
+
+- Marine Institute (Ireland) no contestó (https://erddap.marine.ie/erddap/info/IMI-TidePrediction/index.csv: <urlopen error timed out>): quedan sus 9 puertos ya publicados
+- imi-achill-island: imi-achill-island: su fuente no contesta; quedan los archivos de la corrida anterior
+- imi-ballycotton: imi-ballycotton: su fuente no contesta; quedan los archivos de la corrida anterior
+- imi-dingle: imi-dingle: su fuente no contesta; quedan los archivos de la corrida anterior
+- imi-dungarvan: imi-dungarvan: su fuente no contesta; quedan los archivos de la corrida anterior
+- imi-fenit: imi-fenit: su fuente no contesta; quedan los archivos de la corrida anterior
+- imi-inishmore: imi-inishmore: su fuente no contesta; quedan los archivos de la corrida anterior
+- imi-killybegs: imi-killybegs: su fuente no contesta; quedan los archivos de la corrida anterior
+- imi-port-oriel: imi-port-oriel: su fuente no contesta; quedan los archivos de la corrida anterior
+- imi-sligo: imi-sligo: su fuente no contesta; quedan los archivos de la corrida anterior
 
 ## Validación TICON-3 vs NOAA
 
@@ -41,8 +54,8 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 | linz-akaroa Akaroa | 230 cm | 8.4 | 1.01 |
 | linz-anakakata-bay Anakakata Bay | 179 cm | 5.4 | 1.04 |
 | linz-anawhata Anawhata | 300 cm | 7.3 | 1.05 |
-| imi-achill-island Achill Island (modelado) | 441 cm | 11.3 | 0.96 |
-| imi-aranmore Aranmore | 416 cm | 6.7 | 0.99 |
+| imi-achill-island Achill Island (modelado) | — | — | imi-achill-island: su fuente no contesta |
+| imi-ballycotton Ballycotton | — | — | imi-ballycotton: su fuente no contesta |
 | imbituba Porto de Imbituba (DHN) | 100 cm | 7.4 | 0.97 |
 | la-paloma La Paloma (SOHMA) | 74 cm | 9.9 | 1.03 |
 | montevideo Montevideo (SOHMA) | 97 cm | 7.7 | 0.86 |
@@ -144,6 +157,7 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 | got-8d3f90 | got5.6:-30.072,-71.376 | GOT5.6 30.072S 71.376W (CL-CEN) | MSL+80 cm (modelo) | 6..177 | — | 1.0 |
 | got-8d76ed | got5.6:26.704,-113.578 | GOT5.6 26.704N 113.578W (MX-BCS-N) | MSL+132 cm (modelo) | 6..258 | — | 1.8 |
 | got-8e70be | got5.6:-9.782,119.373 | GOT5.6 9.782S 119.373E (ID-SMB) | MSL+181 cm (modelo) | 6..359 | — | 2.5 |
+| got-904fe6 | got5.6:8.720,98.234 | GOT5.6 8.720N 98.234E (TH-PHU) | MSL+146 cm (modelo) | 6..285 | — | 1.8 |
 | got-9103e7 | got5.6:-3.054,100.172 | GOT5.6 3.054S 100.172E (ID-MEN) | MSL+59 cm (modelo) | 5..132 | — | 0.9 |
 | got-91ed50 | got5.6:-24.366,113.406 | GOT5.6 24.366S 113.406E (AU-WA-GAS) | MSL+85 cm (modelo) | 6..161 | — | 1.2 |
 | got-91f084 | got5.6:10.850,-85.801 | GOT5.6 10.850N 85.801W (CR-GUA) | MSL+147 cm (modelo) | 6..294 | — | 1.4 |
@@ -221,15 +235,15 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 | got-f548fb | got5.6:-34.059,24.927 | GOT5.6 34.059S 24.927E (ZA-EC-JB) | MSL+105 cm (modelo) | 6..212 | — | 1.4 |
 | got-f55b6c | got5.6:33.586,-7.691 | GOT5.6 33.586N 7.691W (MA-N) | MSL+178 cm (modelo) | 5..359 | — | 2.0 |
 | got-f89309 | got5.6:-6.237,-35.046 | GOT5.6 6.237S 35.046W (BR-NE-RN) | MSL+144 cm (modelo) | 5..285 | — | 1.5 |
-| imi-achill-island | imi:Achill_Island_MODELLED | Achill Island (modelado) | LAT | 9..467 | 2026: 1 | 0.3 |
-| imi-ballycotton | imi:Ballycotton | Ballycotton | LAT | 15..449 | — | 3.7 |
-| imi-dingle | imi:Dingle | Dingle | LAT | 8..440 | — | 2.7 |
-| imi-dungarvan | imi:Dungarvan_MODELLED | Dungarvan (modelado) | LAT | 1..412 | 2026: 1 | 0.3 |
-| imi-fenit | imi:Fenit | Fenit | LAT | 15..532 | — | 3.5 |
-| imi-inishmore | imi:Inishmore | Inishmore | LAT | 15..537 | — | 3.3 |
-| imi-killybegs | imi:Killybegs | Killybegs | LAT | 17..459 | — | 2.9 |
-| imi-port-oriel | imi:Port_Oriel | Port Oriel | LAT | 8..564 | — | 5.2 |
-| imi-sligo | imi:Sligo | Sligo | LAT | 16..465 | — | 2.9 |
+| imi-achill-island | imi:Achill_Island_MODELLED | Achill Island (modelado) | LAT | 0..0 | — | nan |
+| imi-ballycotton | imi:Ballycotton | Ballycotton | LAT | 0..0 | — | nan |
+| imi-dingle | imi:Dingle | Dingle | LAT | 0..0 | — | nan |
+| imi-dungarvan | imi:Dungarvan_MODELLED | Dungarvan (modelado) | LAT | 0..0 | — | nan |
+| imi-fenit | imi:Fenit | Fenit | LAT | 0..0 | — | nan |
+| imi-inishmore | imi:Inishmore | Inishmore | LAT | 0..0 | — | nan |
+| imi-killybegs | imi:Killybegs | Killybegs | LAT | 0..0 | — | nan |
+| imi-port-oriel | imi:Port_Oriel | Port Oriel | LAT | 0..0 | — | nan |
+| imi-sligo | imi:Sligo | Sligo | LAT | 0..0 | — | nan |
 | jma-cs | jma:CS | 銚子漁港 (JMA CS) | DL (潮位表基準面, JMA) | -19..160 | 2027: 9 | 1.6 |
 | jma-d3 | jma:D3 | 大洗 (JMA D3) | DL (潮位表基準面, JMA) | -21..152 | 2027: 9 | 1.5 |
 | jma-d6 | jma:D6 | 下田 (JMA D6) | DL (潮位表基準面, JMA) | -25..181 | 2027: 9 | 1.6 |
@@ -335,6 +349,7 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 | ticon-1bb5de | ticon3:55.200,-6.667 | TICON-3 55.200N 6.667W (gesla.usgs) | MSL+ΣA (MSL+175 cm) | 67..300 | — | 3.1 |
 | ticon-1c9970 | ticon3:-17.605,177.438 | TICON-3 17.605S 177.438E (gesla.uhslc) | MSL+ΣA (MSL+147 cm) | 34..257 | — | 0.9 |
 | ticon-1fb951 | ticon3:57.144,-2.080 | TICON-3 57.144N 2.080W (gesla.noaa) | MSL+ΣA (MSL+313 cm) | 71..532 | — | 2.4 |
+| ticon-2052ca | ticon3:7.832,98.425 | TICON-3 7.832N 98.425E (gesla.rws) | MSL+ΣA (MSL+222 cm) | 59..377 | — | 2.2 |
 | ticon-215748 | ticon3:20.900,-156.467 | TICON-3 20.900N 156.467W (gesla.noaa) | MSL+ΣA (MSL+88 cm) | 29..145 | — | 0.5 |
 | ticon-22ec01 | ticon3:36.540,-6.283 | TICON-3 36.540N 6.283W (gesla.cmems) | MSL+ΣA (MSL+242 cm) | 62..434 | — | 2.5 |
 | ticon-233ae7 | ticon3:-18.132,178.427 | TICON-3 18.132S 178.427E (gesla.cmems) | MSL+ΣA (MSL+124 cm) | 29..218 | — | 0.7 |
@@ -401,6 +416,7 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 | ticon-7cfb7a | ticon3:49.150,-125.910 | TICON-3 49.150N 125.910W (gesla.noaa) | MSL+ΣA (MSL+301 cm) | 80..498 | — | 1.8 |
 | ticon-809086 | ticon3:-33.968,151.220 | TICON-3 33.968S 151.220E (gesla.meds) | MSL+ΣA (MSL+140 cm) | 53..250 | — | 1.0 |
 | ticon-86ec39 | ticon3:-33.960,25.630 | TICON-3 33.960S 25.630E (gesla.usgs) | MSL+ΣA (MSL+133 cm) | 35..241 | — | 1.4 |
+| ticon-872cf4 | ticon3:1.932,104.115 | TICON-3 1.932N 104.115E (gesla.noaa) | MSL+ΣA (MSL+242 cm) | 70..385 | — | 3.0 |
 | ticon-8d43eb | ticon3:54.490,-0.615 | TICON-3 54.490N 0.615W (gesla.uhslc) | MSL+ΣA (MSL+385 cm) | 84..666 | — | 3.3 |
 | ticon-8e0567 | ticon3:22.880,-109.908 | TICON-3 22.880N 109.908W (gesla.sfwmd) | MSL+ΣA (MSL+160 cm) | 49..261 | — | 1.3 |
 | ticon-8ea705 | ticon3:-31.427,152.911 | TICON-3 31.427S 152.911E (gesla.usgs) | MSL+ΣA (MSL+127 cm) | 57..228 | — | 1.1 |
@@ -412,6 +428,7 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 | ticon-920ef6 | ticon3:43.527,-1.515 | TICON-3 43.527N 1.515W (gesla.meds) | MSL+ΣA (MSL+272 cm) | 58..489 | — | 2.3 |
 | ticon-92ede9 | ticon3:-28.776,114.602 | TICON-3 28.776S 114.602E (gesla.uhslc) | MSL+ΣA (MSL+86 cm) | 32..146 | — | 0.6 |
 | ticon-930b55 | ticon3:4.883,-1.750 | TICON-3 4.883N 1.750W (gesla.wsv) | MSL+ΣA (MSL+138 cm) | 44..232 | — | 1.2 |
+| ticon-932e9c | ticon3:3.975,103.430 | TICON-3 3.975N 103.430E (gesla.rws) | MSL+ΣA (MSL+273 cm) | 84..466 | — | 2.3 |
 | ticon-936e57 | ticon3:37.132,-6.834 | TICON-3 37.132N 6.834W (gesla.uhslc) | MSL+ΣA (MSL+241 cm) | 58..434 | — | 1.9 |
 | ticon-9450da | ticon3:-33.027,-71.627 | TICON-3 33.027S 71.627W (gesla.noaa) | MSL+ΣA (MSL+130 cm) | 50..232 | — | 0.7 |
 | ticon-9ab05d | ticon3:55.628,-6.190 | TICON-3 55.628N 6.190W (gesla.usgs) | MSL+ΣA (MSL+109 cm) | 47..160 | — | 3.0 |
@@ -430,6 +447,7 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 | ticon-a8dc55 | ticon3:-38.374,145.223 | TICON-3 38.374S 145.223E (gesla.noaa) | MSL+ΣA (MSL+249 cm) | 89..406 | — | 2.7 |
 | ticon-acd761 | ticon3:50.368,-4.185 | TICON-3 50.368N 4.185W (gesla.noaa) | MSL+ΣA (MSL+414 cm) | 105..671 | — | 5.0 |
 | ticon-ad634c | ticon3:45.853,-1.178 | TICON-3 45.853N 1.178W (gesla.meds) | MSL+ΣA (MSL+435 cm) | 113..701 | — | 4.4 |
+| ticon-adea98 | ticon3:5.265,103.187 | TICON-3 5.265N 103.187E (gesla.cmems) | MSL+ΣA (MSL+214 cm) | 66..368 | — | 1.6 |
 | ticon-ae0728 | ticon3:43.398,-1.673 | TICON-3 43.398N 1.673W (gesla.nwfwmd) | MSL+ΣA (MSL+294 cm) | 63..527 | — | 2.5 |
 | ticon-ae29cb | ticon3:28.100,-15.400 | TICON-3 28.100N 15.400W (gesla.jodc_jcg) | MSL+ΣA (MSL+177 cm) | 48..319 | — | 2.2 |
 | ticon-afa9fb | ticon3:-34.780,138.481 | TICON-3 34.780S 138.481E (gesla.unam) | MSL+ΣA (MSL+230 cm) | 104..373 | — | 3.5 |
@@ -1471,6 +1489,19 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 - `ticon-42b1f5` TICON-3 13.775N 109.255E (gesla.uhslc) — TICON-3, misma costa: 1 picos a 10–10 km, radio 21 km
 - `got-c38d4b` GOT5.6 16.062N 108.249E (VN-ALL) — modelo global GOT5.6: 2 picos a 0.0–7.1 km, radio 18 km
 
+### MY-E — Costa este de Malasia (8 picos)
+
+- `ticon-932e9c` TICON-3 3.975N 103.430E (gesla.rws) — TICON-3, misma costa: 4 picos a 6.7–49 km, radio 60 km (niveles 2,4)
+- `ticon-872cf4` TICON-3 1.932N 104.115E (gesla.noaa) — TICON-3, misma costa: 3 picos a 39–96 km, radio 107 km (niveles 2,4)
+- `ticon-adea98` TICON-3 5.265N 103.187E (gesla.cmems) — TICON-3, misma costa: 1 picos a 6.0–6.0 km, radio 17 km
+- Descartadas: `ticon-7268fc` 7.2 km, fuera por el tope de 3 puertos (nivel 4); `ticon-14c85a` 53 km, fuera por el tope de 3 puertos (nivel 4); `ticon-39f0a2` 56 km, fuera por el tope de 3 puertos (nivel 4); `ticon-83a417` 58 km, cruza 28 km de tierra
+
+### TH-PHU — Phuket y Khao Lak (8 picos)
+
+- `ticon-2052ca` TICON-3 7.832N 98.425E (gesla.rws) — TICON-3, misma costa: 6 picos a 14–23 km, radio 33 km (niveles 2,4)
+- `got-904fe6` GOT5.6 8.720N 98.234E (TH-PHU) — modelo global GOT5.6: 2 picos a 0.0–2.3 km, radio 13 km
+- Descartadas: `ticon-2052ca` 101 km, cruza 53 km de tierra
+
 ### KR-ALL — Corea del Sur (6 picos)
 
 - `ticon-041ef0` TICON-3 34.655N 129.478E (gesla.noaa) — TICON-3, misma costa: 2 picos a 63–64 km, radio 74 km
@@ -1779,21 +1810,21 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 - `ticon-1bb5de` TICON-3 55.200N 6.667W (gesla.usgs) — TICON-3, misma costa: 6 picos a 0.7–14 km, radio 24 km
 - `imi-port-oriel` Port Oriel — oficial, misma costa: 2 picos a 51–59 km, radio 70 km (niveles 1,3)
 - `ticon-9ab05d` TICON-3 55.628N 6.190W (gesla.usgs) — TICON-3, misma costa: 1 picos a 47–47 km, radio 58 km
-- Descartadas: `ticon-4cfaeb` 0.6 km, fuera por el tope de 3 puertos (nivel 4); `imi-malin-head` 37 km, fuera por el tope de 3 puertos (nivel 3); `ticon-2bf4e1` 37 km, cruza 17 km de tierra; `imi-buncranna` 38 km, fuera por el tope de 3 puertos (nivel 3)
+- Descartadas: `ticon-4cfaeb` 0.6 km, fuera por el tope de 3 puertos (nivel 4); `ticon-2bf4e1` 37 km, cruza 17 km de tierra; `ticon-0a0479` 46 km, cruza 60 km de tierra; `ticon-595bcd` 51 km, fuera por el tope de 3 puertos (nivel 2)
 
 ### IE-NW — Donegal Sligo y Mayo (10 picos)
 
 - `imi-sligo` Sligo — oficial, misma costa: 5 picos a 4.4–36 km, radio 46 km (niveles 1,3)
 - `imi-killybegs` Killybegs — oficial, misma costa: 4 picos a 15–19 km, radio 30 km
 - `imi-achill-island` Achill Island (modelado) — oficial, misma costa: 1 picos a 4.0–4.0 km, radio 15 km
-- Descartadas: `ticon-c46c58` 4.4 km, fuera por el tope de 3 puertos (nivel 4); `ticon-a7e19b` 4.5 km, fuera por el tope de 3 puertos (nivel 4); `ticon-8f786f` 15 km, fuera por el tope de 3 puertos (nivel 2); `imi-clare-island` 22 km, fuera por el tope de 3 puertos (nivel 1)
+- Descartadas: `ticon-c46c58` 4.4 km, fuera por el tope de 3 puertos (nivel 4); `ticon-a7e19b` 4.5 km, fuera por el tope de 3 puertos (nivel 4); `ticon-8f786f` 15 km, fuera por el tope de 3 puertos (nivel 2); `ticon-9fc6e4` 27 km, cruza 46 km de tierra
 
 ### IE-SW — Clare y Kerry (13 picos)
 
 - `imi-inishmore` Inishmore — oficial, misma costa: 6 picos a 20–35 km, radio 46 km (niveles 1,3)
 - `imi-fenit` Fenit — oficial, misma costa: 5 picos a 7.7–30 km, radio 40 km (niveles 1,3)
 - `imi-dingle` Dingle — oficial, misma costa: 2 picos a 5.4–23 km, radio 33 km
-- Descartadas: `imi-lahinch` 3.7 km, fuera por el tope de 3 puertos (nivel 3); `ticon-2bef8b` 5.4 km, fuera por el tope de 3 puertos (nivel 4); `ticon-cff91b` 7.8 km, fuera por el tope de 3 puertos (nivel 4); `imi-carrigaholt` 9.3 km, fuera por el tope de 3 puertos (nivel 1)
+- Descartadas: `ticon-2bef8b` 5.4 km, fuera por el tope de 3 puertos (nivel 4); `ticon-cff91b` 7.8 km, fuera por el tope de 3 puertos (nivel 4); `ticon-fa29fd` 18 km, fuera por el tope de 3 puertos (nivel 4); `ticon-736079` 20 km, fuera por el tope de 3 puertos (nivel 2)
 
 ### IE-SE — Waterford y Cork (10 picos)
 
@@ -1801,7 +1832,7 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 - `imi-ballycotton` Ballycotton — oficial, misma costa: 3 picos a 15–45 km, radio 55 km
 - `imi-dungarvan` Dungarvan (modelado) — oficial, misma costa: 3 picos a 14–30 km, radio 40 km (niveles 1,3)
 - Radios superpuestos (el reloj toma el puerto más cercano que lo cubre): GARRETTSTOWN → ticon-c1f60c, ARDMORE → imi-dungarvan
-- Descartadas: `imi-union-hall` 10 km, fuera por el tope de 3 puertos (nivel 3); `imi-kinsale` 10 km, fuera por el tope de 3 puertos (nivel 3); `ticon-fbe95e` 10 km, fuera por el tope de 3 puertos (nivel 2); `imi-dunmore` 11 km, fuera por el tope de 3 puertos (nivel 1)
+- Descartadas: `ticon-fbe95e` 10 km, fuera por el tope de 3 puertos (nivel 2); `ticon-71350f` 15 km, cruza 12 km de tierra; `ticon-1221e8` 22 km, fuera por el tope de 3 puertos (nivel 2); `ticon-2c7a82` 29 km, cruza 82 km de tierra
 
 ### NO-S — Noruega sur (Jaeren y Stad) (3 picos)
 
