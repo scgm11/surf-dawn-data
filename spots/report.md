@@ -1,6 +1,6 @@
 # Picos: reporte del último build
 
-220 regiones, 2662 picos. Errores: 0. Avisos: 45.
+220 regiones, 2663 picos. Errores: 0. Avisos: 45.
 
 ## Avisos
 
@@ -56,7 +56,7 @@
 |---|---|---|---|---|---|---|---|
 | UY-CAN | 16 | 1026 | ncep_gfswave025 | gfs_seamless | 1 | — | 0 |
 | UY-MAL | 36 | 2209 | ncep_gfswave025 | gfs_seamless | 1 | — | 11 |
-| UY-ROC | 28 | 1586 | ncep_gfswave025 | gfs_seamless | 1 | — | 8 |
+| UY-ROC | 29 | 1630 | ncep_gfswave025 | gfs_seamless | 1 | — | 8 |
 | AR-MDP | 22 | 1303 | ncep_gfswave025 | gfs_seamless | 3 | 565 m | 0 |
 | AR-BAN | 16 | 1169 | ncep_gfswave025 | gfs_seamless | 2 | 587 m | 8 |
 | AR-SUR | 6 | 587 | ncep_gfswave025 | gfs_seamless | 3 | 886 m | 0 |
