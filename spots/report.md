@@ -1,6 +1,6 @@
 # Picos: reporte del último build
 
-222 regiones, 2679 picos. Errores: 0. Avisos: 45.
+222 regiones, 2680 picos. Errores: 0. Avisos: 45.
 
 ## Avisos
 
@@ -93,7 +93,7 @@
 | VE-ALL | 1 | 261 | ncep_gfswave016 | gfs_seamless | 1 | 247 m | 1 |
 | VE-MAR | 1 | 297 | ncep_gfswave016 | gfs_seamless | 1 | 249 m | 1 |
 | PA-PAC | 7 | 679 | ncep_gfswave016 | gfs_seamless | 3 | 268 m | 4 |
-| PA-BDT | 4 | 392 | ncep_gfswave016 | gfs_seamless | 1 | 106 m | 0 |
+| PA-BDT | 5 | 445 | ncep_gfswave016 | gfs_seamless | 1 | 73 m | 0 |
 | CR-GUA | 12 | 920 | ncep_gfswave016 | gfs_seamless | 2 | 276 m | 2 |
 | CR-NIC | 10 | 694 | ncep_gfswave016 | gfs_seamless | 2 | 596 m | 0 |
 | CR-PAC | 10 | 728 | ncep_gfswave016 | gfs_seamless | 2 | 305 m | 2 |
