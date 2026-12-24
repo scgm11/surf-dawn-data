@@ -1,0 +1,26 @@
+name: Prueba de la copia de respaldo
+on:
+  push:
+    branches:
+    - claude/bold-euler-0vqgmr
+    paths:
+    - .github/workflows/prueba-respaldo.yml
+permissions:
+  contents: read
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+    - uses: actions/checkout@v4
+    - name: 'Sin caché: la copia de respaldo (release «fuentes-mareas»: TICON-3 y
+        GOT5.6, por si PANGAEA o la NASA no contestan)'
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: "if [ ! -f tools/.tide_cache/TICON_3.zip ] || [ ! -f tools/.tide_cache/.GOT5.6-ok\
+        \ ]; then\n  gh release download fuentes-mareas -p tide_cache.tar -D /tmp/mareas\
+        \ && tar -xf /tmp/mareas/tide_cache.tar -C tools \\\n    || echo \"sin copia\
+        \ de respaldo: se bajan de su origen\"\nfi\n"
+    - name: Llegó todo
+      run: ls -la tools/.tide_cache; test -f tools/.tide_cache/.GOT5.5-ok; test -f
+        tools/.tide_cache/.GOT5.6-ok; unzip -tq tools/.tide_cache/TICON_3.zip
