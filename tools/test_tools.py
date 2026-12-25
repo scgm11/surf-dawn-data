@@ -506,9 +506,14 @@ class Nivel(unittest.TestCase):
     def test_due_after_a_year(self):
         today = datetime.date(2026, 11, 30)
         self.assertTrue(nivel.due({"ref": 0.05}, today))
-        self.assertFalse(nivel.due({"hl_at": "2026-11-30"}, today))
-        self.assertFalse(nivel.due({"hl_at": "2025-12-01"}, today))
-        self.assertTrue(nivel.due({"hl_at": "2025-11-30"}, today))
+        self.assertFalse(nivel.due({"hl_at": "2026-11-30", "hi": 0.3, "lo": -0.3}, today))
+        self.assertFalse(nivel.due({"hl_at": "2025-12-01", "hi": 0.3, "lo": -0.3}, today))
+        self.assertTrue(nivel.due({"hl_at": "2025-11-30", "hi": 0.3, "lo": -0.3}, today))
+
+    def test_without_lines_due_after_a_month(self):
+        today = datetime.date(2026, 11, 30)
+        self.assertFalse(nivel.due({"hl_at": "2026-11-01", "hl_days": 318}, today))
+        self.assertTrue(nivel.due({"hl_at": "2026-10-31", "hl_days": 318}, today))
 
     def test_the_series_asked(self):
         self.assertEqual(nivel.span(datetime.date(2026, 11, 30)), (datetime.date(2023, 1, 1), datetime.date(2026, 11, 29)))

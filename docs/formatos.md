@@ -222,7 +222,7 @@ puerto: el percentil 90 y el 10 del agua de más de cada día (la media de sus h
 92 días anteriores a cada día) en los `hl_days` días de la serie de Open-Meteo, desde 2023 (`tools/nivel.py
 --rayas`, Action `nivel.yml`; `hl_at`, cuándo se calcularon: se rehacen pasado un año). Las apps no avisan más
 cerca de la tabla que 0,20 m (`hi` de 0,20 o más, `lo` de −0,20 o menos), y sin `hi` ni `lo` avisan desde
-0,20 m. Un puerto con `hl_at` y sin `hi` ni `lo` no tuvo serie suficiente.
+0,20 m. Un puerto con `hl_at` y sin `hi` ni `lo` no tuvo serie suficiente: se le vuelve a pedir a los 30 días.
 
 ## Validación: `validation/`
 

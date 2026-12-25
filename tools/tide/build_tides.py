@@ -44,7 +44,6 @@ import itertools
 import json
 import math
 import os
-import shutil
 import sys
 import time
 import unicodedata
@@ -1009,13 +1008,12 @@ def main():
         ports = list(keep.values())
     write_ports(ports)
 
-    # remove the folders of ports no longer used (full runs only)
+    # the folders of ports no longer used stay: an app that kept a zone from before still asks for its port
     if not a.regions:
         for d in sorted(os.listdir(OUT)):
             full = os.path.join(OUT, d)
             if os.path.isdir(full) and d not in LEGACY_KEYS and d not in used:
-                log("removing tide/%s (no region uses it)" % d)
-                shutil.rmtree(full)
+                log("tide/%s: no region uses it, kept" % d)
 
     rep["spots_total"] = sum(len(spots[c]) for c in codes)
     rep["spots_with"] = sum(len(p["spots"]) for c in codes for p in sel[c]["ports"])

@@ -64,6 +64,7 @@ FIELDS = ("port", "lat", "lon", "ref", "days", "at", "hi", "lo", "hl_at", "hl_da
 LINES_START = dt.date(2023, 1, 1)           # el nivel de Open-Meteo empieza acá (antes viene vacío)
 LINES_YEARS = 5                             # y de la serie, como mucho, los últimos años
 LINES_KEEP = 365                            # días: las rayas de un puerto se rehacen pasado un año
+LINES_AGAIN = 30                            # días: a un puerto que quedó sin rayas se le vuelve a pedir la serie
 LINES_LEAST = 365                           # días con agua de más: con menos serían las de una estación
 LINES_HOURS = (5, 19)                       # las horas del puerto que hacen el día (las de la página de las apps)
 LINES_DAY_LEAST = 12                        # horas: un día con menos no cuenta
@@ -252,9 +253,10 @@ def series(port, at, today):
 
 
 def due(rec, today):
-    """Al puerto le faltan las rayas, o tienen más de LINES_KEEP días."""
+    """Al puerto le faltan las rayas, o tienen más de LINES_KEEP días; sin serie suficiente (hl_at sin hi), cada
+    LINES_AGAIN."""
     at = rec.get("hl_at")
-    return not at or (today - dt.date.fromisoformat(at)).days >= LINES_KEEP
+    return not at or (today - dt.date.fromisoformat(at)).days >= (LINES_KEEP if "hi" in rec else LINES_AGAIN)
 
 
 def order(keys, have):
