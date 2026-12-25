@@ -1,12 +1,12 @@
 # Mareas: reporte del último build
 
-Generado 2026-12-24 21:20 UTC por `tools/tide/build_tides.py`. Años: 2026, 2027. Correcciones nodales: pyTMD `FES`.
+Generado 2026-12-25 23:20 UTC por `tools/tide/build_tides.py`. Años: 2026, 2027. Correcciones nodales: pyTMD `FES`.
 
 ## Resumen
 
 - Puertos nuevos: 447 (got 170, imi 9, jma 10, linz 20, noaa 61, ticon 177); más los 4 de Uruguay y Brasil, sin cambios.
 - Regiones con puerto: 217 de 217 (más UY-CAN, UY-MAL, UY-ROC, BR-SC-FLN y BR-SC-SUL, congeladas); sin puerto: 0.
-- Picos con puerto: 2481 de 2579.
+- Picos con puerto: 2483 de 2581.
 - Archivos: 10950, 28.9 MB (cada mes ≤ 6144 bytes; el mayor: 4096).
 - Marine Institute: datum `None`; predicciones hasta None.
 
@@ -117,7 +117,7 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 | got-47544d | got5.6:13.689,124.393 | GOT5.6 13.689N 124.393E (PH-EAS) | MSL+125 cm (modelo) | 5..223 | — | 1.4 |
 | got-47f025 | got5.6:-33.743,-53.370 | GOT5.6 33.743S 53.370W (BR-RS-SUL) | MSL+59 cm (modelo) | 5..119 | — | 1.1 |
 | got-4d4b1f | got5.6:-12.820,-76.560 | GOT5.6 12.820S 76.560W (PE-LIM) | MSL+55 cm (modelo) | 5..119 | — | 0.8 |
-| got-4decee | got5.6:9.369,-82.239 | GOT5.6 9.369N 82.239W (PA-BDT) | MSL+33 cm (modelo) | 6..64 | — | 0.5 |
+| got-4ea59f | got5.6:9.354,-82.227 | GOT5.6 9.354N 82.227W (PA-BDT) | MSL+33 cm (modelo) | 5..64 | — | 0.5 |
 | got-4eb18f | got5.6:-38.763,143.380 | GOT5.6 38.763S 143.380E (AU-VIC-W) | MSL+92 cm (modelo) | 5..169 | — | 1.3 |
 | got-4f0d6d | got5.6:19.380,-155.898 | GOT5.6 19.380N 155.898W (US-HI-BIG) | MSL+49 cm (modelo) | 5..113 | — | 0.7 |
 | got-4f1433 | got5.6:-8.222,111.079 | GOT5.6 8.222S 111.079E (ID-JAV-E) | MSL+120 cm (modelo) | 6..245 | — | 1.7 |
@@ -740,9 +740,9 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 - `got-b6d772` GOT5.6 8.456N 79.966W (PA-PAC) — modelo global GOT5.6: 1 picos a 0.0–0.0 km, radio 10 km
 - Descartadas: `ticon-8ab032` 70 km, cruza 20 km de tierra; `ticon-eebce1` 71 km, cruza 35 km de tierra; `ticon-9edf76` 100 km, cruza 95 km de tierra
 
-### PA-BDT — Bocas del Toro (5 picos)
+### PA-BDT — Bocas del Toro (7 picos)
 
-- `got-4decee` GOT5.6 9.369N 82.239W (PA-BDT) — modelo global GOT5.6: 5 picos a 0.0–5.2 km, radio 16 km
+- `got-4ea59f` GOT5.6 9.354N 82.227W (PA-BDT) — modelo global GOT5.6: 7 picos a 0.0–5.5 km, radio 16 km
 
 ### CR-GUA — Guanacaste norte (12 picos)
 
