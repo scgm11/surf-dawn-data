@@ -1,5 +1,5 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "faltan": {
   "escala": {
    "PT-MAD": [
@@ -10,13 +10,58 @@
    "BR-SC-LAG": [
     "got-4129a5 sin rayas"
    ],
+   "MY-E": [
+    "ticon-932e9c sin rayas",
+    "ticon-872cf4 sin rayas",
+    "ticon-adea98 sin rayas"
+   ],
    "NZ-NTL": [
     "linz-omaha-bridge sin rayas"
+   ],
+   "PA-BDT": [
+    "got-4decee sin rayas"
+   ],
+   "TH-PHU": [
+    "ticon-2052ca sin rayas",
+    "got-904fe6 sin rayas"
+   ]
+  },
+  "normal": {
+   "MY-E": [
+    "sin lo normal"
+   ],
+   "TH-PHU": [
+    "sin lo normal"
    ]
   },
   "salinidad": {
+   "MY-E": [
+    "CHERATING: sin la historia",
+    "BALOK: sin la historia",
+    "TELUK CEMPEDAK: sin la historia",
+    "KEMASIK: sin la historia",
+    "BATU BURUK: sin la historia",
+    "JUARA: sin la historia",
+    "TANJUNG BALAU: sin la historia",
+    "DESARU: sin la historia"
+   ],
+   "PA-BDT": [
+    "WIZARD BEACH: sin la historia",
+    "SILVERBACKS: sin la historia",
+    "RED FROG: sin la historia"
+   ],
+   "TH-PHU": [
+    "KATA: sin la historia",
+    "KATA NOI: sin la historia",
+    "KALIM: sin la historia",
+    "KAMALA: sin la historia",
+    "SURIN: sin la historia",
+    "NAI HARN: sin la historia",
+    "MEMORIES: sin la historia",
+    "PAKARANG: sin la historia"
+   ],
    "UY-ROC": [
-    "LA MULA: sin celda (estado.json)"
+    "LA MULA: sin la historia"
    ]
   }
  },

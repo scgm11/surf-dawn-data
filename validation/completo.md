@@ -1,17 +1,17 @@
 # Qué le falta a cada pico
 
-2026-12-24, 2663 picos en 220 zonas (`tools/completo.py`, todos los días en completo.yml). Lo que se agrega llega solo en uno o dos días; lo que sigue acá después de eso necesita una mano.
+2026-12-25, 2682 picos en 222 zonas (`tools/completo.py`, todos los días en completo.yml). Lo que se agrega llega solo en uno o dos días; lo que sigue acá después de eso necesita una mano.
 
 | | Zonas | Faltas | Qué lo arregla |
 |---|---|---|---|
 | Escala | 1 | 1 | `tools/build_scale.py REGIÓN` y subir `seeds/scale.csv` |
 | Mareas | 0 | 0 | tides.yml (corre sola con los picos nuevos y vuelve a pedir las zonas) |
-| Nivel del mar | 2 | 2 | armada.yml (cada día) y nivel.yml (cada noche, o a mano) |
+| Nivel del mar | 5 | 8 | armada.yml (cada día) y nivel.yml (cada noche, o a mano) |
 | Celda de olas | 0 | 0 | `wave=` en la semilla: la celda de enfrente (`tools/check_spots.py --cells`) |
 | Bocas de ríos | 0 | 0 | zones.yml (con `outlets.json` del release «bocas»: `docs/formatos.md`) |
-| Salinidad | 1 | 1 | viento.yml (cada día; la historia el 5, o a mano con salinidad = mes) |
+| Salinidad | 4 | 20 | viento.yml (cada día; la historia el 5, o a mano con salinidad = mes) |
 | ERA5 | 0 | 0 | era5.yml (cada noche) |
-| Lo normal | 0 | 0 | `watchos/tools/normals.sh ~/surf-dawn-data` en la Mac y subir `normals/normals.json` |
+| Lo normal | 2 | 2 | `watchos/tools/normals.sh ~/surf-dawn-data` en la Mac y subir `normals/normals.json` |
 
 ## Escala
 
@@ -20,8 +20,19 @@
 ## Nivel del mar
 
 - **BR-SC-LAG** (1): got-4129a5 sin rayas
+- **MY-E** (3): ticon-932e9c sin rayas; ticon-872cf4 sin rayas; ticon-adea98 sin rayas
 - **NZ-NTL** (1): linz-omaha-bridge sin rayas
+- **PA-BDT** (1): got-4decee sin rayas
+- **TH-PHU** (2): ticon-2052ca sin rayas; got-904fe6 sin rayas
 
 ## Salinidad
 
-- **UY-ROC** (1): LA MULA: sin celda (estado.json)
+- **MY-E** (8): CHERATING: sin la historia; BALOK: sin la historia; TELUK CEMPEDAK: sin la historia; KEMASIK: sin la historia; BATU BURUK: sin la historia; JUARA: sin la historia; TANJUNG BALAU: sin la historia; DESARU: sin la historia
+- **PA-BDT** (3): WIZARD BEACH: sin la historia; SILVERBACKS: sin la historia; RED FROG: sin la historia
+- **TH-PHU** (8): KATA: sin la historia; KATA NOI: sin la historia; KALIM: sin la historia; KAMALA: sin la historia; SURIN: sin la historia; NAI HARN: sin la historia; MEMORIES: sin la historia; PAKARANG: sin la historia
+- **UY-ROC** (1): LA MULA: sin la historia
+
+## Lo normal
+
+- **MY-E** (1): sin lo normal
+- **TH-PHU** (1): sin lo normal
