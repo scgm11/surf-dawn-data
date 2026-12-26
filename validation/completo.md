@@ -1,6 +1,6 @@
 # Qué le falta a cada pico
 
-2026-12-25, 2682 picos en 222 zonas (`tools/completo.py`, todos los días en completo.yml). Lo que se agrega llega solo en uno o dos días; lo que sigue acá después de eso necesita una mano.
+2026-12-26, 2682 picos en 222 zonas (`tools/completo.py`, todos los días en completo.yml). Lo que se agrega llega solo en uno o dos días; lo que sigue acá después de eso necesita una mano.
 
 | | Zonas | Faltas | Qué lo arregla |
 |---|---|---|---|
@@ -22,7 +22,7 @@
 - **BR-SC-LAG** (1): got-4129a5 sin rayas
 - **MY-E** (3): ticon-932e9c sin rayas; ticon-872cf4 sin rayas; ticon-adea98 sin rayas
 - **NZ-NTL** (1): linz-omaha-bridge sin rayas
-- **PA-BDT** (1): got-4decee sin rayas
+- **PA-BDT** (1): got-4ea59f sin rayas
 - **TH-PHU** (2): ticon-2052ca sin rayas; got-904fe6 sin rayas
 
 ## Salinidad
