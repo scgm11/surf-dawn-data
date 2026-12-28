@@ -1,6 +1,6 @@
 # Mareas: reporte del último build
 
-Generado 2026-12-25 23:20 UTC por `tools/tide/build_tides.py`. Años: 2026, 2027. Correcciones nodales: pyTMD `FES`.
+Generado 2026-12-28 23:01 UTC por `tools/tide/build_tides.py`. Años: 2026, 2027. Correcciones nodales: pyTMD `FES`.
 
 ## Resumen
 
@@ -131,7 +131,6 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 | got-59c9d7 | got5.6:-26.837,-48.629 | GOT5.6 26.837S 48.629W (BR-SC-NOR) | MSL+73 cm (modelo) | 6..143 | — | 2.6 |
 | got-61f897 | got5.6:11.971,79.845 | GOT5.6 11.971N 79.845E (IN-E) | MSL+61 cm (modelo) | 5..120 | — | 0.7 |
 | got-659979 | got5.6:-8.914,116.365 | GOT5.6 8.914S 116.365E (ID-LOM) | MSL+157 cm (modelo) | 6..311 | — | 2.2 |
-| got-6614ad | got5.6:22.954,121.292 | GOT5.6 22.954N 121.292E (TW-E) | MSL+114 cm (modelo) | 6..209 | — | 1.4 |
 | got-668790 | got5.6:-34.129,-71.998 | GOT5.6 34.129S 71.998W (CL-PIC) | MSL+84 cm (modelo) | 5..186 | — | 1.1 |
 | got-67e4b2 | got5.6:10.986,125.808 | GOT5.6 10.986N 125.808E (PH-EAS) | MSL+93 cm (modelo) | 6..181 | — | 1.1 |
 | got-69c450 | got5.6:-10.761,-77.765 | GOT5.6 10.761S 77.765W (PE-LIN) | MSL+65 cm (modelo) | 6..129 | — | 0.9 |
@@ -164,6 +163,7 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 | got-92ddcb | got5.6:6.749,-11.383 | GOT5.6 6.749N 11.383W (LR-ALL) | MSL+82 cm (modelo) | 6..166 | — | 0.9 |
 | got-931af8 | got5.6:-23.882,113.482 | GOT5.6 23.882S 113.482E (AU-WA-GAS) | MSL+84 cm (modelo) | 6..162 | — | 1.2 |
 | got-95d729 | got5.6:9.634,-82.712 | GOT5.6 9.634N 82.712W (CR-CAR) | MSL+37 cm (modelo) | 6..67 | — | 0.4 |
+| got-96134a | got5.6:-6.918,-79.883 | GOT5.6 6.918S 79.883W (PE-LLB) | MSL+91 cm (modelo) | 6..177 | — | 1.0 |
 | got-9dfe01 | got5.6:-42.439,171.196 | GOT5.6 42.439S 171.196E (NZ-WC) | MSL+168 cm (modelo) | 6..330 | — | 1.5 |
 | got-9e2e3f | got5.6:-34.902,-72.181 | GOT5.6 34.902S 72.181W (CL-MAU) | MSL+86 cm (modelo) | 6..188 | — | 1.1 |
 | got-a0b028 | got5.6:-28.125,32.558 | GOT5.6 28.125S 32.558E (ZA-KZN-N) | MSL+127 cm (modelo) | 6..253 | — | 1.8 |
@@ -191,7 +191,7 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 | got-bb3de4 | got5.6:-32.803,17.900 | GOT5.6 32.803S 17.900E (ZA-WC-WCO) | MSL+100 cm (modelo) | 6..203 | — | 1.3 |
 | got-bbede6 | got5.6:-26.583,153.098 | GOT5.6 26.583S 153.098E (AU-QLD-SC) | MSL+101 cm (modelo) | 5..224 | — | 1.3 |
 | got-bc9748 | got5.6:-14.344,-39.002 | GOT5.6 14.344S 39.002W (BR-BA) | MSL+132 cm (modelo) | 5..255 | — | 1.5 |
-| got-bf340c | got5.6:-6.920,-79.885 | GOT5.6 6.920S 79.885W (PE-LLB) | MSL+91 cm (modelo) | 6..177 | — | 1.0 |
+| got-bf5bb2 | got5.6:22.953,121.290 | GOT5.6 22.953N 121.290E (TW-E) | MSL+114 cm (modelo) | 6..209 | — | 1.3 |
 | got-c21c3f | got5.6:-14.150,-76.280 | GOT5.6 14.150S 76.280W (PE-ICA) | MSL+54 cm (modelo) | 6..120 | — | 0.9 |
 | got-c344db | got5.6:34.260,-6.679 | GOT5.6 34.260N 6.679W (MA-N) | MSL+178 cm (modelo) | 6..359 | — | 2.0 |
 | got-c38d4b | got5.6:16.062,108.249 | GOT5.6 16.062N 108.249E (VN-ALL) | MSL+76 cm (modelo) | 5..129 | — | 1.0 |
@@ -665,7 +665,7 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 
 ### PE-LLB — La Libertad y Lambayeque (13 picos)
 
-- `got-bf340c` GOT5.6 6.920S 79.885W (PE-LLB) — modelo global GOT5.6: 5 picos a 0.0–11 km, radio 21 km
+- `got-96134a` GOT5.6 6.918S 79.883W (PE-LLB) — modelo global GOT5.6: 5 picos a 0.0–11 km, radio 21 km
 - `got-3c06e1` GOT5.6 8.145S 79.056W (PE-LLB) — modelo global GOT5.6: 5 picos a 0.0–37 km, radio 48 km
 - `got-cbc131` GOT5.6 7.518S 79.541W (PE-LLB) — modelo global GOT5.6: 3 picos a 0.0–24 km, radio 34 km
 
@@ -1015,7 +1015,7 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 ### US-NY-NJ — Nueva York y Nueva Jersey (30 picos)
 
 - `noaa-8516881` East Rockaway Inlet, Atlantic Beach, NY — oficial, misma costa: 13 picos a 4.6–60 km, radio 70 km (niveles 1,3)
-- `noaa-8533615` Barnegat Inlet, USCG Station, NJ — oficial, misma costa: 7 picos a 0.7–44 km, radio 54 km (niveles 1,3)
+- `noaa-8533615` Barnegat Inlet, USCG Station, NJ — oficial, misma costa: 7 picos a 1.5–44 km, radio 54 km (niveles 1,3)
 - `noaa-8534770` Ventnor City, ocean pier, NJ — oficial, misma costa: 6 picos a 6.0–59 km, radio 69 km (niveles 1,3)
 - Sin puerto (Open-Meteo): DITCH PLAINS (noaa-8510560 a 3.9 km: fuera por el tope de 3 puertos), TURTLE COVE (noaa-8510448 a 6.5 km: fuera por el tope de 3 puertos), FLYING POINT (noaa-8512354 a 13 km: fuera por el tope de 3 puertos), SHINNECOCK INLET (noaa-8512354 a 0.5 km: fuera por el tope de 3 puertos)
 - Radios superpuestos (el reloj toma el puerto más cercano que lo cubre): BELMAR → noaa-8533615, MANASQUAN INLET → noaa-8533615, BRIGANTINE → noaa-8534770
@@ -1068,7 +1068,7 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 - `ticon-7cfb7a` TICON-3 49.150N 125.910W (gesla.noaa) — TICON-3, misma costa: 3 picos a 1.4–5.9 km, radio 16 km
 - `ticon-488f81` TICON-3 50.510N 128.030W (gesla.uhslc) — TICON-3, cruzando tierra: 2 picos a 17–25 km, radio 36 km
 - Radios superpuestos (el reloj toma el puerto más cercano que lo cubre): SCHOONER COVE → ticon-7cfb7a, LONG BEACH → ticon-7cfb7a
-- Descartadas: `ticon-a68c68` 7.9 km, fuera por el tope de 3 puertos (nivel 4); `ticon-8bf5f3` 11 km, cruza 62 km de tierra; `noaa-9443361` 24 km, fuera por el tope de 3 puertos (nivel 1); `ticon-7b82ce` 25 km, fuera por el tope de 3 puertos (nivel 4)
+- Descartadas: `ticon-a68c68` 4.9 km, fuera por el tope de 3 puertos (nivel 4); `ticon-8bf5f3` 11 km, cruza 61 km de tierra; `noaa-9443361` 24 km, fuera por el tope de 3 puertos (nivel 1); `ticon-7b82ce` 25 km, fuera por el tope de 3 puertos (nivel 4)
 
 ### CA-NS — Nueva Escocia (11 picos)
 
@@ -1220,7 +1220,7 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 ### NZ-AKL — Auckland oeste (10 picos)
 
 - `linz-anawhata` Anawhata — oficial, misma costa: 8 picos a 1.5–12 km, radio 22 km (niveles 1,3)
-- `linz-paratutae-island` Paratutae Island — oficial, misma costa: 2 picos a 1.7–42 km, radio 53 km
+- `linz-paratutae-island` Paratutae Island — oficial, misma costa: 2 picos a 4.6–42 km, radio 53 km
 - Descartadas: `linz-helensville` 18 km, fuera por el tope de 3 puertos (nivel 3); `linz-onehunga` 28 km, fuera por el tope de 3 puertos (nivel 3); `linz-auckland` 29 km, fuera por el tope de 3 puertos (nivel 3); `ticon-c2422a` 29 km, fuera por el tope de 3 puertos (nivel 4)
 
 ### NZ-RAG — Raglan (5 picos)
@@ -1463,7 +1463,7 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 
 ### TW-E — Taitung y Hualien (4 picos)
 
-- `got-6614ad` GOT5.6 22.954N 121.292E (TW-E) — modelo global GOT5.6: 3 picos a 0.0–8.6 km, radio 19 km
+- `got-bf5bb2` GOT5.6 22.953N 121.290E (TW-E) — modelo global GOT5.6: 3 picos a 0.0–8.4 km, radio 19 km
 - `got-a95390` GOT5.6 24.027N 121.627E (TW-E) — modelo global GOT5.6: 1 picos a 0.0–0.0 km, radio 10 km
 - Descartadas: `ticon-f34273` 102 km, cruza 99 km de tierra
 
@@ -1867,7 +1867,7 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 
 ### IT-ALL — Italia peninsular y Sicilia (7 picos)
 
-- `ticon-66dd4f` TICON-3 43.546N 10.299E (gesla.rws) — TICON-3, misma costa: 2 picos a 15–47 km, radio 57 km
+- `ticon-66dd4f` TICON-3 43.546N 10.299E (gesla.rws) — TICON-3, misma costa: 2 picos a 14–47 km, radio 57 km
 - `ticon-2cdea6` TICON-3 42.094N 11.790E (gesla.bom) — TICON-3, misma costa: 2 picos a 28–58 km, radio 68 km (niveles 2,4)
 - `ticon-ce6910` TICON-3 44.410N 8.925E (gesla.cmems) — TICON-3, misma costa: 2 picos a 28–61 km, radio 71 km
 - Sin puerto (Open-Meteo): MONDELLO (ticon-74189e a 10 km: fuera por el tope de 3 puertos)
