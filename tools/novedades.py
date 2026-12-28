@@ -21,6 +21,7 @@ PARTS = {
     "clases": ["clases/escuelas.json"],
     "marcas": ["marcas/marcas.json"],
     "picos": ["spots/idx.json", "spots/idx/*.json"],
+    "costas": ["spots/costa/*.json"],
     "camaras": ["camaras/camaras.json"],
     "videos": ["videos/videos.json"],
 }

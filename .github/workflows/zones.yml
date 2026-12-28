@@ -1,12 +1,13 @@
 name: Picos por zonas
 # Arma spots/ (docs/formatos.md) desde seeds/: ajusta cada pico a la costa de OpenStreetMap,
-# calcula su orientación y su punto de olas (Open-Meteo), y publica los índices y celdas.
+# calcula su orientación y su punto de olas (Open-Meteo), y publica los índices, las celdas y la costa de cada pico.
 on:
   push:
     branches: [main, zonas-mundo]
     paths:
       - "seeds/**"
       - "tools/build_zones.py"
+      - "tools/build_coast.py"
       - "tools/check_seeds.py"
       - "tools/lib/**"
       - "models.csv"
@@ -59,6 +60,9 @@ jobs:
           python3 tools/build_zones.py --strict 2>&1 | tee spots/build.log
       - name: Celdas para los campos de datos
         run: python3 tools/build_cells.py
+      - name: "Costa de cada pico (la carta de los teléfonos), de los mismos mosaicos; también con errores, como se publica"
+        if: always()
+        run: python3 tools/build_coast.py
       - name: "Bocas de los ríos (tools/agua_dulce.py con las salidas al mar del release «bocas», de bocas.yml)"
         env:
           GH_TOKEN: ${{ github.token }}

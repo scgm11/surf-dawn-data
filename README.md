@@ -14,7 +14,7 @@ verificación de Search Console: no borrarlo.
 
 | Carpeta | Qué es | Lo arma |
 |---|---|---|
-| `spots/` | Los picos del mundo en zonas de hasta 60: una por región (`r/`), los índices por continente (`idx.json`, `idx/`) y las celdas de 10° que el reloj mira por posición (`g/`) | `tools/build_zones.py` (Action `zones.yml`) |
+| `spots/` | Los picos del mundo en zonas de hasta 60: una por región (`r/`), los índices por continente (`idx.json`, `idx/`) las celdas de 10° que el reloj mira por posición (`g/`) y la costa de cada pico para la carta de los teléfonos (`costa/`) | `tools/build_zones.py` y `tools/build_coast.py` (Action `zones.yml`) |
 | `tide/` | Mareas de los puertos de cada zona, mes a mes, con armónicos de respaldo | `tools/tide/` (Action `tides.yml`), `tools/sohma_tide.py` y `tools/ciram_tide.py` (Action `update.yml`) |
 | `validation/` | Los modelos de olas y viento de Open-Meteo contra boyas y estaciones, por región; los controles de cada pico (`spots.md`); y los mareógrafos de la Armada de Uruguay guardados día a día (`armada/`, nivel cada 5 min en UTC: la página muestra solo 48 h) | `validate/` (Action `validation.yml`), `tools/check_spots.py` (Action `checks.yml`), `tools/lookup.py` (Action `lookup.yml`), `tools/armada.py` (Action `armada.yml`) |
 | `models.csv` | Los modelos elegidos por región (el resto usa la regla por defecto) | a mano, desde `validation/models-suggested.csv` |

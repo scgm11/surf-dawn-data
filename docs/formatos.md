@@ -134,6 +134,26 @@ de las zonas.
   toman. Las apps anteriores no lo leen.
 - El id de un pico en el reloj es `<REGIÓN>/<NOMBRE>`.
 
+### `spots/costa/<REGIÓN>.json` — la costa de cada pico (teléfonos)
+
+```json
+{"id":"UY-MAL",
+ "s":{"EL EMIR":[-34.9629,-54.94,[-402,760,-310,655,-12,8,96,-120,860,0],[210,340,260,350,240,390]]}}
+```
+
+La tierra a menos de 860 m de cada pico, para la carta donde los teléfonos dibujan el swell y el viento. Por
+nombre de pico, `[lat, lon, anillo, …]`: la posición desde la que se mide y los contornos de la tierra, cada uno
+una lista `x, y, x, y…` en metros enteros hacia el este y hacia el norte del pico, sin repetir el primer punto.
+Se rellenan par-impar: un anillo dentro de otro es agua. El borde del círculo de 860 m también es parte del
+contorno, y por eso la app dibuja menos que eso (unos 740 m). Un pico sin anillos es todo agua (un reef lejos de la
+costa); uno que falta no tiene carta (su costa no cierra).
+
+- El teléfono baja la de una región la primera vez que muestra un pico de ahí y la guarda en su base. Cuando se publica
+  un pico nuevo o cambia una costa, `novedades.json` lo dice (`costas`) y vuelve a pedir, solo, las que tiene.
+- La posición es la del pico al armarla: uno que cambió de lugar no usa la costa de antes.
+- La arma `tools/build_coast.py` después de cada corrida de las zonas, con los mismos mosaicos de OpenStreetMap,
+  simplificada a 5 m. Va aparte de la región porque los relojes la bajan entera y no la usan.
+
 ### Cuando cambia una región
 
 Las apps guardan por código la zona, el pico elegido a mano, los tipos de ola y las sesiones, y solo
@@ -581,15 +601,15 @@ escrito lo saltean; una lista que no se lee, o mientras no la bajaron, muestran 
  "clases": {"t": 1797766423, "h": "77aa01bc2d3e"},
  "marcas": {"t": 1797766371, "h": "3fa9c2e15b6d"},
  "picos": {"t": 1797767099, "h": "9e8d7c6b5a4f"},
+ "costas": {"t": 1798488000, "h": "1f0e2d3c4b5a"},
  "camaras": {"t": 1797807835, "h": "e7bd4065977a"},
  "videos": {"t": 1797871113, "h": "5c1d2e3f4a5b"}}
 ```
 
 Cuándo cambió (`t`, segundos UTC) cada lista que miran los teléfonos: `fotos` (`fotos/*.json`), `clases`
-(`clases/escuelas.json`), `marcas` (`marcas/marcas.json`), `picos` (`spots/idx.json` y `spots/idx/`), `camaras`
-(`camaras/camaras.json`) y `videos` (`videos/videos.json`). Un teléfono pide
-este archivo al abrirse, a lo sumo cada 10 minutos, y baja solo la lista que cambió desde que la leyó; una leída menos de
+(`clases/escuelas.json`), `marcas` (`marcas/marcas.json`), `picos` (`spots/idx.json` y `spots/idx/`), `costas`
+(`spots/costa/`), `camaras` (`camaras/camaras.json`) y `videos` (`videos/videos.json`). Un teléfono pide este archivo al abrirse, a lo sumo cada 10 minutos, y baja solo la lista que cambió desde que la leyó; una leída menos de
 30 minutos después del cambio la vuelve a pedir, porque GitHub Pages guarda cada archivo 10 minutos. Por las dudas mira
-igual las tres primeras una vez por día y los picos una vez por semana. `h` es lo que dicen los archivos, para que
+igual las tres primeras una vez por día, y los picos y las costas una vez por semana. `h` es lo que dicen los archivos, para que
 `tools/novedades.py` sepa si cambiaron. Lo corren `zones.yml` y `marcas.yml` al publicar; después de cambiar una lista a
 mano, mirar que «Logos y portadas» haya terminado bien. Las versiones de las apps sin esto siguen pidiendo cada lista.

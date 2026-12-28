@@ -29,6 +29,7 @@ import check_spots  # noqa: E402
 import era5_normals as era5  # noqa: E402
 import wind  # noqa: E402
 import ciram_parse_core as ciram  # noqa: E402
+from tools.lib import geo, shore  # noqa: E402
 from tools.lib import openmeteo as om  # noqa: E402
 
 
@@ -702,6 +703,90 @@ class TimeZone(unittest.TestCase):
             with open(path, encoding="utf-8") as f:
                 z = json.load(f)
             self.assertIn(z.get("tz"), known, z["id"])
+
+
+class Shore(unittest.TestCase):
+    """tools/lib/shore.py: the land round a spot, closed, for the phones' chart (spots/costa/)."""
+
+    LAT, LON = -34.9629, -54.94
+
+    def line(self, *xy):
+        return {"g": [geo.unxy(self.LAT, self.LON, x, y) for x, y in xy]}
+
+    def land(self, *ways):
+        return shore.land(list(ways), self.LAT, self.LON)
+
+    @staticmethod
+    def dry(rings, x, y):
+        """Whether (x, y) is land: the rings filled even-odd, as the phones do."""
+        c = False
+        for r in rings:
+            p = list(zip(r[0::2], r[1::2]))
+            for (ax, ay), (bx, by) in zip(p, p[1:] + p[:1]):
+                if (ay > y) != (by > y) and x < (bx - ax) * (y - ay) / (by - ay) + ax:
+                    c = not c
+        return c
+
+    def test_the_land_is_on_the_left(self):
+        east = self.land(self.line((0, -2000), (0, 2000)))           # going north: the land to the west
+        self.assertTrue(self.dry(east, -300, 0) and self.dry(east, -10, 700))
+        self.assertFalse(self.dry(east, 300, 0) or self.dry(east, 10, -700))
+        west = self.land(self.line((0, 2000), (0, -2000)))
+        self.assertTrue(self.dry(west, 300, 0))
+        self.assertFalse(self.dry(west, -300, 0))
+
+    def test_a_channel_has_two_shores(self):
+        r = self.land(self.line((-100, -2000), (-100, 2000)), self.line((100, 2000), (100, -2000)))
+        self.assertEqual(len(r), 2)
+        self.assertEqual([self.dry(r, x, 0) for x in (-300, 0, 300)], [True, False, True])
+
+    def test_an_island_and_a_lagoon(self):
+        ring = [(200, 200), (400, 200), (400, 400), (200, 400), (200, 200)]
+        island = self.land(self.line(*ring))
+        self.assertTrue(self.dry(island, 300, 300))
+        self.assertFalse(self.dry(island, 0, 0))
+        lagoon = self.land(self.line(*ring[::-1]))
+        self.assertFalse(self.dry(lagoon, 300, 300))
+        self.assertTrue(self.dry(lagoon, 0, 0))
+
+    def test_an_island_half_out_that_begins_inside(self):
+        # its line begins and ends at a point inside the circle: the two ends are one piece
+        r = self.land(self.line((100, 0), (100.3, -1500.7), (1500.1, -1500), (1500, 1500.9), (100.2, 1500), (100, 0)))
+        self.assertEqual(len(r), 1)
+        self.assertTrue(self.dry(r, 300, 0))
+        self.assertFalse(self.dry(r, -300, 0))
+
+    def test_all_water_and_a_line_that_ends(self):
+        self.assertEqual(self.land(self.line((5000, -2000), (5000, 2000))), [])
+        self.assertEqual(self.land(self.line((100, 100), (103, 100), (103, 103), (100, 100))), [])      # a rock
+        self.assertIsNone(self.land(self.line((0, 0), (0, 2000))))
+
+    def test_published(self):
+        # nearly every spot with its land from where it is (a run without a region's coastline leaves the one of before),
+        # and the sea in front of the beach
+        front = n = spots = 0
+        for path in sorted(glob.glob(os.path.join(build_zones.OUT, "r", "*.json"))):
+            with open(path, encoding="utf-8") as f:
+                z = json.load(f)
+            path = os.path.join(build_zones.OUT, "costa", os.path.basename(path))
+            c = {"id": z["id"], "s": {}}
+            if os.path.exists(path):
+                with open(path, encoding="utf-8") as f:
+                    c = json.load(f)
+            self.assertEqual(c["id"], z["id"])
+            spots += len(z["s"])
+            for r in z["s"]:
+                s = c["s"].get(r[0])
+                if s is None or s[:2] != r[1:3]:
+                    continue
+                for ring in s[2:]:
+                    self.assertEqual(len(ring) % 2, 0)
+                    self.assertTrue(all(isinstance(v, int) and abs(v) <= shore.REACH_M for v in ring))
+                a = math.radians(r[3])
+                n += 1
+                front += not self.dry(s[2:], 250 * math.sin(a), 250 * math.cos(a))
+        self.assertGreater(n, 0.99 * spots)
+        self.assertGreater(front, 0.99 * n)
 
 
 if __name__ == "__main__":
