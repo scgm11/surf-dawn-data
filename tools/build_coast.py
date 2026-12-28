@@ -2,8 +2,9 @@
 """spots/costa/<REGION>.json (docs/formatos.md): the land round each spot of a region, for the chart the phones draw it on.
 
 From the regions as they are published (spots/r/), so after tools/build_zones.py, whose coastline tiles it reads
-(tools/lib/osm.py; the rings, tools/lib/shore.py). A file changes only when a coast of the region does, a spot is new or
-one moved: novedades.json says when («costas»), and the phones ask again for the ones they keep.
+(tools/lib/osm.py; the rings, tools/lib/shore.py), and the rivers, lagoons and docks round each spot (tools/lib/water.py).
+The few spots whose coastline is old or coarse there have theirs in seeds/costa.json (tools/costa_satelite.py). A file
+changes only when a coast of the region does, a spot is new or one moved: novedades.json says when («costas»), and the phones ask again for the ones they keep.
 
 Usage: python3 tools/build_coast.py [--regions CODE ...] [--offline]
 """
@@ -14,10 +15,11 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from tools.lib import osm, seeds, shore  # noqa: E402
+from tools.lib import osm, seeds, shore, water  # noqa: E402
 
 SPOTS = os.path.join(seeds.ROOT, "spots")
 OUT = os.path.join(SPOTS, "costa")
+BY_HAND = os.path.join(seeds.ROOT, "seeds", "costa.json")
 NEAR = 0.01                  # degrees of latitude: more than shore.REACH_M
 
 
@@ -26,10 +28,20 @@ def region(z, offline=False):
     ways = osm.coastline(z["id"], [(r[1], r[2]) for r in z["s"]], offline=offline)
     if ways is None:
         return None
+    water.fetch([(r[1], r[2]) for r in z["s"]], shore.REACH_M, offline)
     lats = [(min(p[0] for p in w["g"]), max(p[0] for p in w["g"]), w) for w in ways]
+    with open(BY_HAND, encoding="utf-8") as f:
+        by_hand = json.load(f)
     out, bad = {}, []
     for r in z["s"]:
-        rings = shore.land([w for lo, hi, w in lats if lo - NEAR < r[1] < hi + NEAR], r[1], r[2])
+        own = by_hand.get("%s/%s" % (z["id"], r[0]))
+        if own and own["s"][:2] == r[1:3]:
+            out[r[0]] = own["s"]
+            continue
+        if own:                                      # OpenStreetMap's again
+            print("warning: %s/%s: it moved since its coast in seeds/costa.json, take it again" % (z["id"], r[0]))
+        rings = shore.land([w for lo, hi, w in lats if lo - NEAR < r[1] < hi + NEAR], r[1], r[2],
+                           water.around(r[1], r[2], shore.REACH_M))
         if rings is None:
             bad.append(r[0])
         else:

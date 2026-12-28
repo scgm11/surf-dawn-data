@@ -1,7 +1,7 @@
 name,lat,lon,type,conf,src,flags,note
 HONDARRIBIA,43.3783,-1.7914,B,V,local,nosnap checked facing=15,Fuenterrabia; satélite 2026-11
 ZURRIOLA,43.3265,-1.9790,B,K,local,top,Donostia-Gros
-ORIO,43.2890,-2.1250,B,L,local,,barra del rio Oria; posicion aproximada
+ORIO,43.2890,-2.1250,B,L,local,facing=335,barra del rio Oria; posicion aproximada; orientación corregida con la carta (2026-12)
 ZARAUTZ,43.2885,-2.1700,B,K,local,top,
 GAZTETAPE,43.3042,-2.2062,B,V,local,nosnap checked facing=335,Getaria; satélite 2026-11
 SANTIAGO,43.3031,-2.2464,B,V,local,nosnap checked facing=0,Zumaia; satélite 2026-11

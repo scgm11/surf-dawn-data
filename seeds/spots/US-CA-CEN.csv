@@ -5,7 +5,7 @@ PISMO PIER,35.1385,-120.6435,B,K,local,top,
 SHELL BEACH,35.1550,-120.6780,B,K,local,,
 PIRATE'S COVE,35.1760,-120.7152,B,V,local,nosnap checked,satélite 2026-11
 AVILA BEACH,35.1790,-120.7310,B,K,local,,
-PORT SAN LUIS,35.1690,-120.7570,R,K,local,facing=200,orientación a mano (la calculada miraba a la laguna o la bahía)
+PORT SAN LUIS,35.1690,-120.7570,R,K,local,nosnap facing=100 swell=200,orientación corregida con la carta (2026-12)
 HAZARD CANYON,35.2902,-120.8842,R,V,local,nosnap checked,Montana de Oro; satélite 2026-11
 SPOONER'S COVE,35.2765,-120.8830,B,K,local,,Montana de Oro
 SANDSPIT,35.3200,-120.8620,B,L,local,facing=270 wave=35.3251;-120.9591,Morro Bay; orientación a mano (la calculada miraba a otra costa)

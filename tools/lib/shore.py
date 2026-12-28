@@ -5,6 +5,9 @@ land() cuts the coastline with a circle round the spot and closes each piece alo
 with the land on its left, so from where a piece leaves the circle the land goes on counterclockwise until the next one
 comes in). The circle is outside of what the phones show, so the edges that are not coast are never seen. The rings are
 filled even-odd: one inside another is water (a lagoon, or a bay whose mouth is out of the circle).
+
+The coastline crosses the mouths of rivers and harbours from shore to shore: the inland water (water.py) is taken out of
+the land, with shapely.
 """
 import math
 
@@ -14,6 +17,9 @@ REACH_M = 860                # the circle the coastline is cut with: the phones 
 STEP_M = 5                   # a point this close to the line of its neighbours goes (at the largest size, half a point)
 LEAST_M2 = 300               # a rock smaller than this is not drawn
 ARC_DEG = 15                 # a point every this much along the circle
+STREAM_M = 10                # inland water narrower than this is not drawn
+POND_M2 = 10000              # nor smaller than this
+SEAM_M = 1.5                 # the inland water a little wider, so no thread of land is left where it meets the sea
 
 
 def _cut(line, r=REACH_M):
@@ -86,10 +92,38 @@ def area(p):
     return sum(a[0] * b[1] - b[0] * a[1] for a, b in zip(p, p[1:] + p[:1])) / 2
 
 
-def land(ways, lat, lon):
+def _inland(water):
+    """The inland water worth drawing out of water.around's polygons (shapely), or None."""
+    if not water:
+        return None
+    from shapely import Polygon, make_valid, union_all
+    circle = Polygon([(REACH_M * math.cos(math.radians(a)), REACH_M * math.sin(math.radians(a))) for a in range(0, 360, 5)])
+    w = union_all([make_valid(Polygon(p[0], [r for r in p[1:] if len(r) > 2])) for p in water if len(p[0]) > 2])
+    w = w.intersection(circle).buffer(-STREAM_M / 2).buffer(STREAM_M / 2 + SEAM_M)
+    parts = [g for g in getattr(w, "geoms", [w]) if g.area >= POND_M2]
+    return union_all(parts) if parts else None
+
+
+def _dry(rings, water):
+    """The rings, filled even-odd, without the water: rings again."""
+    from shapely import Polygon, make_valid
+    ground = Polygon()
+    for r in rings:
+        ground = ground.symmetric_difference(make_valid(Polygon(r)))
+    ground = ground.difference(water)
+    out = []
+    for g in getattr(ground, "geoms", [ground]):
+        if g.geom_type == "Polygon" and not g.is_empty:
+            out += [list(r.coords) for r in (g.exterior, *g.interiors)]
+    return out
+
+
+def land(ways, lat, lon, water=()):
     """[[x, y, x, y, ...], ...] the rings of land round the spot, m east and north of it; [] when it is all water (a reef
-    far from the coast); None when the coastline does not close (a line that ends inside the circle)."""
+    far from the coast); None when the coastline does not close (a line that ends inside the circle). water: the inland
+    water round it (water.around), which is not land."""
     xy = geo.local_xy(lat, lon)
+    inland = _inland(water)
     rings, open_ = [], []
     for w in ways:
         g = w["g"]
@@ -99,7 +133,7 @@ def land(ways, lat, lon):
             elif abs(math.hypot(*p[0]) - REACH_M) > 1 or abs(math.hypot(*p[-1]) - REACH_M) > 1:
                 return None
             else:
-                open_.append(_thin(p))
+                open_.append(p if inland else _thin(p))
     turn = lambda q: math.degrees(math.atan2(q[1], q[0])) % 360                   # noqa: E731
     left = sorted(open_, key=lambda p: turn(p[0]))
     closed = []
@@ -119,10 +153,12 @@ def land(ways, lat, lon):
             left.remove(nxt)
             ring += nxt
         closed.append(ring)
-    small = [r for r in (_ring(p) for p in rings) if r]
+    small = rings if inland else [r for r in (_ring(p) for p in rings) if r]
     if not closed and small and area(max(small, key=lambda r: abs(area(r)))) < 0:
         # water inside land with no coast to the circle: all of it is land but that
         closed.append([(REACH_M * math.cos(math.radians(a)), REACH_M * math.sin(math.radians(a))) for a in range(0, 360, ARC_DEG)])
+    if inland:
+        closed, small = [r for r in (_ring(p) for p in _dry(closed + small, inland)) if r], []
     out = []
     for r in closed + small:
         flat = []

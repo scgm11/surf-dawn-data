@@ -2,7 +2,7 @@ name,lat,lon,type,conf,src,flags,note
 TOTORALILLO,-30.0721,-71.3764,P,V,local,nosnap checked facing=270,Coquimbo; lejos del resto; satélite 2026-11
 PICHIDANGUI,-32.1370,-71.5290,P,K,local,swell=245,
 LOS MOLLES,-32.2400,-71.5090,P,K,local,swell=245,
-PICHICUY,-32.3430,-71.4580,B,L,local,facing=225,
+PICHICUY,-32.3470,-71.4480,B,L,local,facing=225,"posición corregida con la carta (2026-12), la playa (OSM)"
 PAPUDO,-32.5090,-71.4500,B,K,local,wave=-32.25;-71.75,
 CACHAGUA,-32.5913,-71.4425,B,V,local,nosnap checked,satélite 2026-11
 MAITENCILLO,-32.6444,-71.4349,B,V,local,nosnap top checked,satélite 2026-11

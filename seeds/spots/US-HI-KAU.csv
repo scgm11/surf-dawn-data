@@ -11,7 +11,7 @@ ANINI,22.2290,-159.4440,R,L,local,,"posición dudosa (revisado 20/11, sin fuente
 ANAHOLA,22.1450,-159.2985,B,K,local,,
 KEALIA,22.0985,-159.3005,B,K,local,wave=22.109;-159.2165,
 WAILUA,22.0456,-159.3359,B,V,local,nosnap checked,desembocadura; satélite 2026-11
-KALAPAKI,21.9604,-159.3503,B,V,local,nosnap facing=140 checked,Nawiliwili; satélite 2026-11
+KALAPAKI,21.9604,-159.3503,B,V,local,nosnap checked facing=165,Nawiliwili; satélite 2026-11; orientación corregida con la carta (2026-12)
 SHIPWRECKS,21.8746,-159.4372,B,V,local,nosnap checked,Keoneloa Bay; satélite 2026-11
 POIPU BEACH,21.8739,-159.4558,B,V,local,nosnap checked,satélite 2026-11
 PK'S,21.8808,-159.4756,R,V,web:mondo.surf,top,Poipu

@@ -123,7 +123,9 @@ pedido que ella haría, y lo publica en `normals/normals.json`, que el iPhone ba
 
 ## Fuentes y créditos
 
-- Costas y nombres: © colaboradores de **OpenStreetMap** (ODbL), vía osmdata.openstreetmap.de, Overpass y Nominatim; nombres y
+- Costas y nombres: © colaboradores de **OpenStreetMap** (ODbL), vía osmdata.openstreetmap.de, Overpass y Nominatim; los ríos,
+  las lagunas y las dársenas de la carta de cada pico, de los mosaicos de **OpenFreeMap** (© OpenMapTiles), y la costa de unos
+  pocos, de fotos del satélite **Sentinel-2** (contiene datos Copernicus Sentinel modificados, 2024–2026); nombres y
   posiciones de **Wikidata** (CC0) y **GeoNames** (CC BY 4.0) para revisar los picos.
 - Olas, viento, nivel del mar y puntos de olas: **Open-Meteo** (CC BY 4.0; uso no comercial
   gratis), con los modelos de NOAA, ECMWF, Météo-France, DWD, ECCC, JMA, UK Met Office y BoM.

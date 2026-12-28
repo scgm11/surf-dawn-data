@@ -40,6 +40,10 @@ PIPELINE,21.6650,-158.0520,R,V,web:hawaii-gis,top,WSL CT
   dando la vuelta (el Bukit mira al NO y anda con el swell del SSO), la orientación se deja y se le
   pone `swell=` con la dirección del swell que lo hace andar: la del modelo de su zona en un año de
   olas, comparada con las guías (revisión del 2026-11-04, `validation/spots.md` marca los que faltan).
+- La carta de cada pico (`spots/costa/`) se dibuja girada con la orientación, el mar arriba: una flecha que cruza tierra
+  a menos de 800 m es una orientación equivocada, o un pico adentro de un puerto. La revisión del 2026-12-28 miró las
+  2682 una por una sobre el satélite. Una costa que no coincide con la foto se arregla con
+  `python3 tools/costa_satelite.py REGIÓN/PICO`, que la guarda en `costa.json` (no se edita a mano).
 - Los picos de Uruguay y Santa Catarina (`UY-CAN`, `UY-MAL`, `UY-ROC`, `BR-SC-FLN`, `BR-SC-SUL`)
   están congelados con `nosnap`, `facing=` y `wave=` de la lista validada de 2026-10 (`UY-CAN`: los
   que calculó `build_zones.py` el 2026-10-22): no se recalculan; los puntos de Florianópolis y Punta del

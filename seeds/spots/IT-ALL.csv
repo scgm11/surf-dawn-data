@@ -3,6 +3,6 @@ MONDELLO,38.1990,13.3250,B,L,local,,Sicilia; posicion aproximada
 LEVANTO,44.1690,9.6070,B,K,local,,Liguria
 VARAZZE,44.3570,8.5790,B,L,local,,Liguria; posicion aproximada
 FORTE DEI MARMI,43.9567,10.1658,B,V,local,nosnap checked,Toscana; satélite 2026-11
-MARINA DI PISA,43.6770,10.2700,B,L,local,,Toscana; posicion aproximada
+MARINA DI PISA,43.6724,10.2712,B,L,local,facing=250,"Toscana; posición y orientación corregidas con la carta (2026-12), fuera del puerto"
 LADISPOLI,41.9460,12.0580,B,L,local,,Lacio; posicion aproximada
 OSTIA,41.7270,12.2800,B,K,local,,Roma

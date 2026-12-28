@@ -22,6 +22,7 @@ import armada  # noqa: E402
 import marea_meteo  # noqa: E402
 import nivel  # noqa: E402
 import salinidad  # noqa: E402
+import build_coast  # noqa: E402
 import build_scale  # noqa: E402
 import build_zones  # noqa: E402
 import check_seeds  # noqa: E402
@@ -29,7 +30,7 @@ import check_spots  # noqa: E402
 import era5_normals as era5  # noqa: E402
 import wind  # noqa: E402
 import ciram_parse_core as ciram  # noqa: E402
-from tools.lib import geo, shore  # noqa: E402
+from tools.lib import geo, shore, water  # noqa: E402
 from tools.lib import openmeteo as om  # noqa: E402
 
 
@@ -760,6 +761,60 @@ class Shore(unittest.TestCase):
         self.assertEqual(self.land(self.line((5000, -2000), (5000, 2000))), [])
         self.assertEqual(self.land(self.line((100, 100), (103, 100), (103, 103), (100, 100))), [])      # a rock
         self.assertIsNone(self.land(self.line((0, 0), (0, 2000))))
+
+    def test_a_river_is_not_land(self):
+        coast = self.line((0, -2000), (0, 2000))                     # the land to the west, a river out to the sea
+        river = [[(-2000, -40), (0, -40), (0, 40), (-2000, 40)]]
+        r = shore.land([coast], self.LAT, self.LON, [river])
+        self.assertEqual([self.dry(r, *p) for p in ((-300, 0), (-2, 0), (-300, 100), (-300, -100), (300, 0))],
+                         [False, False, True, True, False])
+        self.assertEqual(len(r), 2)                                  # no thread of land across its mouth
+
+    def test_a_lake_with_an_island(self):
+        coast = self.line((0, -2000), (0, 2000))
+        lake = [[(-600, -200), (-200, -200), (-200, 200), (-600, 200)], [(-450, -50), (-350, -50), (-350, 50), (-450, 50)],
+                [(-250, 150), (-248, 150), (-248, 152)], [(-250, 100), (-249, 100)]]          # and two specks
+        r = shore.land([coast], self.LAT, self.LON, [lake])
+        self.assertEqual([self.dry(r, *p) for p in ((-300, 0), (-400, 0), (-100, 0), (100, 0))], [False, True, True, False])
+
+    def test_a_stream_and_a_pond_leave_the_land_as_it_was(self):
+        coast = self.line((0, -2000), (3, -100), (0, 2000))
+        stream, pond = [[(-2000, 0), (0, 0), (0, 4), (-2000, 4)]], [[(-300, 300), (-270, 300), (-270, 330), (-300, 330)]]
+        self.assertEqual(shore.land([coast], self.LAT, self.LON, [stream, pond]), self.land(coast))
+
+    def test_a_vector_tile(self):
+        def field(n, v):
+            if isinstance(v, int):
+                return bytes([n << 3, v])
+            return bytes([n << 3 | 2, len(v)]) + v
+
+        def feature(value, *d):                                      # a square, its steps in zigzag
+            geom = bytes([9, d[0], d[0], 26, d[1], 0, 0, d[1], d[1] - 1, 0, 15])
+            return field(2, field(2, bytes([0, value])) + field(3, 3) + field(4, geom))
+        layer = field(1, b"water") + feature(0, 20, 40) + feature(1, 20, 40) + feature(2, 60, 40)
+        layer += field(3, b"class") + b"".join(field(4, field(1, v)) for v in (b"river", b"ocean", b"swimming_pool"))
+        self.assertEqual(water._polygons(field(3, layer + field(5, 64))),
+                         [[[640, 640, 1920, 640, 1920, 1920, 640, 1920]]])
+
+    def test_a_coast_from_the_satellite(self):
+        with open(build_coast.BY_HAND, encoding="utf-8") as f:
+            by_hand = json.load(f)
+        self.assertTrue(by_hand)
+        for name, c in by_hand.items():
+            with self.subTest(name):
+                self.assertRegex(c["escena"], r"^S2[A-D]_\w+_L2A$")
+                self.assertTrue(all(len(r) >= 6 and len(r) % 2 == 0 for r in c["s"][2:]))
+        name, c = next(iter(by_hand.items()))
+        code, spot = name.split("/", 1)
+        way = {"g": [geo.unxy(c["s"][0], c["s"][1], x, 0) for x in (-5000, 5000)]}
+        with mock.patch.object(build_coast.osm, "coastline", return_value=[way]), mock.patch.object(build_coast.water, "fetch"), \
+                mock.patch.object(build_coast.water, "around", return_value=[]):
+            here = build_coast.region({"id": code, "s": [[spot, *c["s"][:2], 90, 1]]})[0]["s"]
+            with contextlib.redirect_stdout(io.StringIO()) as said:
+                moved = build_coast.region({"id": code, "s": [[spot, c["s"][0], c["s"][1] + 0.001, 90, 1]]})[0]["s"]
+        self.assertIn("take it again", said.getvalue())
+        self.assertEqual(here[spot], c["s"])
+        self.assertNotEqual(moved[spot][2:], c["s"][2:])             # it moved: OpenStreetMap's again
 
     def test_published(self):
         # nearly every spot with its land from where it is (a run without a region's coastline leaves the one of before),

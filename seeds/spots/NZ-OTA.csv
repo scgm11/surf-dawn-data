@@ -1,7 +1,7 @@
 name,lat,lon,type,conf,src,flags,note
 KARITANE,-45.6388,170.6650,P,V,web:surfnerd.com,top,NZCPS; derecha en desembocadura
 WHAREAKEAKE,-45.7592,170.6745,P,V,web:mondo.surf,nosnap top swell=125 checked facing=20,NZCPS; Murdering Bay; derecha; tipo dudoso; satélite 2026-11
-ARAMOANA SPIT,-45.7757,170.7111,B,V,web:mondo.surf,top,NZCPS; The Spit; boca de Otago Harbour
+ARAMOANA SPIT,-45.7757,170.7111,B,V,web:mondo.surf,top facing=30,NZCPS; The Spit; boca de Otago Harbour; orientación corregida con la carta (2026-12)
 WARRINGTON,-45.7110,170.5810,B,L,local,,
 ST CLAIR,-45.9150,170.4900,B,K,local,,Dunedin
 LAWYERS HEAD,-45.9090,170.5260,B,V,local,nosnap checked,Dunedin; satélite 2026-11

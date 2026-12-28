@@ -1,5 +1,5 @@
 name,lat,lon,type,conf,src,flags,note
-SUMMERLAND,-38.5133,145.1509,R,V,local,nosnap facing=210 checked,Phillip Island; orientación a mano (la calculada miraba a otra costa); satélite 2026-11
+SUMMERLAND,-38.5133,145.1509,R,V,local,nosnap checked facing=180 swell=210,Phillip Island; satélite 2026-11; orientación corregida con la carta (2026-12)
 KITTY MILLER BAY,-38.5095,145.1704,B,V,local,nosnap checked,Phillip Island; satélite 2026-11
 FLYNNS BEACH,-38.4968,145.1488,B,V,local,nosnap checked,Phillip Island; satélite 2026-11
 FORREST CAVES,-38.5183,145.3062,B,V,local,nosnap checked,Phillip Island; satélite 2026-11

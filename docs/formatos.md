@@ -152,7 +152,13 @@ costa); uno que falta no tiene carta (su costa no cierra).
   un pico nuevo o cambia una costa, `novedades.json` lo dice (`costas`) y vuelve a pedir, solo, las que tiene.
 - La posición es la del pico al armarla: uno que cambió de lugar no usa la costa de antes.
 - La arma `tools/build_coast.py` después de cada corrida de las zonas, con los mismos mosaicos de OpenStreetMap,
-  simplificada a 5 m. Va aparte de la región porque los relojes la bajan entera y no la usan.
+  simplificada a 5 m. La línea de costa cruza las bocas de los ríos y de los puertos de orilla a orilla, así que a la
+  tierra se le quitan los ríos, las lagunas y las dársenas (`tools/lib/water.py`, de los mosaicos de OpenFreeMap, que son
+  OpenStreetMap), salvo lo que mide menos de 10 m de ancho o de una hectárea, y los lagos que se secan parte del año.
+- Donde esa costa es vieja o tosca (una barra que se movió, una playa ancha que quedaba como mar, una laguna que nadie
+  dibujó), la del pico sale de una foto del satélite Sentinel-2: `seeds/costa.json`, que escribe
+  `tools/costa_satelite.py` con la escena más limpia de los últimos años. Son pocos picos y vale mientras no se muevan.
+- Va aparte de la región porque los relojes la bajan entera y no la usan.
 
 ### Cuando cambia una región
 
