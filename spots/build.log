@@ -25,8 +25,7 @@ CL-PIC      10 spots   846 bytes  vbd77d9
 CL-MAU      14 spots  1085 bytes  v191022
 CL-SUR      10 spots   785 bytes  vb4123b
 PE-NOR      40 spots  2465 bytes  v18d6f8
-PE-LLB      13 spots  1015 bytes  v67e87d
-  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
+PE-LLB      13 spots  1015 bytes  vc05f98
 PE-LIN      15 spots  1051 bytes  va6712a
 PE-LIM      53 spots  3667 bytes  v290e89
 PE-ICA       9 spots   811 bytes  v50f987
@@ -68,7 +67,6 @@ US-CA-SD    38 spots  2159 bytes  vd460e5
 US-CA-OC    31 spots  1822 bytes  v63776b
 US-CA-LA    23 spots  1543 bytes  vd21f80
 US-CA-SB    27 spots  1795 bytes  v0ccffe
-  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 US-CA-CEN   16 spots  1305 bytes  ved3bb9
 US-CA-SC    30 spots  1930 bytes  vcbf23c
 US-CA-SF    30 spots  2100 bytes  ve84414
@@ -109,7 +107,6 @@ AU-WA-PER   17 spots  1229 bytes  v086d12
 AU-WA-NW     6 spots   642 bytes  v07d66d
 AU-WA-GAS    3 spots   396 bytes  ve2fd99
 NZ-NTL      19 spots  1360 bytes  v17cece
-  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
 NZ-AKL      10 spots   729 bytes  v5741ef
 NZ-RAG       5 spots   461 bytes  vcdefcf
 NZ-TAR       7 spots   573 bytes  vc53103
@@ -154,8 +151,7 @@ JP-IZU       4 spots   384 bytes  v374490
 JP-IBA       5 spots   502 bytes  v15a7cb
 JP-SHK       3 spots   329 bytes  vf48d96
 JP-KYU       2 spots   352 bytes  v938320
-  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
-TW-E         4 spots   463 bytes  vf5b371
+TW-E         4 spots   463 bytes  vca9777
 TW-NE        5 spots   507 bytes  vcd8d8f
 IN-W         3 spots   375 bytes  v3260ef
 IN-E         3 spots   398 bytes  vb58cae
