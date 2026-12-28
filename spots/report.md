@@ -14,6 +14,7 @@
 - PE-LIM: ncep_gfswave016 has no waves near 6 spots: ncep_gfswave025
 - PE-ICA: ncep_gfswave016 has no waves near 9 spots: ncep_gfswave025
 - MX-NAY: spots in 2 time zones (America/Mazatlan 4, America/Bahia_Banderas 6): America/Bahia_Banderas
+- US-CA-CEN/PORT SAN LUIS: no direction open to the sea from facing 100: check the facing (no shelter)
 - US-CA-CEN/SANDSPIT: no direction open to the sea, moved 671 m from the seed (facing 270 -> 270)
 - US-CA-SF/LIMANTOUR: no direction open to the sea, moved 1380 m from the seed (facing 200 -> 195)
 - US-PNW/SEAL ROCK: no direction open to the sea, moved 285 m from the seed (facing 267 -> 268)
@@ -37,9 +38,8 @@
 - NZ-OTA/WARRINGTON: no direction open to the sea, moved 1607 m from the seed (facing 163 -> 86)
 - WS-ALL: ncep_gfswave016 has no waves near 6 spots: ncep_gfswave025
 - ID-BAL-E/PLAYGROUNDS: no direction open to the sea from facing 342: check the facing (no shelter)
-- ID-LOM/EKAS: no direction open to the sea from facing 200: check the facing (no shelter)
+- ID-LOM/EKAS: no direction open to the sea from facing 305: check the facing (no shelter)
 - JP-SHO/ZUSHI: no direction open to the sea, moved 1262 m from the seed (facing 225 -> 225)
-- TW-E/JINZUN HARBOR: no direction open to the sea, moved 105 m from the seed (facing 163 -> 149)
 - SN-ALL/NGOR RIGHT: no direction open to the sea, moved 291 m from the seed (facing 290 -> 290)
 - ES-GAL/SANTA CRISTINA: no direction open to the sea from facing 355: check the facing (no shelter)
 - ES-GAL/LAXE: no direction open to the sea from facing 60: check the facing (no shelter)
@@ -76,14 +76,14 @@
 | BR-NE-PE | 10 | 808 | ncep_gfswave016 | gfs_seamless | 3 | 647 m | 2 |
 | BR-NOR | 5 | 459 | ncep_gfswave016 | gfs_seamless | 1 | 305 m | 0 |
 | CL-NOR | 11 | 841 | ncep_gfswave025 | gfs_seamless | 2 | 715 m | 0 |
-| CL-CEN | 20 | 1478 | ncep_gfswave025 | gfs_seamless | 2 | 296 m | 10 |
+| CL-CEN | 20 | 1479 | ncep_gfswave025 | gfs_seamless | 2 | 297 m | 10 |
 | CL-PIC | 10 | 846 | ncep_gfswave025 | gfs_seamless | 2 | 597 m | 5 |
-| CL-MAU | 14 | 1085 | ncep_gfswave025 | gfs_seamless | 3 | 606 m | 4 |
+| CL-MAU | 14 | 1085 | ncep_gfswave025 | gfs_seamless | 3 | 575 m | 4 |
 | CL-SUR | 10 | 785 | ncep_gfswave025 | gfs_seamless | 3 | 560 m | 1 |
 | PE-NOR | 40 | 2465 | ncep_gfswave016 | gfs_seamless | 3 | 301 m | 4 |
 | PE-LLB | 13 | 1015 | ncep_gfswave016 | gfs_seamless | 3 | 936 m | 0 |
-| PE-LIN | 15 | 1053 | ncep_gfswave016 | gfs_seamless | 3 | 52 m | 1 |
-| PE-LIM | 53 | 3664 | ncep_gfswave025 | gfs_seamless | 3 | 152 m | 48 |
+| PE-LIN | 15 | 1051 | ncep_gfswave016 | gfs_seamless | 3 | 67 m | 1 |
+| PE-LIM | 53 | 3667 | ncep_gfswave025 | gfs_seamless | 3 | 162 m | 48 |
 | PE-ICA | 9 | 811 | ncep_gfswave025 | gfs_seamless | 3 | 46 m | 8 |
 | PE-SUR | 16 | 1110 | ncep_gfswave025 | gfs_seamless | 2 | 336 m | 4 |
 | EC-COS | 13 | 974 | ncep_gfswave016 | gfs_seamless | 3 | 728 m | 0 |
@@ -123,7 +123,7 @@
 | US-CA-OC | 31 | 1822 | ecmwf_wam | gfs_seamless | 3 | 203 m | 1 |
 | US-CA-LA | 23 | 1543 | ecmwf_wam | gfs_seamless | 3 | 157 m | 1 |
 | US-CA-SB | 27 | 1795 | ecmwf_wam | gfs_seamless | 3 | 231 m | 3 |
-| US-CA-CEN | 16 | 1225 | ecmwf_wam | gfs_seamless | 3 | 349 m | 5 |
+| US-CA-CEN | 16 | 1305 | ecmwf_wam | gfs_seamless | 3 | 387 m | 5 |
 | US-CA-SC | 30 | 1930 | ecmwf_wam | gfs_seamless | 2 | 249 m | 2 |
 | US-CA-SF | 30 | 2100 | ecmwf_wam | gfs_seamless | 3 | 143 m | 8 |
 | US-CA-NOR | 25 | 1620 | ecmwf_wam | gfs_seamless | 3 | 297 m | 4 |
@@ -135,15 +135,15 @@
 | US-SC-GA | 10 | 826 | ncep_gfswave016 | ecmwf_ifs | 3 | 576 m | 1 |
 | US-MID | 11 | 882 | ncep_gfswave025 | gfs_seamless | 3 | 363 m | 2 |
 | US-NE | 31 | 1910 | ecmwf_wam | gfs_seamless | 3 | 274 m | 11 |
-| US-NY-NJ | 30 | 1937 | ecmwf_wam | gfs_seamless | 3 | 207 m | 13 |
+| US-NY-NJ | 30 | 1936 | ecmwf_wam | gfs_seamless | 3 | 218 m | 13 |
 | US-HI-OAN | 21 | 1233 | ncep_gfswave016 | gfs_seamless | 1 | 138 m | 0 |
 | US-HI-OAS | 23 | 1549 | ecmwf_wam | gfs_seamless | 3 | 294 m | 3 |
 | US-HI-MAU | 14 | 992 | ecmwf_wam | gfs_seamless | 2 | 1293 m | 0 |
 | US-HI-MAS | 9 | 788 | ecmwf_wam | gfs_seamless | 3 | 340 m | 3 |
 | US-HI-KAU | 21 | 1313 | ecmwf_wam | gfs_seamless | 2 | 242 m | 2 |
 | US-HI-BIG | 15 | 1092 | ecmwf_wam | gfs_seamless | 3 | 165 m | 0 |
-| CA-BC-VI | 14 | 1046 | ecmwf_wam | gfs_seamless | 3 | 181 m | 0 |
-| CA-NS | 11 | 825 | ncep_gfswave016 | gfs_seamless | 3 | 107 m | 0 |
+| CA-BC-VI | 14 | 1046 | ecmwf_wam | gfs_seamless | 3 | 98 m | 0 |
+| CA-NS | 11 | 826 | ncep_gfswave016 | gfs_seamless | 3 | 107 m | 0 |
 | AU-QLD-SC | 27 | 1658 | ncep_gfswave025 | gfs_seamless | 3 | 243 m | 0 |
 | AU-QLD-GC | 24 | 1559 | ncep_gfswave025 | gfs_seamless | 2 | 201 m | 5 |
 | AU-NSW-NR | 26 | 1734 | ncep_gfswave025 | gfs_seamless | 3 | 318 m | 5 |
@@ -152,9 +152,9 @@
 | AU-NSW-SYD | 37 | 1896 | ncep_gfswave025 | gfs_seamless | 3 | 236 m | 1 |
 | AU-NSW-SC | 32 | 1758 | ncep_gfswave025 | gfs_seamless | 3 | 260 m | 1 |
 | AU-VIC-SC | 21 | 1394 | ncep_gfswave025 | gfs_seamless | 1 | 692 m | 7 |
-| AU-VIC-PI | 18 | 1291 | ncep_gfswave025 | gfs_seamless | 3 | 409 m | 3 |
+| AU-VIC-PI | 18 | 1387 | ncep_gfswave025 | gfs_seamless | 3 | 409 m | 3 |
 | AU-VIC-W | 9 | 752 | ncep_gfswave025 | gfs_seamless | 3 | 519 m | 2 |
-| AU-TAS | 13 | 986 | ncep_gfswave025 | gfs_seamless | 3 | 682 m | 6 |
+| AU-TAS | 13 | 1057 | ncep_gfswave025 | gfs_seamless | 3 | 682 m | 6 |
 | AU-SA | 9 | 740 | ecmwf_wam | gfs_seamless | 3 | 671 m | 0 |
 | AU-SA-ADL | 5 | 521 | ecmwf_wam | gfs_seamless | 2 | 311 m | 0 |
 | AU-SA-EYR | 3 | 372 | ncep_gfswave025 | gfs_seamless | 1 | 83 m | 0 |
@@ -163,20 +163,20 @@
 | AU-WA-NW | 6 | 642 | ncep_gfswave025 | gfs_seamless | 2 | 89 m | 1 |
 | AU-WA-GAS | 3 | 396 | ncep_gfswave025 | gfs_seamless | 2 | 41 m | 0 |
 | NZ-NTL | 19 | 1360 | ncep_gfswave025 | gfs_seamless | 3 | 130 m | 3 |
-| NZ-AKL | 10 | 729 | ncep_gfswave025 | gfs_seamless | 2 | 289 m | 0 |
+| NZ-AKL | 10 | 729 | ncep_gfswave025 | gfs_seamless | 2 | 141 m | 0 |
 | NZ-RAG | 5 | 461 | ncep_gfswave025 | gfs_seamless | 1 | 43 m | 0 |
 | NZ-TAR | 7 | 573 | ncep_gfswave025 | gfs_seamless | 2 | 154 m | 0 |
 | NZ-BOP | 11 | 930 | ncep_gfswave025 | gfs_seamless | 3 | 529 m | 5 |
 | NZ-GIS | 13 | 934 | ncep_gfswave025 | gfs_seamless | 1 | 143 m | 11 |
 | NZ-WEL | 13 | 999 | ncep_gfswave025 | gfs_seamless | 3 | 150 m | 7 |
 | NZ-KAI | 9 | 824 | ncep_gfswave025 | gfs_seamless | 3 | 332 m | 6 |
-| NZ-OTA | 13 | 1015 | ncep_gfswave025 | gfs_seamless | 3 | 213 m | 2 |
+| NZ-OTA | 13 | 1022 | ncep_gfswave025 | gfs_seamless | 3 | 213 m | 2 |
 | NZ-WC | 4 | 433 | ncep_gfswave025 | gfs_seamless | 2 | 536 m | 0 |
-| FJ-MAM | 6 | 559 | ncep_gfswave025 | gfs_seamless | 1 | — | 4 |
+| FJ-MAM | 6 | 595 | ncep_gfswave025 | gfs_seamless | 1 | — | 4 |
 | FJ-SOU | 2 | 387 | ncep_gfswave025 | gfs_seamless | 2 | — | 0 |
 | PF-TAH | 8 | 687 | ncep_gfswave025 | gfs_seamless | 1 | 170 m | 3 |
 | PF-ISL | 2 | 355 | ncep_gfswave025 | gfs_seamless | 1 | — | 0 |
-| WS-ALL | 6 | 595 | ncep_gfswave025 | gfs_seamless | 2 | 436 m | 6 |
+| WS-ALL | 6 | 598 | ncep_gfswave025 | gfs_seamless | 2 | 436 m | 6 |
 | TO-ALL | 6 | 525 | ncep_gfswave025 | gfs_seamless | 1 | 481 m | 0 |
 | VU-ALL | 5 | 496 | ncep_gfswave025 | gfs_seamless | 2 | 157 m | 2 |
 | PG-ALL | 2 | 374 | ncep_gfswave016 | gfs_seamless | 2 | 31 m | 0 |
@@ -184,15 +184,15 @@
 | ID-BAL-W | 18 | 1153 | ncep_gfswave016 | gfs_seamless | 1 | 111 m | 0 |
 | ID-BAL-E | 11 | 826 | ncep_gfswave016 | gfs_seamless | 1 | 42 m | 2 |
 | ID-JAV-E | 8 | 654 | ncep_gfswave016 | gfs_seamless | 2 | 819 m | 0 |
-| ID-JAV-W | 7 | 618 | ncep_gfswave016 | gfs_seamless | 2 | 919 m | 0 |
-| ID-LOM | 13 | 935 | ncep_gfswave016 | gfs_seamless | 3 | 725 m | 1 |
+| ID-JAV-W | 7 | 613 | ncep_gfswave016 | gfs_seamless | 2 | 919 m | 0 |
+| ID-LOM | 13 | 934 | ncep_gfswave016 | gfs_seamless | 3 | 725 m | 1 |
 | ID-SBW | 9 | 710 | ncep_gfswave016 | gfs_seamless | 2 | — | 1 |
 | ID-SMB | 2 | 299 | ncep_gfswave016 | gfs_seamless | 1 | — | 1 |
 | ID-ROT | 4 | 401 | ncep_gfswave016 | gfs_seamless | 1 | 402 m | 2 |
 | ID-MEN | 10 | 772 | ncep_gfswave016 | gfs_seamless | 3 | — | 1 |
 | ID-NIA | 3 | 400 | ncep_gfswave016 | gfs_seamless | 2 | 194 m | 0 |
 | ID-KRU | 3 | 389 | ncep_gfswave016 | gfs_seamless | 1 | 407 m | 0 |
-| PH-SIA | 9 | 651 | ncep_gfswave016 | gfs_seamless | 1 | 852 m | 0 |
+| PH-SIA | 9 | 650 | ncep_gfswave016 | gfs_seamless | 1 | 852 m | 0 |
 | PH-LUZ | 4 | 465 | ncep_gfswave016 | gfs_seamless | 2 | 442 m | 0 |
 | PH-EAS | 3 | 439 | ncep_gfswave016 | gfs_seamless | 3 | 388 m | 0 |
 | LK-E | 7 | 562 | ncep_gfswave016 | gfs_seamless | 1 | 229 m | 3 |
@@ -207,7 +207,7 @@
 | JP-IBA | 5 | 502 | ncep_gfswave016 | gfs_seamless | 3 | 1673 m | 0 |
 | JP-SHK | 3 | 329 | ncep_gfswave016 | gfs_seamless | 2 | 984 m | 0 |
 | JP-KYU | 2 | 352 | ncep_gfswave016 | gfs_seamless | 2 | — | 0 |
-| TW-E | 4 | 463 | ncep_gfswave016 | gfs_seamless | 2 | 931 m | 1 |
+| TW-E | 4 | 463 | ncep_gfswave016 | gfs_seamless | 2 | 1357 m | 1 |
 | TW-NE | 5 | 507 | ncep_gfswave016 | gfs_seamless | 2 | 498 m | 2 |
 | IN-W | 3 | 375 | ncep_gfswave016 | gfs_seamless | 2 | 617 m | 0 |
 | IN-E | 3 | 398 | ncep_gfswave016 | gfs_seamless | 2 | 26 m | 1 |
@@ -216,7 +216,7 @@
 | TH-PHU | 8 | 602 | ncep_gfswave016 | gfs_seamless | 2 | 17 m | 0 |
 | KR-ALL | 6 | 544 | ncep_gfswave016 | gfs_seamless | 3 | 72 m | 0 |
 | CN-HAI | 2 | 312 | ncep_gfswave016 | gfs_seamless | 2 | 48 m | 0 |
-| ZA-WC-CPT | 20 | 1319 | ncep_gfswave025 | gfs_seamless | 1 | 244 m | 3 |
+| ZA-WC-CPT | 20 | 1320 | ncep_gfswave025 | gfs_seamless | 1 | 244 m | 3 |
 | ZA-WC-WCO | 6 | 681 | ncep_gfswave025 | gfs_seamless | 3 | 241 m | 3 |
 | ZA-WC-GR | 12 | 962 | ncep_gfswave025 | gfs_seamless | 3 | 513 m | 5 |
 | ZA-EC-JB | 10 | 861 | ncep_gfswave025 | gfs_seamless | 1 | 26 m | 8 |
@@ -249,7 +249,7 @@
 | ES-GAL | 18 | 1097 | ncep_gfswave016 | gfs_seamless | 3 | 232 m | 3 |
 | ES-AND | 15 | 996 | ncep_gfswave016 | gfs_seamless | 3 | 442 m | 3 |
 | ES-CN-E | 11 | 932 | ncep_gfswave016 | gfs_seamless | 3 | 442 m | 2 |
-| ES-CN-W | 17 | 1172 | ncep_gfswave016 | gfs_seamless | 3 | 392 m | 3 |
+| ES-CN-W | 17 | 1263 | ncep_gfswave016 | gfs_seamless | 3 | 392 m | 3 |
 | PT-NOR | 19 | 1116 | ncep_gfswave016 | gfs_seamless | 2 | 270 m | 1 |
 | PT-CEN | 20 | 1252 | ncep_gfswave016 | gfs_seamless | 3 | 369 m | 0 |
 | PT-PEN | 12 | 823 | ncep_gfswave016 | gfs_seamless | 1 | 121 m | 5 |
@@ -262,7 +262,7 @@
 | GB-DEV | 9 | 629 | ncep_gfswave016 | gfs_seamless | 2 | 295 m | 0 |
 | GB-SOU | 3 | 435 | ncep_gfswave016 | gfs_seamless | 2 | 101 m | 1 |
 | GB-WAL | 21 | 1340 | ncep_gfswave025 | gfs_seamless | 3 | 391 m | 8 |
-| GB-SCO | 22 | 1374 | ncep_gfswave025 | gfs_seamless | 3 | 504 m | 11 |
+| GB-SCO | 22 | 1373 | ncep_gfswave025 | gfs_seamless | 3 | 504 m | 11 |
 | GB-NE | 25 | 1356 | ncep_gfswave025 | gfs_seamless | 1 | 458 m | 3 |
 | GB-NIR | 9 | 742 | ecmwf_wam | gfs_seamless | 3 | 211 m | 3 |
 | IE-NW | 10 | 893 | ncep_gfswave025 | gfs_seamless | 3 | 686 m | 5 |
@@ -273,7 +273,7 @@
 | DK-ALL | 5 | 459 | ncep_gfswave025 | gfs_seamless | 2 | 424 m | 1 |
 | NL-ALL | 11 | 837 | ncep_gfswave025 | gfs_seamless | 3 | 298 m | 4 |
 | DE-ALL | 5 | 455 | ncep_gfswave025 | gfs_seamless | 1 | 632 m | 3 |
-| IT-ALL | 7 | 641 | ncep_gfswave016 | gfs_seamless | 3 | 232 m | 0 |
+| IT-ALL | 7 | 641 | ncep_gfswave016 | gfs_seamless | 3 | 235 m | 0 |
 | IT-SAR | 4 | 406 | ncep_gfswave016 | gfs_seamless | 1 | 80 m | 0 |
 | IS-ALL | 3 | 388 | ncep_gfswave025 | gfs_seamless | 2 | 66 m | 0 |
 
@@ -497,12 +497,12 @@
 | NZ-KAI | MEATWORKS | V | 194 m | 120° | — |
 | NZ-OTA | KARITANE | V | 107 m | 42° | — |
 | NZ-OTA | WHAREAKEAKE | V | — | 20° | — |
-| NZ-OTA | ARAMOANA SPIT | V | 46 m | 84° | — |
+| NZ-OTA | ARAMOANA SPIT | V | 46 m | 30° | — |
 | NZ-OTA | PAPATOWAI | V | 80 m | 160° | — |
 | FJ-MAM | CLOUDBREAK | V | — | 220° | — |
 | FJ-MAM | RESTAURANTS | V | 313 m | 354° | — |
 | FJ-MAM | NAMOTU LEFT | V | — | 250° | -17.75, 177.00 |
-| FJ-MAM | SWIMMING POOLS | V | 625 m | 270° | -17.75, 177.00 |
+| FJ-MAM | SWIMMING POOLS | V | — | 100° | -17.75, 177.00 |
 | FJ-SOU | FRIGATE PASSAGE | V | — | 190° | — |
 | PF-TAH | TEAHUPO'O | V | 696 m | 228° | -18.00, -149.25 |
 | PF-TAH | PAPARA | V | 11 m | 224° | -18.00, -149.50 |
@@ -519,8 +519,8 @@
 | ID-BAL-E | KERAMAS | K | 42 m | 144° | — |
 | ID-BAL-E | SANUR REEF | V | 252 m | 84° | -8.83, 115.33 |
 | ID-BAL-E | SHIPWRECKS | V | — | 255° | — |
-| ID-JAV-E | MONEY TREES | V | — | 230° | — |
-| ID-JAV-W | BATU KARAS | V | — | 240° | — |
+| ID-JAV-E | MONEY TREES | V | — | 315° | — |
+| ID-JAV-W | BATU KARAS | V | — | 40° | — |
 | ID-LOM | DESERT POINT | V | 51 m | 318° | — |
 | ID-LOM | GERUPUK | V | 392 m | 213° | — |
 | ID-SBW | LAKEY PEAK | V | — | 235° | — |
@@ -561,7 +561,7 @@
 | JP-IZU | SHIRAHAMA | V | 9 m | 66° | — |
 | JP-SHK | KAIFU | V | 23 m | 99° | — |
 | JP-KYU | KISAKIHAMA | V | 12 m | 81° | — |
-| TW-E | JINZUN HARBOR | V | 80 m | 149° | — |
+| TW-E | JINZUN HARBOR | V | — | 160° | — |
 | TW-NE | WAI'AO | K | 885 m | 105° | 24.83, 122.00 |
 | TW-NE | FULONG | K | 112 m | 40° | — |
 | MY-E | CHERATING | V | 67 m | 178° | — |
@@ -590,7 +590,7 @@
 | MA-TAG | HASH POINT | V | 22 m | 202° | — |
 | MA-TAG | PANORAMAS | V | 58 m | 202° | — |
 | MA-TAG | IMSOUANE | V | 25 m | 193° | — |
-| MA-N | MEHDIA | V | 27 m | 301° | — |
+| MA-N | MEHDIA | V | — | 285° | — |
 | MA-N | SAFI LE JARDIN | V | 86 m | 196° | — |
 | FR-PBA | BELHARRA | V | — | 315° | — |
 | FR-PBA | LAFITENIA | K | 133 m | 304° | — |
@@ -614,7 +614,7 @@
 | ES-PV | BAKIO | K | 502 m | 28° | — |
 | ES-PV | MEÑAKOZ | V | 63 m | 302° | — |
 | ES-PV | ARRIETARA | V | 89 m | 309° | — |
-| ES-CAN | LOS LOCOS | V | — | 350° | — |
+| ES-CAN | LOS LOCOS | V | — | 300° | — |
 | ES-CAN | LIENCRES | V | 8 m | 322° | — |
 | ES-CAN | SOMO | K | 70 m | 336° | — |
 | ES-AST | RODILES | K | 298 m | 352° | — |
@@ -626,7 +626,7 @@
 | ES-CN-E | FAMARA | K | 268 m | 2° | — |
 | ES-CN-E | LOBOS | K | 109 m | 241° | — |
 | ES-CN-E | EL COTILLO | V | 69 m | 265° | 28.67, -14.17 |
-| ES-CN-W | EL CONFITAL | V | — | 310° | — |
+| ES-CN-W | EL CONFITAL | V | — | 240° | — |
 | ES-CN-W | EL FRONTON | V | 12 m | 348° | — |
 | ES-CN-W | LA IZQUIERDA | V | 50 m | 268° | — |
 | ES-CN-W | ALMACIGA | V | 4 m | 339° | 28.67, -16.17 |

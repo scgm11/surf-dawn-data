@@ -20,14 +20,15 @@ BR-NE-RN    12 spots   986 bytes  v7e1ec6
 BR-NE-PE    10 spots   808 bytes  v521057
 BR-NOR       5 spots   459 bytes  vf5f174
 CL-NOR      11 spots   841 bytes  v72e892
-CL-CEN      20 spots  1478 bytes  v8c1604
+CL-CEN      20 spots  1479 bytes  vdaaa4b
 CL-PIC      10 spots   846 bytes  vbd77d9
-CL-MAU      14 spots  1085 bytes  v666505
+CL-MAU      14 spots  1085 bytes  v191022
 CL-SUR      10 spots   785 bytes  vb4123b
 PE-NOR      40 spots  2465 bytes  v18d6f8
-PE-LLB      13 spots  1015 bytes  v43f08e
-PE-LIN      15 spots  1053 bytes  vc89a87
-PE-LIM      53 spots  3664 bytes  v7905f4
+PE-LLB      13 spots  1015 bytes  v67e87d
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
+PE-LIN      15 spots  1051 bytes  va6712a
+PE-LIM      53 spots  3667 bytes  v290e89
 PE-ICA       9 spots   811 bytes  v50f987
 PE-SUR      16 spots  1110 bytes  v3f924c
 EC-COS      13 spots   974 bytes  v6be511
@@ -67,9 +68,10 @@ US-CA-SD    38 spots  2159 bytes  vd460e5
 US-CA-OC    31 spots  1822 bytes  v63776b
 US-CA-LA    23 spots  1543 bytes  vd21f80
 US-CA-SB    27 spots  1795 bytes  v0ccffe
-US-CA-CEN   16 spots  1225 bytes  vbb0349
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
+US-CA-CEN   16 spots  1305 bytes  ved3bb9
 US-CA-SC    30 spots  1930 bytes  vcbf23c
-US-CA-SF    30 spots  2100 bytes  veebb3f
+US-CA-SF    30 spots  2100 bytes  ve84414
 US-CA-NOR   25 spots  1620 bytes  v7efc40
 US-PNW      34 spots  2083 bytes  vc805b3
 US-GULF     15 spots  1133 bytes  v35d82d
@@ -79,15 +81,15 @@ US-SE       23 spots  1493 bytes  v300a70
 US-SC-GA    10 spots   826 bytes  v900330
 US-MID      11 spots   882 bytes  v8564ca
 US-NE       31 spots  1910 bytes  v4aaf71
-US-NY-NJ    30 spots  1937 bytes  v41dfc7
+US-NY-NJ    30 spots  1936 bytes  vc54b4b
 US-HI-OAN   21 spots  1233 bytes  v84c145
 US-HI-OAS   23 spots  1549 bytes  v03a5cd
 US-HI-MAU   14 spots   992 bytes  v02d192
 US-HI-MAS    9 spots   788 bytes  v38a8ce
-US-HI-KAU   21 spots  1313 bytes  v418584
+US-HI-KAU   21 spots  1313 bytes  v26b022
 US-HI-BIG   15 spots  1092 bytes  vf11732
-CA-BC-VI    14 spots  1046 bytes  v0a118c
-CA-NS       11 spots   825 bytes  vb8d330
+CA-BC-VI    14 spots  1046 bytes  vacc960
+CA-NS       11 spots   826 bytes  v85ca04
 AU-QLD-SC   27 spots  1658 bytes  vb8d972
 AU-QLD-GC   24 spots  1559 bytes  v2a40a4
 AU-NSW-NR   26 spots  1734 bytes  vca5ef7
@@ -96,9 +98,9 @@ AU-NSW-NC   30 spots  1791 bytes  v52e906
 AU-NSW-SYD  37 spots  1896 bytes  vd2b4e1
 AU-NSW-SC   32 spots  1758 bytes  vc29e24
 AU-VIC-SC   21 spots  1394 bytes  vaeeb13
-AU-VIC-PI   18 spots  1291 bytes  vbcf280
+AU-VIC-PI   18 spots  1387 bytes  ve17b2e
 AU-VIC-W     9 spots   752 bytes  v02c18d
-AU-TAS      13 spots   986 bytes  v8290a7
+AU-TAS      13 spots  1057 bytes  v3620c6
 AU-SA        9 spots   740 bytes  v31c6a7
 AU-SA-ADL    5 spots   521 bytes  v89cec1
 AU-SA-EYR    3 spots   372 bytes  vec1f33
@@ -107,36 +109,37 @@ AU-WA-PER   17 spots  1229 bytes  v086d12
 AU-WA-NW     6 spots   642 bytes  v07d66d
 AU-WA-GAS    3 spots   396 bytes  ve2fd99
 NZ-NTL      19 spots  1360 bytes  v17cece
-NZ-AKL      10 spots   729 bytes  v48e779
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
+NZ-AKL      10 spots   729 bytes  v5741ef
 NZ-RAG       5 spots   461 bytes  vcdefcf
 NZ-TAR       7 spots   573 bytes  vc53103
 NZ-BOP      11 spots   930 bytes  v00fef7
 NZ-GIS      13 spots   934 bytes  v43fbfb
 NZ-WEL      13 spots   999 bytes  v268127
 NZ-KAI       9 spots   824 bytes  v2ed296
-NZ-OTA      13 spots  1015 bytes  vaacf87
+NZ-OTA      13 spots  1022 bytes  v6ff0d3
 NZ-WC        4 spots   433 bytes  v6112df
-FJ-MAM       6 spots   559 bytes  v65ba18
+FJ-MAM       6 spots   595 bytes  vc8c16e
 FJ-SOU       2 spots   387 bytes  v42de54
 PF-TAH       8 spots   687 bytes  va99629
 PF-ISL       2 spots   355 bytes  va09cce
-WS-ALL       6 spots   595 bytes  v27c188
+WS-ALL       6 spots   598 bytes  ve14022
 TO-ALL       6 spots   525 bytes  v123be9
 VU-ALL       5 spots   496 bytes  v962c7c
 PG-ALL       2 spots   374 bytes  v5ff6fe
 ID-BAL-BUK  14 spots   926 bytes  vdc155f
 ID-BAL-W    18 spots  1153 bytes  vad12ba
 ID-BAL-E    11 spots   826 bytes  v2c8282
-ID-JAV-E     8 spots   654 bytes  vb9ba0f
-ID-JAV-W     7 spots   618 bytes  v7d6b48
-ID-LOM      13 spots   935 bytes  v989bbb
+ID-JAV-E     8 spots   654 bytes  vf9ac07
+ID-JAV-W     7 spots   613 bytes  v16f930
+ID-LOM      13 spots   934 bytes  vb44406
 ID-SBW       9 spots   710 bytes  vf3f8fc
 ID-SMB       2 spots   299 bytes  v7f6d9c
 ID-ROT       4 spots   401 bytes  v2982c9
 ID-MEN      10 spots   772 bytes  vb140ea
 ID-NIA       3 spots   400 bytes  v1d64ba
 ID-KRU       3 spots   389 bytes  vadb2fb
-PH-SIA       9 spots   651 bytes  v3c99e4
+PH-SIA       9 spots   650 bytes  vea0fce
 PH-LUZ       4 spots   465 bytes  v9e39d2
 PH-EAS       3 spots   439 bytes  v2f07c3
 LK-E         7 spots   562 bytes  v178f84
@@ -150,8 +153,9 @@ JP-SHO       9 spots   620 bytes  v484575
 JP-IZU       4 spots   384 bytes  v374490
 JP-IBA       5 spots   502 bytes  v15a7cb
 JP-SHK       3 spots   329 bytes  vf48d96
-JP-KYU       2 spots   352 bytes  v83f6c8
-TW-E         4 spots   463 bytes  v7db3cb
+JP-KYU       2 spots   352 bytes  v938320
+  open-meteo failed (<urlopen error _ssl.c:994: The handshake operation timed out>), retrying
+TW-E         4 spots   463 bytes  vf5b371
 TW-NE        5 spots   507 bytes  vcd8d8f
 IN-W         3 spots   375 bytes  v3260ef
 IN-E         3 spots   398 bytes  vb58cae
@@ -160,7 +164,7 @@ MY-E         8 spots   727 bytes  v5746ee
 TH-PHU       8 spots   602 bytes  ve58bc8
 KR-ALL       6 spots   544 bytes  v8bf08b
 CN-HAI       2 spots   312 bytes  v148923
-ZA-WC-CPT   20 spots  1319 bytes  v83f9ea
+ZA-WC-CPT   20 spots  1320 bytes  v6fbec7
 ZA-WC-WCO    6 spots   681 bytes  ve85b31
 ZA-WC-GR    12 spots   962 bytes  vfa870f
 ZA-EC-JB    10 spots   861 bytes  va7dde6
@@ -171,7 +175,7 @@ ZA-KZN-N     6 spots   566 bytes  vb66362
 ZA-KZN-S     9 spots   682 bytes  vcf7970
 NA-ERO       3 spots   454 bytes  v63b326
 MA-TAG      16 spots  1077 bytes  vc3fc86
-MA-N         6 spots   585 bytes  vc2dcf9
+MA-N         6 spots   585 bytes  v64dfb3
 MA-S         6 spots   546 bytes  v0cdfda
 SN-ALL       7 spots   506 bytes  v6c4512
 LR-ALL       3 spots   382 bytes  v11e738
@@ -182,18 +186,18 @@ MG-ALL       2 spots   293 bytes  vba5acd
 RE-ALL       9 spots   696 bytes  v464904
 MU-ALL       2 spots   326 bytes  v4f25a4
 CV-ALL       8 spots   628 bytes  v164606
-FR-PBA      23 spots  1461 bytes  v89edbc
+FR-PBA      23 spots  1461 bytes  v585d61
 FR-HOS      16 spots  1028 bytes  v212d5d
 FR-GIR      18 spots  1233 bytes  v33fecd
 FR-VEN      13 spots   931 bytes  v10f3d4
 FR-BRE      15 spots  1029 bytes  va33292
-ES-PV       25 spots  1363 bytes  v6de9f2
-ES-CAN      15 spots   952 bytes  vb1c14a
+ES-PV       25 spots  1363 bytes  v03e1be
+ES-CAN      15 spots   952 bytes  vceef81
 ES-AST      14 spots   911 bytes  v5c50ac
 ES-GAL      18 spots  1097 bytes  v89121c
 ES-AND      15 spots   996 bytes  va9ee69
 ES-CN-E     11 spots   932 bytes  v6baec7
-ES-CN-W     17 spots  1172 bytes  v53caff
+ES-CN-W     17 spots  1263 bytes  v4a3a0a
 PT-NOR      19 spots  1116 bytes  v984750
 PT-CEN      20 spots  1252 bytes  vf5a4f1
 PT-PEN      12 spots   823 bytes  v408436
@@ -206,18 +210,18 @@ GB-CON      28 spots  1730 bytes  v6c559c
 GB-DEV       9 spots   629 bytes  vceecd7
 GB-SOU       3 spots   435 bytes  vdf5838
 GB-WAL      21 spots  1340 bytes  v0a4515
-GB-SCO      22 spots  1374 bytes  v31184b
+GB-SCO      22 spots  1373 bytes  v49b917
 GB-NE       25 spots  1356 bytes  v86cfa6
 GB-NIR       9 spots   742 bytes  v583b60
 IE-NW       10 spots   893 bytes  v4e7846
 IE-SW       13 spots   959 bytes  v1c70ec
 IE-SE       10 spots   751 bytes  v28349e
 NO-S         3 spots   435 bytes  v6d032a
-NO-N         3 spots   366 bytes  v39af88
+NO-N         3 spots   366 bytes  v0d3c5c
 DK-ALL       5 spots   459 bytes  vb33218
 NL-ALL      11 spots   837 bytes  v771898
 DE-ALL       5 spots   455 bytes  v667e3c
-IT-ALL       7 spots   641 bytes  v8bc45f
+IT-ALL       7 spots   641 bytes  ve04082
 IT-SAR       4 spots   406 bytes  vc69777
 IS-ALL       3 spots   388 bytes  v85e1a7
 warning: AR-SUR: spots in 3 time zones (America/Argentina/Buenos_Aires 2, America/Argentina/Salta 2, America/Argentina/Catamarca 2): America/Argentina/Buenos_Aires
@@ -230,6 +234,7 @@ warning: BR-NE-PE: spots in 2 time zones (America/Recife 5, America/Maceio 5): A
 warning: PE-LIM: ncep_gfswave016 has no waves near 6 spots: ncep_gfswave025
 warning: PE-ICA: ncep_gfswave016 has no waves near 9 spots: ncep_gfswave025
 warning: MX-NAY: spots in 2 time zones (America/Mazatlan 4, America/Bahia_Banderas 6): America/Bahia_Banderas
+warning: US-CA-CEN/PORT SAN LUIS: no direction open to the sea from facing 100: check the facing (no shelter)
 warning: US-CA-CEN/SANDSPIT: no direction open to the sea, moved 671 m from the seed (facing 270 -> 270)
 warning: US-CA-SF/LIMANTOUR: no direction open to the sea, moved 1380 m from the seed (facing 200 -> 195)
 warning: US-PNW/SEAL ROCK: no direction open to the sea, moved 285 m from the seed (facing 267 -> 268)
@@ -253,9 +258,8 @@ warning: AU-WA-PER/TWO ROCKS: no direction open to the sea, moved 469 m from the
 warning: NZ-OTA/WARRINGTON: no direction open to the sea, moved 1607 m from the seed (facing 163 -> 86)
 warning: WS-ALL: ncep_gfswave016 has no waves near 6 spots: ncep_gfswave025
 warning: ID-BAL-E/PLAYGROUNDS: no direction open to the sea from facing 342: check the facing (no shelter)
-warning: ID-LOM/EKAS: no direction open to the sea from facing 200: check the facing (no shelter)
+warning: ID-LOM/EKAS: no direction open to the sea from facing 305: check the facing (no shelter)
 warning: JP-SHO/ZUSHI: no direction open to the sea, moved 1262 m from the seed (facing 225 -> 225)
-warning: TW-E/JINZUN HARBOR: no direction open to the sea, moved 105 m from the seed (facing 163 -> 149)
 warning: SN-ALL/NGOR RIGHT: no direction open to the sea, moved 291 m from the seed (facing 290 -> 290)
 warning: ES-GAL/SANTA CRISTINA: no direction open to the sea from facing 355: check the facing (no shelter)
 warning: ES-GAL/LAXE: no direction open to the sea from facing 60: check the facing (no shelter)
