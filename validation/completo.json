@@ -1,5 +1,5 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "faltan": {
   "escala": {
    "PT-MAD": [
@@ -21,9 +21,15 @@
    "PA-BDT": [
     "got-4ea59f sin rayas"
    ],
+   "PE-LLB": [
+    "got-96134a sin rayas"
+   ],
    "TH-PHU": [
     "ticon-2052ca sin rayas",
     "got-904fe6 sin rayas"
+   ],
+   "TW-E": [
+    "got-bf5bb2 sin rayas"
    ]
   },
   "normal": {
@@ -32,6 +38,9 @@
    ],
    "TH-PHU": [
     "sin lo normal"
+   ],
+   "TW-E": [
+    "ERA5 bajado el 2026-12-29, lo normal es del 2026-12-24"
    ]
   },
   "salinidad": {
