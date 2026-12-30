@@ -1,10 +1,11 @@
 NOAA: 1260 harmonic stations
 JMA: 239 stations
-::warning title=Mareas::Marine Institute (Ireland) no contestó (https://erddap.marine.ie/erddap/info/IMI-TidePrediction/index.csv: <urlopen error timed out>): quedan sus 9 puertos ya publicados
+IMI: variable Water_Level, attributes {"": "", "actual_range": "-0.04, 5.79", "ioos_category": "Sea Level", "long_name": "sea surface height above local LAT", "units": "metres"}; time coverage 2026-01-01T00:00:00Z .. 2029-01-01T00:20:00Z
+IMI: 38 stations (datum LAT)
 LINZ: 87 ports with CSV
 TICON-3: 3457 gauges {'Coastal': 2782, 'Lake': 132, 'River': 543}
 TICON-3: 2782 Coastal gauges, 2278 after merging duplicates within 1 km
-catalogs: 3873 stations in 433 s
+catalogs: 3902 stations in 62 s
 validación 9410230 La Jolla (Scripps Institution Wharf), CA: TICON gesla.usgs a 0.02 km, 35428 días; RMS FES 1.8 GOT 1.8 perth3 1.8 OTIS 1.8
 validación 1612340 HONOLULU, HI: TICON gesla.meds a 0.48 km, 39293 días; RMS FES 1.8 GOT 1.8 perth3 1.8 OTIS 1.8
 validación 9414290 SAN FRANCISCO (Golden Gate), CA: TICON gesla.jodc_jma a 0.04 km, 45167 días; RMS FES 3.5 GOT 3.5 perth3 3.6 OTIS 3.6
@@ -84,15 +85,15 @@ pass 1: 277 ports for 159 regions
   jma-hw           jma     -23.. 204 cm  日和佐 (JMA HW)
   jma-l7           jma     -28.. 203 cm  甲浦 (JMA L7)
   jma-mg           jma     -37.. 221 cm  宮崎 (JMA MG)
-  imi-achill-island: imi-achill-island: su fuente no contesta
-  imi-ballycotton: imi-ballycotton: su fuente no contesta
-  imi-dingle: imi-dingle: su fuente no contesta
-  imi-dungarvan: imi-dungarvan: su fuente no contesta
-  imi-fenit: imi-fenit: su fuente no contesta
-  imi-inishmore: imi-inishmore: su fuente no contesta
-  imi-killybegs: imi-killybegs: su fuente no contesta
-  imi-port-oriel: imi-port-oriel: su fuente no contesta
-  imi-sligo: imi-sligo: su fuente no contesta
+  imi-achill-island imi       9.. 467 cm  Achill Island (modelado)
+  imi-ballycotton  imi      15.. 449 cm  Ballycotton
+  imi-dingle       imi       8.. 440 cm  Dingle
+  imi-dungarvan    imi       1.. 412 cm  Dungarvan (modelado)
+  imi-fenit        imi      15.. 532 cm  Fenit
+  imi-inishmore    imi      15.. 537 cm  Inishmore
+  imi-killybegs    imi      17.. 459 cm  Killybegs
+  imi-port-oriel   imi       8.. 564 cm  Port Oriel
+  imi-sligo        imi      16.. 465 cm  Sligo
   linz-anawhata    linz     20.. 340 cm  Anawhata
   linz-ben-gunn-wharf linz     10.. 259 cm  Ben Gunn Wharf
   linz-castlepoint linz      0.. 180 cm  Castlepoint
@@ -474,6 +475,8 @@ validación GOT5.6 jma-a0 紋別 (JMA A0): RMS 4.8 cm, rango 161 cm, modelo/ofic
 validación GOT5.6 linz-akaroa Akaroa: RMS 8.4 cm, rango 230 cm, modelo/oficial 1.01
 validación GOT5.6 linz-anakakata-bay Anakakata Bay: RMS 5.4 cm, rango 179 cm, modelo/oficial 1.04
 validación GOT5.6 linz-anawhata Anawhata: RMS 7.3 cm, rango 300 cm, modelo/oficial 1.05
+validación GOT5.6 imi-achill-island Achill Island (modelado): RMS 11.3 cm, rango 441 cm, modelo/oficial 0.96
+validación GOT5.6 imi-aranmore Aranmore: RMS 6.7 cm, rango 416 cm, modelo/oficial 0.99
 validación GOT5.6 imbituba Porto de Imbituba (DHN): RMS 7.4 cm, rango 100 cm, modelo/oficial 0.97
 validación GOT5.6 la-paloma La Paloma (SOHMA): RMS 9.9 cm, rango 74 cm, modelo/oficial 1.03
 validación GOT5.6 montevideo Montevideo (SOHMA): RMS 7.7 cm, rango 97 cm, modelo/oficial 0.86
@@ -482,4 +485,4 @@ tide/got-4decee: no region uses it, kept
 tide/got-6614ad: no region uses it, kept
 tide/got-707910: no region uses it, kept
 tide/got-bf340c: no region uses it, kept
-done: 447 ports, 217 regions with ports, 2483/2581 spots, 10950 files 28.9 MB, 787 s
+done: 447 ports, 217 regions with ports, 2483/2581 spots, 11175 files 29.6 MB, 484 s

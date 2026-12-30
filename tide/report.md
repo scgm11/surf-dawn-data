@@ -1,27 +1,14 @@
 # Mareas: reporte del último build
 
-Generado 2026-12-28 23:01 UTC por `tools/tide/build_tides.py`. Años: 2026, 2027. Correcciones nodales: pyTMD `FES`.
+Generado 2026-12-30 12:44 UTC por `tools/tide/build_tides.py`. Años: 2026, 2027. Correcciones nodales: pyTMD `FES`.
 
 ## Resumen
 
 - Puertos nuevos: 447 (got 170, imi 9, jma 10, linz 20, noaa 61, ticon 177); más los 4 de Uruguay y Brasil, sin cambios.
 - Regiones con puerto: 217 de 217 (más UY-CAN, UY-MAL, UY-ROC, BR-SC-FLN y BR-SC-SUL, congeladas); sin puerto: 0.
 - Picos con puerto: 2483 de 2581.
-- Archivos: 10950, 28.9 MB (cada mes ≤ 6144 bytes; el mayor: 4096).
-- Marine Institute: datum `None`; predicciones hasta None.
-
-## Avisos
-
-- Marine Institute (Ireland) no contestó (https://erddap.marine.ie/erddap/info/IMI-TidePrediction/index.csv: <urlopen error timed out>): quedan sus 9 puertos ya publicados
-- imi-achill-island: imi-achill-island: su fuente no contesta; quedan los archivos de la corrida anterior
-- imi-ballycotton: imi-ballycotton: su fuente no contesta; quedan los archivos de la corrida anterior
-- imi-dingle: imi-dingle: su fuente no contesta; quedan los archivos de la corrida anterior
-- imi-dungarvan: imi-dungarvan: su fuente no contesta; quedan los archivos de la corrida anterior
-- imi-fenit: imi-fenit: su fuente no contesta; quedan los archivos de la corrida anterior
-- imi-inishmore: imi-inishmore: su fuente no contesta; quedan los archivos de la corrida anterior
-- imi-killybegs: imi-killybegs: su fuente no contesta; quedan los archivos de la corrida anterior
-- imi-port-oriel: imi-port-oriel: su fuente no contesta; quedan los archivos de la corrida anterior
-- imi-sligo: imi-sligo: su fuente no contesta; quedan los archivos de la corrida anterior
+- Archivos: 11175, 29.6 MB (cada mes ≤ 6144 bytes; el mayor: 4096).
+- Marine Institute: datum `LAT`; predicciones hasta 2029-01-01T00:20:00Z.
 
 ## Validación TICON-3 vs NOAA
 
@@ -54,8 +41,8 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 | linz-akaroa Akaroa | 230 cm | 8.4 | 1.01 |
 | linz-anakakata-bay Anakakata Bay | 179 cm | 5.4 | 1.04 |
 | linz-anawhata Anawhata | 300 cm | 7.3 | 1.05 |
-| imi-achill-island Achill Island (modelado) | — | — | imi-achill-island: su fuente no contesta |
-| imi-ballycotton Ballycotton | — | — | imi-ballycotton: su fuente no contesta |
+| imi-achill-island Achill Island (modelado) | 441 cm | 11.3 | 0.96 |
+| imi-aranmore Aranmore | 416 cm | 6.7 | 0.99 |
 | imbituba Porto de Imbituba (DHN) | 100 cm | 7.4 | 0.97 |
 | la-paloma La Paloma (SOHMA) | 74 cm | 9.9 | 1.03 |
 | montevideo Montevideo (SOHMA) | 97 cm | 7.7 | 0.86 |
@@ -235,15 +222,15 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 | got-f548fb | got5.6:-34.059,24.927 | GOT5.6 34.059S 24.927E (ZA-EC-JB) | MSL+105 cm (modelo) | 6..212 | — | 1.4 |
 | got-f55b6c | got5.6:33.586,-7.691 | GOT5.6 33.586N 7.691W (MA-N) | MSL+178 cm (modelo) | 5..359 | — | 2.0 |
 | got-f89309 | got5.6:-6.237,-35.046 | GOT5.6 6.237S 35.046W (BR-NE-RN) | MSL+144 cm (modelo) | 5..285 | — | 1.5 |
-| imi-achill-island | imi:Achill_Island_MODELLED | Achill Island (modelado) | LAT | 0..0 | — | nan |
-| imi-ballycotton | imi:Ballycotton | Ballycotton | LAT | 0..0 | — | nan |
-| imi-dingle | imi:Dingle | Dingle | LAT | 0..0 | — | nan |
-| imi-dungarvan | imi:Dungarvan_MODELLED | Dungarvan (modelado) | LAT | 0..0 | — | nan |
-| imi-fenit | imi:Fenit | Fenit | LAT | 0..0 | — | nan |
-| imi-inishmore | imi:Inishmore | Inishmore | LAT | 0..0 | — | nan |
-| imi-killybegs | imi:Killybegs | Killybegs | LAT | 0..0 | — | nan |
-| imi-port-oriel | imi:Port_Oriel | Port Oriel | LAT | 0..0 | — | nan |
-| imi-sligo | imi:Sligo | Sligo | LAT | 0..0 | — | nan |
+| imi-achill-island | imi:Achill_Island_MODELLED | Achill Island (modelado) | LAT | 9..467 | 2026: 1 | 0.3 |
+| imi-ballycotton | imi:Ballycotton | Ballycotton | LAT | 15..449 | — | 3.7 |
+| imi-dingle | imi:Dingle | Dingle | LAT | 8..440 | — | 2.7 |
+| imi-dungarvan | imi:Dungarvan_MODELLED | Dungarvan (modelado) | LAT | 1..412 | 2026: 1 | 0.3 |
+| imi-fenit | imi:Fenit | Fenit | LAT | 15..532 | — | 3.5 |
+| imi-inishmore | imi:Inishmore | Inishmore | LAT | 15..537 | — | 3.3 |
+| imi-killybegs | imi:Killybegs | Killybegs | LAT | 17..459 | — | 2.9 |
+| imi-port-oriel | imi:Port_Oriel | Port Oriel | LAT | 8..564 | — | 5.2 |
+| imi-sligo | imi:Sligo | Sligo | LAT | 16..465 | — | 2.9 |
 | jma-cs | jma:CS | 銚子漁港 (JMA CS) | DL (潮位表基準面, JMA) | -19..160 | 2027: 9 | 1.6 |
 | jma-d3 | jma:D3 | 大洗 (JMA D3) | DL (潮位表基準面, JMA) | -21..152 | 2027: 9 | 1.5 |
 | jma-d6 | jma:D6 | 下田 (JMA D6) | DL (潮位表基準面, JMA) | -25..181 | 2027: 9 | 1.6 |
@@ -1810,21 +1797,21 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 - `ticon-1bb5de` TICON-3 55.200N 6.667W (gesla.usgs) — TICON-3, misma costa: 6 picos a 0.7–14 km, radio 24 km
 - `imi-port-oriel` Port Oriel — oficial, misma costa: 2 picos a 51–59 km, radio 70 km (niveles 1,3)
 - `ticon-9ab05d` TICON-3 55.628N 6.190W (gesla.usgs) — TICON-3, misma costa: 1 picos a 47–47 km, radio 58 km
-- Descartadas: `ticon-4cfaeb` 0.6 km, fuera por el tope de 3 puertos (nivel 4); `ticon-2bf4e1` 37 km, cruza 17 km de tierra; `ticon-0a0479` 46 km, cruza 60 km de tierra; `ticon-595bcd` 51 km, fuera por el tope de 3 puertos (nivel 2)
+- Descartadas: `ticon-4cfaeb` 0.6 km, fuera por el tope de 3 puertos (nivel 4); `imi-malin-head` 37 km, fuera por el tope de 3 puertos (nivel 3); `ticon-2bf4e1` 37 km, cruza 17 km de tierra; `imi-buncranna` 38 km, fuera por el tope de 3 puertos (nivel 3)
 
 ### IE-NW — Donegal Sligo y Mayo (10 picos)
 
 - `imi-sligo` Sligo — oficial, misma costa: 5 picos a 4.4–36 km, radio 46 km (niveles 1,3)
 - `imi-killybegs` Killybegs — oficial, misma costa: 4 picos a 15–19 km, radio 30 km
 - `imi-achill-island` Achill Island (modelado) — oficial, misma costa: 1 picos a 4.0–4.0 km, radio 15 km
-- Descartadas: `ticon-c46c58` 4.4 km, fuera por el tope de 3 puertos (nivel 4); `ticon-a7e19b` 4.5 km, fuera por el tope de 3 puertos (nivel 4); `ticon-8f786f` 15 km, fuera por el tope de 3 puertos (nivel 2); `ticon-9fc6e4` 27 km, cruza 46 km de tierra
+- Descartadas: `ticon-c46c58` 4.4 km, fuera por el tope de 3 puertos (nivel 4); `ticon-a7e19b` 4.5 km, fuera por el tope de 3 puertos (nivel 4); `ticon-8f786f` 15 km, fuera por el tope de 3 puertos (nivel 2); `imi-clare-island` 22 km, fuera por el tope de 3 puertos (nivel 1)
 
 ### IE-SW — Clare y Kerry (13 picos)
 
 - `imi-inishmore` Inishmore — oficial, misma costa: 6 picos a 20–35 km, radio 46 km (niveles 1,3)
 - `imi-fenit` Fenit — oficial, misma costa: 5 picos a 7.7–30 km, radio 40 km (niveles 1,3)
 - `imi-dingle` Dingle — oficial, misma costa: 2 picos a 5.4–23 km, radio 33 km
-- Descartadas: `ticon-2bef8b` 5.4 km, fuera por el tope de 3 puertos (nivel 4); `ticon-cff91b` 7.8 km, fuera por el tope de 3 puertos (nivel 4); `ticon-fa29fd` 18 km, fuera por el tope de 3 puertos (nivel 4); `ticon-736079` 20 km, fuera por el tope de 3 puertos (nivel 2)
+- Descartadas: `imi-lahinch` 3.7 km, fuera por el tope de 3 puertos (nivel 3); `ticon-2bef8b` 5.4 km, fuera por el tope de 3 puertos (nivel 4); `ticon-cff91b` 7.8 km, fuera por el tope de 3 puertos (nivel 4); `imi-carrigaholt` 9.3 km, fuera por el tope de 3 puertos (nivel 1)
 
 ### IE-SE — Waterford y Cork (10 picos)
 
@@ -1832,7 +1819,7 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 - `imi-ballycotton` Ballycotton — oficial, misma costa: 3 picos a 15–45 km, radio 55 km
 - `imi-dungarvan` Dungarvan (modelado) — oficial, misma costa: 3 picos a 14–30 km, radio 40 km (niveles 1,3)
 - Radios superpuestos (el reloj toma el puerto más cercano que lo cubre): GARRETTSTOWN → ticon-c1f60c, ARDMORE → imi-dungarvan
-- Descartadas: `ticon-fbe95e` 10 km, fuera por el tope de 3 puertos (nivel 2); `ticon-71350f` 15 km, cruza 12 km de tierra; `ticon-1221e8` 22 km, fuera por el tope de 3 puertos (nivel 2); `ticon-2c7a82` 29 km, cruza 82 km de tierra
+- Descartadas: `imi-union-hall` 10 km, fuera por el tope de 3 puertos (nivel 3); `imi-kinsale` 10 km, fuera por el tope de 3 puertos (nivel 3); `ticon-fbe95e` 10 km, fuera por el tope de 3 puertos (nivel 2); `imi-dunmore` 11 km, fuera por el tope de 3 puertos (nivel 1)
 
 ### NO-S — Noruega sur (Jaeren y Stad) (3 picos)
 
