@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "faltan": {
   "escala": {
    "PT-MAD": [
@@ -38,9 +38,6 @@
    ],
    "TH-PHU": [
     "sin lo normal"
-   ],
-   "TW-E": [
-    "ERA5 bajado el 2026-12-29, lo normal es del 2026-12-24"
    ]
   },
   "salinidad": {
