@@ -1,504 +1,516 @@
 # Mareas: reporte del último build
 
-Generado 2026-12-30 15:19 UTC por `tools/tide/build_tides.py`. Años: 2026, 2027. Correcciones nodales: pyTMD `FES`.
+Generado 2027-01-01 10:03 UTC por `tools/tide/build_tides.py`. Años: 2027, 2028. Correcciones nodales: pyTMD `FES`.
 
 ## Resumen
 
-- Puertos nuevos: 447 (got 170, imi 9, jma 10, linz 20, noaa 61, ticon 177); más los 4 de Uruguay y Brasil, sin cambios.
+- Puertos nuevos: 446 (got 169, imi 9, jma 10, linz 20, noaa 61, ticon 177); más los 4 de Uruguay y Brasil, sin cambios.
 - Regiones con puerto: 217 de 217 (más UY-CAN, UY-MAL, UY-ROC, BR-SC-FLN y BR-SC-SUL, congeladas); sin puerto: 0.
-- Picos con puerto: 2483 de 2581.
-- Archivos: 11175, 29.6 MB (cada mes ≤ 6144 bytes; el mayor: 4096).
+- Picos con puerto: 2485 de 2585.
+- Archivos: 11150, 29.5 MB (cada mes ≤ 6144 bytes; el mayor: 4096).
 - Marine Institute: datum `LAT`; predicciones hasta 2029-01-01T00:20:00Z.
+
+## Avisos
+
+- jma-on: jma ON 2028: not published; lo que falta sale de los archivos de la corrida anterior
+- jma-d3: jma D3 2028: not published; lo que falta sale de los archivos de la corrida anterior
+- jma-cs: jma CS 2028: not published; lo que falta sale de los archivos de la corrida anterior
+- jma-zf: jma ZF 2028: not published; lo que falta sale de los archivos de la corrida anterior
+- jma-ok: jma OK 2028: not published; lo que falta sale de los archivos de la corrida anterior
+- jma-d8: jma D8 2028: not published; lo que falta sale de los archivos de la corrida anterior
+- jma-d6: jma D6 2028: not published; lo que falta sale de los archivos de la corrida anterior
+- jma-hw: jma HW 2028: not published; lo que falta sale de los archivos de la corrida anterior
+- jma-l7: jma L7 2028: not published; lo que falta sale de los archivos de la corrida anterior
+- jma-mg: jma MG 2028: not published; lo que falta sale de los archivos de la corrida anterior
 
 ## Validación TICON-3 vs NOAA
 
-Predicción horaria 2026 de las constantes de TICON-3 (pyTMD, cada juego de correcciones nodales) contra las predicciones de NOAA en la misma estación; RMS en cm de la diferencia, cada serie sin su media. "sin Sa/Ssa": sin los términos anual y semianual de TICON (son en parte meteorológicos).
+Predicción horaria 2027 de las constantes de TICON-3 (pyTMD, cada juego de correcciones nodales) contra las predicciones de NOAA en la misma estación; RMS en cm de la diferencia, cada serie sin su media. "sin Sa/Ssa": sin los términos anual y semianual de TICON (son en parte meteorológicos).
 
 | Estación NOAA | Gauge TICON-3 | Registro | Rango NOAA | FES | GOT | perth3 | OTIS | sin Sa/Ssa (FES) |
 |---|---|---|---|---|---|---|---|---|
-| 9410230 La Jolla (Scripps Institution Wharf), CA | gesla.usgs, a 0.02 km | 35428 días | 275 cm | 1.8 | 1.8 | 1.8 | 1.8 | 1.8 |
-| 1612340 HONOLULU, HI | gesla.meds, a 0.48 km | 39293 días | 95 cm | 1.8 | 1.8 | 1.8 | 1.8 | 1.8 |
-| 9414290 SAN FRANCISCO (Golden Gate), CA | gesla.jodc_jma, a 0.04 km | 45167 días | 278 cm | 3.5 | 3.5 | 3.6 | 3.6 | 3.5 |
-| 8518750 NEW YORK (The Battery), NY | gesla.uhslc, a 0.05 km | 36981 días | 222 cm | 3.7 | 3.7 | 3.7 | 3.9 | 3.7 |
-| 8724580 KEY WEST, FL | gesla.uhslc, a 0.30 km | 38697 días | 98 cm | 1.6 | 1.6 | 1.6 | 1.8 | 1.6 |
-| 1910000 SUVA HARBOR, Viti Levu Island | gesla.jodc_jma, a 0.03 km | 1095 días | 190 cm | 2.4 | 2.4 | 2.4 | 2.5 | 2.4 |
+| 9410230 La Jolla (Scripps Institution Wharf), CA | gesla.usgs, a 0.02 km | 35428 días | 275 cm | 2.0 | 2.0 | 2.0 | 2.0 | 2.0 |
+| 1612340 HONOLULU, HI | gesla.meds, a 0.48 km | 39293 días | 94 cm | 1.8 | 1.8 | 1.8 | 1.8 | 1.8 |
+| 9414290 SAN FRANCISCO (Golden Gate), CA | gesla.jodc_jma, a 0.04 km | 45167 días | 270 cm | 3.6 | 3.6 | 3.6 | 3.7 | 3.6 |
+| 8518750 NEW YORK (The Battery), NY | gesla.uhslc, a 0.05 km | 36981 días | 230 cm | 3.7 | 3.7 | 3.7 | 3.9 | 3.7 |
+| 8724580 KEY WEST, FL | gesla.uhslc, a 0.30 km | 38697 días | 96 cm | 1.6 | 1.6 | 1.6 | 1.8 | 1.6 |
+| 1910000 SUVA HARBOR, Viti Levu Island | gesla.jodc_jma, a 0.03 km | 1095 días | 192 cm | 2.4 | 2.4 | 2.4 | 2.6 | 2.4 |
 
 ## Validación GOT5.6 vs tablas oficiales
 
-El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la posición de estaciones con tabla oficial, contra esa tabla: RMS en cm de la diferencia horaria, cada serie sin su media, y cuánto del rango de la tabla da el modelo. En el mismo mareógrafo, el lugar más difícil para un modelo global (puertos, bahías, el Río de la Plata). Mediana del RMS: 7.3 cm.
+El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2027 en la posición de estaciones con tabla oficial, contra esa tabla: RMS en cm de la diferencia horaria, cada serie sin su media, y cuánto del rango de la tabla da el modelo. En el mismo mareógrafo, el lugar más difícil para un modelo global (puertos, bahías, el Río de la Plata). Mediana del RMS: 7.3 cm.
 
 | Estación | Rango oficial | RMS GOT5.6 | Rango modelo / oficial |
 |---|---|---|---|
-| noaa-9410230 La Jolla (Scripps Institution Wharf), CA | 275 cm | 6.6 | 0.95 |
-| noaa-1612340 HONOLULU, HI | 95 cm | 5.5 | 1.05 |
-| noaa-9414290 SAN FRANCISCO (Golden Gate), CA | 278 cm | 6.6 | 1.02 |
-| noaa-8518750 NEW YORK (The Battery), NY | 222 cm | 19.6 | 0.85 |
-| noaa-8724580 KEY WEST, FL | 98 cm | 11.3 | 0.96 |
-| noaa-9447130 SEATTLE (Madison St.), Elliott Bay, WA | 522 cm | 137.1 | 0.84 |
-| jma-wn 稚内 (JMA WN) | 49 cm | 7.0 | 0.74 |
-| jma-ke 枝幸 (JMA KE) | 133 cm | 5.5 | 0.86 |
-| jma-a0 紋別 (JMA A0) | 161 cm | 4.8 | 0.97 |
-| linz-akaroa Akaroa | 230 cm | 8.4 | 1.01 |
-| linz-anakakata-bay Anakakata Bay | 179 cm | 5.4 | 1.04 |
-| linz-anawhata Anawhata | 300 cm | 7.3 | 1.05 |
-| imi-achill-island Achill Island (modelado) | 441 cm | 11.3 | 0.96 |
-| imi-aranmore Aranmore | 416 cm | 6.7 | 0.99 |
-| imbituba Porto de Imbituba (DHN) | 100 cm | 7.4 | 0.97 |
-| la-paloma La Paloma (SOHMA) | 74 cm | 9.9 | 1.03 |
-| montevideo Montevideo (SOHMA) | 97 cm | 7.7 | 0.86 |
-| punta-del-este Punta del Este (SOHMA) | 61 cm | 7.3 | 0.84 |
+| noaa-9410230 La Jolla (Scripps Institution Wharf), CA | 275 cm | 6.6 | 0.94 |
+| noaa-1612340 HONOLULU, HI | 94 cm | 5.5 | 1.02 |
+| noaa-9414290 SAN FRANCISCO (Golden Gate), CA | 270 cm | 6.6 | 1.02 |
+| noaa-8518750 NEW YORK (The Battery), NY | 230 cm | 19.6 | 0.84 |
+| noaa-8724580 KEY WEST, FL | 96 cm | 11.3 | 0.94 |
+| noaa-9447130 SEATTLE (Madison St.), Elliott Bay, WA | 514 cm | 137.1 | 0.83 |
+| jma-wn 稚内 (JMA WN) | — | — | jma WN 2028: not published |
+| jma-ke 枝幸 (JMA KE) | — | — | jma KE 2028: not published |
+| jma-a0 紋別 (JMA A0) | — | — | jma A0 2028: not published |
+| linz-akaroa Akaroa | 230 cm | 8.4 | 1.03 |
+| linz-anakakata-bay Anakakata Bay | 180 cm | 5.6 | 1.06 |
+| linz-anawhata Anawhata | 320 cm | 7.2 | 1.05 |
+| imi-achill-island Achill Island (modelado) | 458 cm | 11.2 | 0.99 |
+| imi-aranmore Aranmore | 430 cm | 6.6 | 1.00 |
+| imbituba Porto de Imbituba (DHN) | 110 cm | 7.3 | 0.93 |
+| la-paloma La Paloma (SOHMA) | 67 cm | 9.6 | 1.06 |
+| montevideo Montevideo (SOHMA) | 99 cm | 7.6 | 0.84 |
+| punta-del-este Punta del Este (SOHMA) | 57 cm | 7.0 | 0.85 |
 
 ## Puertos
 
 | Clave | Fuente | Nombre | Datum | Rango (cm) | Horas completadas | Ajuste 30 períodos (RMS cm) |
 |---|---|---|---|---|---|---|
-| got-01f90a | got5.6:-1.851,99.244 | GOT5.6 1.851S 99.244E (ID-MEN) | MSL+59 cm (modelo) | 5..131 | — | 0.9 |
-| got-035c18 | got5.6:-14.940,-75.499 | GOT5.6 14.940S 75.499W (PE-ICA) | MSL+53 cm (modelo) | 6..122 | — | 0.9 |
-| got-041b3c | got5.6:-32.682,28.383 | GOT5.6 32.682S 28.383E (ZA-EC-WLD) | MSL+106 cm (modelo) | 5..212 | — | 1.4 |
-| got-043c05 | got5.6:32.643,-16.955 | GOT5.6 32.643N 16.955W (PT-MAD) | MSL+131 cm (modelo) | 6..264 | — | 1.4 |
-| got-04a56d | got5.6:-32.069,152.547 | GOT5.6 32.069S 152.547E (AU-NSW-MN) | MSL+95 cm (modelo) | 5..211 | — | 1.1 |
-| got-04ac46 | got5.6:-35.344,-72.430 | GOT5.6 35.344S 72.430W (CL-MAU) | MSL+87 cm (modelo) | 5..191 | — | 1.1 |
-| got-0548a0 | got5.6:18.630,110.222 | GOT5.6 18.630N 110.222E (CN-HAI) | MSL+102 cm (modelo) | 5..202 | — | 1.5 |
-| got-096ac0 | got5.6:-6.992,106.306 | GOT5.6 6.992S 106.306E (ID-JAV-W) | MSL+80 cm (modelo) | 6..170 | — | 1.2 |
-| got-0a9164 | got5.6:-2.497,-44.248 | GOT5.6 2.497S 44.248W (BR-NE-CE) | MSL+277 cm (modelo) | 6..545 | — | 2.5 |
-| got-0c4434 | got5.6:-25.039,46.994 | GOT5.6 25.039S 46.994E (MG-ALL) | MSL+33 cm (modelo) | 6..64 | — | 0.6 |
-| got-0d6795 | got5.6:-39.390,-73.215 | GOT5.6 39.390S 73.215W (CL-SUR) | MSL+90 cm (modelo) | 5..199 | — | 1.2 |
-| got-0e82ac | got5.6:33.245,126.412 | GOT5.6 33.245N 126.412E (KR-ALL) | MSL+160 cm (modelo) | 5..308 | — | 1.8 |
-| got-10ed3e | got5.6:-36.543,-56.697 | GOT5.6 36.543S 56.697W (AR-BAN) | MSL+81 cm (modelo) | 5..164 | — | 1.4 |
-| got-110685 | got5.6:-23.853,35.548 | GOT5.6 23.853S 35.548E (MZ-INH) | MSL+167 cm (modelo) | 6..331 | — | 2.5 |
-| got-1426bf | got5.6:-18.426,-39.704 | GOT5.6 18.426S 39.704W (BR-ES) | MSL+167 cm (modelo) | 5..327 | — | 2.2 |
-| got-16f772 | got5.6:-28.957,31.780 | GOT5.6 28.957S 31.780E (ZA-KZN-N) | MSL+123 cm (modelo) | 6..245 | — | 1.7 |
-| got-17532b | got5.6:-33.025,27.916 | GOT5.6 33.025S 27.916E (ZA-EC-PE) | MSL+105 cm (modelo) | 6..210 | — | 1.4 |
-| got-1868f1 | got5.6:6.783,81.822 | GOT5.6 6.783N 81.822E (LK-E) | MSL+21 cm (modelo) | 6..35 | — | 0.3 |
-| got-1940fc | got5.6:-40.812,-65.085 | GOT5.6 40.812S 65.085W (AR-SUR) | MSL+446 cm (modelo) | 6..873 | — | 4.8 |
-| got-19a303 | got5.6:-11.091,-77.632 | GOT5.6 11.091S 77.632W (PE-LIN) | MSL+65 cm (modelo) | 5..129 | — | 0.9 |
-| got-1a8699 | got5.6:-19.537,169.265 | GOT5.6 19.537S 169.265E (VU-ALL) | MSL+93 cm (modelo) | 5..160 | — | 0.9 |
-| got-1afd1e | got5.6:-11.000,-37.040 | GOT5.6 11.000S 37.040W (BR-NE-PE) | MSL+135 cm (modelo) | 6..264 | — | 1.5 |
-| got-1e7916 | got5.6:10.012,-83.063 | GOT5.6 10.012N 83.063W (CR-CAR) | MSL+36 cm (modelo) | 5..65 | — | 0.4 |
-| got-1ecd6e | got5.6:25.382,-76.525 | GOT5.6 25.382N 76.525W (BS-ALL) | MSL+63 cm (modelo) | 5..134 | — | 0.6 |
-| got-1f3dfc | got5.6:33.826,-7.151 | GOT5.6 33.826N 7.151W (MA-N) | MSL+178 cm (modelo) | 5..359 | — | 2.0 |
-| got-201a4e | got5.6:11.005,-74.953 | GOT5.6 11.005N 74.953W (CO-CAR) | MSL+24 cm (modelo) | 5..56 | — | 0.4 |
-| got-210825 | got5.6:-34.169,115.030 | GOT5.6 34.169S 115.030E (AU-WA-MR) | MSL+61 cm (modelo) | 5..117 | — | 1.1 |
-| got-2172a0 | got5.6:-32.317,18.322 | GOT5.6 32.317S 18.322E (ZA-WC-WCO) | MSL+105 cm (modelo) | 5..215 | — | 1.4 |
-| got-23237f | got5.6:-41.880,148.296 | GOT5.6 41.880S 148.296E (AU-TAS) | MSL+90 cm (modelo) | 6..168 | — | 1.0 |
-| got-248797 | got5.6:-18.174,177.518 | GOT5.6 18.174S 177.518E (FJ-SOU) | MSL+105 cm (modelo) | 5..199 | — | 0.9 |
-| got-25fa56 | got5.6:20.772,-105.515 | GOT5.6 20.772N 105.515W (MX-NAY) | MSL+99 cm (modelo) | 5..181 | — | 1.4 |
-| got-26250e | got5.6:0.870,-79.850 | GOT5.6 0.870N 79.850W (EC-COS) | MSL+185 cm (modelo) | 5..366 | — | 1.9 |
-| got-2c3e08 | got5.6:-39.741,-73.395 | GOT5.6 39.741S 73.395W (CL-SUR) | MSL+91 cm (modelo) | 6..200 | — | 1.2 |
-| got-2c8cf0 | got5.6:-41.053,-62.823 | GOT5.6 41.053S 62.823W (AR-SUR) | MSL+245 cm (modelo) | 5..476 | — | 2.7 |
-| got-2ee07d | got5.6:18.271,109.723 | GOT5.6 18.271N 109.723E (CN-HAI) | MSL+104 cm (modelo) | 6..209 | — | 1.7 |
-| got-316049 | got5.6:14.756,-17.496 | GOT5.6 14.756N 17.496W (SN-ALL) | MSL+81 cm (modelo) | 6..164 | — | 0.9 |
-| got-360725 | got5.6:30.198,-9.639 | GOT5.6 30.198N 9.639W (MA-S) | MSL+171 cm (modelo) | 5..347 | — | 1.9 |
-| got-377e5e | got5.6:6.099,-77.429 | GOT5.6 6.099N 77.429W (CO-PAC) | MSL+204 cm (modelo) | 5..406 | — | 2.1 |
-| got-37ebca | got5.6:-29.846,31.038 | GOT5.6 29.846S 31.038E (ZA-KZN-DBN) | MSL+114 cm (modelo) | 5..227 | — | 1.5 |
-| got-398b01 | got5.6:-36.078,-72.797 | GOT5.6 36.078S 72.797W (CL-MAU) | MSL+87 cm (modelo) | 6..192 | — | 1.1 |
-| got-39b84c | got5.6:0.569,97.734 | GOT5.6 0.569N 97.734E (ID-NIA) | MSL+51 cm (modelo) | 6..111 | — | 0.8 |
+| got-01f90a | got5.6:-1.851,99.244 | GOT5.6 1.851S 99.244E (ID-MEN) | MSL+63 cm (modelo) | 6..133 | — | 1.0 |
+| got-035c18 | got5.6:-14.940,-75.499 | GOT5.6 14.940S 75.499W (PE-ICA) | MSL+55 cm (modelo) | 6..124 | — | 1.0 |
+| got-041b3c | got5.6:-32.682,28.383 | GOT5.6 32.682S 28.383E (ZA-EC-WLD) | MSL+109 cm (modelo) | 5..220 | — | 1.4 |
+| got-043c05 | got5.6:32.643,-16.955 | GOT5.6 32.643N 16.955W (PT-MAD) | MSL+135 cm (modelo) | 6..270 | — | 1.5 |
+| got-04a56d | got5.6:-32.069,152.547 | GOT5.6 32.069S 152.547E (AU-NSW-MN) | MSL+97 cm (modelo) | 5..212 | — | 1.2 |
+| got-04ac46 | got5.6:-35.344,-72.430 | GOT5.6 35.344S 72.430W (CL-MAU) | MSL+89 cm (modelo) | 6..193 | — | 1.2 |
+| got-0548a0 | got5.6:18.630,110.222 | GOT5.6 18.630N 110.222E (CN-HAI) | MSL+98 cm (modelo) | 6..194 | — | 2.0 |
+| got-096ac0 | got5.6:-6.992,106.306 | GOT5.6 6.992S 106.306E (ID-JAV-W) | MSL+83 cm (modelo) | 6..173 | — | 1.2 |
+| got-0a9164 | got5.6:-2.497,-44.248 | GOT5.6 2.497S 44.248W (BR-NE-CE) | MSL+283 cm (modelo) | 6..561 | — | 2.6 |
+| got-0c4434 | got5.6:-25.039,46.994 | GOT5.6 25.039S 46.994E (MG-ALL) | MSL+34 cm (modelo) | 5..64 | — | 0.6 |
+| got-0d6795 | got5.6:-39.390,-73.215 | GOT5.6 39.390S 73.215W (CL-SUR) | MSL+91 cm (modelo) | 5..200 | — | 1.4 |
+| got-0e82ac | got5.6:33.245,126.412 | GOT5.6 33.245N 126.412E (KR-ALL) | MSL+160 cm (modelo) | 5..308 | — | 2.0 |
+| got-10ed3e | got5.6:-36.543,-56.697 | GOT5.6 36.543S 56.697W (AR-BAN) | MSL+79 cm (modelo) | 6..162 | — | 1.7 |
+| got-110685 | got5.6:-23.853,35.548 | GOT5.6 23.853S 35.548E (MZ-INH) | MSL+172 cm (modelo) | 6..339 | — | 2.5 |
+| got-1426bf | got5.6:-18.426,-39.704 | GOT5.6 18.426S 39.704W (BR-ES) | MSL+170 cm (modelo) | 6..336 | — | 2.3 |
+| got-16f772 | got5.6:-28.957,31.780 | GOT5.6 28.957S 31.780E (ZA-KZN-N) | MSL+126 cm (modelo) | 6..253 | — | 1.7 |
+| got-17532b | got5.6:-33.025,27.916 | GOT5.6 33.025S 27.916E (ZA-EC-PE) | MSL+108 cm (modelo) | 6..219 | — | 1.4 |
+| got-1868f1 | got5.6:6.783,81.822 | GOT5.6 6.783N 81.822E (LK-E) | MSL+20 cm (modelo) | 5..35 | — | 0.4 |
+| got-1940fc | got5.6:-40.812,-65.085 | GOT5.6 40.812S 65.085W (AR-SUR) | MSL+454 cm (modelo) | 5..905 | — | 4.9 |
+| got-19a303 | got5.6:-11.091,-77.632 | GOT5.6 11.091S 77.632W (PE-LIN) | MSL+64 cm (modelo) | 5..128 | — | 1.0 |
+| got-1a8699 | got5.6:-19.537,169.265 | GOT5.6 19.537S 169.265E (VU-ALL) | MSL+93 cm (modelo) | 6..163 | — | 1.0 |
+| got-1afd1e | got5.6:-11.000,-37.040 | GOT5.6 11.000S 37.040W (BR-NE-PE) | MSL+138 cm (modelo) | 6..272 | — | 1.6 |
+| got-1e7916 | got5.6:10.012,-83.063 | GOT5.6 10.012N 83.063W (CR-CAR) | MSL+36 cm (modelo) | 5..65 | — | 0.6 |
+| got-1ecd6e | got5.6:25.382,-76.525 | GOT5.6 25.382N 76.525W (BS-ALL) | MSL+63 cm (modelo) | 6..131 | — | 0.7 |
+| got-1f3dfc | got5.6:33.826,-7.151 | GOT5.6 33.826N 7.151W (MA-N) | MSL+183 cm (modelo) | 6..370 | — | 2.0 |
+| got-201a4e | got5.6:11.005,-74.953 | GOT5.6 11.005N 74.953W (CO-CAR) | MSL+23 cm (modelo) | 5..53 | — | 0.6 |
+| got-210825 | got5.6:-34.169,115.030 | GOT5.6 34.169S 115.030E (AU-WA-MR) | MSL+60 cm (modelo) | 5..114 | — | 1.2 |
+| got-2172a0 | got5.6:-32.317,18.322 | GOT5.6 32.317S 18.322E (ZA-WC-WCO) | MSL+109 cm (modelo) | 5..222 | — | 1.4 |
+| got-23237f | got5.6:-41.880,148.296 | GOT5.6 41.880S 148.296E (AU-TAS) | MSL+86 cm (modelo) | 5..164 | — | 1.1 |
+| got-248797 | got5.6:-18.174,177.518 | GOT5.6 18.174S 177.518E (FJ-SOU) | MSL+104 cm (modelo) | 6..199 | — | 1.0 |
+| got-25fa56 | got5.6:20.772,-105.515 | GOT5.6 20.772N 105.515W (MX-NAY) | MSL+99 cm (modelo) | 5..181 | — | 1.6 |
+| got-26250e | got5.6:0.870,-79.850 | GOT5.6 0.870N 79.850W (EC-COS) | MSL+189 cm (modelo) | 6..378 | — | 1.9 |
+| got-2c3e08 | got5.6:-39.741,-73.395 | GOT5.6 39.741S 73.395W (CL-SUR) | MSL+92 cm (modelo) | 6..201 | — | 1.4 |
+| got-2c8cf0 | got5.6:-41.053,-62.823 | GOT5.6 41.053S 62.823W (AR-SUR) | MSL+247 cm (modelo) | 6..485 | — | 2.7 |
+| got-2ee07d | got5.6:18.271,109.723 | GOT5.6 18.271N 109.723E (CN-HAI) | MSL+99 cm (modelo) | 6..200 | — | 2.1 |
+| got-316049 | got5.6:14.756,-17.496 | GOT5.6 14.756N 17.496W (SN-ALL) | MSL+84 cm (modelo) | 5..169 | — | 1.0 |
+| got-360725 | got5.6:30.198,-9.639 | GOT5.6 30.198N 9.639W (MA-S) | MSL+177 cm (modelo) | 6..354 | — | 1.9 |
+| got-377e5e | got5.6:6.099,-77.429 | GOT5.6 6.099N 77.429W (CO-PAC) | MSL+210 cm (modelo) | 5..420 | — | 2.1 |
+| got-37ebca | got5.6:-29.846,31.038 | GOT5.6 29.846S 31.038E (ZA-KZN-DBN) | MSL+118 cm (modelo) | 6..237 | — | 1.5 |
+| got-398b01 | got5.6:-36.078,-72.797 | GOT5.6 36.078S 72.797W (CL-MAU) | MSL+88 cm (modelo) | 5..193 | — | 1.3 |
+| got-39b84c | got5.6:0.569,97.734 | GOT5.6 0.569N 97.734E (ID-NIA) | MSL+53 cm (modelo) | 5..113 | — | 0.8 |
 | got-3c06e1 | got5.6:-8.145,-79.056 | GOT5.6 8.145S 79.056W (PE-LLB) | MSL+83 cm (modelo) | 5..161 | — | 1.0 |
-| got-4129a5 | got5.6:-28.483,-48.766 | GOT5.6 28.483S 48.766W (BR-SC-LAG) | MSL+59 cm (modelo) | 5..105 | — | 1.4 |
-| got-421e4e | got5.6:-29.386,-49.759 | GOT5.6 29.386S 49.759W (BR-RS) | MSL+53 cm (modelo) | 6..96 | — | 1.2 |
-| got-439ad8 | got5.6:-22.115,14.268 | GOT5.6 22.115S 14.268E (NA-ERO) | MSL+97 cm (modelo) | 6..189 | — | 1.1 |
-| got-442fe7 | got5.6:-22.944,-42.220 | GOT5.6 22.944S 42.220W (BR-RJL) | MSL+83 cm (modelo) | 5..146 | — | 1.1 |
-| got-45461c | got5.6:-7.113,-34.823 | GOT5.6 7.113S 34.823W (BR-NE-RN) | MSL+143 cm (modelo) | 6..283 | — | 1.5 |
-| got-45dd2a | got5.6:29.446,-10.117 | GOT5.6 29.446N 10.117W (MA-S) | MSL+173 cm (modelo) | 6..350 | — | 1.9 |
-| got-47251d | got5.6:10.238,-85.845 | GOT5.6 10.238N 85.845W (CR-GUA) | MSL+147 cm (modelo) | 6..293 | — | 1.4 |
-| got-47544d | got5.6:13.689,124.393 | GOT5.6 13.689N 124.393E (PH-EAS) | MSL+125 cm (modelo) | 5..223 | — | 1.4 |
-| got-47f025 | got5.6:-33.743,-53.370 | GOT5.6 33.743S 53.370W (BR-RS-SUL) | MSL+59 cm (modelo) | 5..119 | — | 1.1 |
-| got-4d4b1f | got5.6:-12.820,-76.560 | GOT5.6 12.820S 76.560W (PE-LIM) | MSL+55 cm (modelo) | 5..119 | — | 0.8 |
-| got-4ea59f | got5.6:9.354,-82.227 | GOT5.6 9.354N 82.227W (PA-BDT) | MSL+33 cm (modelo) | 5..64 | — | 0.5 |
-| got-4eb18f | got5.6:-38.763,143.380 | GOT5.6 38.763S 143.380E (AU-VIC-W) | MSL+92 cm (modelo) | 5..169 | — | 1.3 |
-| got-4f0d6d | got5.6:19.380,-155.898 | GOT5.6 19.380N 155.898W (US-HI-BIG) | MSL+49 cm (modelo) | 5..113 | — | 0.7 |
-| got-4f1433 | got5.6:-8.222,111.079 | GOT5.6 8.222S 111.079E (ID-JAV-E) | MSL+120 cm (modelo) | 6..245 | — | 1.7 |
-| got-4fc66e | got5.6:-23.768,-45.745 | GOT5.6 23.768S 45.745W (BR-SP) | MSL+89 cm (modelo) | 5..162 | — | 2.3 |
-| got-517ab1 | got5.6:15.965,-97.676 | GOT5.6 15.965N 97.676W (MX-OAX) | MSL+62 cm (modelo) | 5..133 | — | 0.8 |
-| got-528c98 | got5.6:13.077,74.787 | GOT5.6 13.077N 74.787E (IN-W) | MSL+126 cm (modelo) | 6..213 | — | 1.4 |
-| got-529ee2 | got5.6:15.765,121.574 | GOT5.6 15.765N 121.574E (PH-LUZ) | MSL+116 cm (modelo) | 6..211 | — | 1.3 |
-| got-52e97f | got5.6:-8.735,114.339 | GOT5.6 8.735S 114.339E (ID-JAV-E) | MSL+152 cm (modelo) | 6..304 | — | 2.1 |
-| got-532262 | got5.6:5.496,-0.363 | GOT5.6 5.496N 0.363W (GH-ALL) | MSL+100 cm (modelo) | 5..189 | — | 1.0 |
-| got-56fcd4 | got5.6:15.861,-97.063 | GOT5.6 15.861N 97.063W (MX-OAX) | MSL+67 cm (modelo) | 6..143 | — | 0.8 |
-| got-59c9d7 | got5.6:-26.837,-48.629 | GOT5.6 26.837S 48.629W (BR-SC-NOR) | MSL+73 cm (modelo) | 6..143 | — | 2.6 |
-| got-61f897 | got5.6:11.971,79.845 | GOT5.6 11.971N 79.845E (IN-E) | MSL+61 cm (modelo) | 5..120 | — | 0.7 |
-| got-659979 | got5.6:-8.914,116.365 | GOT5.6 8.914S 116.365E (ID-LOM) | MSL+157 cm (modelo) | 6..311 | — | 2.2 |
-| got-668790 | got5.6:-34.129,-71.998 | GOT5.6 34.129S 71.998W (CL-PIC) | MSL+84 cm (modelo) | 5..186 | — | 1.1 |
-| got-67e4b2 | got5.6:10.986,125.808 | GOT5.6 10.986N 125.808E (PH-EAS) | MSL+93 cm (modelo) | 6..181 | — | 1.1 |
-| got-69c450 | got5.6:-10.761,-77.765 | GOT5.6 10.761S 77.765W (PE-LIN) | MSL+65 cm (modelo) | 6..129 | — | 0.9 |
-| got-6ac13d | got5.6:9.910,-85.642 | GOT5.6 9.910N 85.642W (CR-NIC) | MSL+150 cm (modelo) | 5..299 | — | 1.5 |
-| got-6c37f8 | got5.6:-20.280,-70.124 | GOT5.6 20.280S 70.124W (CL-NOR) | MSL+66 cm (modelo) | 6..149 | — | 1.0 |
-| got-6f9c71 | got5.6:12.760,-87.450 | GOT5.6 12.760N 87.450W (NI-NW) | MSL+154 cm (modelo) | 6..310 | — | 1.5 |
-| got-70a590 | got5.6:43.427,-4.893 | GOT5.6 43.427N 4.893W (ES-AST) | MSL+235 cm (modelo) | 5..464 | — | 2.7 |
+| got-4129a5 | got5.6:-28.483,-48.766 | GOT5.6 28.483S 48.766W (BR-SC-LAG) | MSL+60 cm (modelo) | 6..106 | — | 1.4 |
+| got-421e4e | got5.6:-29.386,-49.759 | GOT5.6 29.386S 49.759W (BR-RS) | MSL+53 cm (modelo) | 6..96 | — | 1.3 |
+| got-439ad8 | got5.6:-22.115,14.268 | GOT5.6 22.115S 14.268E (NA-ERO) | MSL+100 cm (modelo) | 5..192 | — | 1.2 |
+| got-442fe7 | got5.6:-22.944,-42.220 | GOT5.6 22.944S 42.220W (BR-RJL) | MSL+84 cm (modelo) | 5..147 | — | 1.2 |
+| got-45461c | got5.6:-7.113,-34.823 | GOT5.6 7.113S 34.823W (BR-NE-RN) | MSL+147 cm (modelo) | 6..290 | — | 1.6 |
+| got-45dd2a | got5.6:29.446,-10.117 | GOT5.6 29.446N 10.117W (MA-S) | MSL+178 cm (modelo) | 6..355 | — | 1.9 |
+| got-47251d | got5.6:10.238,-85.845 | GOT5.6 10.238N 85.845W (CR-GUA) | MSL+149 cm (modelo) | 6..302 | — | 1.5 |
+| got-47544d | got5.6:13.689,124.393 | GOT5.6 13.689N 124.393E (PH-EAS) | MSL+123 cm (modelo) | 5..224 | — | 1.6 |
+| got-47f025 | got5.6:-33.743,-53.370 | GOT5.6 33.743S 53.370W (BR-RS-SUL) | MSL+55 cm (modelo) | 6..115 | — | 1.2 |
+| got-4d4b1f | got5.6:-12.820,-76.560 | GOT5.6 12.820S 76.560W (PE-LIM) | MSL+56 cm (modelo) | 5..120 | — | 0.9 |
+| got-4ea59f | got5.6:9.354,-82.227 | GOT5.6 9.354N 82.227W (PA-BDT) | MSL+33 cm (modelo) | 6..62 | — | 0.6 |
+| got-4eb18f | got5.6:-38.763,143.380 | GOT5.6 38.763S 143.380E (AU-VIC-W) | MSL+87 cm (modelo) | 6..162 | — | 1.3 |
+| got-4f0d6d | got5.6:19.380,-155.898 | GOT5.6 19.380N 155.898W (US-HI-BIG) | MSL+49 cm (modelo) | 5..112 | — | 0.9 |
+| got-4f1433 | got5.6:-8.222,111.079 | GOT5.6 8.222S 111.079E (ID-JAV-E) | MSL+123 cm (modelo) | 6..248 | — | 1.8 |
+| got-4fc66e | got5.6:-23.768,-45.745 | GOT5.6 23.768S 45.745W (BR-SP) | MSL+91 cm (modelo) | 5..165 | — | 2.4 |
+| got-517ab1 | got5.6:15.965,-97.676 | GOT5.6 15.965N 97.676W (MX-OAX) | MSL+64 cm (modelo) | 5..131 | — | 0.9 |
+| got-528c98 | got5.6:13.077,74.787 | GOT5.6 13.077N 74.787E (IN-W) | MSL+118 cm (modelo) | 6..205 | — | 1.4 |
+| got-529ee2 | got5.6:15.765,121.574 | GOT5.6 15.765N 121.574E (PH-LUZ) | MSL+115 cm (modelo) | 6..212 | — | 1.5 |
+| got-52e97f | got5.6:-8.735,114.339 | GOT5.6 8.735S 114.339E (ID-JAV-E) | MSL+157 cm (modelo) | 5..311 | — | 2.2 |
+| got-532262 | got5.6:5.496,-0.363 | GOT5.6 5.496N 0.363W (GH-ALL) | MSL+102 cm (modelo) | 6..196 | — | 1.0 |
+| got-56fcd4 | got5.6:15.861,-97.063 | GOT5.6 15.861N 97.063W (MX-OAX) | MSL+69 cm (modelo) | 6..140 | — | 0.9 |
+| got-59c9d7 | got5.6:-26.837,-48.629 | GOT5.6 26.837S 48.629W (BR-SC-NOR) | MSL+73 cm (modelo) | 6..145 | — | 2.6 |
+| got-61f897 | got5.6:11.971,79.845 | GOT5.6 11.971N 79.845E (IN-E) | MSL+63 cm (modelo) | 5..122 | — | 0.8 |
+| got-659979 | got5.6:-8.914,116.365 | GOT5.6 8.914S 116.365E (ID-LOM) | MSL+161 cm (modelo) | 5..319 | — | 2.3 |
+| got-668790 | got5.6:-34.129,-71.998 | GOT5.6 34.129S 71.998W (CL-PIC) | MSL+85 cm (modelo) | 6..187 | — | 1.3 |
+| got-67e4b2 | got5.6:10.986,125.808 | GOT5.6 10.986N 125.808E (PH-EAS) | MSL+93 cm (modelo) | 6..181 | — | 1.2 |
+| got-69c450 | got5.6:-10.761,-77.765 | GOT5.6 10.761S 77.765W (PE-LIN) | MSL+64 cm (modelo) | 6..128 | — | 1.0 |
+| got-6ac13d | got5.6:9.910,-85.642 | GOT5.6 9.910N 85.642W (CR-NIC) | MSL+152 cm (modelo) | 5..308 | — | 1.5 |
+| got-6c37f8 | got5.6:-20.280,-70.124 | GOT5.6 20.280S 70.124W (CL-NOR) | MSL+68 cm (modelo) | 5..151 | — | 1.2 |
+| got-6f9c71 | got5.6:12.760,-87.450 | GOT5.6 12.760N 87.450W (NI-NW) | MSL+155 cm (modelo) | 5..315 | — | 1.6 |
+| got-70a590 | got5.6:43.427,-4.893 | GOT5.6 43.427N 4.893W (ES-AST) | MSL+238 cm (modelo) | 5..473 | — | 2.7 |
 | got-713511 | got5.6:20.214,-87.429 | GOT5.6 20.214N 87.429W (MX-CAR) | MSL+22 cm (modelo) | 5..38 | — | 0.4 |
-| got-7378ab | got5.6:-26.796,32.893 | GOT5.6 26.796S 32.893E (MZ-S) | MSL+136 cm (modelo) | 5..270 | — | 1.9 |
-| got-798f17 | got5.6:-38.589,-58.740 | GOT5.6 38.589S 58.740W (AR-MDP) | MSL+103 cm (modelo) | 6..205 | — | 1.4 |
-| got-7a5c53 | got5.6:9.844,126.157 | GOT5.6 9.844N 126.157E (PH-SIA) | MSL+125 cm (modelo) | 5..225 | — | 1.3 |
-| got-7c798b | got5.6:11.196,-60.800 | GOT5.6 11.196N 60.800W (TT-ALL) | MSL+63 cm (modelo) | 6..116 | — | 0.7 |
-| got-7d5db3 | got5.6:-38.270,-57.840 | GOT5.6 38.270S 57.840W (AR-MDP) | MSL+96 cm (modelo) | 6..193 | — | 1.5 |
-| got-7db3f1 | got5.6:2.927,73.586 | GOT5.6 2.927N 73.586E (MV-CEN) | MSL+65 cm (modelo) | 6..121 | — | 1.0 |
-| got-7f9d52 | got5.6:-37.245,-56.956 | GOT5.6 37.245S 56.956W (AR-BAN) | MSL+78 cm (modelo) | 5..171 | — | 1.5 |
-| got-81305b | got5.6:7.625,-81.245 | GOT5.6 7.625N 81.245W (PA-PAC) | MSL+200 cm (modelo) | 6..397 | — | 2.0 |
-| got-825ed8 | got5.6:-32.084,132.983 | GOT5.6 32.084S 132.983E (AU-SA-EYR) | MSL+83 cm (modelo) | 6..178 | — | 3.9 |
-| got-8305b4 | got5.6:-31.649,29.518 | GOT5.6 31.649S 29.518E (ZA-EC-WLD) | MSL+108 cm (modelo) | 6..216 | — | 1.4 |
-| got-877712 | got5.6:-40.540,-73.715 | GOT5.6 40.540S 73.715W (CL-SUR) | MSL+89 cm (modelo) | 5..197 | — | 1.2 |
-| got-89910a | got5.6:11.608,125.432 | GOT5.6 11.608N 125.432E (PH-EAS) | MSL+97 cm (modelo) | 6..179 | — | 1.0 |
-| got-8ae671 | got5.6:63.405,-19.071 | GOT5.6 63.405N 19.071W (IS-ALL) | MSL+151 cm (modelo) | 5..307 | — | 1.8 |
-| got-8ce144 | got5.6:40.140,-8.864 | GOT5.6 40.140N 8.864W (PT-CEN) | MSL+185 cm (modelo) | 5..373 | — | 2.1 |
-| got-8d3f90 | got5.6:-30.072,-71.376 | GOT5.6 30.072S 71.376W (CL-CEN) | MSL+80 cm (modelo) | 6..177 | — | 1.0 |
-| got-8d76ed | got5.6:26.704,-113.578 | GOT5.6 26.704N 113.578W (MX-BCS-N) | MSL+132 cm (modelo) | 6..258 | — | 1.8 |
-| got-8e70be | got5.6:-9.782,119.373 | GOT5.6 9.782S 119.373E (ID-SMB) | MSL+181 cm (modelo) | 6..359 | — | 2.5 |
-| got-904fe6 | got5.6:8.720,98.234 | GOT5.6 8.720N 98.234E (TH-PHU) | MSL+146 cm (modelo) | 6..285 | — | 1.8 |
-| got-9103e7 | got5.6:-3.054,100.172 | GOT5.6 3.054S 100.172E (ID-MEN) | MSL+59 cm (modelo) | 5..132 | — | 0.9 |
-| got-91ed50 | got5.6:-24.366,113.406 | GOT5.6 24.366S 113.406E (AU-WA-GAS) | MSL+85 cm (modelo) | 6..161 | — | 1.2 |
-| got-91f084 | got5.6:10.850,-85.801 | GOT5.6 10.850N 85.801W (CR-GUA) | MSL+147 cm (modelo) | 6..294 | — | 1.4 |
-| got-92ddcb | got5.6:6.749,-11.383 | GOT5.6 6.749N 11.383W (LR-ALL) | MSL+82 cm (modelo) | 6..166 | — | 0.9 |
-| got-931af8 | got5.6:-23.882,113.482 | GOT5.6 23.882S 113.482E (AU-WA-GAS) | MSL+84 cm (modelo) | 6..162 | — | 1.2 |
-| got-95d729 | got5.6:9.634,-82.712 | GOT5.6 9.634N 82.712W (CR-CAR) | MSL+37 cm (modelo) | 6..67 | — | 0.4 |
-| got-96134a | got5.6:-6.918,-79.883 | GOT5.6 6.918S 79.883W (PE-LLB) | MSL+91 cm (modelo) | 6..177 | — | 1.0 |
-| got-9dfe01 | got5.6:-42.439,171.196 | GOT5.6 42.439S 171.196E (NZ-WC) | MSL+168 cm (modelo) | 6..330 | — | 1.5 |
-| got-9e2e3f | got5.6:-34.902,-72.181 | GOT5.6 34.902S 72.181W (CL-MAU) | MSL+86 cm (modelo) | 6..188 | — | 1.1 |
-| got-a0b028 | got5.6:-28.125,32.558 | GOT5.6 28.125S 32.558E (ZA-KZN-N) | MSL+127 cm (modelo) | 6..253 | — | 1.8 |
-| got-a0b2f5 | got5.6:-30.240,-50.230 | GOT5.6 30.240S 50.230W (BR-RS) | MSL+45 cm (modelo) | 6..87 | — | 1.2 |
-| got-a21f3c | got5.6:-2.385,99.838 | GOT5.6 2.385S 99.838E (ID-MEN) | MSL+67 cm (modelo) | 6..148 | — | 1.0 |
-| got-a403a4 | got5.6:-3.896,-80.867 | GOT5.6 3.896S 80.867W (PE-NOR) | MSL+120 cm (modelo) | 5..233 | — | 1.2 |
+| got-7378ab | got5.6:-26.796,32.893 | GOT5.6 26.796S 32.893E (MZ-S) | MSL+140 cm (modelo) | 5..279 | — | 1.9 |
+| got-798f17 | got5.6:-38.589,-58.740 | GOT5.6 38.589S 58.740W (AR-MDP) | MSL+98 cm (modelo) | 5..198 | — | 1.5 |
+| got-7a5c53 | got5.6:9.844,126.157 | GOT5.6 9.844N 126.157E (PH-SIA) | MSL+123 cm (modelo) | 6..225 | — | 1.5 |
+| got-7c798b | got5.6:11.196,-60.800 | GOT5.6 11.196N 60.800W (TT-ALL) | MSL+61 cm (modelo) | 5..114 | — | 0.8 |
+| got-7d5db3 | got5.6:-38.270,-57.840 | GOT5.6 38.270S 57.840W (AR-MDP) | MSL+92 cm (modelo) | 6..188 | — | 1.7 |
+| got-7db3f1 | got5.6:2.927,73.586 | GOT5.6 2.927N 73.586E (MV-CEN) | MSL+65 cm (modelo) | 5..122 | — | 0.9 |
+| got-7f9d52 | got5.6:-37.245,-56.956 | GOT5.6 37.245S 56.956W (AR-BAN) | MSL+76 cm (modelo) | 6..169 | — | 1.7 |
+| got-81305b | got5.6:7.625,-81.245 | GOT5.6 7.625N 81.245W (PA-PAC) | MSL+203 cm (modelo) | 5..408 | — | 2.1 |
+| got-825ed8 | got5.6:-32.084,132.983 | GOT5.6 32.084S 132.983E (AU-SA-EYR) | MSL+83 cm (modelo) | 6..176 | — | 4.0 |
+| got-8305b4 | got5.6:-31.649,29.518 | GOT5.6 31.649S 29.518E (ZA-EC-WLD) | MSL+111 cm (modelo) | 6..224 | — | 1.4 |
+| got-877712 | got5.6:-40.540,-73.715 | GOT5.6 40.540S 73.715W (CL-SUR) | MSL+90 cm (modelo) | 5..198 | — | 1.4 |
+| got-89910a | got5.6:11.608,125.432 | GOT5.6 11.608N 125.432E (PH-EAS) | MSL+95 cm (modelo) | 6..178 | — | 1.2 |
+| got-8ae671 | got5.6:63.405,-19.071 | GOT5.6 63.405N 19.071W (IS-ALL) | MSL+157 cm (modelo) | 6..317 | — | 1.9 |
+| got-8ce144 | got5.6:40.140,-8.864 | GOT5.6 40.140N 8.864W (PT-CEN) | MSL+190 cm (modelo) | 5..379 | — | 2.1 |
+| got-8d3f90 | got5.6:-30.072,-71.376 | GOT5.6 30.072S 71.376W (CL-CEN) | MSL+80 cm (modelo) | 5..177 | — | 1.2 |
+| got-8d76ed | got5.6:26.704,-113.578 | GOT5.6 26.704N 113.578W (MX-BCS-N) | MSL+132 cm (modelo) | 6..258 | — | 2.0 |
+| got-8e70be | got5.6:-9.782,119.373 | GOT5.6 9.782S 119.373E (ID-SMB) | MSL+187 cm (modelo) | 6..369 | — | 2.6 |
+| got-904fe6 | got5.6:8.720,98.234 | GOT5.6 8.720N 98.234E (TH-PHU) | MSL+151 cm (modelo) | 5..294 | — | 1.9 |
+| got-9103e7 | got5.6:-3.054,100.172 | GOT5.6 3.054S 100.172E (ID-MEN) | MSL+63 cm (modelo) | 6..134 | — | 1.0 |
+| got-91ed50 | got5.6:-24.366,113.406 | GOT5.6 24.366S 113.406E (AU-WA-GAS) | MSL+81 cm (modelo) | 6..154 | — | 1.2 |
+| got-91f084 | got5.6:10.850,-85.801 | GOT5.6 10.850N 85.801W (CR-GUA) | MSL+149 cm (modelo) | 6..302 | — | 1.5 |
+| got-92ddcb | got5.6:6.749,-11.383 | GOT5.6 6.749N 11.383W (LR-ALL) | MSL+85 cm (modelo) | 5..171 | — | 0.9 |
+| got-931af8 | got5.6:-23.882,113.482 | GOT5.6 23.882S 113.482E (AU-WA-GAS) | MSL+80 cm (modelo) | 5..155 | — | 1.2 |
+| got-95d729 | got5.6:9.634,-82.712 | GOT5.6 9.634N 82.712W (CR-CAR) | MSL+37 cm (modelo) | 6..67 | — | 0.6 |
+| got-96134a | got5.6:-6.918,-79.883 | GOT5.6 6.918S 79.883W (PE-LLB) | MSL+92 cm (modelo) | 5..180 | — | 1.1 |
+| got-9dfe01 | got5.6:-42.439,171.196 | GOT5.6 42.439S 171.196E (NZ-WC) | MSL+171 cm (modelo) | 6..337 | — | 1.5 |
+| got-9e2e3f | got5.6:-34.902,-72.181 | GOT5.6 34.902S 72.181W (CL-MAU) | MSL+87 cm (modelo) | 5..189 | — | 1.2 |
+| got-a0b028 | got5.6:-28.125,32.558 | GOT5.6 28.125S 32.558E (ZA-KZN-N) | MSL+130 cm (modelo) | 6..261 | — | 1.8 |
+| got-a0b2f5 | got5.6:-30.240,-50.230 | GOT5.6 30.240S 50.230W (BR-RS) | MSL+45 cm (modelo) | 5..87 | — | 1.3 |
+| got-a21f3c | got5.6:-2.385,99.838 | GOT5.6 2.385S 99.838E (ID-MEN) | MSL+70 cm (modelo) | 5..150 | — | 1.0 |
+| got-a403a4 | got5.6:-3.896,-80.867 | GOT5.6 3.896S 80.867W (PE-NOR) | MSL+121 cm (modelo) | 6..238 | — | 1.3 |
 | got-a41a13 | got5.6:5.961,80.709 | GOT5.6 5.961N 80.709E (LK-S) | MSL+37 cm (modelo) | 5..71 | — | 0.6 |
-| got-a6dd41 | got5.6:-20.739,-40.540 | GOT5.6 20.739S 40.540W (BR-ES) | MSL+103 cm (modelo) | 6..190 | — | 1.3 |
-| got-a806af | got5.6:26.250,-112.480 | GOT5.6 26.250N 112.480W (MX-BCS-N) | MSL+134 cm (modelo) | 5..260 | — | 1.8 |
-| got-a8e5b2 | got5.6:-5.877,-35.173 | GOT5.6 5.877S 35.173W (BR-NE-RN) | MSL+145 cm (modelo) | 5..286 | — | 1.6 |
-| got-a95390 | got5.6:24.027,121.627 | GOT5.6 24.027N 121.627E (TW-E) | MSL+108 cm (modelo) | 5..193 | — | 1.3 |
-| got-aa96f4 | got5.6:-9.667,-35.710 | GOT5.6 9.667S 35.710W (BR-NE-PE) | MSL+138 cm (modelo) | 5..269 | — | 1.5 |
-| got-acff56 | got5.6:31.355,-9.799 | GOT5.6 31.355N 9.799W (MA-TAG) | MSL+176 cm (modelo) | 6..357 | — | 1.9 |
-| got-addc69 | got5.6:20.955,-105.356 | GOT5.6 20.955N 105.356W (MX-NAY) | MSL+101 cm (modelo) | 6..185 | — | 1.4 |
-| got-aea6dd | got5.6:-27.718,114.154 | GOT5.6 27.718S 114.154E (AU-WA-NW) | MSL+56 cm (modelo) | 5..111 | — | 1.1 |
-| got-af45e1 | got5.6:-22.770,-41.888 | GOT5.6 22.770S 41.888W (BR-RJL) | MSL+89 cm (modelo) | 5..159 | — | 1.1 |
-| got-af9925 | got5.6:8.731,76.703 | GOT5.6 8.731N 76.703E (IN-W) | MSL+64 cm (modelo) | 6..115 | — | 0.9 |
-| got-b0dc74 | got5.6:-30.200,30.807 | GOT5.6 30.200S 30.807E (ZA-KZN-S) | MSL+113 cm (modelo) | 6..224 | — | 1.5 |
-| got-b2745e | got5.6:-38.999,-61.295 | GOT5.6 38.999S 61.295W (AR-SUR) | MSL+166 cm (modelo) | 6..308 | — | 1.9 |
-| got-b495c3 | got5.6:12.787,80.255 | GOT5.6 12.787N 80.255E (IN-E) | MSL+66 cm (modelo) | 5..132 | — | 0.8 |
-| got-b6d772 | got5.6:8.456,-79.966 | GOT5.6 8.456N 79.966W (PA-PAC) | MSL+263 cm (modelo) | 6..518 | — | 2.7 |
-| got-b94349 | got5.6:-37.987,-57.544 | GOT5.6 37.987S 57.544W (AR-MDP) | MSL+89 cm (modelo) | 6..187 | — | 1.6 |
-| got-b9b340 | got5.6:-34.080,22.953 | GOT5.6 34.080S 22.953E (ZA-WC-GR) | MSL+114 cm (modelo) | 5..233 | — | 1.6 |
-| got-b9d77f | got5.6:16.658,120.321 | GOT5.6 16.658N 120.321E (PH-LUZ) | MSL+63 cm (modelo) | 5..138 | — | 1.1 |
-| got-bb3de4 | got5.6:-32.803,17.900 | GOT5.6 32.803S 17.900E (ZA-WC-WCO) | MSL+100 cm (modelo) | 6..203 | — | 1.3 |
-| got-bbede6 | got5.6:-26.583,153.098 | GOT5.6 26.583S 153.098E (AU-QLD-SC) | MSL+101 cm (modelo) | 5..224 | — | 1.3 |
-| got-bc9748 | got5.6:-14.344,-39.002 | GOT5.6 14.344S 39.002W (BR-BA) | MSL+132 cm (modelo) | 5..255 | — | 1.5 |
-| got-bf5bb2 | got5.6:22.953,121.290 | GOT5.6 22.953N 121.290E (TW-E) | MSL+114 cm (modelo) | 6..209 | — | 1.3 |
-| got-c21c3f | got5.6:-14.150,-76.280 | GOT5.6 14.150S 76.280W (PE-ICA) | MSL+54 cm (modelo) | 6..120 | — | 0.9 |
-| got-c344db | got5.6:34.260,-6.679 | GOT5.6 34.260N 6.679W (MA-N) | MSL+178 cm (modelo) | 6..359 | — | 2.0 |
-| got-c38d4b | got5.6:16.062,108.249 | GOT5.6 16.062N 108.249E (VN-ALL) | MSL+76 cm (modelo) | 5..129 | — | 1.0 |
-| got-c519b4 | got5.6:30.550,-9.740 | GOT5.6 30.550N 9.740W (MA-TAG) | MSL+172 cm (modelo) | 6..349 | — | 1.9 |
+| got-a6dd41 | got5.6:-20.739,-40.540 | GOT5.6 20.739S 40.540W (BR-ES) | MSL+103 cm (modelo) | 5..192 | — | 1.4 |
+| got-a806af | got5.6:26.250,-112.480 | GOT5.6 26.250N 112.480W (MX-BCS-N) | MSL+134 cm (modelo) | 5..260 | — | 2.0 |
+| got-a8e5b2 | got5.6:-5.877,-35.173 | GOT5.6 5.877S 35.173W (BR-NE-RN) | MSL+150 cm (modelo) | 6..297 | — | 1.6 |
+| got-a95390 | got5.6:24.027,121.627 | GOT5.6 24.027N 121.627E (TW-E) | MSL+106 cm (modelo) | 6..191 | — | 1.5 |
+| got-aa96f4 | got5.6:-9.667,-35.710 | GOT5.6 9.667S 35.710W (BR-NE-PE) | MSL+140 cm (modelo) | 6..275 | — | 1.5 |
+| got-acff56 | got5.6:31.355,-9.799 | GOT5.6 31.355N 9.799W (MA-TAG) | MSL+182 cm (modelo) | 5..363 | — | 2.0 |
+| got-addc69 | got5.6:20.955,-105.356 | GOT5.6 20.955N 105.356W (MX-NAY) | MSL+101 cm (modelo) | 6..185 | — | 1.6 |
+| got-aea6dd | got5.6:-27.718,114.154 | GOT5.6 27.718S 114.154E (AU-WA-NW) | MSL+54 cm (modelo) | 6..105 | — | 1.0 |
+| got-af45e1 | got5.6:-22.770,-41.888 | GOT5.6 22.770S 41.888W (BR-RJL) | MSL+91 cm (modelo) | 6..161 | — | 1.2 |
+| got-af9925 | got5.6:8.731,76.703 | GOT5.6 8.731N 76.703E (IN-W) | MSL+61 cm (modelo) | 6..114 | — | 0.9 |
+| got-b0dc74 | got5.6:-30.200,30.807 | GOT5.6 30.200S 30.807E (ZA-KZN-S) | MSL+116 cm (modelo) | 5..233 | — | 1.5 |
+| got-b2745e | got5.6:-38.999,-61.295 | GOT5.6 38.999S 61.295W (AR-SUR) | MSL+160 cm (modelo) | 5..305 | — | 2.0 |
+| got-b495c3 | got5.6:12.787,80.255 | GOT5.6 12.787N 80.255E (IN-E) | MSL+69 cm (modelo) | 6..135 | — | 0.9 |
+| got-b94349 | got5.6:-37.987,-57.544 | GOT5.6 37.987S 57.544W (AR-MDP) | MSL+84 cm (modelo) | 5..182 | — | 1.7 |
+| got-b9b340 | got5.6:-34.080,22.953 | GOT5.6 34.080S 22.953E (ZA-WC-GR) | MSL+118 cm (modelo) | 6..243 | — | 1.6 |
+| got-b9d77f | got5.6:16.658,120.321 | GOT5.6 16.658N 120.321E (PH-LUZ) | MSL+60 cm (modelo) | 5..132 | — | 1.4 |
+| got-bb3de4 | got5.6:-32.803,17.900 | GOT5.6 32.803S 17.900E (ZA-WC-WCO) | MSL+104 cm (modelo) | 5..210 | — | 1.3 |
+| got-bbede6 | got5.6:-26.583,153.098 | GOT5.6 26.583S 153.098E (AU-QLD-SC) | MSL+101 cm (modelo) | 5..224 | — | 1.4 |
+| got-bc9748 | got5.6:-14.344,-39.002 | GOT5.6 14.344S 39.002W (BR-BA) | MSL+134 cm (modelo) | 6..262 | — | 1.6 |
+| got-bf5bb2 | got5.6:22.953,121.290 | GOT5.6 22.953N 121.290E (TW-E) | MSL+111 cm (modelo) | 6..206 | — | 1.6 |
+| got-c21c3f | got5.6:-14.150,-76.280 | GOT5.6 14.150S 76.280W (PE-ICA) | MSL+54 cm (modelo) | 6..120 | — | 1.0 |
+| got-c344db | got5.6:34.260,-6.679 | GOT5.6 34.260N 6.679W (MA-N) | MSL+182 cm (modelo) | 6..369 | — | 2.0 |
+| got-c38d4b | got5.6:16.062,108.249 | GOT5.6 16.062N 108.249E (VN-ALL) | MSL+73 cm (modelo) | 5..124 | — | 1.2 |
+| got-c519b4 | got5.6:30.550,-9.740 | GOT5.6 30.550N 9.740W (MA-TAG) | MSL+178 cm (modelo) | 6..355 | — | 1.9 |
 | got-c5390b | got5.6:5.999,80.264 | GOT5.6 5.999N 80.264E (LK-S) | MSL+42 cm (modelo) | 6..80 | — | 0.7 |
-| got-c73835 | got5.6:10.500,-67.690 | GOT5.6 10.500N 67.690W (VE-ALL) | MSL+29 cm (modelo) | 5..60 | — | 0.4 |
-| got-c96e4a | got5.6:11.130,-63.850 | GOT5.6 11.130N 63.850W (VE-MAR) | MSL+37 cm (modelo) | 6..71 | — | 0.4 |
-| got-c9dd3b | got5.6:-29.813,-50.048 | GOT5.6 29.813S 50.048W (BR-RS) | MSL+50 cm (modelo) | 6..93 | — | 1.2 |
-| got-ca81fb | got5.6:-34.054,22.393 | GOT5.6 34.054S 22.393E (ZA-WC-GR) | MSL+117 cm (modelo) | 5..240 | — | 1.6 |
-| got-caf35c | got5.6:-8.933,116.739 | GOT5.6 8.933S 116.739E (ID-SBW) | MSL+155 cm (modelo) | 5..309 | — | 2.2 |
-| got-cbc131 | got5.6:-7.518,-79.541 | GOT5.6 7.518S 79.541W (PE-LLB) | MSL+87 cm (modelo) | 6..167 | — | 1.0 |
-| got-cc1393 | got5.6:23.369,-110.205 | GOT5.6 23.369N 110.205W (MX-BCS) | MSL+116 cm (modelo) | 5..221 | — | 1.6 |
-| got-cd9364 | got5.6:43.439,-4.048 | GOT5.6 43.439N 4.048W (ES-CAN) | MSL+234 cm (modelo) | 5..463 | — | 2.6 |
-| got-cf197a | got5.6:37.975,128.760 | GOT5.6 37.975N 128.760E (KR-ALL) | MSL+31 cm (modelo) | 5..51 | — | 0.3 |
-| got-cf393b | got5.6:-8.726,115.841 | GOT5.6 8.726S 115.841E (ID-LOM) | MSL+122 cm (modelo) | 6..243 | — | 1.8 |
-| got-cff16a | got5.6:-0.939,-80.733 | GOT5.6 0.939S 80.733W (EC-COS) | MSL+159 cm (modelo) | 5..314 | — | 1.6 |
-| got-d2f680 | got5.6:11.243,-73.568 | GOT5.6 11.243N 73.568W (CO-CAR) | MSL+25 cm (modelo) | 6..57 | — | 0.5 |
-| got-d30559 | got5.6:-5.305,103.992 | GOT5.6 5.305S 103.992E (ID-KRU) | MSL+69 cm (modelo) | 6..150 | — | 1.0 |
-| got-d43a78 | got5.6:-20.330,-40.285 | GOT5.6 20.330S 40.285W (BR-ES) | MSL+103 cm (modelo) | 6..189 | — | 1.2 |
-| got-d7449a | got5.6:7.273,-80.417 | GOT5.6 7.273N 80.417W (PA-PAC) | MSL+207 cm (modelo) | 6..410 | — | 2.1 |
-| got-d76764 | got5.6:0.912,97.263 | GOT5.6 0.912N 97.263E (ID-NIA) | MSL+48 cm (modelo) | 6..105 | — | 0.8 |
-| got-d8f761 | got5.6:-25.697,-48.467 | GOT5.6 25.697S 48.467W (BR-SC-NOR) | MSL+106 cm (modelo) | 5..219 | — | 4.4 |
-| got-d9ce28 | got5.6:-26.231,-48.500 | GOT5.6 26.231S 48.500W (BR-SC-NOR) | MSL+80 cm (modelo) | 6..166 | — | 3.3 |
-| got-d9fb66 | got5.6:-2.661,141.271 | GOT5.6 2.661S 141.271E (PG-ALL) | MSL+98 cm (modelo) | 5..150 | — | 1.1 |
-| got-dfa80c | got5.6:-34.516,-72.041 | GOT5.6 34.516S 72.041W (CL-PIC) | MSL+86 cm (modelo) | 6..189 | — | 1.1 |
-| got-e392e6 | got5.6:11.293,-85.910 | GOT5.6 11.293N 85.910W (NI-RIV) | MSL+144 cm (modelo) | 6..288 | — | 1.4 |
-| got-e4029c | got5.6:-31.980,29.153 | GOT5.6 31.980S 29.153E (ZA-EC-WLD) | MSL+107 cm (modelo) | 5..215 | — | 1.4 |
-| got-e49ea1 | got5.6:43.951,-64.818 | GOT5.6 43.951N 64.818W (CA-NS) | MSL+114 cm (modelo) | 5..219 | — | 1.0 |
-| got-e51afc | got5.6:-30.889,30.349 | GOT5.6 30.889S 30.349E (ZA-KZN-S) | MSL+110 cm (modelo) | 5..220 | — | 1.5 |
-| got-e73e7a | got5.6:-8.805,118.379 | GOT5.6 8.805S 118.379E (ID-SBW) | MSL+176 cm (modelo) | 5..351 | — | 2.5 |
-| got-e7ff80 | got5.6:12.378,-87.042 | GOT5.6 12.378N 87.042W (NI-NW) | MSL+143 cm (modelo) | 6..288 | — | 1.4 |
-| got-ec35aa | got5.6:-33.984,23.562 | GOT5.6 33.984S 23.562E (ZA-WC-GR) | MSL+110 cm (modelo) | 5..225 | — | 1.5 |
-| got-ed8569 | got5.6:43.559,-6.678 | GOT5.6 43.559N 6.678W (ES-AST) | MSL+226 cm (modelo) | 5..447 | — | 2.5 |
-| got-ee9d3e | got5.6:-10.892,122.812 | GOT5.6 10.892S 122.812E (ID-ROT) | MSL+193 cm (modelo) | 5..380 | — | 2.7 |
-| got-f0b002 | got5.6:37.653,-8.801 | GOT5.6 37.653N 8.801W (PT-ALG) | MSL+182 cm (modelo) | 6..363 | — | 2.0 |
-| got-f19f9f | got5.6:-33.610,26.891 | GOT5.6 33.610S 26.891E (ZA-EC-PE) | MSL+104 cm (modelo) | 6..209 | — | 1.4 |
-| got-f2f875 | got5.6:-12.583,-38.005 | GOT5.6 12.583S 38.005W (BR-BA) | MSL+134 cm (modelo) | 6..259 | — | 1.5 |
-| got-f341c0 | got5.6:-22.938,14.418 | GOT5.6 22.938S 14.418E (NA-ERO) | MSL+98 cm (modelo) | 5..190 | — | 1.1 |
-| got-f41e09 | got5.6:-29.503,31.239 | GOT5.6 29.503S 31.239E (ZA-KZN-N) | MSL+117 cm (modelo) | 5..234 | — | 1.6 |
-| got-f4788e | got5.6:-25.927,153.186 | GOT5.6 25.927S 153.186E (AU-QLD-SC) | MSL+103 cm (modelo) | 6..229 | — | 1.3 |
-| got-f548fb | got5.6:-34.059,24.927 | GOT5.6 34.059S 24.927E (ZA-EC-JB) | MSL+105 cm (modelo) | 6..212 | — | 1.4 |
-| got-f55b6c | got5.6:33.586,-7.691 | GOT5.6 33.586N 7.691W (MA-N) | MSL+178 cm (modelo) | 5..359 | — | 2.0 |
-| got-f89309 | got5.6:-6.237,-35.046 | GOT5.6 6.237S 35.046W (BR-NE-RN) | MSL+144 cm (modelo) | 5..285 | — | 1.5 |
-| imi-achill-island | imi:Achill_Island_MODELLED | Achill Island (modelado) | LAT | 9..467 | 2026: 1 | 0.3 |
-| imi-ballycotton | imi:Ballycotton | Ballycotton | LAT | 15..449 | — | 3.7 |
-| imi-dingle | imi:Dingle | Dingle | LAT | 8..440 | — | 2.7 |
-| imi-dungarvan | imi:Dungarvan_MODELLED | Dungarvan (modelado) | LAT | 1..412 | 2026: 1 | 0.3 |
-| imi-fenit | imi:Fenit | Fenit | LAT | 15..532 | — | 3.5 |
-| imi-inishmore | imi:Inishmore | Inishmore | LAT | 15..537 | — | 3.3 |
-| imi-killybegs | imi:Killybegs | Killybegs | LAT | 17..459 | — | 2.9 |
-| imi-port-oriel | imi:Port_Oriel | Port Oriel | LAT | 8..564 | — | 5.2 |
-| imi-sligo | imi:Sligo | Sligo | LAT | 16..465 | — | 2.9 |
-| jma-cs | jma:CS | 銚子漁港 (JMA CS) | DL (潮位表基準面, JMA) | -19..160 | 2027: 9 | 1.6 |
-| jma-d3 | jma:D3 | 大洗 (JMA D3) | DL (潮位表基準面, JMA) | -21..152 | 2027: 9 | 1.5 |
-| jma-d6 | jma:D6 | 下田 (JMA D6) | DL (潮位表基準面, JMA) | -25..181 | 2027: 9 | 1.6 |
-| jma-d8 | jma:D8 | 湘南港 (JMA D8) | DL (潮位表基準面, JMA) | -20..161 | 2027: 9 | 2.0 |
-| jma-hw | jma:HW | 日和佐 (JMA HW) | DL (潮位表基準面, JMA) | -23..204 | 2027: 9 | 1.7 |
-| jma-l7 | jma:L7 | 甲浦 (JMA L7) | DL (潮位表基準面, JMA) | -28..203 | 2027: 9 | 1.6 |
-| jma-mg | jma:MG | 宮崎 (JMA MG) | DL (潮位表基準面, JMA) | -37..221 | 2027: 9 | 2.0 |
-| jma-ok | jma:OK | 岡田 (JMA OK) | DL (潮位表基準面, JMA) | -25..161 | 2027: 9 | 1.6 |
-| jma-on | jma:ON | 小名浜 (JMA ON) | DL (潮位表基準面, JMA) | -20..151 | 2027: 9 | 1.5 |
-| jma-zf | jma:ZF | 勝浦 (JMA ZF) | DL (潮位表基準面, JMA) | -24..165 | 2027: 9 | 1.6 |
-| linz-anawhata | linz:Anawhata | Anawhata | Chart Datum (LINZ) | 20..340 | — | 3.1 |
-| linz-ben-gunn-wharf | linz:Ben Gunn Wharf | Ben Gunn Wharf | Chart Datum (LINZ) | 10..259 | — | 3.4 |
-| linz-castlepoint | linz:Castlepoint | Castlepoint | Chart Datum (LINZ) | 0..180 | — | 2.6 |
-| linz-dog-island | linz:Dog Island | Dog Island | Chart Datum (LINZ) | 40..330 | — | 2.8 |
-| linz-gisborne | linz:Gisborne | Gisborne | Chart Datum (LINZ) | 40..220 | — | 2.7 |
-| linz-green-island | linz:Green Island | Green Island | Chart Datum (LINZ) | 0..227 | — | 2.7 |
-| linz-huruhi-harbour | linz:Huruhi Harbour | Huruhi Harbour | Chart Datum (LINZ) | 20..260 | — | 2.6 |
-| linz-kaikoura | linz:Kaikōura | Kaikōura | Chart Datum (LINZ) | 0..190 | — | 2.5 |
-| linz-manu-bay | linz:Manu Bay | Manu Bay | Chart Datum (LINZ) | 30..379 | — | 2.6 |
-| linz-marsden-point | linz:Marsden Point | Marsden Point | Chart Datum (LINZ) | 30..300 | — | 2.9 |
-| linz-moturiki-island | linz:Moturiki Island | Moturiki Island | Chart Datum (LINZ) | 10..220 | — | 2.8 |
-| linz-new-brighton-pier | linz:New Brighton Pier | New Brighton Pier | Chart Datum (LINZ) | 20..259 | — | 3.7 |
-| linz-omaha-bridge | linz:Omaha Bridge | Omaha Bridge | Chart Datum (LINZ) | 20..290 | — | 3.2 |
-| linz-paratutae-island | linz:Paratutae Island | Paratutae Island | Chart Datum (LINZ) | 20..360 | — | 3.3 |
+| got-c73835 | got5.6:10.500,-67.690 | GOT5.6 10.500N 67.690W (VE-ALL) | MSL+28 cm (modelo) | 5..57 | — | 0.6 |
+| got-c96e4a | got5.6:11.130,-63.850 | GOT5.6 11.130N 63.850W (VE-MAR) | MSL+35 cm (modelo) | 6..67 | — | 0.6 |
+| got-c9dd3b | got5.6:-29.813,-50.048 | GOT5.6 29.813S 50.048W (BR-RS) | MSL+50 cm (modelo) | 6..93 | — | 1.3 |
+| got-ca81fb | got5.6:-34.054,22.393 | GOT5.6 34.054S 22.393E (ZA-WC-GR) | MSL+121 cm (modelo) | 6..250 | — | 1.6 |
+| got-caf35c | got5.6:-8.933,116.739 | GOT5.6 8.933S 116.739E (ID-SBW) | MSL+159 cm (modelo) | 5..316 | — | 2.3 |
+| got-cbc131 | got5.6:-7.518,-79.541 | GOT5.6 7.518S 79.541W (PE-LLB) | MSL+88 cm (modelo) | 6..170 | — | 1.0 |
+| got-cc1393 | got5.6:23.369,-110.205 | GOT5.6 23.369N 110.205W (MX-BCS) | MSL+116 cm (modelo) | 5..221 | — | 1.8 |
+| got-cd9364 | got5.6:43.439,-4.048 | GOT5.6 43.439N 4.048W (ES-CAN) | MSL+238 cm (modelo) | 6..472 | — | 2.7 |
+| got-cf197a | got5.6:37.975,128.760 | GOT5.6 37.975N 128.760E (KR-ALL) | MSL+30 cm (modelo) | 5..50 | — | 0.4 |
+| got-cf393b | got5.6:-8.726,115.841 | GOT5.6 8.726S 115.841E (ID-LOM) | MSL+117 cm (modelo) | 5..232 | — | 1.9 |
+| got-cff16a | got5.6:-0.939,-80.733 | GOT5.6 0.939S 80.733W (EC-COS) | MSL+161 cm (modelo) | 5..322 | — | 1.6 |
+| got-d2f680 | got5.6:11.243,-73.568 | GOT5.6 11.243N 73.568W (CO-CAR) | MSL+25 cm (modelo) | 6..55 | — | 0.6 |
+| got-d30559 | got5.6:-5.305,103.992 | GOT5.6 5.305S 103.992E (ID-KRU) | MSL+70 cm (modelo) | 5..150 | — | 1.0 |
+| got-d43a78 | got5.6:-20.330,-40.285 | GOT5.6 20.330S 40.285W (BR-ES) | MSL+103 cm (modelo) | 5..192 | — | 1.3 |
+| got-d7449a | got5.6:7.273,-80.417 | GOT5.6 7.273N 80.417W (PA-PAC) | MSL+210 cm (modelo) | 5..422 | — | 2.1 |
+| got-d76764 | got5.6:0.912,97.263 | GOT5.6 0.912N 97.263E (ID-NIA) | MSL+50 cm (modelo) | 6..106 | — | 0.8 |
+| got-d8f761 | got5.6:-25.697,-48.467 | GOT5.6 25.697S 48.467W (BR-SC-NOR) | MSL+102 cm (modelo) | 6..215 | — | 4.4 |
+| got-d9ce28 | got5.6:-26.231,-48.500 | GOT5.6 26.231S 48.500W (BR-SC-NOR) | MSL+80 cm (modelo) | 6..169 | — | 3.4 |
+| got-d9fb66 | got5.6:-2.661,141.271 | GOT5.6 2.661S 141.271E (PG-ALL) | MSL+92 cm (modelo) | 5..143 | — | 1.3 |
+| got-dfa80c | got5.6:-34.516,-72.041 | GOT5.6 34.516S 72.041W (CL-PIC) | MSL+87 cm (modelo) | 6..190 | — | 1.2 |
+| got-e392e6 | got5.6:11.293,-85.910 | GOT5.6 11.293N 85.910W (NI-RIV) | MSL+146 cm (modelo) | 5..296 | — | 1.5 |
+| got-e4029c | got5.6:-31.980,29.153 | GOT5.6 31.980S 29.153E (ZA-EC-WLD) | MSL+110 cm (modelo) | 6..223 | — | 1.4 |
+| got-e49ea1 | got5.6:43.951,-64.818 | GOT5.6 43.951N 64.818W (CA-NS) | MSL+113 cm (modelo) | 6..219 | — | 1.1 |
+| got-e51afc | got5.6:-30.889,30.349 | GOT5.6 30.889S 30.349E (ZA-KZN-S) | MSL+114 cm (modelo) | 6..229 | — | 1.5 |
+| got-e73e7a | got5.6:-8.805,118.379 | GOT5.6 8.805S 118.379E (ID-SBW) | MSL+182 cm (modelo) | 6..360 | — | 2.5 |
+| got-e7ff80 | got5.6:12.378,-87.042 | GOT5.6 12.378N 87.042W (NI-NW) | MSL+144 cm (modelo) | 5..293 | — | 1.5 |
+| got-ec35aa | got5.6:-33.984,23.562 | GOT5.6 33.984S 23.562E (ZA-WC-GR) | MSL+114 cm (modelo) | 5..234 | — | 1.5 |
+| got-ed8569 | got5.6:43.559,-6.678 | GOT5.6 43.559N 6.678W (ES-AST) | MSL+229 cm (modelo) | 6..456 | — | 2.6 |
+| got-ee9d3e | got5.6:-10.892,122.812 | GOT5.6 10.892S 122.812E (ID-ROT) | MSL+195 cm (modelo) | 5..385 | — | 2.7 |
+| got-f0b002 | got5.6:37.653,-8.801 | GOT5.6 37.653N 8.801W (PT-ALG) | MSL+183 cm (modelo) | 6..368 | — | 2.1 |
+| got-f19f9f | got5.6:-33.610,26.891 | GOT5.6 33.610S 26.891E (ZA-EC-PE) | MSL+107 cm (modelo) | 5..218 | — | 1.4 |
+| got-f2f875 | got5.6:-12.583,-38.005 | GOT5.6 12.583S 38.005W (BR-BA) | MSL+135 cm (modelo) | 6..265 | — | 1.5 |
+| got-f341c0 | got5.6:-22.938,14.418 | GOT5.6 22.938S 14.418E (NA-ERO) | MSL+101 cm (modelo) | 5..193 | — | 1.1 |
+| got-f41e09 | got5.6:-29.503,31.239 | GOT5.6 29.503S 31.239E (ZA-KZN-N) | MSL+120 cm (modelo) | 5..242 | — | 1.6 |
+| got-f4788e | got5.6:-25.927,153.186 | GOT5.6 25.927S 153.186E (AU-QLD-SC) | MSL+103 cm (modelo) | 6..229 | — | 1.5 |
+| got-f548fb | got5.6:-34.059,24.927 | GOT5.6 34.059S 24.927E (ZA-EC-JB) | MSL+108 cm (modelo) | 5..221 | — | 1.4 |
+| got-f55b6c | got5.6:33.586,-7.691 | GOT5.6 33.586N 7.691W (MA-N) | MSL+185 cm (modelo) | 6..372 | — | 2.0 |
+| got-f89309 | got5.6:-6.237,-35.046 | GOT5.6 6.237S 35.046W (BR-NE-RN) | MSL+148 cm (modelo) | 5..294 | — | 1.6 |
+| imi-achill-island | imi:Achill_Island_MODELLED | Achill Island (modelado) | LAT | 8..468 | — | 0.3 |
+| imi-ballycotton | imi:Ballycotton | Ballycotton | LAT | 4..453 | — | 3.7 |
+| imi-dingle | imi:Dingle | Dingle | LAT | 4..444 | — | 2.7 |
+| imi-dungarvan | imi:Dungarvan_MODELLED | Dungarvan (modelado) | LAT | -1..418 | — | 0.3 |
+| imi-fenit | imi:Fenit | Fenit | LAT | 3..541 | — | 3.5 |
+| imi-inishmore | imi:Inishmore | Inishmore | LAT | 5..543 | — | 3.3 |
+| imi-killybegs | imi:Killybegs | Killybegs | LAT | 5..462 | — | 3.0 |
+| imi-port-oriel | imi:Port_Oriel | Port Oriel | LAT | 1..572 | — | 5.2 |
+| imi-sligo | imi:Sligo | Sligo | LAT | 5..467 | — | 2.9 |
+| jma-cs | jma:CS | 銚子漁港 (JMA CS) | DL (潮位表基準面, JMA) | -14..160 | 2028: 8784 | 1.8 |
+| jma-d3 | jma:D3 | 大洗 (JMA D3) | DL (潮位表基準面, JMA) | -17..153 | 2028: 8784 | 1.7 |
+| jma-d6 | jma:D6 | 下田 (JMA D6) | DL (潮位表基準面, JMA) | -22..183 | 2028: 8784 | 1.8 |
+| jma-d8 | jma:D8 | 湘南港 (JMA D8) | DL (潮位表基準面, JMA) | -20..162 | 2028: 8784 | 2.3 |
+| jma-hw | jma:HW | 日和佐 (JMA HW) | DL (潮位表基準面, JMA) | -23..207 | 2028: 8784 | 2.0 |
+| jma-l7 | jma:L7 | 甲浦 (JMA L7) | DL (潮位表基準面, JMA) | -28..205 | 2028: 8784 | 1.7 |
+| jma-mg | jma:MG | 宮崎 (JMA MG) | DL (潮位表基準面, JMA) | -37..225 | 2028: 8784 | 2.2 |
+| jma-ok | jma:OK | 岡田 (JMA OK) | DL (潮位表基準面, JMA) | -23..161 | 2028: 8784 | 1.8 |
+| jma-on | jma:ON | 小名浜 (JMA ON) | DL (潮位表基準面, JMA) | -16..151 | 2028: 8784 | 1.7 |
+| jma-zf | jma:ZF | 勝浦 (JMA ZF) | DL (潮位表基準面, JMA) | -21..165 | 2028: 8784 | 1.7 |
+| linz-anawhata | linz:Anawhata | Anawhata | Chart Datum (LINZ) | 10..350 | — | 3.1 |
+| linz-ben-gunn-wharf | linz:Ben Gunn Wharf | Ben Gunn Wharf | Chart Datum (LINZ) | 10..260 | — | 3.3 |
+| linz-castlepoint | linz:Castlepoint | Castlepoint | Chart Datum (LINZ) | -10..179 | — | 2.6 |
+| linz-dog-island | linz:Dog Island | Dog Island | Chart Datum (LINZ) | 40..330 | — | 2.9 |
+| linz-gisborne | linz:Gisborne | Gisborne | Chart Datum (LINZ) | 30..220 | — | 2.6 |
+| linz-green-island | linz:Green Island | Green Island | Chart Datum (LINZ) | 0..227 | — | 2.6 |
+| linz-huruhi-harbour | linz:Huruhi Harbour | Huruhi Harbour | Chart Datum (LINZ) | 20..260 | — | 2.5 |
+| linz-kaikoura | linz:Kaikōura | Kaikōura | Chart Datum (LINZ) | 0..190 | — | 2.6 |
+| linz-manu-bay | linz:Manu Bay | Manu Bay | Chart Datum (LINZ) | 20..380 | — | 2.6 |
+| linz-marsden-point | linz:Marsden Point | Marsden Point | Chart Datum (LINZ) | 20..300 | — | 2.9 |
+| linz-moturiki-island | linz:Moturiki Island | Moturiki Island | Chart Datum (LINZ) | 10..220 | — | 2.7 |
+| linz-new-brighton-pier | linz:New Brighton Pier | New Brighton Pier | Chart Datum (LINZ) | 20..259 | — | 3.5 |
+| linz-omaha-bridge | linz:Omaha Bridge | Omaha Bridge | Chart Datum (LINZ) | 12..300 | — | 3.2 |
+| linz-paratutae-island | linz:Paratutae Island | Paratutae Island | Chart Datum (LINZ) | 13..360 | — | 3.3 |
 | linz-port-ohope-wharf | linz:Port Ōhope Wharf | Port Ōhope Wharf | Chart Datum (LINZ) | 0..210 | — | 2.9 |
-| linz-port-taranaki | linz:Port Taranaki | Port Taranaki | Chart Datum (LINZ) | 10..390 | — | 3.4 |
-| linz-rangatira-point | linz:Rangatira Point | Rangatira Point | Chart Datum (LINZ) | 10..200 | — | 3.7 |
+| linz-port-taranaki | linz:Port Taranaki | Port Taranaki | Chart Datum (LINZ) | 2..390 | — | 3.4 |
+| linz-rangatira-point | linz:Rangatira Point | Rangatira Point | Chart Datum (LINZ) | 0..210 | — | 3.6 |
 | linz-spit-wharf | linz:Spit Wharf | Spit Wharf | Chart Datum (LINZ) | 20..210 | — | 2.7 |
-| linz-wellington | linz:Wellington | Wellington | Chart Datum (LINZ) | 50..190 | — | 2.5 |
-| linz-westport | linz:Westport | Westport | Chart Datum (LINZ) | 30..380 | — | 3.0 |
-| noaa-1611347 | noaa:1611347 | Port Allen, Hanapepe Bay, HI | MLLW | -19..83 | — | 0.6 |
-| noaa-1611400 | noaa:1611400 | NAWILIWILI, HI | MLLW | -15..79 | — | 0.5 |
-| noaa-1612340 | noaa:1612340 | HONOLULU, HI | MLLW | -13..82 | — | 0.5 |
-| noaa-1612401 | noaa:1612401 | Ford Island, Pearl Harbor, HI | MLLW | -13..84 | — | 0.6 |
-| noaa-1613198 | noaa:1613198 | Kaunakakai, HI | MLLW | -14..88 | — | 0.9 |
-| noaa-1615680 | noaa:1615680 | KAHULUI, HI | MLLW | -23..93 | — | 0.7 |
-| noaa-1617433 | noaa:1617433 | Kawaihae, HI | MLLW | -15..91 | — | 0.5 |
-| noaa-1617760 | noaa:1617760 | HILO, HI | MLLW | -22..99 | — | 0.6 |
+| linz-wellington | linz:Wellington | Wellington | Chart Datum (LINZ) | 50..190 | — | 2.7 |
+| linz-westport | linz:Westport | Westport | Chart Datum (LINZ) | 20..385 | — | 3.2 |
+| noaa-1611347 | noaa:1611347 | Port Allen, Hanapepe Bay, HI | MLLW | -17..81 | — | 0.7 |
+| noaa-1611400 | noaa:1611400 | NAWILIWILI, HI | MLLW | -15..78 | — | 0.7 |
+| noaa-1612340 | noaa:1612340 | HONOLULU, HI | MLLW | -13..81 | — | 0.7 |
+| noaa-1612401 | noaa:1612401 | Ford Island, Pearl Harbor, HI | MLLW | -13..83 | — | 0.7 |
+| noaa-1613198 | noaa:1613198 | Kaunakakai, HI | MLLW | -13..88 | — | 1.1 |
+| noaa-1615680 | noaa:1615680 | KAHULUI, HI | MLLW | -22..93 | — | 0.9 |
+| noaa-1617433 | noaa:1617433 | Kawaihae, HI | MLLW | -15..90 | — | 0.7 |
+| noaa-1617760 | noaa:1617760 | HILO, HI | MLLW | -21..99 | — | 0.7 |
 | noaa-1732417 | noaa:1732417 | Papeete Harbor, Fare Ute Point | MLLW | -8..33 | — | 0.4 |
 | noaa-1778000 | noaa:1778000 | APIA (Observatory), Upolu Island, AS | MLLW | 95..228 | — | 0.4 |
-| noaa-8418606 | noaa:8418606 | Camp Ellis, Saco River Entrance, ME | MLLW | -45..344 | — | 1.2 |
-| noaa-8441571 | noaa:8441571 | Annisquam, Lobster Cove, MA | MLLW | -60..342 | — | 2.9 |
-| noaa-8448725 | noaa:8448725 | Menemsha Harbor, MA, MA | MLLW | -20..121 | — | 0.8 |
-| noaa-8516881 | noaa:8516881 | East Rockaway Inlet, Atlantic Beach, NY | MLLW | -33..182 | — | 0.6 |
-| noaa-8533615 | noaa:8533615 | Barnegat Inlet, USCG Station, NJ | MLLW | -22..98 | — | 0.8 |
-| noaa-8534770 | noaa:8534770 | Ventnor City, ocean pier, NJ | MLLW | -31..174 | — | 1.0 |
-| noaa-8536110 | noaa:8536110 | Cape May, ferry terminal, NJ | MLLW | -30..197 | — | 1.1 |
-| noaa-8570280 | noaa:8570280 | OCEAN CITY (FISHING PIER), MD | MLLW | -32..152 | — | 0.7 |
-| noaa-8639207 | noaa:8639207 | Rudee Inlet, interior channel, VA | MLLW | -26..141 | — | 0.8 |
-| noaa-8658163 | noaa:8658163 | Wrightsville Beach, NC | MLLW | -37..173 | — | 1.2 |
-| noaa-8661070 | noaa:8661070 | Springmaid Pier, Myrtle beach, SC | MLLW | -40..210 | — | 1.7 |
-| noaa-8665530 | noaa:8665530 | CHARLESTON (Customhouse Wharf), SC | MLLW | -44..209 | — | 1.8 |
-| noaa-8668498 | noaa:8668498 | Fripps Inlet, Hunting Island Bridge, SC | MLLW | -46..242 | — | 1.8 |
-| noaa-8677344 | noaa:8677344 | St. Simons Light, GA | MLLW | -54..267 | — | 1.9 |
-| noaa-8721649 | noaa:8721649 | Cocoa Beach, FL | MLLW | -31..155 | — | 1.0 |
-| noaa-8722375 | noaa:8722375 | South Point, St. Lucie Inlet, FL | MLLW | -16..85 | — | 0.5 |
-| noaa-8729210 | noaa:8729210 | Panama City Beach, FL | MLLW | -31..68 | — | 1.0 |
-| noaa-8731269 | noaa:8731269 | Gulf State Park Pier, AL | MLLW | -30..67 | — | 0.9 |
-| noaa-8761724 | noaa:8761724 | EAST POINT, GRAND ISLE, LA | MLLW | -33..56 | — | 0.6 |
-| noaa-8775270 | noaa:8775270 | Port Aransas (H. Caldwell Pier), TX | MLLW | -48..92 | — | 1.2 |
-| noaa-8779770 | noaa:8779770 | Port Isabel, TX | MLLW | -30..66 | — | 0.7 |
-| noaa-9410135 | noaa:9410135 | South San Diego Bay, CA | MLLW | -62..240 | — | 1.7 |
-| noaa-9410196 | noaa:9410196 | Mission Bay, Campland, CA | MLLW | -58..224 | — | 1.7 |
-| noaa-9410230 | noaa:9410230 | La Jolla (Scripps Institution Wharf), CA | MLLW | -57..218 | — | 1.3 |
-| noaa-9410580 | noaa:9410580 | Newport Bay Entrance, Corona del Mar, CA | MLLW | -56..218 | — | 1.5 |
-| noaa-9410660 | noaa:9410660 | LOS ANGELES (Outer Harbor), CA | MLLW | -58..221 | — | 1.5 |
-| noaa-9410678 | noaa:9410678 | Long Beach Fire Boat Pier, CA | MLLW | -55..220 | — | 1.6 |
-| noaa-9410840 | noaa:9410840 | Santa Monica, Municipal Pier, CA | MLLW | -59..222 | — | 1.5 |
-| noaa-9411270 | noaa:9411270 | Rincon Island, Mussel Shoals, CA | MLLW | -58..220 | — | 1.4 |
-| noaa-9411340 | noaa:9411340 | Santa Barbara, CA | MLLW | -59..220 | — | 1.4 |
-| noaa-9411399 | noaa:9411399 | Gaviota State Park, Pacific Ocean, CA | MLLW | -59..217 | — | 1.6 |
-| noaa-9412110 | noaa:9412110 | PORT SAN LUIS, CA | MLLW | -57..214 | — | 1.4 |
-| noaa-9413450 | noaa:9413450 | MONTEREY, MONTEREY BAY, CA | MLLW | -58..212 | — | 1.3 |
-| noaa-9413631 | noaa:9413631 | Elkhorn, Elkhorn Slough, CA | MLLW | -50..203 | — | 1.7 |
-| noaa-9414131 | noaa:9414131 | Pillar Point Harbor, Half Moon Bay, CA | MLLW | -64..219 | — | 1.6 |
-| noaa-9414958 | noaa:9414958 | Bolinas Lagoon, CA | MLLW | -28..161 | — | 1.1 |
-| noaa-9415020 | noaa:9415020 | Point Reyes, CA | MLLW | -65..226 | — | 1.3 |
-| noaa-9416841 | noaa:9416841 | ARENA COVE, CA | MLLW | -66..232 | — | 1.4 |
-| noaa-9418767 | noaa:9418767 | HUMBOLDT BAY (North Spit), CA | MLLW | -71..268 | — | 1.5 |
-| noaa-9433445 | noaa:9433445 | Umpqua River Entrance, Half Moon Bay, OR | MLLW | -74..273 | — | 2.0 |
-| noaa-9435380 | noaa:9435380 | Southbeach, OR | MLLW | -85..320 | — | 1.8 |
-| noaa-9640507 | noaa:9640507 | La Union (Cutuco) | MLLW | -37..338 | — | 1.3 |
-| noaa-9684403 | noaa:9684403 | Puntarenas | MLLW | -34..321 | — | 1.2 |
-| noaa-9753766 | noaa:9753766 | Luquillo, PR | MLLW | -15..62 | — | 0.4 |
-| noaa-9754986 | noaa:9754986 | Boca de Cangrejos, PR | MLLW | -14..57 | — | 0.4 |
-| noaa-9756567 | noaa:9756567 | Boca del Cibuco, PR | MLLW | -15..74 | — | 0.5 |
-| noaa-9757809 | noaa:9757809 | Arecibo, PR | MLLW | -16..70 | — | 0.4 |
-| noaa-9759394 | noaa:9759394 | Mayaguez, PR | MLLW | -11..54 | — | 0.4 |
-| noaa-9759412 | noaa:9759412 | Aguadilla, PR | MLLW | -16..58 | — | 0.4 |
-| noaa-9991474 | noaa:9991474 | La Libertad, Bahia de Santa Elena | MLLW | -29..245 | — | 1.0 |
-| noaa-9992401 | noaa:9992401 | San Cristobal, Galapagos islands | MLLW | -24..213 | — | 0.9 |
-| ticon-00efc3 | ticon3:-42.549,147.928 | TICON-3 42.549S 147.928E (gesla.cmems) | MSL+ΣA (MSL+96 cm) | 26..167 | — | 0.7 |
-| ticon-03a6be | ticon3:-32.924,151.789 | TICON-3 32.924S 151.789E (gesla.cmems) | MSL+ΣA (MSL+140 cm) | 51..247 | — | 1.0 |
-| ticon-041ef0 | ticon3:34.655,129.478 | TICON-3 34.655N 129.478E (gesla.noaa) | MSL+ΣA (MSL+107 cm) | 30..188 | — | 1.6 |
-| ticon-07792e | ticon3:50.714,-1.875 | TICON-3 50.714N 1.875W (gesla.noaa) | MSL+ΣA (MSL+183 cm) | 47..272 | — | 2.5 |
-| ticon-0a453c | ticon3:-20.153,57.490 | TICON-3 20.153S 57.490E (gesla.noaa) | MSL+ΣA (MSL+69 cm) | 22..111 | — | 1.0 |
-| ticon-0ccd99 | ticon3:-8.747,115.212 | TICON-3 8.747S 115.212E (gesla.usgs) | MSL+ΣA (MSL+240 cm) | 87..393 | — | 2.3 |
-| ticon-10c275 | ticon3:44.520,-64.000 | TICON-3 44.520N 64.000W (gesla.uhslc) | MSL+ΣA (MSL+165 cm) | 58..275 | — | 3.5 |
-| ticon-16f890 | ticon3:48.641,-2.028 | TICON-3 48.641N 2.028W (gesla.bodc) | MSL | -651..632 | — | 10.8 |
-| ticon-18a200 | ticon3:16.755,-22.983 | TICON-3 16.755N 22.983W (gesla.refmar) | MSL+ΣA (MSL+86 cm) | 34..151 | — | 0.7 |
-| ticon-1af31e | ticon3:54.967,8.666 | TICON-3 54.967N 8.666E (gesla.refmar) | MSL+ΣA (MSL+196 cm) | 97..303 | — | 5.4 |
-| ticon-1b2d0f | ticon3:29.857,-81.263 | TICON-3 29.857N 81.263W (gesla.meds) | MSL+ΣA (MSL+171 cm) | 63..293 | — | 1.7 |
-| ticon-1bb5de | ticon3:55.200,-6.667 | TICON-3 55.200N 6.667W (gesla.usgs) | MSL+ΣA (MSL+175 cm) | 67..300 | — | 3.1 |
-| ticon-1c9970 | ticon3:-17.605,177.438 | TICON-3 17.605S 177.438E (gesla.uhslc) | MSL+ΣA (MSL+147 cm) | 34..257 | — | 0.9 |
-| ticon-1fb951 | ticon3:57.144,-2.080 | TICON-3 57.144N 2.080W (gesla.noaa) | MSL+ΣA (MSL+313 cm) | 71..532 | — | 2.4 |
-| ticon-2052ca | ticon3:7.832,98.425 | TICON-3 7.832N 98.425E (gesla.rws) | MSL+ΣA (MSL+222 cm) | 59..377 | — | 2.2 |
-| ticon-215748 | ticon3:20.900,-156.467 | TICON-3 20.900N 156.467W (gesla.noaa) | MSL+ΣA (MSL+88 cm) | 29..145 | — | 0.5 |
-| ticon-22ec01 | ticon3:36.540,-6.283 | TICON-3 36.540N 6.283W (gesla.cmems) | MSL+ΣA (MSL+242 cm) | 62..434 | — | 2.5 |
+| noaa-8418606 | noaa:8418606 | Camp Ellis, Saco River Entrance, ME | MLLW | -50..344 | — | 1.4 |
+| noaa-8441571 | noaa:8441571 | Annisquam, Lobster Cove, MA | MLLW | -62..342 | — | 3.0 |
+| noaa-8448725 | noaa:8448725 | Menemsha Harbor, MA, MA | MLLW | -24..125 | — | 0.9 |
+| noaa-8516881 | noaa:8516881 | East Rockaway Inlet, Atlantic Beach, NY | MLLW | -34..183 | — | 0.7 |
+| noaa-8533615 | noaa:8533615 | Barnegat Inlet, USCG Station, NJ | MLLW | -24..101 | — | 0.9 |
+| noaa-8534770 | noaa:8534770 | Ventnor City, ocean pier, NJ | MLLW | -34..174 | — | 1.0 |
+| noaa-8536110 | noaa:8536110 | Cape May, ferry terminal, NJ | MLLW | -34..202 | — | 1.1 |
+| noaa-8570280 | noaa:8570280 | OCEAN CITY (FISHING PIER), MD | MLLW | -33..153 | — | 0.9 |
+| noaa-8639207 | noaa:8639207 | Rudee Inlet, interior channel, VA | MLLW | -28..147 | — | 0.8 |
+| noaa-8658163 | noaa:8658163 | Wrightsville Beach, NC | MLLW | -39..180 | — | 1.2 |
+| noaa-8661070 | noaa:8661070 | Springmaid Pier, Myrtle beach, SC | MLLW | -43..221 | — | 1.8 |
+| noaa-8665530 | noaa:8665530 | CHARLESTON (Customhouse Wharf), SC | MLLW | -46..217 | — | 1.9 |
+| noaa-8668498 | noaa:8668498 | Fripps Inlet, Hunting Island Bridge, SC | MLLW | -48..250 | — | 1.9 |
+| noaa-8677344 | noaa:8677344 | St. Simons Light, GA | MLLW | -54..279 | — | 2.0 |
+| noaa-8721649 | noaa:8721649 | Cocoa Beach, FL | MLLW | -31..162 | — | 1.1 |
+| noaa-8722375 | noaa:8722375 | South Point, St. Lucie Inlet, FL | MLLW | -15..86 | — | 0.5 |
+| noaa-8729210 | noaa:8729210 | Panama City Beach, FL | MLLW | -30..67 | — | 1.0 |
+| noaa-8731269 | noaa:8731269 | Gulf State Park Pier, AL | MLLW | -30..64 | — | 1.2 |
+| noaa-8761724 | noaa:8761724 | EAST POINT, GRAND ISLE, LA | MLLW | -33..55 | — | 0.7 |
+| noaa-8775270 | noaa:8775270 | Port Aransas (H. Caldwell Pier), TX | MLLW | -48..90 | — | 1.7 |
+| noaa-8779770 | noaa:8779770 | Port Isabel, TX | MLLW | -30..64 | — | 0.8 |
+| noaa-9410135 | noaa:9410135 | South San Diego Bay, CA | MLLW | -62..238 | — | 2.1 |
+| noaa-9410196 | noaa:9410196 | Mission Bay, Campland, CA | MLLW | -58..222 | — | 2.1 |
+| noaa-9410230 | noaa:9410230 | La Jolla (Scripps Institution Wharf), CA | MLLW | -57..218 | — | 1.6 |
+| noaa-9410580 | noaa:9410580 | Newport Bay Entrance, Corona del Mar, CA | MLLW | -56..218 | — | 1.8 |
+| noaa-9410660 | noaa:9410660 | LOS ANGELES (Outer Harbor), CA | MLLW | -58..220 | — | 1.8 |
+| noaa-9410678 | noaa:9410678 | Long Beach Fire Boat Pier, CA | MLLW | -55..218 | — | 2.0 |
+| noaa-9410840 | noaa:9410840 | Santa Monica, Municipal Pier, CA | MLLW | -59..221 | — | 1.8 |
+| noaa-9411270 | noaa:9411270 | Rincon Island, Mussel Shoals, CA | MLLW | -58..218 | — | 1.8 |
+| noaa-9411340 | noaa:9411340 | Santa Barbara, CA | MLLW | -59..216 | — | 1.7 |
+| noaa-9411399 | noaa:9411399 | Gaviota State Park, Pacific Ocean, CA | MLLW | -59..213 | — | 2.1 |
+| noaa-9412110 | noaa:9412110 | PORT SAN LUIS, CA | MLLW | -55..208 | — | 1.7 |
+| noaa-9413450 | noaa:9413450 | MONTEREY, MONTEREY BAY, CA | MLLW | -53..208 | — | 1.7 |
+| noaa-9413631 | noaa:9413631 | Elkhorn, Elkhorn Slough, CA | MLLW | -48..202 | — | 2.1 |
+| noaa-9414131 | noaa:9414131 | Pillar Point Harbor, Half Moon Bay, CA | MLLW | -56..216 | — | 2.1 |
+| noaa-9414958 | noaa:9414958 | Bolinas Lagoon, CA | MLLW | -28..156 | — | 1.3 |
+| noaa-9415020 | noaa:9415020 | Point Reyes, CA | MLLW | -59..222 | — | 1.7 |
+| noaa-9416841 | noaa:9416841 | ARENA COVE, CA | MLLW | -60..226 | — | 1.8 |
+| noaa-9418767 | noaa:9418767 | HUMBOLDT BAY (North Spit), CA | MLLW | -67..263 | — | 1.8 |
+| noaa-9433445 | noaa:9433445 | Umpqua River Entrance, Half Moon Bay, OR | MLLW | -71..266 | — | 2.3 |
+| noaa-9435380 | noaa:9435380 | Southbeach, OR | MLLW | -81..313 | — | 2.2 |
+| noaa-9640507 | noaa:9640507 | La Union (Cutuco) | MLLW | -44..345 | — | 1.4 |
+| noaa-9684403 | noaa:9684403 | Puntarenas | MLLW | -45..328 | — | 1.2 |
+| noaa-9753766 | noaa:9753766 | Luquillo, PR | MLLW | -15..63 | — | 0.5 |
+| noaa-9754986 | noaa:9754986 | Boca de Cangrejos, PR | MLLW | -14..59 | — | 0.6 |
+| noaa-9756567 | noaa:9756567 | Boca del Cibuco, PR | MLLW | -15..75 | — | 0.7 |
+| noaa-9757809 | noaa:9757809 | Arecibo, PR | MLLW | -14..71 | — | 0.5 |
+| noaa-9759394 | noaa:9759394 | Mayaguez, PR | MLLW | -10..55 | — | 0.5 |
+| noaa-9759412 | noaa:9759412 | Aguadilla, PR | MLLW | -15..61 | — | 0.5 |
+| noaa-9991474 | noaa:9991474 | La Libertad, Bahia de Santa Elena | MLLW | -32..249 | — | 1.1 |
+| noaa-9992401 | noaa:9992401 | San Cristobal, Galapagos islands | MLLW | -31..218 | — | 0.9 |
+| ticon-00efc3 | ticon3:-42.549,147.928 | TICON-3 42.549S 147.928E (gesla.cmems) | MSL+ΣA (MSL+96 cm) | 29..166 | — | 0.7 |
+| ticon-03a6be | ticon3:-32.924,151.789 | TICON-3 32.924S 151.789E (gesla.cmems) | MSL+ΣA (MSL+140 cm) | 51..245 | — | 1.0 |
+| ticon-041ef0 | ticon3:34.655,129.478 | TICON-3 34.655N 129.478E (gesla.noaa) | MSL+ΣA (MSL+107 cm) | 26..188 | — | 1.6 |
+| ticon-07792e | ticon3:50.714,-1.875 | TICON-3 50.714N 1.875W (gesla.noaa) | MSL+ΣA (MSL+183 cm) | 40..274 | — | 2.5 |
+| ticon-0a453c | ticon3:-20.153,57.490 | TICON-3 20.153S 57.490E (gesla.noaa) | MSL+ΣA (MSL+69 cm) | 22..112 | — | 1.0 |
+| ticon-0ccd99 | ticon3:-8.747,115.212 | TICON-3 8.747S 115.212E (gesla.usgs) | MSL+ΣA (MSL+240 cm) | 81..392 | — | 2.3 |
+| ticon-10c275 | ticon3:44.520,-64.000 | TICON-3 44.520N 64.000W (gesla.uhslc) | MSL+ΣA (MSL+165 cm) | 54..274 | — | 3.6 |
+| ticon-16f890 | ticon3:48.641,-2.028 | TICON-3 48.641N 2.028W (gesla.bodc) | MSL | -673..663 | — | 10.9 |
+| ticon-18a200 | ticon3:16.755,-22.983 | TICON-3 16.755N 22.983W (gesla.refmar) | MSL+ΣA (MSL+86 cm) | 32..151 | — | 0.7 |
+| ticon-1af31e | ticon3:54.967,8.666 | TICON-3 54.967N 8.666E (gesla.refmar) | MSL+ΣA (MSL+196 cm) | 97..304 | — | 5.4 |
+| ticon-1b2d0f | ticon3:29.857,-81.263 | TICON-3 29.857N 81.263W (gesla.meds) | MSL+ΣA (MSL+171 cm) | 61..301 | — | 1.7 |
+| ticon-1bb5de | ticon3:55.200,-6.667 | TICON-3 55.200N 6.667W (gesla.usgs) | MSL+ΣA (MSL+175 cm) | 59..300 | — | 3.1 |
+| ticon-1c9970 | ticon3:-17.605,177.438 | TICON-3 17.605S 177.438E (gesla.uhslc) | MSL+ΣA (MSL+147 cm) | 34..258 | — | 0.9 |
+| ticon-1fb951 | ticon3:57.144,-2.080 | TICON-3 57.144N 2.080W (gesla.noaa) | MSL+ΣA (MSL+313 cm) | 68..537 | — | 2.4 |
+| ticon-2052ca | ticon3:7.832,98.425 | TICON-3 7.832N 98.425E (gesla.rws) | MSL+ΣA (MSL+222 cm) | 51..377 | — | 2.2 |
+| ticon-215748 | ticon3:20.900,-156.467 | TICON-3 20.900N 156.467W (gesla.noaa) | MSL+ΣA (MSL+88 cm) | 30..145 | — | 0.5 |
+| ticon-22ec01 | ticon3:36.540,-6.283 | TICON-3 36.540N 6.283W (gesla.cmems) | MSL+ΣA (MSL+242 cm) | 56..436 | — | 2.4 |
 | ticon-233ae7 | ticon3:-18.132,178.427 | TICON-3 18.132S 178.427E (gesla.cmems) | MSL+ΣA (MSL+124 cm) | 29..218 | — | 0.7 |
-| ticon-238d7e | ticon3:-0.437,-90.285 | TICON-3 0.437S 90.285W (gesla.usgs) | MSL+ΣA (MSL+156 cm) | 37..282 | — | 1.1 |
-| ticon-2559e1 | ticon3:-22.933,-43.133 | TICON-3 22.933S 43.133W (gesla.noaa) | MSL+ΣA (MSL+113 cm) | 31..182 | — | 1.3 |
-| ticon-2594ab | ticon3:28.000,-17.000 | TICON-3 28.000N 17.000W (gesla.noaa) | MSL+ΣA (MSL+146 cm) | 37..264 | — | 1.3 |
-| ticon-27bb40 | ticon3:-9.478,147.140 | TICON-3 9.478S 147.140E (gesla.uhslc) | MSL+ΣA (MSL+198 cm) | 60..341 | — | 2.0 |
-| ticon-283bad | ticon3:43.463,-8.326 | TICON-3 43.463N 8.326W (gesla.meds) | MSL+ΣA (MSL+264 cm) | 58..472 | — | 2.1 |
-| ticon-293edc | ticon3:9.425,-84.172 | TICON-3 9.425N 84.172W (gesla.uhslc) | MSL+ΣA (MSL+209 cm) | 50..373 | — | 1.4 |
-| ticon-2aab05 | ticon3:4.190,73.527 | TICON-3 4.190N 73.527E (gesla.uhslc) | MSL+ΣA (MSL+90 cm) | 26..145 | — | 0.9 |
-| ticon-2b1454 | ticon3:-8.350,-34.950 | TICON-3 8.350S 34.950W (gesla.noaa) | MSL+ΣA (MSL+178 cm) | 50..321 | — | 2.1 |
-| ticon-2cdea6 | ticon3:42.094,11.790 | TICON-3 42.094N 11.790E (gesla.bom) | MSL+ΣA (MSL+36 cm) | 14..59 | — | 0.5 |
-| ticon-2e5983 | ticon3:-32.601,115.630 | TICON-3 32.601S 115.630E (gesla.noaa) | MSL+ΣA (MSL+73 cm) | 26..124 | — | 0.6 |
-| ticon-2ebaf5 | ticon3:-20.935,55.285 | TICON-3 20.935S 55.285E (gesla.noaa) | MSL+ΣA (MSL+62 cm) | 16..102 | — | 0.8 |
-| ticon-2fe7b0 | ticon3:-29.429,153.362 | TICON-3 29.429S 153.362E (gesla.cmems) | MSL+ΣA (MSL+138 cm) | 57..243 | — | 1.2 |
-| ticon-34de1f | ticon3:16.838,-99.903 | TICON-3 16.838N 99.903W (gesla.meds) | MSL+ΣA (MSL+88 cm) | 30..142 | — | 0.7 |
-| ticon-388f65 | ticon3:50.608,-2.448 | TICON-3 50.608N 2.448W (gesla.noaa) | MSL+ΣA (MSL+225 cm) | 101..379 | — | 3.3 |
+| ticon-238d7e | ticon3:-0.437,-90.285 | TICON-3 0.437S 90.285W (gesla.usgs) | MSL+ΣA (MSL+156 cm) | 32..287 | — | 1.1 |
+| ticon-2559e1 | ticon3:-22.933,-43.133 | TICON-3 22.933S 43.133W (gesla.noaa) | MSL+ΣA (MSL+113 cm) | 31..181 | — | 1.3 |
+| ticon-2594ab | ticon3:28.000,-17.000 | TICON-3 28.000N 17.000W (gesla.noaa) | MSL+ΣA (MSL+146 cm) | 34..265 | — | 1.3 |
+| ticon-27bb40 | ticon3:-9.478,147.140 | TICON-3 9.478S 147.140E (gesla.uhslc) | MSL+ΣA (MSL+198 cm) | 60..341 | — | 1.9 |
+| ticon-283bad | ticon3:43.463,-8.326 | TICON-3 43.463N 8.326W (gesla.meds) | MSL+ΣA (MSL+264 cm) | 52..479 | — | 2.1 |
+| ticon-293edc | ticon3:9.425,-84.172 | TICON-3 9.425N 84.172W (gesla.uhslc) | MSL+ΣA (MSL+209 cm) | 44..380 | — | 1.4 |
+| ticon-2aab05 | ticon3:4.190,73.527 | TICON-3 4.190N 73.527E (gesla.uhslc) | MSL+ΣA (MSL+90 cm) | 28..144 | — | 1.0 |
+| ticon-2b1454 | ticon3:-8.350,-34.950 | TICON-3 8.350S 34.950W (gesla.noaa) | MSL+ΣA (MSL+178 cm) | 50..325 | — | 2.1 |
+| ticon-2cdea6 | ticon3:42.094,11.790 | TICON-3 42.094N 11.790E (gesla.bom) | MSL+ΣA (MSL+36 cm) | 13..60 | — | 0.5 |
+| ticon-2e5983 | ticon3:-32.601,115.630 | TICON-3 32.601S 115.630E (gesla.noaa) | MSL+ΣA (MSL+73 cm) | 28..123 | — | 0.6 |
+| ticon-2ebaf5 | ticon3:-20.935,55.285 | TICON-3 20.935S 55.285E (gesla.noaa) | MSL+ΣA (MSL+62 cm) | 16..103 | — | 0.8 |
+| ticon-2fe7b0 | ticon3:-29.429,153.362 | TICON-3 29.429S 153.362E (gesla.cmems) | MSL+ΣA (MSL+138 cm) | 53..243 | — | 1.2 |
+| ticon-34de1f | ticon3:16.838,-99.903 | TICON-3 16.838N 99.903W (gesla.meds) | MSL+ΣA (MSL+88 cm) | 32..144 | — | 0.8 |
+| ticon-388f65 | ticon3:50.608,-2.448 | TICON-3 50.608N 2.448W (gesla.noaa) | MSL+ΣA (MSL+225 cm) | 100..383 | — | 3.3 |
 | ticon-3927f3 | ticon3:-38.351,141.620 | TICON-3 38.351S 141.620E (gesla.mi_c) | MSL+ΣA (MSL+100 cm) | 41..165 | — | 0.9 |
-| ticon-393286 | ticon3:-33.551,151.275 | TICON-3 33.551S 151.275E (gesla.cmems) | MSL+ΣA (MSL+140 cm) | 52..248 | — | 1.0 |
-| ticon-39e748 | ticon3:-18.467,-70.333 | TICON-3 18.467S 70.333W (gesla.uhslc) | MSL+ΣA (MSL+107 cm) | 48..188 | — | 0.9 |
-| ticon-3b2a68 | ticon3:-17.002,-72.108 | TICON-3 17.002S 72.108W (gesla.cmems) | MSL+ΣA (MSL+104 cm) | 47..183 | — | 0.8 |
+| ticon-393286 | ticon3:-33.551,151.275 | TICON-3 33.551S 151.275E (gesla.cmems) | MSL+ΣA (MSL+140 cm) | 50..247 | — | 1.0 |
+| ticon-39e748 | ticon3:-18.467,-70.333 | TICON-3 18.467S 70.333W (gesla.uhslc) | MSL+ΣA (MSL+107 cm) | 47..188 | — | 0.9 |
+| ticon-3b2a68 | ticon3:-17.002,-72.108 | TICON-3 17.002S 72.108W (gesla.cmems) | MSL+ΣA (MSL+104 cm) | 46..183 | — | 0.8 |
 | ticon-3eec34 | ticon3:-14.283,-170.683 | TICON-3 14.283S 170.683W (gesla.uhslc) | MSL+ΣA (MSL+81 cm) | 22..147 | — | 0.7 |
-| ticon-406688 | ticon3:38.533,-28.622 | TICON-3 38.533N 28.622W (gesla.noaa) | MSL+ΣA (MSL+105 cm) | 33..186 | — | 1.2 |
+| ticon-406688 | ticon3:38.533,-28.622 | TICON-3 38.533N 28.622W (gesla.noaa) | MSL+ΣA (MSL+105 cm) | 30..189 | — | 1.2 |
 | ticon-41bc98 | ticon3:-12.068,-77.167 | TICON-3 12.068S 77.167W (gesla.cmems) | MSL+ΣA (MSL+91 cm) | 36..155 | — | 0.7 |
-| ticon-42b1f5 | ticon3:13.775,109.255 | TICON-3 13.775N 109.255E (gesla.uhslc) | MSL+ΣA (MSL+150 cm) | 35..258 | — | 0.8 |
-| ticon-440073 | ticon3:28.936,-95.294 | TICON-3 28.936N 95.294W (gesla.noaa) | MSL+ΣA (MSL+93 cm) | 25..145 | — | 1.1 |
-| ticon-448fcc | ticon3:68.213,14.482 | TICON-3 68.213N 14.482E (gesla.uhslc) | MSL+ΣA (MSL+236 cm) | 66..413 | — | 1.7 |
-| ticon-44917a | ticon3:61.934,5.113 | TICON-3 61.934N 5.113E (gesla.uhslc) | MSL+ΣA (MSL+144 cm) | 37..244 | — | 1.1 |
-| ticon-45502d | ticon3:15.667,-96.492 | TICON-3 15.667N 96.492W (gesla.noaa) | MSL+ΣA (MSL+108 cm) | 41..188 | — | 1.0 |
-| ticon-458133 | ticon3:10.340,107.072 | TICON-3 10.340N 107.072E (gesla.meds) | MSL+ΣA (MSL+346 cm) | 68..499 | — | 2.7 |
-| ticon-48327e | ticon3:28.480,-16.240 | TICON-3 28.480N 16.240W (gesla.cmems) | MSL+ΣA (MSL+155 cm) | 35..288 | — | 1.4 |
-| ticon-488f81 | ticon3:50.510,-128.030 | TICON-3 50.510N 128.030W (gesla.uhslc) | MSL+ΣA (MSL+312 cm) | 76..522 | — | 1.6 |
-| ticon-48cda1 | ticon3:-42.877,147.341 | TICON-3 42.877S 147.341E (gesla.noaa) | MSL+ΣA (MSL+110 cm) | 29..190 | — | 0.7 |
-| ticon-4a3da2 | ticon3:37.098,-8.668 | TICON-3 37.098N 8.668W (gesla.meds) | MSL+ΣA (MSL+234 cm) | 55..418 | — | 2.0 |
+| ticon-42b1f5 | ticon3:13.775,109.255 | TICON-3 13.775N 109.255E (gesla.uhslc) | MSL+ΣA (MSL+150 cm) | 38..254 | — | 0.8 |
+| ticon-440073 | ticon3:28.936,-95.294 | TICON-3 28.936N 95.294W (gesla.noaa) | MSL+ΣA (MSL+93 cm) | 25..146 | — | 1.2 |
+| ticon-448fcc | ticon3:68.213,14.482 | TICON-3 68.213N 14.482E (gesla.uhslc) | MSL+ΣA (MSL+236 cm) | 64..413 | — | 1.7 |
+| ticon-44917a | ticon3:61.934,5.113 | TICON-3 61.934N 5.113E (gesla.uhslc) | MSL+ΣA (MSL+144 cm) | 32..247 | — | 1.1 |
+| ticon-45502d | ticon3:15.667,-96.492 | TICON-3 15.667N 96.492W (gesla.noaa) | MSL+ΣA (MSL+108 cm) | 38..189 | — | 1.0 |
+| ticon-458133 | ticon3:10.340,107.072 | TICON-3 10.340N 107.072E (gesla.meds) | MSL+ΣA (MSL+346 cm) | 71..495 | — | 2.6 |
+| ticon-48327e | ticon3:28.480,-16.240 | TICON-3 28.480N 16.240W (gesla.cmems) | MSL+ΣA (MSL+155 cm) | 30..291 | — | 1.4 |
+| ticon-488f81 | ticon3:50.510,-128.030 | TICON-3 50.510N 128.030W (gesla.uhslc) | MSL+ΣA (MSL+312 cm) | 79..515 | — | 1.6 |
+| ticon-48cda1 | ticon3:-42.877,147.341 | TICON-3 42.877S 147.341E (gesla.noaa) | MSL+ΣA (MSL+110 cm) | 33..188 | — | 0.7 |
+| ticon-4a3da2 | ticon3:37.098,-8.668 | TICON-3 37.098N 8.668W (gesla.meds) | MSL+ΣA (MSL+234 cm) | 48..420 | — | 2.0 |
 | ticon-4a4b08 | ticon3:39.148,8.309 | TICON-3 39.148N 8.309E (gesla.uhslc) | MSL+ΣA (MSL+35 cm) | 12..57 | — | 0.4 |
 | ticon-4bcc10 | ticon3:57.117,8.600 | TICON-3 57.117N 8.600E (gesla.refmar) | MSL+ΣA (MSL+72 cm) | 34..111 | — | 2.5 |
-| ticon-4c1497 | ticon3:-3.828,-32.403 | TICON-3 3.828S 32.403W (gesla.usgs) | MSL+ΣA (MSL+176 cm) | 47..320 | — | 1.6 |
-| ticon-4c1a6a | ticon3:14.678,-60.941 | TICON-3 14.678N 60.941W (gesla.fmi) | MSL+ΣA (MSL+67 cm) | 21..109 | — | 0.9 |
-| ticon-4f62f3 | ticon3:50.102,-5.542 | TICON-3 50.102N 5.542W (gesla.uhslc) | MSL+ΣA (MSL+386 cm) | 102..663 | — | 3.8 |
-| ticon-50523e | ticon3:-12.050,-77.150 | TICON-3 12.050S 77.150W (gesla.noaa) | MSL+ΣA (MSL+91 cm) | 35..156 | — | 0.8 |
-| ticon-513a8d | ticon3:43.357,-3.050 | TICON-3 43.357N 3.050W (gesla.meds) | MSL+ΣA (MSL+292 cm) | 63..523 | — | 2.4 |
-| ticon-5336d6 | ticon3:28.950,-13.567 | TICON-3 28.950N 13.567W (gesla.uhslc) | MSL+ΣA (MSL+197 cm) | 49..362 | — | 1.6 |
-| ticon-55de77 | ticon3:-4.582,-81.282 | TICON-3 4.582S 81.282W (gesla.cmems) | MSL+ΣA (MSL+144 cm) | 38..252 | — | 1.2 |
+| ticon-4c1497 | ticon3:-3.828,-32.403 | TICON-3 3.828S 32.403W (gesla.usgs) | MSL+ΣA (MSL+176 cm) | 43..323 | — | 1.6 |
+| ticon-4c1a6a | ticon3:14.678,-60.941 | TICON-3 14.678N 60.941W (gesla.fmi) | MSL+ΣA (MSL+67 cm) | 22..109 | — | 0.9 |
+| ticon-4f62f3 | ticon3:50.102,-5.542 | TICON-3 50.102N 5.542W (gesla.uhslc) | MSL+ΣA (MSL+386 cm) | 90..673 | — | 3.8 |
+| ticon-50523e | ticon3:-12.050,-77.150 | TICON-3 12.050S 77.150W (gesla.noaa) | MSL+ΣA (MSL+91 cm) | 34..156 | — | 0.8 |
+| ticon-513a8d | ticon3:43.357,-3.050 | TICON-3 43.357N 3.050W (gesla.meds) | MSL+ΣA (MSL+292 cm) | 55..526 | — | 2.4 |
+| ticon-5336d6 | ticon3:28.950,-13.567 | TICON-3 28.950N 13.567W (gesla.uhslc) | MSL+ΣA (MSL+197 cm) | 44..362 | — | 1.5 |
+| ticon-55de77 | ticon3:-4.582,-81.282 | TICON-3 4.582S 81.282W (gesla.cmems) | MSL+ΣA (MSL+144 cm) | 36..255 | — | 1.2 |
 | ticon-5699c9 | ticon3:-21.140,-175.180 | TICON-3 21.140S 175.180W (gesla.jodc_jcg) | MSL+ΣA (MSL+107 cm) | 23..190 | — | 0.6 |
-| ticon-56fc43 | ticon3:35.745,140.858 | TICON-3 35.745N 140.858E (gesla.bom) | MSL+ΣA (MSL+140 cm) | 33..209 | — | 0.9 |
-| ticon-5969a5 | ticon3:25.155,121.752 | TICON-3 25.155N 121.752E (gesla.noaa) | MSL+ΣA (MSL+123 cm) | 28..188 | — | 1.3 |
-| ticon-5b4329 | ticon3:39.586,-9.074 | TICON-3 39.586N 9.074W (gesla.uhslc) | MSL+ΣA (MSL+231 cm) | 60..416 | — | 4.3 |
-| ticon-5da85d | ticon3:38.692,-9.417 | TICON-3 38.692N 9.417W (gesla.cmems) | MSL+ΣA (MSL+225 cm) | 53..409 | — | 1.8 |
-| ticon-5dd235 | ticon3:-30.303,153.146 | TICON-3 30.303S 153.146E (gesla.uhslc) | MSL+ΣA (MSL+153 cm) | 60..273 | — | 1.1 |
-| ticon-62701e | ticon3:-0.687,73.152 | TICON-3 0.687S 73.152E (gesla.noaa) | MSL+ΣA (MSL+100 cm) | 30..164 | — | 1.0 |
+| ticon-56fc43 | ticon3:35.745,140.858 | TICON-3 35.745N 140.858E (gesla.bom) | MSL+ΣA (MSL+140 cm) | 36..210 | — | 0.9 |
+| ticon-5969a5 | ticon3:25.155,121.752 | TICON-3 25.155N 121.752E (gesla.noaa) | MSL+ΣA (MSL+123 cm) | 31..186 | — | 1.3 |
+| ticon-5b4329 | ticon3:39.586,-9.074 | TICON-3 39.586N 9.074W (gesla.uhslc) | MSL+ΣA (MSL+231 cm) | 60..417 | — | 4.3 |
+| ticon-5da85d | ticon3:38.692,-9.417 | TICON-3 38.692N 9.417W (gesla.cmems) | MSL+ΣA (MSL+225 cm) | 46..410 | — | 1.8 |
+| ticon-5dd235 | ticon3:-30.303,153.146 | TICON-3 30.303S 153.146E (gesla.uhslc) | MSL+ΣA (MSL+153 cm) | 57..272 | — | 1.1 |
+| ticon-62701e | ticon3:-0.687,73.152 | TICON-3 0.687S 73.152E (gesla.noaa) | MSL+ΣA (MSL+100 cm) | 32..166 | — | 1.0 |
 | ticon-66dd4f | ticon3:43.546,10.299 | TICON-3 43.546N 10.299E (gesla.rws) | MSL+ΣA (MSL+33 cm) | 11..52 | — | 0.3 |
-| ticon-67a479 | ticon3:3.890,-77.062 | TICON-3 3.890N 77.062W (gesla.noaa) | MSL+ΣA (MSL+332 cm) | 95..585 | — | 2.9 |
-| ticon-67b5b2 | ticon3:38.650,-27.240 | TICON-3 38.650N 27.240W (gesla.cmems) | MSL+ΣA (MSL+109 cm) | 32..195 | — | 1.2 |
-| ticon-67d63b | ticon3:43.367,-8.400 | TICON-3 43.367N 8.400W (gesla.usgs) | MSL+ΣA (MSL+262 cm) | 59..470 | — | 2.1 |
+| ticon-67a479 | ticon3:3.890,-77.062 | TICON-3 3.890N 77.062W (gesla.noaa) | MSL+ΣA (MSL+332 cm) | 86..591 | — | 3.0 |
+| ticon-67b5b2 | ticon3:38.650,-27.240 | TICON-3 38.650N 27.240W (gesla.cmems) | MSL+ΣA (MSL+109 cm) | 29..196 | — | 1.2 |
+| ticon-67d63b | ticon3:43.367,-8.400 | TICON-3 43.367N 8.400W (gesla.usgs) | MSL+ΣA (MSL+262 cm) | 52..477 | — | 2.1 |
 | ticon-6b84e3 | ticon3:19.063,-104.298 | TICON-3 19.063N 104.298W (gesla.usgs) | MSL+ΣA (MSL+114 cm) | 37..181 | — | 1.3 |
-| ticon-701a8e | ticon3:57.895,-5.158 | TICON-3 57.895N 5.158W (gesla.meds) | MSL+ΣA (MSL+368 cm) | 80..632 | — | 3.3 |
-| ticon-71d7df | ticon3:21.320,-158.120 | TICON-3 21.320N 158.120W (gesla.meds) | MSL+ΣA (MSL+78 cm) | 38..137 | — | 0.7 |
-| ticon-73a14b | ticon3:10.650,-61.517 | TICON-3 10.650N 61.517W (gesla.meds) | MSL+ΣA (MSL+105 cm) | 37..170 | — | 1.5 |
-| ticon-752b4c | ticon3:-23.500,-45.117 | TICON-3 23.500S 45.117W (gesla.cmems) | MSL+ΣA (MSL+124 cm) | 36..186 | — | 2.9 |
-| ticon-757122 | ticon3:-25.017,-47.925 | TICON-3 25.017S 47.925W (gesla.meds) | MSL+ΣA (MSL+154 cm) | 60..243 | — | 5.2 |
-| ticon-789208 | ticon3:52.462,4.555 | TICON-3 52.462N 4.555E (gesla.uhslc) | MSL+ΣA (MSL+238 cm) | 120..364 | — | 3.7 |
-| ticon-7b004f | ticon3:51.717,-5.050 | TICON-3 51.717N 5.050W (gesla.meds) | MSL+ΣA (MSL+488 cm) | 122..865 | — | 4.9 |
-| ticon-7b330d | ticon3:17.940,-102.178 | TICON-3 17.940N 102.178W (gesla.jodc_jma) | MSL+ΣA (MSL+91 cm) | 29..138 | — | 1.1 |
-| ticon-7cfb7a | ticon3:49.150,-125.910 | TICON-3 49.150N 125.910W (gesla.noaa) | MSL+ΣA (MSL+301 cm) | 80..498 | — | 1.8 |
-| ticon-809086 | ticon3:-33.968,151.220 | TICON-3 33.968S 151.220E (gesla.meds) | MSL+ΣA (MSL+140 cm) | 53..250 | — | 1.0 |
-| ticon-86ec39 | ticon3:-33.960,25.630 | TICON-3 33.960S 25.630E (gesla.usgs) | MSL+ΣA (MSL+133 cm) | 35..241 | — | 1.4 |
-| ticon-872cf4 | ticon3:1.932,104.115 | TICON-3 1.932N 104.115E (gesla.noaa) | MSL+ΣA (MSL+242 cm) | 70..385 | — | 3.0 |
-| ticon-8d43eb | ticon3:54.490,-0.615 | TICON-3 54.490N 0.615W (gesla.uhslc) | MSL+ΣA (MSL+385 cm) | 84..666 | — | 3.3 |
-| ticon-8e0567 | ticon3:22.880,-109.908 | TICON-3 22.880N 109.908W (gesla.sfwmd) | MSL+ΣA (MSL+160 cm) | 49..261 | — | 1.3 |
-| ticon-8ea705 | ticon3:-31.427,152.911 | TICON-3 31.427S 152.911E (gesla.usgs) | MSL+ΣA (MSL+127 cm) | 57..228 | — | 1.1 |
-| ticon-8ecb10 | ticon3:36.009,-5.603 | TICON-3 36.009N 5.603W (gesla.noaa) | MSL+ΣA (MSL+106 cm) | 34..188 | — | 1.1 |
-| ticon-8f3726 | ticon3:56.525,8.115 | TICON-3 56.525N 8.115E (gesla.cmems) | MSL+ΣA (MSL+102 cm) | 47..162 | — | 2.2 |
-| ticon-902798 | ticon3:-38.292,144.614 | TICON-3 38.292S 144.614E (gesla.uhslc) | MSL+ΣA (MSL+140 cm) | 49..228 | — | 1.3 |
-| ticon-90ea2b | ticon3:67.292,14.400 | TICON-3 67.292N 14.400E (gesla.usgs) | MSL+ΣA (MSL+213 cm) | 59..370 | — | 1.7 |
-| ticon-91c7f2 | ticon3:42.238,-8.730 | TICON-3 42.238N 8.730W (gesla.noaa) | MSL+ΣA (MSL+247 cm) | 57..443 | — | 2.0 |
-| ticon-920ef6 | ticon3:43.527,-1.515 | TICON-3 43.527N 1.515W (gesla.meds) | MSL+ΣA (MSL+272 cm) | 58..489 | — | 2.3 |
-| ticon-92ede9 | ticon3:-28.776,114.602 | TICON-3 28.776S 114.602E (gesla.uhslc) | MSL+ΣA (MSL+86 cm) | 32..146 | — | 0.6 |
-| ticon-930b55 | ticon3:4.883,-1.750 | TICON-3 4.883N 1.750W (gesla.wsv) | MSL+ΣA (MSL+138 cm) | 44..232 | — | 1.2 |
-| ticon-932e9c | ticon3:3.975,103.430 | TICON-3 3.975N 103.430E (gesla.rws) | MSL+ΣA (MSL+273 cm) | 84..466 | — | 2.3 |
-| ticon-936e57 | ticon3:37.132,-6.834 | TICON-3 37.132N 6.834W (gesla.uhslc) | MSL+ΣA (MSL+241 cm) | 58..434 | — | 1.9 |
+| ticon-701a8e | ticon3:57.895,-5.158 | TICON-3 57.895N 5.158W (gesla.meds) | MSL+ΣA (MSL+368 cm) | 70..641 | — | 3.3 |
+| ticon-71d7df | ticon3:21.320,-158.120 | TICON-3 21.320N 158.120W (gesla.meds) | MSL+ΣA (MSL+78 cm) | 38..136 | — | 0.7 |
+| ticon-73a14b | ticon3:10.650,-61.517 | TICON-3 10.650N 61.517W (gesla.meds) | MSL+ΣA (MSL+105 cm) | 38..173 | — | 1.5 |
+| ticon-752b4c | ticon3:-23.500,-45.117 | TICON-3 23.500S 45.117W (gesla.cmems) | MSL+ΣA (MSL+124 cm) | 35..185 | — | 2.8 |
+| ticon-757122 | ticon3:-25.017,-47.925 | TICON-3 25.017S 47.925W (gesla.meds) | MSL+ΣA (MSL+154 cm) | 56..245 | — | 5.3 |
+| ticon-789208 | ticon3:52.462,4.555 | TICON-3 52.462N 4.555E (gesla.uhslc) | MSL+ΣA (MSL+238 cm) | 117..365 | — | 3.8 |
+| ticon-7b004f | ticon3:51.717,-5.050 | TICON-3 51.717N 5.050W (gesla.meds) | MSL+ΣA (MSL+488 cm) | 109..879 | — | 5.0 |
+| ticon-7b330d | ticon3:17.940,-102.178 | TICON-3 17.940N 102.178W (gesla.jodc_jma) | MSL+ΣA (MSL+91 cm) | 29..139 | — | 1.2 |
+| ticon-7cfb7a | ticon3:49.150,-125.910 | TICON-3 49.150N 125.910W (gesla.noaa) | MSL+ΣA (MSL+301 cm) | 83..493 | — | 1.8 |
+| ticon-809086 | ticon3:-33.968,151.220 | TICON-3 33.968S 151.220E (gesla.meds) | MSL+ΣA (MSL+140 cm) | 51..249 | — | 1.0 |
+| ticon-86ec39 | ticon3:-33.960,25.630 | TICON-3 33.960S 25.630E (gesla.usgs) | MSL+ΣA (MSL+133 cm) | 32..245 | — | 1.4 |
+| ticon-872cf4 | ticon3:1.932,104.115 | TICON-3 1.932N 104.115E (gesla.noaa) | MSL+ΣA (MSL+242 cm) | 72..379 | — | 2.9 |
+| ticon-8d43eb | ticon3:54.490,-0.615 | TICON-3 54.490N 0.615W (gesla.uhslc) | MSL+ΣA (MSL+385 cm) | 77..672 | — | 3.3 |
+| ticon-8e0567 | ticon3:22.880,-109.908 | TICON-3 22.880N 109.908W (gesla.sfwmd) | MSL+ΣA (MSL+160 cm) | 49..263 | — | 1.3 |
+| ticon-8ea705 | ticon3:-31.427,152.911 | TICON-3 31.427S 152.911E (gesla.usgs) | MSL+ΣA (MSL+127 cm) | 54..226 | — | 1.1 |
+| ticon-8ecb10 | ticon3:36.009,-5.603 | TICON-3 36.009N 5.603W (gesla.noaa) | MSL+ΣA (MSL+106 cm) | 32..192 | — | 1.1 |
+| ticon-8f3726 | ticon3:56.525,8.115 | TICON-3 56.525N 8.115E (gesla.cmems) | MSL+ΣA (MSL+102 cm) | 47..163 | — | 2.2 |
+| ticon-902798 | ticon3:-38.292,144.614 | TICON-3 38.292S 144.614E (gesla.uhslc) | MSL+ΣA (MSL+140 cm) | 50..224 | — | 1.3 |
+| ticon-90ea2b | ticon3:67.292,14.400 | TICON-3 67.292N 14.400E (gesla.usgs) | MSL+ΣA (MSL+213 cm) | 52..371 | — | 1.7 |
+| ticon-91c7f2 | ticon3:42.238,-8.730 | TICON-3 42.238N 8.730W (gesla.noaa) | MSL+ΣA (MSL+247 cm) | 50..449 | — | 2.1 |
+| ticon-920ef6 | ticon3:43.527,-1.515 | TICON-3 43.527N 1.515W (gesla.meds) | MSL+ΣA (MSL+272 cm) | 57..494 | — | 2.3 |
+| ticon-92ede9 | ticon3:-28.776,114.602 | TICON-3 28.776S 114.602E (gesla.uhslc) | MSL+ΣA (MSL+86 cm) | 35..144 | — | 0.6 |
+| ticon-930b55 | ticon3:4.883,-1.750 | TICON-3 4.883N 1.750W (gesla.wsv) | MSL+ΣA (MSL+138 cm) | 44..239 | — | 1.2 |
+| ticon-932e9c | ticon3:3.975,103.430 | TICON-3 3.975N 103.430E (gesla.rws) | MSL+ΣA (MSL+273 cm) | 88..457 | — | 2.2 |
+| ticon-936e57 | ticon3:37.132,-6.834 | TICON-3 37.132N 6.834W (gesla.uhslc) | MSL+ΣA (MSL+241 cm) | 53..436 | — | 1.9 |
 | ticon-9450da | ticon3:-33.027,-71.627 | TICON-3 33.027S 71.627W (gesla.noaa) | MSL+ΣA (MSL+130 cm) | 50..232 | — | 0.7 |
-| ticon-9ab05d | ticon3:55.628,-6.190 | TICON-3 55.628N 6.190W (gesla.usgs) | MSL+ΣA (MSL+109 cm) | 47..160 | — | 3.0 |
+| ticon-9ab05d | ticon3:55.628,-6.190 | TICON-3 55.628N 6.190W (gesla.usgs) | MSL+ΣA (MSL+109 cm) | 46..160 | — | 3.0 |
 | ticon-9bc4f0 | ticon3:23.198,-106.422 | TICON-3 23.198N 106.422W (gesla.rws) | MSL+ΣA (MSL+162 cm) | 50..268 | — | 1.4 |
-| ticon-9c5cfc | ticon3:51.592,3.555 | TICON-3 51.592N 3.555E (gesla.noaa) | MSL+ΣA (MSL+360 cm) | 170..570 | — | 5.3 |
-| ticon-9caabc | ticon3:-41.283,174.783 | TICON-3 41.283S 174.783E (gesla.noaa) | MSL+ΣA (MSL+96 cm) | 31..172 | — | 1.1 |
-| ticon-9cf100 | ticon3:28.500,-13.850 | TICON-3 28.500N 13.850W (gesla.noaa) | MSL+ΣA (MSL+190 cm) | 49..347 | — | 1.5 |
-| ticon-9e0a4e | ticon3:-33.323,115.660 | TICON-3 33.323S 115.660E (gesla.noaa) | MSL+ΣA (MSL+84 cm) | 28..143 | — | 0.6 |
-| ticon-a03088 | ticon3:52.017,-4.983 | TICON-3 52.017N 4.983W (gesla.usgs) | MSL+ΣA (MSL+336 cm) | 103..598 | — | 3.0 |
-| ticon-a1343b | ticon3:-27.967,153.417 | TICON-3 27.967S 153.417E (gesla.noaa) | MSL+ΣA (MSL+151 cm) | 65..264 | — | 1.1 |
-| ticon-a3cf33 | ticon3:45.568,-1.062 | TICON-3 45.568N 1.062W (gesla.bom) | MSL+ΣA (MSL+348 cm) | 92..601 | — | 3.8 |
-| ticon-a43379 | ticon3:48.368,-124.617 | TICON-3 48.368N 124.617W (gesla.cmems) | MSL+ΣA (MSL+286 cm) | 63..474 | — | 1.5 |
-| ticon-a4a070 | ticon3:52.205,4.362 | TICON-3 52.205N 4.362E (gesla.cmems) | MSL+ΣA (MSL+258 cm) | 138..401 | — | 4.4 |
-| ticon-a6ef88 | ticon3:41.187,-8.704 | TICON-3 41.187N 8.704W (gesla.fmi) | MSL+ΣA (MSL+239 cm) | 56..429 | — | 4.0 |
-| ticon-a75e0c | ticon3:47.025,-2.298 | TICON-3 47.025N 2.298W (gesla.usgs) | MSL+ΣA (MSL+404 cm) | 86..674 | — | 3.9 |
-| ticon-a8dc55 | ticon3:-38.374,145.223 | TICON-3 38.374S 145.223E (gesla.noaa) | MSL+ΣA (MSL+249 cm) | 89..406 | — | 2.7 |
-| ticon-acd761 | ticon3:50.368,-4.185 | TICON-3 50.368N 4.185W (gesla.noaa) | MSL+ΣA (MSL+414 cm) | 105..671 | — | 5.0 |
-| ticon-ad634c | ticon3:45.853,-1.178 | TICON-3 45.853N 1.178W (gesla.meds) | MSL+ΣA (MSL+435 cm) | 113..701 | — | 4.4 |
-| ticon-adea98 | ticon3:5.265,103.187 | TICON-3 5.265N 103.187E (gesla.cmems) | MSL+ΣA (MSL+214 cm) | 66..368 | — | 1.6 |
-| ticon-ae0728 | ticon3:43.398,-1.673 | TICON-3 43.398N 1.673W (gesla.nwfwmd) | MSL+ΣA (MSL+294 cm) | 63..527 | — | 2.5 |
-| ticon-ae29cb | ticon3:28.100,-15.400 | TICON-3 28.100N 15.400W (gesla.jodc_jcg) | MSL+ΣA (MSL+177 cm) | 48..319 | — | 2.2 |
+| ticon-9c5cfc | ticon3:51.592,3.555 | TICON-3 51.592N 3.555E (gesla.noaa) | MSL+ΣA (MSL+360 cm) | 161..581 | — | 5.4 |
+| ticon-9caabc | ticon3:-41.283,174.783 | TICON-3 41.283S 174.783E (gesla.noaa) | MSL+ΣA (MSL+96 cm) | 30..168 | — | 1.1 |
+| ticon-9cf100 | ticon3:28.500,-13.850 | TICON-3 28.500N 13.850W (gesla.noaa) | MSL+ΣA (MSL+190 cm) | 43..348 | — | 1.5 |
+| ticon-9e0a4e | ticon3:-33.323,115.660 | TICON-3 33.323S 115.660E (gesla.noaa) | MSL+ΣA (MSL+84 cm) | 30..141 | — | 0.6 |
+| ticon-a03088 | ticon3:52.017,-4.983 | TICON-3 52.017N 4.983W (gesla.usgs) | MSL+ΣA (MSL+336 cm) | 96..607 | — | 3.0 |
+| ticon-a1343b | ticon3:-27.967,153.417 | TICON-3 27.967S 153.417E (gesla.noaa) | MSL+ΣA (MSL+151 cm) | 62..263 | — | 1.1 |
+| ticon-a3cf33 | ticon3:45.568,-1.062 | TICON-3 45.568N 1.062W (gesla.bom) | MSL+ΣA (MSL+348 cm) | 82..609 | — | 3.9 |
+| ticon-a43379 | ticon3:48.368,-124.617 | TICON-3 48.368N 124.617W (gesla.cmems) | MSL+ΣA (MSL+286 cm) | 69..465 | — | 1.4 |
+| ticon-a4a070 | ticon3:52.205,4.362 | TICON-3 52.205N 4.362E (gesla.cmems) | MSL+ΣA (MSL+258 cm) | 138..399 | — | 4.4 |
+| ticon-a6ef88 | ticon3:41.187,-8.704 | TICON-3 41.187N 8.704W (gesla.fmi) | MSL+ΣA (MSL+239 cm) | 56..432 | — | 4.0 |
+| ticon-a75e0c | ticon3:47.025,-2.298 | TICON-3 47.025N 2.298W (gesla.usgs) | MSL+ΣA (MSL+404 cm) | 74..682 | — | 4.0 |
+| ticon-a8dc55 | ticon3:-38.374,145.223 | TICON-3 38.374S 145.223E (gesla.noaa) | MSL+ΣA (MSL+249 cm) | 87..401 | — | 2.7 |
+| ticon-acd761 | ticon3:50.368,-4.185 | TICON-3 50.368N 4.185W (gesla.noaa) | MSL+ΣA (MSL+414 cm) | 92..679 | — | 5.0 |
+| ticon-ad634c | ticon3:45.853,-1.178 | TICON-3 45.853N 1.178W (gesla.meds) | MSL+ΣA (MSL+435 cm) | 101..715 | — | 4.5 |
+| ticon-adea98 | ticon3:5.265,103.187 | TICON-3 5.265N 103.187E (gesla.cmems) | MSL+ΣA (MSL+214 cm) | 67..362 | — | 1.5 |
+| ticon-ae0728 | ticon3:43.398,-1.673 | TICON-3 43.398N 1.673W (gesla.nwfwmd) | MSL+ΣA (MSL+294 cm) | 57..530 | — | 2.5 |
+| ticon-ae29cb | ticon3:28.100,-15.400 | TICON-3 28.100N 15.400W (gesla.jodc_jcg) | MSL+ΣA (MSL+177 cm) | 44..321 | — | 2.2 |
 | ticon-afa9fb | ticon3:-34.780,138.481 | TICON-3 34.780S 138.481E (gesla.unam) | MSL+ΣA (MSL+230 cm) | 104..373 | — | 3.5 |
-| ticon-b027ca | ticon3:58.441,-3.086 | TICON-3 58.441N 3.086W (gesla.meds) | MSL+ΣA (MSL+258 cm) | 72..440 | — | 2.1 |
-| ticon-b36d04 | ticon3:20.780,-156.900 | TICON-3 20.780N 156.900W (gesla.noaa) | MSL+ΣA (MSL+83 cm) | 42..145 | — | 0.5 |
-| ticon-b3b22e | ticon3:24.452,122.942 | TICON-3 24.452N 122.942E (gesla.meds) | MSL+ΣA (MSL+164 cm) | 36..270 | — | 1.2 |
-| ticon-b486e0 | ticon3:44.665,-1.163 | TICON-3 44.665N 1.163W (gesla.uhslc) | MSL+ΣA (MSL+323 cm) | 99..548 | — | 4.7 |
-| ticon-b604d6 | ticon3:16.303,-61.072 | TICON-3 16.303N 61.072W (gesla.usgs) | MSL+ΣA (MSL+58 cm) | 19..86 | — | 0.8 |
-| ticon-b63d75 | ticon3:19.798,-70.702 | TICON-3 19.798N 70.702W (gesla.noaa) | MSL+ΣA (MSL+72 cm) | 26..120 | — | 0.5 |
-| ticon-b76b33 | ticon3:13.917,-90.833 | TICON-3 13.917N 90.833W (gesla.uhslc) | MSL+ΣA (MSL+159 cm) | 46..280 | — | 1.1 |
-| ticon-b7fd2a | ticon3:-39.050,174.033 | TICON-3 39.050S 174.033E (gesla.noaa) | MSL+ΣA (MSL+243 cm) | 52..431 | — | 2.3 |
-| ticon-b849f8 | ticon3:50.594,-4.834 | TICON-3 50.594N 4.834W (gesla.meds) | MSL+ΣA (MSL+531 cm) | 132..946 | — | 5.4 |
-| ticon-bdc867 | ticon3:43.558,-5.698 | TICON-3 43.558N 5.698W (gesla.uhslc) | MSL+ΣA (MSL+287 cm) | 63..512 | — | 2.4 |
-| ticon-bfaae8 | ticon3:-32.056,115.740 | TICON-3 32.056S 115.740E (gesla.noaa) | MSL+ΣA (MSL+73 cm) | 26..127 | — | 0.5 |
-| ticon-c0a455 | ticon3:-33.825,151.258 | TICON-3 33.825S 151.258E (gesla.wsv) | MSL+ΣA (MSL+139 cm) | 51..248 | — | 1.0 |
-| ticon-c17f38 | ticon3:4.183,73.517 | TICON-3 4.183N 73.517E (gesla.uhslc) | MSL+ΣA (MSL+100 cm) | 34..159 | — | 1.9 |
-| ticon-c1f60c | ticon3:51.533,-9.183 | TICON-3 51.533N 9.183W (gesla.cmems) | MSL+ΣA (MSL+247 cm) | 59..432 | — | 2.2 |
-| ticon-c238b7 | ticon3:28.147,-15.408 | TICON-3 28.147N 15.408W (gesla.cmems) | MSL+ΣA (MSL+182 cm) | 47..326 | — | 1.8 |
-| ticon-c39d93 | ticon3:44.667,-63.583 | TICON-3 44.667N 63.583W (gesla.cmems) | MSL+ΣA (MSL+153 cm) | 43..256 | — | 1.2 |
-| ticon-c4827f | ticon3:64.151,-21.940 | TICON-3 64.151N 21.940W (gesla.noaa) | MSL+ΣA (MSL+307 cm) | 79..536 | — | 2.4 |
-| ticon-c526ef | ticon3:32.417,131.683 | TICON-3 32.417N 131.683E (gesla.noaa) | MSL+ΣA (MSL+177 cm) | 45..284 | — | 1.6 |
-| ticon-c5c611 | ticon3:-16.722,-151.032 | TICON-3 16.722S 151.032W (gesla.meds) | MSL+ΣA (MSL+32 cm) | 15..54 | — | 0.8 |
+| ticon-b027ca | ticon3:58.441,-3.086 | TICON-3 58.441N 3.086W (gesla.meds) | MSL+ΣA (MSL+258 cm) | 69..445 | — | 2.1 |
+| ticon-b36d04 | ticon3:20.780,-156.900 | TICON-3 20.780N 156.900W (gesla.noaa) | MSL+ΣA (MSL+83 cm) | 43..145 | — | 0.5 |
+| ticon-b3b22e | ticon3:24.452,122.942 | TICON-3 24.452N 122.942E (gesla.meds) | MSL+ΣA (MSL+164 cm) | 39..270 | — | 1.2 |
+| ticon-b486e0 | ticon3:44.665,-1.163 | TICON-3 44.665N 1.163W (gesla.uhslc) | MSL+ΣA (MSL+323 cm) | 93..553 | — | 4.8 |
+| ticon-b604d6 | ticon3:16.303,-61.072 | TICON-3 16.303N 61.072W (gesla.usgs) | MSL+ΣA (MSL+58 cm) | 20..86 | — | 0.8 |
+| ticon-b63d75 | ticon3:19.798,-70.702 | TICON-3 19.798N 70.702W (gesla.noaa) | MSL+ΣA (MSL+72 cm) | 27..123 | — | 0.5 |
+| ticon-b76b33 | ticon3:13.917,-90.833 | TICON-3 13.917N 90.833W (gesla.uhslc) | MSL+ΣA (MSL+159 cm) | 43..287 | — | 1.1 |
+| ticon-b7fd2a | ticon3:-39.050,174.033 | TICON-3 39.050S 174.033E (gesla.noaa) | MSL+ΣA (MSL+243 cm) | 42..436 | — | 2.3 |
+| ticon-b849f8 | ticon3:50.594,-4.834 | TICON-3 50.594N 4.834W (gesla.meds) | MSL+ΣA (MSL+531 cm) | 117..961 | — | 5.4 |
+| ticon-bdc867 | ticon3:43.558,-5.698 | TICON-3 43.558N 5.698W (gesla.uhslc) | MSL+ΣA (MSL+287 cm) | 55..517 | — | 2.4 |
+| ticon-bfaae8 | ticon3:-32.056,115.740 | TICON-3 32.056S 115.740E (gesla.noaa) | MSL+ΣA (MSL+73 cm) | 28..126 | — | 0.5 |
+| ticon-c0a455 | ticon3:-33.825,151.258 | TICON-3 33.825S 151.258E (gesla.wsv) | MSL+ΣA (MSL+139 cm) | 50..247 | — | 1.0 |
+| ticon-c17f38 | ticon3:4.183,73.517 | TICON-3 4.183N 73.517E (gesla.uhslc) | MSL+ΣA (MSL+100 cm) | 38..159 | — | 1.9 |
+| ticon-c1f60c | ticon3:51.533,-9.183 | TICON-3 51.533N 9.183W (gesla.cmems) | MSL+ΣA (MSL+247 cm) | 49..438 | — | 2.2 |
+| ticon-c238b7 | ticon3:28.147,-15.408 | TICON-3 28.147N 15.408W (gesla.cmems) | MSL+ΣA (MSL+182 cm) | 44..330 | — | 1.8 |
+| ticon-c39d93 | ticon3:44.667,-63.583 | TICON-3 44.667N 63.583W (gesla.cmems) | MSL+ΣA (MSL+153 cm) | 44..256 | — | 1.2 |
+| ticon-c4827f | ticon3:64.151,-21.940 | TICON-3 64.151N 21.940W (gesla.noaa) | MSL+ΣA (MSL+307 cm) | 66..538 | — | 2.4 |
+| ticon-c526ef | ticon3:32.417,131.683 | TICON-3 32.417N 131.683E (gesla.noaa) | MSL+ΣA (MSL+177 cm) | 45..285 | — | 1.6 |
+| ticon-c5c611 | ticon3:-16.722,-151.032 | TICON-3 16.722S 151.032W (gesla.meds) | MSL+ΣA (MSL+32 cm) | 16..53 | — | 0.7 |
 | ticon-c8afda | ticon3:11.235,-74.222 | TICON-3 11.235N 74.222W (gesla.noaa) | MSL+ΣA (MSL+55 cm) | 26..89 | — | 0.6 |
-| ticon-c94350 | ticon3:35.223,-75.635 | TICON-3 35.223N 75.635W (gesla.noaa) | MSL+ΣA (MSL+117 cm) | 42..201 | — | 0.9 |
-| ticon-cb76c0 | ticon3:-27.361,153.172 | TICON-3 27.361S 153.172E (gesla.noaa) | MSL+ΣA (MSL+198 cm) | 84..339 | — | 1.9 |
-| ticon-cc4437 | ticon3:13.583,-89.833 | TICON-3 13.583N 89.833W (gesla.jodc_jma) | MSL+ΣA (MSL+165 cm) | 47..291 | — | 1.1 |
-| ticon-ce4bf0 | ticon3:-35.122,150.708 | TICON-3 35.122S 150.708E (gesla.uhslc) | MSL+ΣA (MSL+140 cm) | 48..247 | — | 1.0 |
+| ticon-c94350 | ticon3:35.223,-75.635 | TICON-3 35.223N 75.635W (gesla.noaa) | MSL+ΣA (MSL+117 cm) | 40..203 | — | 0.9 |
+| ticon-cb76c0 | ticon3:-27.361,153.172 | TICON-3 27.361S 153.172E (gesla.noaa) | MSL+ΣA (MSL+198 cm) | 80..339 | — | 1.9 |
+| ticon-cc4437 | ticon3:13.583,-89.833 | TICON-3 13.583N 89.833W (gesla.jodc_jma) | MSL+ΣA (MSL+165 cm) | 43..298 | — | 1.1 |
+| ticon-ce4bf0 | ticon3:-35.122,150.708 | TICON-3 35.122S 150.708E (gesla.uhslc) | MSL+ΣA (MSL+140 cm) | 48..246 | — | 1.0 |
 | ticon-ce6910 | ticon3:44.410,8.925 | TICON-3 44.410N 8.925E (gesla.cmems) | MSL+ΣA (MSL+37 cm) | 11..58 | — | 0.3 |
-| ticon-cead8e | ticon3:51.217,-4.117 | TICON-3 51.217N 4.117W (gesla.meds) | MSL | -482..517 | — | 7.9 |
-| ticon-cf2b1c | ticon3:-4.817,-37.050 | TICON-3 4.817S 37.050W (gesla.cmems) | MSL+ΣA (MSL+214 cm) | 54..383 | — | 1.9 |
-| ticon-d1d551 | ticon3:8.273,-82.860 | TICON-3 8.273N 82.860W (gesla.meds) | MSL+ΣA (MSL+236 cm) | 58..421 | — | 1.8 |
-| ticon-d44c01 | ticon3:-5.083,-81.167 | TICON-3 5.083S 81.167W (gesla.meds) | MSL+ΣA (MSL+138 cm) | 38..239 | — | 1.1 |
-| ticon-d6c2b1 | ticon3:-38.327,144.899 | TICON-3 38.327S 144.899E (gesla.rws) | MSL+ΣA (MSL+79 cm) | 32..119 | — | 1.1 |
-| ticon-d6e282 | ticon3:13.100,-59.617 | TICON-3 13.100N 59.617W (gesla.noaa) | MSL+ΣA (MSL+77 cm) | 19..123 | — | 1.6 |
-| ticon-dad966 | ticon3:-13.417,-76.133 | TICON-3 13.417S 76.133W (gesla.meds) | MSL+ΣA (MSL+89 cm) | 39..152 | — | 0.7 |
-| ticon-db052f | ticon3:58.974,5.730 | TICON-3 58.974N 5.730E (gesla.cmems) | MSL+ΣA (MSL+58 cm) | 18..95 | — | 0.7 |
-| ticon-dcec93 | ticon3:-28.537,153.552 | TICON-3 28.537S 153.552E (gesla.noaa) | MSL+ΣA (MSL+147 cm) | 64..258 | — | 1.2 |
+| ticon-cead8e | ticon3:51.217,-4.117 | TICON-3 51.217N 4.117W (gesla.meds) | MSL | -506..531 | — | 7.9 |
+| ticon-cf2b1c | ticon3:-4.817,-37.050 | TICON-3 4.817S 37.050W (gesla.cmems) | MSL+ΣA (MSL+214 cm) | 50..388 | — | 1.9 |
+| ticon-d1d551 | ticon3:8.273,-82.860 | TICON-3 8.273N 82.860W (gesla.meds) | MSL+ΣA (MSL+236 cm) | 50..427 | — | 1.8 |
+| ticon-d44c01 | ticon3:-5.083,-81.167 | TICON-3 5.083S 81.167W (gesla.meds) | MSL+ΣA (MSL+138 cm) | 38..243 | — | 1.1 |
+| ticon-d6c2b1 | ticon3:-38.327,144.899 | TICON-3 38.327S 144.899E (gesla.rws) | MSL+ΣA (MSL+79 cm) | 33..119 | — | 1.1 |
+| ticon-d6e282 | ticon3:13.100,-59.617 | TICON-3 13.100N 59.617W (gesla.noaa) | MSL+ΣA (MSL+77 cm) | 21..123 | — | 1.6 |
+| ticon-dad966 | ticon3:-13.417,-76.133 | TICON-3 13.417S 76.133W (gesla.meds) | MSL+ΣA (MSL+89 cm) | 39..151 | — | 0.7 |
+| ticon-db052f | ticon3:58.974,5.730 | TICON-3 58.974N 5.730E (gesla.cmems) | MSL+ΣA (MSL+58 cm) | 18..94 | — | 0.7 |
+| ticon-dcec93 | ticon3:-28.537,153.552 | TICON-3 28.537S 153.552E (gesla.noaa) | MSL+ΣA (MSL+147 cm) | 59..257 | — | 1.2 |
 | ticon-de0584 | ticon3:20.868,-86.867 | TICON-3 20.868N 86.867W (gesla.smhi) | MSL+ΣA (MSL+4 cm) | 2..7 | — | 0.1 |
 | ticon-e0b462 | ticon3:-34.716,135.870 | TICON-3 34.716S 135.870E (gesla.cco) | MSL+ΣA (MSL+152 cm) | 77..255 | — | 1.6 |
-| ticon-e27616 | ticon3:-31.826,115.739 | TICON-3 31.826S 115.739E (gesla.meds) | MSL+ΣA (MSL+81 cm) | 28..138 | — | 0.6 |
-| ticon-e3d81c | ticon3:37.735,-25.672 | TICON-3 37.735N 25.672W (gesla.noaa) | MSL+ΣA (MSL+115 cm) | 29..209 | — | 0.9 |
-| ticon-e4bed3 | ticon3:48.022,-4.538 | TICON-3 48.022N 4.538W (gesla.noaa) | MSL+ΣA (MSL+350 cm) | 86..610 | — | 3.1 |
-| ticon-e56019 | ticon3:53.392,-6.068 | TICON-3 53.392N 6.068W (gesla.cmems) | MSL+ΣA (MSL+334 cm) | 99..557 | — | 3.3 |
-| ticon-e560dd | ticon3:-35.600,138.100 | TICON-3 35.600S 138.100E (gesla.noaa) | MSL+ΣA (MSL+144 cm) | 70..233 | — | 3.1 |
-| ticon-e56f80 | ticon3:46.007,-1.174 | TICON-3 46.007N 1.174W (gesla.noaa) | MSL+ΣA (MSL+446 cm) | 93..725 | — | 4.4 |
+| ticon-e27616 | ticon3:-31.826,115.739 | TICON-3 31.826S 115.739E (gesla.meds) | MSL+ΣA (MSL+81 cm) | 31..136 | — | 0.7 |
+| ticon-e3d81c | ticon3:37.735,-25.672 | TICON-3 37.735N 25.672W (gesla.noaa) | MSL+ΣA (MSL+115 cm) | 26..210 | — | 0.9 |
+| ticon-e4bed3 | ticon3:48.022,-4.538 | TICON-3 48.022N 4.538W (gesla.noaa) | MSL+ΣA (MSL+350 cm) | 84..623 | — | 3.1 |
+| ticon-e56019 | ticon3:53.392,-6.068 | TICON-3 53.392N 6.068W (gesla.cmems) | MSL+ΣA (MSL+334 cm) | 88..563 | — | 3.4 |
+| ticon-e560dd | ticon3:-35.600,138.100 | TICON-3 35.600S 138.100E (gesla.noaa) | MSL+ΣA (MSL+144 cm) | 70..232 | — | 3.1 |
+| ticon-e56f80 | ticon3:46.007,-1.174 | TICON-3 46.007N 1.174W (gesla.noaa) | MSL+ΣA (MSL+446 cm) | 82..734 | — | 4.5 |
 | ticon-e5fdba | ticon3:31.850,-116.633 | TICON-3 31.850N 116.633W (gesla.noaa) | MSL+ΣA (MSL+193 cm) | 60..324 | — | 1.1 |
-| ticon-e6afd5 | ticon3:-7.752,109.017 | TICON-3 7.752S 109.017E (gesla.noaa) | MSL+ΣA (MSL+179 cm) | 67..298 | — | 1.3 |
-| ticon-ec093c | ticon3:-35.109,138.467 | TICON-3 35.109S 138.467E (gesla.jodc_jma) | MSL+ΣA (MSL+210 cm) | 98..341 | — | 3.3 |
-| ticon-ee2dcc | ticon3:-3.717,-38.467 | TICON-3 3.717S 38.467W (gesla.cmems) | MSL+ΣA (MSL+207 cm) | 54..372 | — | 1.7 |
-| ticon-eede5f | ticon3:33.450,-118.483 | TICON-3 33.450N 118.483W (gesla.bom) | MSL+ΣA (MSL+197 cm) | 62..326 | — | 2.3 |
-| ticon-f1b139 | ticon3:14.300,-91.917 | TICON-3 14.300N 91.917W (gesla.usgs) | MSL+ΣA (MSL+148 cm) | 45..260 | — | 1.6 |
-| ticon-f43039 | ticon3:46.281,-124.046 | TICON-3 46.281N 124.046W (gesla.nhs) | MSL+ΣA (MSL+287 cm) | 75..465 | — | 1.5 |
-| ticon-f58020 | ticon3:49.918,-6.316 | TICON-3 49.918N 6.316W (gesla.cdwr) | MSL+ΣA (MSL+387 cm) | 99..678 | — | 3.7 |
-| ticon-f5b09a | ticon3:-12.973,-38.517 | TICON-3 12.973S 38.517W (gesla.cmems) | MSL+ΣA (MSL+189 cm) | 47..333 | — | 1.8 |
-| ticon-f5d38f | ticon3:-34.475,150.910 | TICON-3 34.475S 150.910E (gesla.meds) | MSL+ΣA (MSL+140 cm) | 51..250 | — | 1.0 |
-| ticon-f5f23b | ticon3:34.469,-120.682 | TICON-3 34.469N 120.682W (gesla.jodc_pahb) | MSL+ΣA (MSL+190 cm) | 53..316 | — | 0.9 |
-| ticon-f6d60a | ticon3:9.400,-84.167 | TICON-3 9.400N 84.167W (gesla.noaa) | MSL+ΣA (MSL+210 cm) | 51..375 | — | 1.6 |
-| ticon-f72d96 | ticon3:47.644,-3.446 | TICON-3 47.644N 3.446W (gesla.jodc_jma) | MSL+ΣA (MSL+341 cm) | 70..592 | — | 3.0 |
-| ticon-f923c0 | ticon3:20.790,-156.995 | TICON-3 20.790N 156.995W (gesla.meds) | MSL+ΣA (MSL+84 cm) | 43..146 | — | 0.8 |
+| ticon-e6afd5 | ticon3:-7.752,109.017 | TICON-3 7.752S 109.017E (gesla.noaa) | MSL+ΣA (MSL+179 cm) | 62..293 | — | 1.3 |
+| ticon-ec093c | ticon3:-35.109,138.467 | TICON-3 35.109S 138.467E (gesla.jodc_jma) | MSL+ΣA (MSL+210 cm) | 99..341 | — | 3.2 |
+| ticon-ee2dcc | ticon3:-3.717,-38.467 | TICON-3 3.717S 38.467W (gesla.cmems) | MSL+ΣA (MSL+207 cm) | 51..375 | — | 1.7 |
+| ticon-eede5f | ticon3:33.450,-118.483 | TICON-3 33.450N 118.483W (gesla.bom) | MSL+ΣA (MSL+197 cm) | 63..326 | — | 2.3 |
+| ticon-f1b139 | ticon3:14.300,-91.917 | TICON-3 14.300N 91.917W (gesla.usgs) | MSL+ΣA (MSL+148 cm) | 45..261 | — | 1.7 |
+| ticon-f43039 | ticon3:46.281,-124.046 | TICON-3 46.281N 124.046W (gesla.nhs) | MSL+ΣA (MSL+287 cm) | 79..459 | — | 1.5 |
+| ticon-f58020 | ticon3:49.918,-6.316 | TICON-3 49.918N 6.316W (gesla.cdwr) | MSL+ΣA (MSL+387 cm) | 90..691 | — | 3.7 |
+| ticon-f5b09a | ticon3:-12.973,-38.517 | TICON-3 12.973S 38.517W (gesla.cmems) | MSL+ΣA (MSL+189 cm) | 45..339 | — | 1.8 |
+| ticon-f5d38f | ticon3:-34.475,150.910 | TICON-3 34.475S 150.910E (gesla.meds) | MSL+ΣA (MSL+140 cm) | 51..249 | — | 1.0 |
+| ticon-f5f23b | ticon3:34.469,-120.682 | TICON-3 34.469N 120.682W (gesla.jodc_pahb) | MSL+ΣA (MSL+190 cm) | 55..313 | — | 0.9 |
+| ticon-f6d60a | ticon3:9.400,-84.167 | TICON-3 9.400N 84.167W (gesla.noaa) | MSL+ΣA (MSL+210 cm) | 45..381 | — | 1.6 |
+| ticon-f72d96 | ticon3:47.644,-3.446 | TICON-3 47.644N 3.446W (gesla.jodc_jma) | MSL+ΣA (MSL+341 cm) | 64..600 | — | 3.1 |
+| ticon-f923c0 | ticon3:20.790,-156.995 | TICON-3 20.790N 156.995W (gesla.meds) | MSL+ΣA (MSL+84 cm) | 43..145 | — | 0.9 |
 | ticon-f96d3c | ticon3:32.867,-117.257 | TICON-3 32.867N 117.257W (gesla.usgs) | MSL+ΣA (MSL+195 cm) | 58..327 | — | 1.1 |
-| ticon-f9f8cf | ticon3:-36.426,150.071 | TICON-3 36.426S 150.071E (gesla.cmems) | MSL+ΣA (MSL+129 cm) | 46..230 | — | 1.0 |
-| ticon-fb0d01 | ticon3:-33.900,18.433 | TICON-3 33.900S 18.433E (gesla.meds) | MSL+ΣA (MSL+124 cm) | 33..223 | — | 1.2 |
-| ticon-fc3571 | ticon3:-17.762,168.293 | TICON-3 17.762S 168.293E (gesla.cmems) | MSL+ΣA (MSL+114 cm) | 23..183 | — | 0.8 |
-| ticon-fd3ce7 | ticon3:-33.630,115.394 | TICON-3 33.630S 115.394E (gesla.sfwmd) | MSL+ΣA (MSL+86 cm) | 28..144 | — | 0.6 |
+| ticon-f9f8cf | ticon3:-36.426,150.071 | TICON-3 36.426S 150.071E (gesla.cmems) | MSL+ΣA (MSL+129 cm) | 45..229 | — | 1.0 |
+| ticon-fb0d01 | ticon3:-33.900,18.433 | TICON-3 33.900S 18.433E (gesla.meds) | MSL+ΣA (MSL+124 cm) | 28..229 | — | 1.2 |
+| ticon-fc3571 | ticon3:-17.762,168.293 | TICON-3 17.762S 168.293E (gesla.cmems) | MSL+ΣA (MSL+114 cm) | 25..183 | — | 0.8 |
+| ticon-fd3ce7 | ticon3:-33.630,115.394 | TICON-3 33.630S 115.394E (gesla.sfwmd) | MSL+ΣA (MSL+86 cm) | 30..143 | — | 0.6 |
 
 ## Regiones
 
@@ -720,12 +732,13 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2026 en la p
 
 - `got-c96e4a` GOT5.6 11.130N 63.850W (VE-MAR) — modelo global GOT5.6: 1 picos a 0.0–0.0 km, radio 10 km
 
-### PA-PAC — Pacífico de Panamá (7 picos)
+### PA-PAC — Pacífico de Panamá (11 picos)
 
+- `ticon-d1d551` TICON-3 8.273N 82.860W (gesla.meds) — TICON-3, misma costa: 3 picos a 10–31 km, radio 42 km
 - `got-81305b` GOT5.6 7.625N 81.245W (PA-PAC) — modelo global GOT5.6: 3 picos a 0.0–1.5 km, radio 12 km
 - `got-d7449a` GOT5.6 7.273N 80.417W (PA-PAC) — modelo global GOT5.6: 3 picos a 0.0–30 km, radio 40 km
-- `got-b6d772` GOT5.6 8.456N 79.966W (PA-PAC) — modelo global GOT5.6: 1 picos a 0.0–0.0 km, radio 10 km
-- Descartadas: `ticon-8ab032` 70 km, cruza 20 km de tierra; `ticon-eebce1` 71 km, cruza 35 km de tierra; `ticon-9edf76` 100 km, cruza 95 km de tierra
+- Sin puerto (Open-Meteo): RIO MAR (ticon-8ab032 a 70 km: cruza 20 km de tierra), ROCA CHICA (ticon-d1d551 a 75 km: cruza 12 km de tierra)
+- Descartadas: `ticon-8ab032` 70 km, cruza 20 km de tierra; `ticon-eebce1` 71 km, cruza 35 km de tierra; `ticon-d1d551` 75 km, cruza 12 km de tierra; `ticon-9edf76` 100 km, cruza 95 km de tierra
 
 ### PA-BDT — Bocas del Toro (7 picos)
 
