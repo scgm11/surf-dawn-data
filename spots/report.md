@@ -92,7 +92,7 @@
 | CO-CAR | 5 | 551 | ncep_gfswave016 | gfs_seamless | 3 | 992 m | 2 |
 | VE-ALL | 1 | 261 | ncep_gfswave016 | gfs_seamless | 1 | 247 m | 1 |
 | VE-MAR | 1 | 297 | ncep_gfswave016 | gfs_seamless | 1 | 249 m | 1 |
-| PA-PAC | 11 | 862 | ncep_gfswave016 | gfs_seamless | 3 | 173 m | 4 |
+| PA-PAC | 11 | 861 | ncep_gfswave016 | gfs_seamless | 3 | 173 m | 4 |
 | PA-BDT | 7 | 567 | ncep_gfswave016 | gfs_seamless | 1 | 50 m | 0 |
 | CR-GUA | 12 | 920 | ncep_gfswave016 | gfs_seamless | 2 | 276 m | 2 |
 | CR-NIC | 10 | 694 | ncep_gfswave016 | gfs_seamless | 2 | 596 m | 0 |
