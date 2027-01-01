@@ -1,0 +1,5 @@
+name,lat,lon,type,conf,src,flags,note
+LOS OLIVOS,8.3112,-82.7776,B,V,local,checked,"Al norte de Puerto Armuelles; arena; izquierda y derecha; marca de un usuario de la app (2026-12-31); satélite 2027-01"
+SUPER BOQUITA,8.3245,-82.6982,B,V,local,nosnap facing=170 checked,"Derecha en la barra de arena al este de la boca del río Chiriquí Viejo; en bote desde Estero Rico; la barra se mueve: marca de un usuario de la app (2026-12-31) 220 m adentro, acá en la rompiente del satélite 2027-01"
+LA BARQUETA,8.3023,-82.5776,B,V,local,checked,"David; frente a Las Olas; arena; potente, cierra con mar grande; marca de un usuario de la app (2026-12-31); satélite 2027-01"
+ROCA CHICA,8.2052,-82.1802,R,V,local,nosnap facing=185 checked,"Ensenada con una roca en el medio; arena y roca; izquierda y derecha; acceso por campo privado; marca de un usuario de la app (2026-12-31) a 80 m; satélite 2027-01"

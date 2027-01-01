@@ -16,7 +16,7 @@ Regiones de 20–60 picos. Los códigos son una propuesta; se fijan en la fase 1
 - Hawái: US-HI-OAN North Shore de Oahu · US-HI-OAS resto de Oahu · US-HI-MAU Maui norte y este · US-HI-MAS Maui sur y oeste · US-HI-KAU Kauai · US-HI-BIG Isla Grande
 - PR: PR-NW Rincón–Isabela · PR-N San Juan y costa norte
 - MX: MX-BCN Baja Norte · MX-BCS Baja Sur · MX-NAY Nayarit, Jalisco y Sinaloa · MX-PAC Colima, Michoacán y Guerrero · MX-OAX Oaxaca
-- Centroamérica: GT-PAC · SV-LIB La Libertad · SV-ORI Oriente · NI-RIV Rivas · NI-NW Chinandega/León · CR-GUA Guanacaste norte · CR-NIC Nicoya sur · CR-PAC Pacífico central · CR-OSA Osa · CR-CAR Caribe · PA-PAC Pacífico · PA-BDT Bocas del Toro
+- Centroamérica: GT-PAC · SV-LIB La Libertad · SV-ORI Oriente · NI-RIV Rivas · NI-NW Chinandega/León · CR-GUA Guanacaste norte · CR-NIC Nicoya sur · CR-PAC Pacífico central · CR-OSA Osa · CR-CAR Caribe · PA-PAC Pacífico · PA-BDT Bocas del Toro · PA-CHI Chiriquí
 - Caribe: XC-ANT (varios países, código ISO por pico)
 - CO: CO-PAC Chocó · CO-CAR Caribe · EC: EC-COS costa · EC-GAL Galápagos
 - PE: PE-NOR Tumbes y Piura · PE-LLB La Libertad y Lambayeque · PE-LIN Lima norte y Áncash · PE-LIM Lima · PE-ICA Ica · PE-SUR Arequipa, Moquegua y Tacna

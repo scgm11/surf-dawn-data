@@ -2,11 +2,7 @@ name,lat,lon,type,conf,src,flags,note
 SANTA CATALINA,7.6243,-81.2573,R,V,local,nosnap top wave=7.5;-81.3333 checked,La Punta; derecha sobre roca; satélite 2026-11
 PUNTA BRAVA,7.6126,-81.2393,R,V,web:mondo.surf,wave=7.5;-81.3333,"boulders; derecha e izquierda; posición dudosa (revisado 20/11, sin fuente)"
 PLAYA ESTERO,7.6248,-81.2450,B,V,local,nosnap wave=7.5;-81.3333 checked,al sur del pueblo; satélite 2026-11
-LOS OLIVOS,8.3112,-82.7776,B,V,local,checked,"Chiriquí, al norte de Puerto Armuelles; arena; izquierda y derecha; marca de un usuario de la app (2026-12-31); satélite 2027-01"
-SUPER BOQUITA,8.3245,-82.6982,B,V,local,nosnap facing=170 checked,"Chiriquí; derecha en la barra de arena al este de la boca del río Chiriquí Viejo; en bote desde Estero Rico; la barra se mueve: marca de un usuario de la app (2026-12-31) 220 m adentro, acá en la rompiente del satélite 2027-01"
 PLAYA VENAO,7.4312,-80.1970,B,V,local,nosnap top checked,Pedasí; mira al sur; satélite 2026-11
 GUANICO,7.2729,-80.4170,B,V,local,nosnap wave=7.1667;-80.3333 checked,Tonosí; satélite 2026-11
 CAMBUTAL,7.2483,-80.4935,B,V,web:mondo.surf,,Tonosí
 RIO MAR,8.4559,-79.9665,B,V,web:mondo.surf,,San Carlos; Panamá Oeste
-LA BARQUETA,8.3023,-82.5776,B,V,local,checked,"Chiriquí, David; frente a Las Olas; arena; potente, cierra con mar grande; marca de un usuario de la app (2026-12-31); satélite 2027-01"
-ROCA CHICA,8.2052,-82.1802,R,V,local,nosnap facing=185 checked,"Chiriquí; ensenada con una roca en el medio; arena y roca; izquierda y derecha; acceso por campo privado; marca de un usuario de la app (2026-12-31) a 80 m; satélite 2027-01"
