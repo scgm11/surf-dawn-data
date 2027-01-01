@@ -94,7 +94,7 @@
 | VE-MAR | 1 | 297 | ncep_gfswave016 | gfs_seamless | 1 | 249 m | 1 |
 | PA-PAC | 7 | 679 | ncep_gfswave016 | gfs_seamless | 3 | 268 m | 4 |
 | PA-BDT | 7 | 567 | ncep_gfswave016 | gfs_seamless | 1 | 50 m | 0 |
-| PA-CHI | 4 | 400 | ncep_gfswave016 | gfs_seamless | 2 | 31 m | 0 |
+| PA-CHI | 4 | 416 | ncep_gfswave016 | gfs_seamless | 2 | 31 m | 0 |
 | CR-GUA | 12 | 920 | ncep_gfswave016 | gfs_seamless | 2 | 276 m | 2 |
 | CR-NIC | 10 | 694 | ncep_gfswave016 | gfs_seamless | 2 | 596 m | 0 |
 | CR-PAC | 10 | 728 | ncep_gfswave016 | gfs_seamless | 2 | 305 m | 2 |
