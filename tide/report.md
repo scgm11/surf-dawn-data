@@ -1,80 +1,17 @@
 # Mareas: reporte del último build
 
-Generado 2027-01-01 10:39 UTC por `tools/tide/build_tides.py`. Años: 2027, 2028. Correcciones nodales: pyTMD `FES`.
+Generado 2027-01-01 10:52 UTC por `tools/tide/build_tides.py`. Años: 2027, 2028. Correcciones nodales: pyTMD `FES`.
 
 ## Resumen
 
 - Puertos nuevos: 448 (got 171, imi 9, jma 10, linz 20, noaa 61, ticon 177); más los 4 de Uruguay y Brasil, sin cambios.
 - Regiones con puerto: 218 de 218 (más UY-CAN, UY-MAL, UY-ROC, BR-SC-FLN y BR-SC-SUL, congeladas); sin puerto: 0.
 - Picos con puerto: 2487 de 2585.
-- Archivos: 9425, 25.4 MB (cada mes ≤ 6144 bytes; el mayor: 4096).
+- Archivos: 10950, 29.0 MB (cada mes ≤ 6144 bytes; el mayor: 4096).
 - Marine Institute: datum `LAT`; predicciones hasta 2029-01-01T00:20:00Z.
 
 ## Avisos
 
-- validación: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9410230&time_zone=gmt&units=metric&interval=h&format=json: HTTP Error 504: Gateway Timeout
-- validación: sólo 0 estaciones NOAA comparables
-- noaa-1611347: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=1611347&time_zone=gmt&units=metric&interval=h&format=json: HTTP Error 504: Gateway Timeout; quedan los archivos de la corrida anterior
-- noaa-1611400: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=1611400&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-1612340: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=1612340&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-1612401: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=1612401&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-1613198: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=1613198&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-1615680: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=1615680&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-1617433: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=1617433&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-1617760: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=1617760&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-1732417: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=1732417&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-1778000: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=1778000&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-8418606: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8418606&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-8441571: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8441571&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-8448725: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8448725&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-8516881: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8516881&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-8533615: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8533615&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-8534770: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8534770&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-8536110: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8536110&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-8570280: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8570280&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-8639207: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8639207&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-8658163: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8658163&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-8661070: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8661070&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-8665530: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8665530&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-8668498: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8668498&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-8677344: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8677344&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-8721649: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8721649&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-8722375: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8722375&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-8729210: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8729210&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-8731269: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8731269&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-8761724: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8761724&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-8775270: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8775270&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-8779770: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8779770&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-9410135: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9410135&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-9410196: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9410196&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-9410230: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9410230&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-9410580: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9410580&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-9410660: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9410660&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-9410678: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9410678&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-9410840: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9410840&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-9411270: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9411270&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-9411340: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9411340&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-9411399: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9411399&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-9412110: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9412110&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-9413450: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9413450&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-9413631: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9413631&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-9414131: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9414131&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-9414958: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9414958&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-9415020: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9415020&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-9416841: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9416841&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-9418767: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9418767&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-9433445: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9433445&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-9435380: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9435380&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-9640507: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9640507&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-9684403: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9684403&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-9753766: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9753766&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-9754986: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9754986&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-9756567: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9756567&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-9757809: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9757809&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-9759394: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9759394&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-9759412: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9759412&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-9991474: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9991474&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
-- noaa-9992401: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9992401&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta; quedan los archivos de la corrida anterior
 - jma-on: jma ON 2028: not published; quedan los archivos de la corrida anterior
 - jma-d3: jma D3 2028: not published; quedan los archivos de la corrida anterior
 - jma-cs: jma CS 2028: not published; quedan los archivos de la corrida anterior
@@ -92,6 +29,12 @@ Predicción horaria 2027 de las constantes de TICON-3 (pyTMD, cada juego de corr
 
 | Estación NOAA | Gauge TICON-3 | Registro | Rango NOAA | FES | GOT | perth3 | OTIS | sin Sa/Ssa (FES) |
 |---|---|---|---|---|---|---|---|---|
+| 9410230 La Jolla (Scripps Institution Wharf), CA | gesla.usgs, a 0.02 km | 35428 días | 275 cm | 2.0 | 2.0 | 2.0 | 2.0 | 2.0 |
+| 1612340 HONOLULU, HI | gesla.meds, a 0.48 km | 39293 días | 94 cm | 1.8 | 1.8 | 1.8 | 1.8 | 1.8 |
+| 9414290 SAN FRANCISCO (Golden Gate), CA | gesla.jodc_jma, a 0.04 km | 45167 días | 270 cm | 3.6 | 3.6 | 3.6 | 3.7 | 3.6 |
+| 8518750 NEW YORK (The Battery), NY | gesla.uhslc, a 0.05 km | 36981 días | 230 cm | 3.7 | 3.7 | 3.7 | 3.9 | 3.7 |
+| 8724580 KEY WEST, FL | gesla.uhslc, a 0.30 km | 38697 días | 96 cm | 1.6 | 1.6 | 1.6 | 1.8 | 1.6 |
+| 1910000 SUVA HARBOR, Viti Levu Island | gesla.jodc_jma, a 0.03 km | 1095 días | 192 cm | 2.4 | 2.4 | 2.4 | 2.6 | 2.4 |
 
 ## Validación GOT5.6 vs tablas oficiales
 
@@ -99,12 +42,12 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2027 en la p
 
 | Estación | Rango oficial | RMS GOT5.6 | Rango modelo / oficial |
 |---|---|---|---|
-| noaa-9410230 La Jolla (Scripps Institution Wharf), CA | — | — | https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&ap |
-| noaa-1612340 HONOLULU, HI | — | — | https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&ap |
-| noaa-9414290 SAN FRANCISCO (Golden Gate), CA | — | — | https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&ap |
-| noaa-8518750 NEW YORK (The Battery), NY | — | — | https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&ap |
-| noaa-8724580 KEY WEST, FL | — | — | https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&ap |
-| noaa-9447130 SEATTLE (Madison St.), Elliott Bay, WA | — | — | https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&ap |
+| noaa-9410230 La Jolla (Scripps Institution Wharf), CA | 275 cm | 6.6 | 0.94 |
+| noaa-1612340 HONOLULU, HI | 94 cm | 5.5 | 1.02 |
+| noaa-9414290 SAN FRANCISCO (Golden Gate), CA | 270 cm | 6.6 | 1.02 |
+| noaa-8518750 NEW YORK (The Battery), NY | 230 cm | 19.6 | 0.84 |
+| noaa-8724580 KEY WEST, FL | 96 cm | 11.3 | 0.94 |
+| noaa-9447130 SEATTLE (Madison St.), Elliott Bay, WA | 514 cm | 137.1 | 0.83 |
 | jma-wn 稚内 (JMA WN) | — | — | jma WN 2028: not published |
 | jma-ke 枝幸 (JMA KE) | — | — | jma KE 2028: not published |
 | jma-a0 紋別 (JMA A0) | — | — | jma A0 2028: not published |
@@ -332,67 +275,67 @@ El modelo global (nivel 6, donde no hay mareógrafo cerca) predicho 2027 en la p
 | linz-spit-wharf | linz:Spit Wharf | Spit Wharf | Chart Datum (LINZ) | 20..210 | — | 2.7 |
 | linz-wellington | linz:Wellington | Wellington | Chart Datum (LINZ) | 50..190 | — | 2.7 |
 | linz-westport | linz:Westport | Westport | Chart Datum (LINZ) | 20..385 | — | 3.2 |
-| noaa-1611347 | noaa:1611347 | Port Allen, Hanapepe Bay, HI | MLLW | 0..0 | — | nan |
-| noaa-1611400 | noaa:1611400 | NAWILIWILI, HI | MLLW | 0..0 | — | nan |
-| noaa-1612340 | noaa:1612340 | HONOLULU, HI | MLLW | 0..0 | — | nan |
-| noaa-1612401 | noaa:1612401 | Ford Island, Pearl Harbor, HI | MLLW | 0..0 | — | nan |
-| noaa-1613198 | noaa:1613198 | Kaunakakai, HI | MLLW | 0..0 | — | nan |
-| noaa-1615680 | noaa:1615680 | KAHULUI, HI | MLLW | 0..0 | — | nan |
-| noaa-1617433 | noaa:1617433 | Kawaihae, HI | MLLW | 0..0 | — | nan |
-| noaa-1617760 | noaa:1617760 | HILO, HI | MLLW | 0..0 | — | nan |
-| noaa-1732417 | noaa:1732417 | Papeete Harbor, Fare Ute Point | MLLW | 0..0 | — | nan |
-| noaa-1778000 | noaa:1778000 | APIA (Observatory), Upolu Island, AS | MLLW | 0..0 | — | nan |
-| noaa-8418606 | noaa:8418606 | Camp Ellis, Saco River Entrance, ME | MLLW | 0..0 | — | nan |
-| noaa-8441571 | noaa:8441571 | Annisquam, Lobster Cove, MA | MLLW | 0..0 | — | nan |
-| noaa-8448725 | noaa:8448725 | Menemsha Harbor, MA, MA | MLLW | 0..0 | — | nan |
-| noaa-8516881 | noaa:8516881 | East Rockaway Inlet, Atlantic Beach, NY | MLLW | 0..0 | — | nan |
-| noaa-8533615 | noaa:8533615 | Barnegat Inlet, USCG Station, NJ | MLLW | 0..0 | — | nan |
-| noaa-8534770 | noaa:8534770 | Ventnor City, ocean pier, NJ | MLLW | 0..0 | — | nan |
-| noaa-8536110 | noaa:8536110 | Cape May, ferry terminal, NJ | MLLW | 0..0 | — | nan |
-| noaa-8570280 | noaa:8570280 | OCEAN CITY (FISHING PIER), MD | MLLW | 0..0 | — | nan |
-| noaa-8639207 | noaa:8639207 | Rudee Inlet, interior channel, VA | MLLW | 0..0 | — | nan |
-| noaa-8658163 | noaa:8658163 | Wrightsville Beach, NC | MLLW | 0..0 | — | nan |
-| noaa-8661070 | noaa:8661070 | Springmaid Pier, Myrtle beach, SC | MLLW | 0..0 | — | nan |
-| noaa-8665530 | noaa:8665530 | CHARLESTON (Customhouse Wharf), SC | MLLW | 0..0 | — | nan |
-| noaa-8668498 | noaa:8668498 | Fripps Inlet, Hunting Island Bridge, SC | MLLW | 0..0 | — | nan |
-| noaa-8677344 | noaa:8677344 | St. Simons Light, GA | MLLW | 0..0 | — | nan |
-| noaa-8721649 | noaa:8721649 | Cocoa Beach, FL | MLLW | 0..0 | — | nan |
-| noaa-8722375 | noaa:8722375 | South Point, St. Lucie Inlet, FL | MLLW | 0..0 | — | nan |
-| noaa-8729210 | noaa:8729210 | Panama City Beach, FL | MLLW | 0..0 | — | nan |
-| noaa-8731269 | noaa:8731269 | Gulf State Park Pier, AL | MLLW | 0..0 | — | nan |
-| noaa-8761724 | noaa:8761724 | EAST POINT, GRAND ISLE, LA | MLLW | 0..0 | — | nan |
-| noaa-8775270 | noaa:8775270 | Port Aransas (H. Caldwell Pier), TX | MLLW | 0..0 | — | nan |
-| noaa-8779770 | noaa:8779770 | Port Isabel, TX | MLLW | 0..0 | — | nan |
-| noaa-9410135 | noaa:9410135 | South San Diego Bay, CA | MLLW | 0..0 | — | nan |
-| noaa-9410196 | noaa:9410196 | Mission Bay, Campland, CA | MLLW | 0..0 | — | nan |
-| noaa-9410230 | noaa:9410230 | La Jolla (Scripps Institution Wharf), CA | MLLW | 0..0 | — | nan |
-| noaa-9410580 | noaa:9410580 | Newport Bay Entrance, Corona del Mar, CA | MLLW | 0..0 | — | nan |
-| noaa-9410660 | noaa:9410660 | LOS ANGELES (Outer Harbor), CA | MLLW | 0..0 | — | nan |
-| noaa-9410678 | noaa:9410678 | Long Beach Fire Boat Pier, CA | MLLW | 0..0 | — | nan |
-| noaa-9410840 | noaa:9410840 | Santa Monica, Municipal Pier, CA | MLLW | 0..0 | — | nan |
-| noaa-9411270 | noaa:9411270 | Rincon Island, Mussel Shoals, CA | MLLW | 0..0 | — | nan |
-| noaa-9411340 | noaa:9411340 | Santa Barbara, CA | MLLW | 0..0 | — | nan |
-| noaa-9411399 | noaa:9411399 | Gaviota State Park, Pacific Ocean, CA | MLLW | 0..0 | — | nan |
-| noaa-9412110 | noaa:9412110 | PORT SAN LUIS, CA | MLLW | 0..0 | — | nan |
-| noaa-9413450 | noaa:9413450 | MONTEREY, MONTEREY BAY, CA | MLLW | 0..0 | — | nan |
-| noaa-9413631 | noaa:9413631 | Elkhorn, Elkhorn Slough, CA | MLLW | 0..0 | — | nan |
-| noaa-9414131 | noaa:9414131 | Pillar Point Harbor, Half Moon Bay, CA | MLLW | 0..0 | — | nan |
-| noaa-9414958 | noaa:9414958 | Bolinas Lagoon, CA | MLLW | 0..0 | — | nan |
-| noaa-9415020 | noaa:9415020 | Point Reyes, CA | MLLW | 0..0 | — | nan |
-| noaa-9416841 | noaa:9416841 | ARENA COVE, CA | MLLW | 0..0 | — | nan |
-| noaa-9418767 | noaa:9418767 | HUMBOLDT BAY (North Spit), CA | MLLW | 0..0 | — | nan |
-| noaa-9433445 | noaa:9433445 | Umpqua River Entrance, Half Moon Bay, OR | MLLW | 0..0 | — | nan |
-| noaa-9435380 | noaa:9435380 | Southbeach, OR | MLLW | 0..0 | — | nan |
-| noaa-9640507 | noaa:9640507 | La Union (Cutuco) | MLLW | 0..0 | — | nan |
-| noaa-9684403 | noaa:9684403 | Puntarenas | MLLW | 0..0 | — | nan |
-| noaa-9753766 | noaa:9753766 | Luquillo, PR | MLLW | 0..0 | — | nan |
-| noaa-9754986 | noaa:9754986 | Boca de Cangrejos, PR | MLLW | 0..0 | — | nan |
-| noaa-9756567 | noaa:9756567 | Boca del Cibuco, PR | MLLW | 0..0 | — | nan |
-| noaa-9757809 | noaa:9757809 | Arecibo, PR | MLLW | 0..0 | — | nan |
-| noaa-9759394 | noaa:9759394 | Mayaguez, PR | MLLW | 0..0 | — | nan |
-| noaa-9759412 | noaa:9759412 | Aguadilla, PR | MLLW | 0..0 | — | nan |
-| noaa-9991474 | noaa:9991474 | La Libertad, Bahia de Santa Elena | MLLW | 0..0 | — | nan |
-| noaa-9992401 | noaa:9992401 | San Cristobal, Galapagos islands | MLLW | 0..0 | — | nan |
+| noaa-1611347 | noaa:1611347 | Port Allen, Hanapepe Bay, HI | MLLW | -17..81 | — | 0.7 |
+| noaa-1611400 | noaa:1611400 | NAWILIWILI, HI | MLLW | -15..78 | — | 0.7 |
+| noaa-1612340 | noaa:1612340 | HONOLULU, HI | MLLW | -13..81 | — | 0.7 |
+| noaa-1612401 | noaa:1612401 | Ford Island, Pearl Harbor, HI | MLLW | -13..83 | — | 0.7 |
+| noaa-1613198 | noaa:1613198 | Kaunakakai, HI | MLLW | -13..88 | — | 1.1 |
+| noaa-1615680 | noaa:1615680 | KAHULUI, HI | MLLW | -22..93 | — | 0.9 |
+| noaa-1617433 | noaa:1617433 | Kawaihae, HI | MLLW | -15..90 | — | 0.7 |
+| noaa-1617760 | noaa:1617760 | HILO, HI | MLLW | -21..99 | — | 0.7 |
+| noaa-1732417 | noaa:1732417 | Papeete Harbor, Fare Ute Point | MLLW | -8..33 | — | 0.4 |
+| noaa-1778000 | noaa:1778000 | APIA (Observatory), Upolu Island, AS | MLLW | 95..228 | — | 0.4 |
+| noaa-8418606 | noaa:8418606 | Camp Ellis, Saco River Entrance, ME | MLLW | -50..344 | — | 1.4 |
+| noaa-8441571 | noaa:8441571 | Annisquam, Lobster Cove, MA | MLLW | -62..342 | — | 3.0 |
+| noaa-8448725 | noaa:8448725 | Menemsha Harbor, MA, MA | MLLW | -24..125 | — | 0.9 |
+| noaa-8516881 | noaa:8516881 | East Rockaway Inlet, Atlantic Beach, NY | MLLW | -34..183 | — | 0.7 |
+| noaa-8533615 | noaa:8533615 | Barnegat Inlet, USCG Station, NJ | MLLW | -24..101 | — | 0.9 |
+| noaa-8534770 | noaa:8534770 | Ventnor City, ocean pier, NJ | MLLW | -34..174 | — | 1.0 |
+| noaa-8536110 | noaa:8536110 | Cape May, ferry terminal, NJ | MLLW | -34..202 | — | 1.1 |
+| noaa-8570280 | noaa:8570280 | OCEAN CITY (FISHING PIER), MD | MLLW | -33..153 | — | 0.9 |
+| noaa-8639207 | noaa:8639207 | Rudee Inlet, interior channel, VA | MLLW | -28..147 | — | 0.8 |
+| noaa-8658163 | noaa:8658163 | Wrightsville Beach, NC | MLLW | -39..180 | — | 1.2 |
+| noaa-8661070 | noaa:8661070 | Springmaid Pier, Myrtle beach, SC | MLLW | -43..221 | — | 1.8 |
+| noaa-8665530 | noaa:8665530 | CHARLESTON (Customhouse Wharf), SC | MLLW | -46..217 | — | 1.9 |
+| noaa-8668498 | noaa:8668498 | Fripps Inlet, Hunting Island Bridge, SC | MLLW | -48..250 | — | 1.9 |
+| noaa-8677344 | noaa:8677344 | St. Simons Light, GA | MLLW | -54..279 | — | 2.0 |
+| noaa-8721649 | noaa:8721649 | Cocoa Beach, FL | MLLW | -31..162 | — | 1.1 |
+| noaa-8722375 | noaa:8722375 | South Point, St. Lucie Inlet, FL | MLLW | -15..86 | — | 0.5 |
+| noaa-8729210 | noaa:8729210 | Panama City Beach, FL | MLLW | -30..67 | — | 1.0 |
+| noaa-8731269 | noaa:8731269 | Gulf State Park Pier, AL | MLLW | -30..64 | — | 1.2 |
+| noaa-8761724 | noaa:8761724 | EAST POINT, GRAND ISLE, LA | MLLW | -33..55 | — | 0.7 |
+| noaa-8775270 | noaa:8775270 | Port Aransas (H. Caldwell Pier), TX | MLLW | -48..90 | — | 1.7 |
+| noaa-8779770 | noaa:8779770 | Port Isabel, TX | MLLW | -30..64 | — | 0.8 |
+| noaa-9410135 | noaa:9410135 | South San Diego Bay, CA | MLLW | -62..238 | — | 2.1 |
+| noaa-9410196 | noaa:9410196 | Mission Bay, Campland, CA | MLLW | -58..222 | — | 2.1 |
+| noaa-9410230 | noaa:9410230 | La Jolla (Scripps Institution Wharf), CA | MLLW | -57..218 | — | 1.6 |
+| noaa-9410580 | noaa:9410580 | Newport Bay Entrance, Corona del Mar, CA | MLLW | -56..218 | — | 1.8 |
+| noaa-9410660 | noaa:9410660 | LOS ANGELES (Outer Harbor), CA | MLLW | -58..220 | — | 1.8 |
+| noaa-9410678 | noaa:9410678 | Long Beach Fire Boat Pier, CA | MLLW | -55..218 | — | 2.0 |
+| noaa-9410840 | noaa:9410840 | Santa Monica, Municipal Pier, CA | MLLW | -59..221 | — | 1.8 |
+| noaa-9411270 | noaa:9411270 | Rincon Island, Mussel Shoals, CA | MLLW | -58..218 | — | 1.8 |
+| noaa-9411340 | noaa:9411340 | Santa Barbara, CA | MLLW | -59..216 | — | 1.7 |
+| noaa-9411399 | noaa:9411399 | Gaviota State Park, Pacific Ocean, CA | MLLW | -59..213 | — | 2.1 |
+| noaa-9412110 | noaa:9412110 | PORT SAN LUIS, CA | MLLW | -55..208 | — | 1.7 |
+| noaa-9413450 | noaa:9413450 | MONTEREY, MONTEREY BAY, CA | MLLW | -53..208 | — | 1.7 |
+| noaa-9413631 | noaa:9413631 | Elkhorn, Elkhorn Slough, CA | MLLW | -48..202 | — | 2.1 |
+| noaa-9414131 | noaa:9414131 | Pillar Point Harbor, Half Moon Bay, CA | MLLW | -56..216 | — | 2.1 |
+| noaa-9414958 | noaa:9414958 | Bolinas Lagoon, CA | MLLW | -28..156 | — | 1.3 |
+| noaa-9415020 | noaa:9415020 | Point Reyes, CA | MLLW | -59..222 | — | 1.7 |
+| noaa-9416841 | noaa:9416841 | ARENA COVE, CA | MLLW | -60..226 | — | 1.8 |
+| noaa-9418767 | noaa:9418767 | HUMBOLDT BAY (North Spit), CA | MLLW | -67..263 | — | 1.8 |
+| noaa-9433445 | noaa:9433445 | Umpqua River Entrance, Half Moon Bay, OR | MLLW | -71..266 | — | 2.3 |
+| noaa-9435380 | noaa:9435380 | Southbeach, OR | MLLW | -81..313 | — | 2.2 |
+| noaa-9640507 | noaa:9640507 | La Union (Cutuco) | MLLW | -44..345 | — | 1.4 |
+| noaa-9684403 | noaa:9684403 | Puntarenas | MLLW | -45..328 | — | 1.2 |
+| noaa-9753766 | noaa:9753766 | Luquillo, PR | MLLW | -15..63 | — | 0.5 |
+| noaa-9754986 | noaa:9754986 | Boca de Cangrejos, PR | MLLW | -14..59 | — | 0.6 |
+| noaa-9756567 | noaa:9756567 | Boca del Cibuco, PR | MLLW | -15..75 | — | 0.7 |
+| noaa-9757809 | noaa:9757809 | Arecibo, PR | MLLW | -14..71 | — | 0.5 |
+| noaa-9759394 | noaa:9759394 | Mayaguez, PR | MLLW | -10..55 | — | 0.5 |
+| noaa-9759412 | noaa:9759412 | Aguadilla, PR | MLLW | -15..61 | — | 0.5 |
+| noaa-9991474 | noaa:9991474 | La Libertad, Bahia de Santa Elena | MLLW | -32..249 | — | 1.1 |
+| noaa-9992401 | noaa:9992401 | San Cristobal, Galapagos islands | MLLW | -31..218 | — | 0.9 |
 | ticon-00efc3 | ticon3:-42.549,147.928 | TICON-3 42.549S 147.928E (gesla.cmems) | MSL+ΣA (MSL+96 cm) | 29..166 | — | 0.7 |
 | ticon-03a6be | ticon3:-32.924,151.789 | TICON-3 32.924S 151.789E (gesla.cmems) | MSL+ΣA (MSL+140 cm) | 51..245 | — | 1.0 |
 | ticon-041ef0 | ticon3:34.655,129.478 | TICON-3 34.655N 129.478E (gesla.noaa) | MSL+ΣA (MSL+107 cm) | 26..188 | — | 1.6 |
