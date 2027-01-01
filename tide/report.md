@@ -1,6 +1,6 @@
 # Mareas: reporte del último build
 
-Generado 2027-01-01 10:52 UTC por `tools/tide/build_tides.py`. Años: 2027, 2028. Correcciones nodales: pyTMD `FES`.
+Generado 2027-01-01 11:25 UTC por `tools/tide/build_tides.py`. Años: 2027, 2028. Correcciones nodales: pyTMD `FES`.
 
 ## Resumen
 
