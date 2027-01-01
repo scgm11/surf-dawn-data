@@ -5,76 +5,70 @@ IMI: 38 stations (datum LAT)
 LINZ: 87 ports with CSV
 TICON-3: 3457 gauges {'Coastal': 2782, 'Lake': 132, 'River': 543}
 TICON-3: 2782 Coastal gauges, 2278 after merging duplicates within 1 km
-catalogs: 3902 stations in 91 s
-validación 9410230 La Jolla (Scripps Institution Wharf), CA: TICON gesla.usgs a 0.02 km, 35428 días; RMS FES 2.0 GOT 2.0 perth3 2.0 OTIS 2.0
-validación 1612340 HONOLULU, HI: TICON gesla.meds a 0.48 km, 39293 días; RMS FES 1.8 GOT 1.8 perth3 1.8 OTIS 1.8
-validación 9414290 SAN FRANCISCO (Golden Gate), CA: TICON gesla.jodc_jma a 0.04 km, 45167 días; RMS FES 3.6 GOT 3.6 perth3 3.6 OTIS 3.7
-validación 8518750 NEW YORK (The Battery), NY: TICON gesla.uhslc a 0.05 km, 36981 días; RMS FES 3.7 GOT 3.7 perth3 3.7 OTIS 3.9
-validación 8724580 KEY WEST, FL: TICON gesla.uhslc a 0.30 km, 38697 días; RMS FES 1.6 GOT 1.6 perth3 1.6 OTIS 1.8
-validación 1910000 SUVA HARBOR, Viti Levu Island: TICON gesla.jodc_jma a 0.03 km, 1095 días; RMS FES 2.4 GOT 2.4 perth3 2.4 OTIS 2.6
+catalogs: 3902 stations in 45 s
 nodal corrections: FES
 pass 1: 277 ports for 160 regions
-  noaa-1611347     noaa    -17..  81 cm  Port Allen, Hanapepe Bay, HI
-  noaa-1611400     noaa    -15..  78 cm  NAWILIWILI, HI
-  noaa-1612340     noaa    -13..  81 cm  HONOLULU, HI
-  noaa-1612401     noaa    -13..  83 cm  Ford Island, Pearl Harbor, HI
-  noaa-1613198     noaa    -13..  88 cm  Kaunakakai, HI
-  noaa-1615680     noaa    -22..  93 cm  KAHULUI, HI
-  noaa-1617433     noaa    -15..  90 cm  Kawaihae, HI
-  noaa-1617760     noaa    -21..  99 cm  HILO, HI
-  noaa-1732417     noaa     -8..  33 cm  Papeete Harbor, Fare Ute Point
-  noaa-1778000     noaa     95.. 228 cm  APIA (Observatory), Upolu Island, AS
-  noaa-8418606     noaa    -50.. 344 cm  Camp Ellis, Saco River Entrance, ME
-  noaa-8441571     noaa    -62.. 342 cm  Annisquam, Lobster Cove, MA
-  noaa-8448725     noaa    -24.. 125 cm  Menemsha Harbor, MA, MA
-  noaa-8516881     noaa    -34.. 183 cm  East Rockaway Inlet, Atlantic Beach, NY
-  noaa-8533615     noaa    -24.. 101 cm  Barnegat Inlet, USCG Station, NJ
-  noaa-8534770     noaa    -34.. 174 cm  Ventnor City, ocean pier, NJ
-  noaa-8536110     noaa    -34.. 202 cm  Cape May, ferry terminal, NJ
-  noaa-8570280     noaa    -33.. 153 cm  OCEAN CITY (FISHING PIER), MD
-  noaa-8639207     noaa    -28.. 147 cm  Rudee Inlet, interior channel, VA
-  noaa-8658163     noaa    -39.. 180 cm  Wrightsville Beach, NC
-  noaa-8661070     noaa    -43.. 221 cm  Springmaid Pier, Myrtle beach, SC
-  noaa-8665530     noaa    -46.. 217 cm  CHARLESTON (Customhouse Wharf), SC
-  noaa-8668498     noaa    -48.. 250 cm  Fripps Inlet, Hunting Island Bridge, SC
-  noaa-8677344     noaa    -54.. 279 cm  St. Simons Light, GA
-  noaa-8721649     noaa    -31.. 162 cm  Cocoa Beach, FL
-  noaa-8722375     noaa    -15..  86 cm  South Point, St. Lucie Inlet, FL
-  noaa-8729210     noaa    -30..  67 cm  Panama City Beach, FL
-  noaa-8731269     noaa    -30..  64 cm  Gulf State Park Pier, AL
-  noaa-8761724     noaa    -33..  55 cm  EAST POINT, GRAND ISLE, LA
-  noaa-8775270     noaa    -48..  90 cm  Port Aransas (H. Caldwell Pier), TX
-  noaa-8779770     noaa    -30..  64 cm  Port Isabel, TX
-  noaa-9410135     noaa    -62.. 238 cm  South San Diego Bay, CA
-  noaa-9410196     noaa    -58.. 222 cm  Mission Bay, Campland, CA
-  noaa-9410230     noaa    -57.. 218 cm  La Jolla (Scripps Institution Wharf), CA
-  noaa-9410580     noaa    -56.. 218 cm  Newport Bay Entrance, Corona del Mar, CA
-  noaa-9410660     noaa    -58.. 220 cm  LOS ANGELES (Outer Harbor), CA
-  noaa-9410678     noaa    -55.. 218 cm  Long Beach Fire Boat Pier, CA
-  noaa-9410840     noaa    -59.. 221 cm  Santa Monica, Municipal Pier, CA
-  noaa-9411270     noaa    -58.. 218 cm  Rincon Island, Mussel Shoals, CA
-  noaa-9411340     noaa    -59.. 216 cm  Santa Barbara, CA
-  noaa-9411399     noaa    -59.. 213 cm  Gaviota State Park, Pacific Ocean, CA
-  noaa-9412110     noaa    -55.. 208 cm  PORT SAN LUIS, CA
-  noaa-9413450     noaa    -53.. 208 cm  MONTEREY, MONTEREY BAY, CA
-  noaa-9413631     noaa    -48.. 202 cm  Elkhorn, Elkhorn Slough, CA
-  noaa-9414131     noaa    -56.. 216 cm  Pillar Point Harbor, Half Moon Bay, CA
-  noaa-9414958     noaa    -28.. 156 cm  Bolinas Lagoon, CA
-  noaa-9415020     noaa    -59.. 222 cm  Point Reyes, CA
-  noaa-9416841     noaa    -60.. 226 cm  ARENA COVE, CA
-  noaa-9418767     noaa    -67.. 263 cm  HUMBOLDT BAY (North Spit), CA
-  noaa-9433445     noaa    -71.. 266 cm  Umpqua River Entrance, Half Moon Bay, OR
-  noaa-9435380     noaa    -81.. 313 cm  Southbeach, OR
-  noaa-9640507     noaa    -44.. 345 cm  La Union (Cutuco)
-  noaa-9684403     noaa    -45.. 328 cm  Puntarenas
-  noaa-9753766     noaa    -15..  63 cm  Luquillo, PR
-  noaa-9754986     noaa    -14..  59 cm  Boca de Cangrejos, PR
-  noaa-9756567     noaa    -15..  75 cm  Boca del Cibuco, PR
-  noaa-9757809     noaa    -14..  71 cm  Arecibo, PR
-  noaa-9759394     noaa    -10..  55 cm  Mayaguez, PR
-  noaa-9759412     noaa    -15..  61 cm  Aguadilla, PR
-  noaa-9991474     noaa    -32.. 249 cm  La Libertad, Bahia de Santa Elena
-  noaa-9992401     noaa    -31.. 218 cm  San Cristobal, Galapagos islands
+  noaa-1611347: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=1611347&time_zone=gmt&units=metric&interval=h&format=json: HTTP Error 504: Gateway Timeout
+  noaa-1611400: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=1611400&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-1612340: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=1612340&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-1612401: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=1612401&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-1613198: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=1613198&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-1615680: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=1615680&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-1617433: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=1617433&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-1617760: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=1617760&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-1732417: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=1732417&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-1778000: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=1778000&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-8418606: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8418606&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-8441571: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8441571&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-8448725: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8448725&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-8516881: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8516881&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-8533615: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8533615&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-8534770: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8534770&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-8536110: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8536110&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-8570280: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8570280&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-8639207: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8639207&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-8658163: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8658163&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-8661070: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8661070&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-8665530: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8665530&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-8668498: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8668498&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-8677344: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8677344&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-8721649: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8721649&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-8722375: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8722375&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-8729210: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8729210&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-8731269: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8731269&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-8761724: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8761724&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-8775270: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8775270&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-8779770: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=8779770&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-9410135: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9410135&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-9410196: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9410196&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-9410230: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9410230&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-9410580: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9410580&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-9410660: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9410660&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-9410678: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9410678&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-9410840: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9410840&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-9411270: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9411270&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-9411340: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9411340&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-9411399: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9411399&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-9412110: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9412110&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-9413450: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9413450&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-9413631: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9413631&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-9414131: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9414131&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-9414958: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9414958&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-9415020: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9415020&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-9416841: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9416841&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-9418767: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9418767&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-9433445: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9433445&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-9435380: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9435380&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-9640507: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9640507&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-9684403: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9684403&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-9753766: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9753766&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-9754986: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9754986&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-9756567: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9756567&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-9757809: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9757809&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-9759394: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9759394&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-9759412: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9759412&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-9991474: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9991474&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
+  noaa-9992401: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=surf-dawn&begin_date=20270101&end_date=20271231&datum=MLLW&station=9992401&time_zone=gmt&units=metric&interval=h&format=json: api.tidesandcurrents.noaa.gov no contesta
   jma-on: jma ON 2028: not published
   jma-d3: jma D3 2028: not published
   jma-cs: jma CS 2028: not published
@@ -291,7 +285,7 @@ pass 1: 277 ports for 160 regions
   ticon-10c275     ticon    54.. 274 cm  TICON-3 44.520N 64.000W (gesla.uhslc)
   ticon-f1b139     ticon    45.. 261 cm  TICON-3 14.300N 91.917W (gesla.usgs)
   ticon-c17f38     ticon    38.. 159 cm  TICON-3 4.183N 73.517E (gesla.uhslc)
-GOT5.6: 169 points, 17544 hours each
+GOT5.6: 171 points, 17544 hours each
   AR-MDP       got-b94349     5.. 182 cm  13 spots
   AR-MDP       got-7d5db3     6.. 188 cm  5 spots
   AR-MDP       got-798f17     5.. 198 cm  3 spots
@@ -350,7 +344,9 @@ GOT5.6: 169 points, 17544 hours each
   VE-MAR       got-c96e4a     6..  67 cm  1 spots
   PA-PAC       got-81305b     5.. 408 cm  3 spots
   PA-PAC       got-d7449a     5.. 422 cm  3 spots
+  PA-PAC       got-b6d772     5.. 538 cm  1 spots
   PA-BDT       got-4ea59f     6..  62 cm  7 spots
+  PA-CHI       got-dc458f     5.. 391 cm  1 spots
   CR-GUA       got-47251d     6.. 302 cm  10 spots
   CR-GUA       got-91f084     6.. 302 cm  2 spots
   CR-NIC       got-6ac13d     5.. 308 cm  7 spots
@@ -461,13 +457,7 @@ GOT5.6: 169 points, 17544 hours each
   PT-ALG       got-f0b002     6.. 368 cm  1 spots
   PT-MAD       got-043c05     6.. 270 cm  8 spots
   IS-ALL       got-8ae671     6.. 317 cm  1 spots
-GOT5.6: 169 model points
-validación GOT5.6 noaa-9410230 La Jolla (Scripps Institution Wharf), CA: RMS 6.6 cm, rango 275 cm, modelo/oficial 0.94
-validación GOT5.6 noaa-1612340 HONOLULU, HI: RMS 5.5 cm, rango 94 cm, modelo/oficial 1.02
-validación GOT5.6 noaa-9414290 SAN FRANCISCO (Golden Gate), CA: RMS 6.6 cm, rango 270 cm, modelo/oficial 1.02
-validación GOT5.6 noaa-8518750 NEW YORK (The Battery), NY: RMS 19.6 cm, rango 230 cm, modelo/oficial 0.84
-validación GOT5.6 noaa-8724580 KEY WEST, FL: RMS 11.3 cm, rango 96 cm, modelo/oficial 0.94
-validación GOT5.6 noaa-9447130 SEATTLE (Madison St.), Elliott Bay, WA: RMS 137.1 cm, rango 514 cm, modelo/oficial 0.83
+GOT5.6: 171 model points
 validación GOT5.6 linz-akaroa Akaroa: RMS 8.4 cm, rango 230 cm, modelo/oficial 1.03
 validación GOT5.6 linz-anakakata-bay Anakakata Bay: RMS 5.6 cm, rango 180 cm, modelo/oficial 1.06
 validación GOT5.6 linz-anawhata Anawhata: RMS 7.2 cm, rango 320 cm, modelo/oficial 1.05
@@ -480,6 +470,5 @@ validación GOT5.6 punta-del-este Punta del Este (SOHMA): RMS 7.0 cm, rango 57 c
 tide/got-4decee: no region uses it, kept
 tide/got-6614ad: no region uses it, kept
 tide/got-707910: no region uses it, kept
-tide/got-b6d772: no region uses it, kept
 tide/got-bf340c: no region uses it, kept
-done: 446 ports, 217 regions with ports, 2485/2585 spots, 11150 files 29.5 MB, 484 s
+done: 448 ports, 218 regions with ports, 2487/2585 spots, 9425 files 25.4 MB, 361 s
