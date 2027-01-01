@@ -1,6 +1,11 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "faltan": {
+  "era5": {
+   "PA-CHI": [
+    "sin bajar"
+   ]
+  },
   "escala": {
    "PT-MAD": [
     "medida en JARDIM DO MAR, hoy toca LUGAR DE BAIXO"
@@ -21,6 +26,9 @@
    "PA-BDT": [
     "got-4ea59f sin rayas"
    ],
+   "PA-CHI": [
+    "got-dc458f sin rayas"
+   ],
    "PE-LLB": [
     "got-96134a sin rayas"
    ],
@@ -34,6 +42,9 @@
   },
   "normal": {
    "MY-E": [
+    "sin lo normal"
+   ],
+   "PA-CHI": [
     "sin lo normal"
    ],
    "TH-PHU": [
@@ -55,6 +66,12 @@
     "WIZARD BEACH: sin la historia",
     "SILVERBACKS: sin la historia",
     "RED FROG: sin la historia"
+   ],
+   "PA-CHI": [
+    "LOS OLIVOS: sin celda (estado.json)",
+    "SUPER BOQUITA: sin celda (estado.json)",
+    "LA BARQUETA: sin celda (estado.json)",
+    "ROCA CHICA: sin celda (estado.json)"
    ],
    "TH-PHU": [
     "KATA: sin la historia",
